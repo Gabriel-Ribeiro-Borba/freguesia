@@ -12,7 +12,7 @@ shutil.copy(RAIZ / 'favicon.svg', saida)
 grupos, atual, tamanho = [], [], 0
 for a in sorted((RAIZ / 'dados').glob('*.js')):
     t = a.read_text()
-    if atual and tamanho + len(t) > 900_000:
+    if atual and tamanho + len(t) > 2_800_000:
         grupos.append(atual); atual, tamanho = [], 0
     atual.append((int(a.stem), t)); tamanho += len(t)
 grupos.append(atual)

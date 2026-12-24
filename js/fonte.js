@@ -32,7 +32,7 @@ globalThis.F = globalThis.F || {};
     for (const id of ramos) for (const [k, vs] of Object.entries(F.RAMOS[id].osm)) (porChave[k] ||= new Set(), vs.forEach(v => porChave[k].add(v)));
     const partes = Object.entries(porChave).map(([k, s]) => `nwr(around:${Math.round(raio)},${lat},${lon})["name"]["${k}"${s.has('*') ? '' : `~"^(${[...s].join('|')})$"`}];`).join('');
     const contato = '[~"^(phone|mobile|whatsapp|email|instagram|contact:(phone|mobile|whatsapp|email|instagram|facebook))$"~"."]';
-    return `[out:json][timeout:40];(${partes})->.t;nwr.t${contato}->.c;.c out center tags ${maxCom};(.t;-.c;)->.r;.r out center tags ${maxSem};`;
+    return `[out:json][timeout:40];(${partes})->.t;nwr.t${contato}->.c;.c out center tags ${maxCom};(.t; - .c;)->.r;.r out center tags ${maxSem};`;
   };
 
   F.pedirOverpass = async (q, sinal) => {

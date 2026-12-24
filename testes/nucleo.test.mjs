@@ -77,3 +77,6 @@ test('base: todo registro vira comércio com telefone, ramo e lugar válidos', (
   for (const a of readdirSync(pasta)) (0, eval)(readFileSync(new URL(a, pasta), 'utf8'));
   assert.deepEqual(ruins.slice(0, 5), []); assert.equal(n, F.TOTAL_BASE);
 });
+test('consulta do Overpass separa o sinal de menos do nome do conjunto', () => {
+  assert.match(F.consulta(1, 2, 3000, ['bar']), /\(\.t; - \.c;\)->\.r/);
+});

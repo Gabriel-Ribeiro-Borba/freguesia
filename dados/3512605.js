@@ -1,0 +1,21 @@
+F.receber(3512605,[
+["b9e9708ea268","Barraca do fusca",2,-23.63158,-49.31387,"Av. Pres. Castelo Branco","14998474742","","","lueltonoliveira75@gmail.com","1508153815980868",99,"2026-12"],
+["c219e9691551","Drogaria Total-Coronel Macedo-SP",12,-23.63142,-49.31393,"Av. Pres. Castelo Branco, N° 305","14999099108","","","drogariatotalitaporanga@gmail.com","103079604525014",99,"2026-12"],
+["8c5776cbef05","Pesqueiro do Indião",0,-23.62831,-49.30982,"R. Artur Vaz da Veiga","14996202676","","","","546861435753820",100,"2026-12"],
+["aa142a1a0977","Pizzaria Dali",0,-23.63166,-49.31338,"Rua capitão Américo f da veiga","14998964487","https://wa.me/message/OYFM7HEQ2ZPGE1","","acaidali321@gmail.com","107679735302942",90,"2026-12"],
+["4431115c5fdb","Açaidali",2,-23.63159,-49.3134,"R. Cap. Américo Francisco da Veiga, 605","14996012837","https://l.instagram.com/","","acaidali321@gmail.com","108852701305630",88,"2026-12"],
+["885ead338312","Dr. Matheus Pacheco Candido",4,-23.62965,-49.31421,"R. Cap. Américo Francisco da Veiga, 357","14996021481","","","","665018660681345",98,"2026-12"],
+["8b4c44838f8f","TOP EXCEL",16,-23.63157,-49.31435,"Av. Pres. Castelo Branco, 265","14998934318","","","","102343074643514",96,"2026-12"],
+["2a382e9e37ac","Bodão Lanches",0,-23.63116,-49.31302,"Praça Pe. Elredo","14997959577","","","","518321511652250",81,"2026-12"],
+["a8eba4f054e7","Drogaria Nino",12,-23.63168,-49.31329,"R. Cap. Américo Francisco da Veiga","14996165506","","","","834592516702256",78,"2026-12"],
+["e3244b2f8b98","Supermercado Jonas",11,-23.63026,-49.31394,"","14997071516","","","","102861411982155",85,"2026-12"],
+["9a09ad56a9d8","Hortifruti- Garden of ÉDEN",11,-23.62947,-49.31429,"Rua Capitão Américo Francisco da Veiga, 355","14996799392","","","","731577493370901",74,"2026-12"],
+["a28f87c757f3","Rota do Espeto",0,-23.63151,-49.31428,"Av. Pres. Castelo Branco, 433","14998109042","","","joaomanoel_claro@hotmail.com","100348872106878",64,"2026-12"],
+["7093985b092e","Juliana Cabeleleira.",3,-23.6275,-49.31535,"Rua Pedro de Macedo Mendes, 233","14996097031","","","","132162580448581",74,"2026-12"],
+["2379140d3476","Ateliê Taís Godoy",10,-23.6328,-49.31246,"R. Papa Paulo VI, 422","14998064689","","","taisgodoi84@gmail.com","608856022923030",64,"2026-12"],
+["04e7874fc40b","J.G. Gourmet",0,-23.63081,-49.31163,"Avenida Presidente Castelo Branco, 147","14998336938","","","","334318570237444",64,"2026-12"],
+["dc62019b9dd0","Lanchonete do Ceará",2,-23.62958,-49.31424,"R. Cap. Américo Francisco da Veiga, 367","1437671180","","","","708310702632014",96,"2026-12"],
+["3cb067d79ea1","Creche Escola Olimpio Garcia Batista",15,-23.63382,-49.30789,"Avenida João Batista Leite, 60","1437671167","","","","",77,"2026-03"],
+["0e4ed2bf207b","Maria de Nazare EEI",15,-23.63254,-49.31342,"Rua Professora Adail Lavigne de Souza, 372 Rua Centro","1437677006","","","","",77,"2026-03"],
+["ac80df6aeeda","AGRO PESK",5,-23.62897,-49.31451,"","1437671121","","","agropesk@gmail.com","399984823535300",67,"2026-12"]
+]);

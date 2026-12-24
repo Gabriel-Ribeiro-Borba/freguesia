@@ -1,0 +1,23 @@
+F.receber(2929107,[
+["0c40049643c6","Clínica Fisio e Saúde",4,-12.84558,-39.09131,"R. Dom Macedo Costa, 206","75999013469","","","fisio.pilatesfisiosaude@gmail.com","676293092472729",97,"2026-12"],
+["a03a4f8e5a59","Consultório Odontológico Carolina Ribeiro",4,-12.84724,-39.0887,"Próximo ao Hotel Modelo - R. Cel. Cecíliano","75988007406","","","consultorio.dra.carolina@hotmail.com","162340807467069",90,"2026-12"],
+["52f1bffe66f2","Info Service",16,-12.84805,-39.08874,"Praça Carlos Moura, 244","75988073202","","","tonyinfoservice@hotmail.com","241345472683887",90,"2026-12"],
+["5ee23b6b883b","Criativa Gráfica Rápida",18,-12.8482,-39.08995,"R. Maj. Prazeres, 54","75988421403","http://instagram.com/_criativagrafica_/","_criativagrafica_","criativagraficasf@gmail.com","109644568862689",87,"2026-12"],
+["69cd76b4cbfc","Requinte - Estética e Bem Estar",3,-12.84777,-39.08842,"Praça Cônego José Lourenço, Centro","75988196083","","","requintebemestar@gmail.com","1500162843579621",84,"2026-12"],
+["0abe2c60cc93","Barbeiro Barbosa",3,-12.84412,-39.09515,"R. João Eliseu de Melo","75999265098","https://www.instagram.com/barberpro.barbosa7000","barberpro.barbosa7000","andersonbarbosa7000@gmail.com","316081085503281",82,"2026-12"],
+["322e3b9d4ad3","GLG Material de Construção",10,-12.84944,-39.09003,"R. Maj. Prazeres","75999252016","","","","105378027721172",89,"2026-12"],
+["20412f2938f2","Mirelly Vitória Confecções",9,-12.84186,-39.08795,"Hotel Modelo, Rua Coronel Ceciliano, 39","75988779285","","","","293051727713803",87,"2026-12"],
+["a7a7748f5905","Andaia roupas calçados",9,-12.84719,-39.08885,"R. Cel. Cecíliano, 20","75988707546","","","","161969487530042",86,"2026-11"],
+["b690eaade0fa","DNS Reparos & Acessórios",16,-12.85246,-39.08256,"DNS Reparos & Acessório","75997061202","","","","102542387858363",86,"2026-12"],
+["e3f00a72d973","Sorrir Clínica Odontologica",4,-12.84842,-39.0899,"R. Maj. Prazeres","7536282989","http://bit.ly/whatsappclinicasorrir","","clinicasorrir.odonto@gmail.com","107297514168635",98,"2026-12"],
+["b07425e9fa82","Odontho Vida",4,-12.84871,-39.08977,"Tv. Pinto Lima, 68","7531990164","","","odonthovida@hotmail.com","280249318741706",97,"2026-12"],
+["c5a2dc2ef976","Centro de Formação Profissional FGV Informática",15,-12.84417,-39.0931,"Praça do Centenário","7536283442","","","fabio_fgv@hotmail.com","174237675971454",84,"2026-12"],
+["25e594241f73","Misturas",0,-12.84818,-39.0885,"Tv. Pinto Lima, 104-190","7536283146","","","","1868685130013446",94,"2026-12"],
+["5d3ce0f552bd","Dinâmica Contabilidade e Consultoria",13,-12.84428,-39.0931,"Praça do Centenário","7536283457","","","ricardo-dinamica@hotmail.com","246689782069746",78,"2026-12"],
+["042d33beef65","Farmacia Castro Alves",12,-12.84764,-39.09007,"R. Góes Calmom, 264-544","7536283272","","","","497518700440351",86,"2026-12"],
+["bfdb66f45140","Supermercado Cerqueira",11,-12.84683,-39.08939,"R. Nova Brasília, 10","7531990150","","","","100300384099411",83,"2026-12"],
+["b3bedfc752f1","Someg Sociedade Med Gutemberg Filho",4,-12.84696,-39.09383,"R. Góes Calmom, 3","7536282244","","","","194311224286916",78,"2026-12"],
+["6ad662130e7c","Têda Modas",9,-12.8482,-39.08978,"","7536282709","","","","133085173448440",72,"2026-12"],
+["545426c3a48a","JP3 Contabilidade e Assessoria",13,-12.84723,-39.08873,"Praça José Lourenço, 402, R. Barão do Rio Branco, 64 - Sala 03","75988010201","http://www.jp3contabilidade.com.br/","","contato@jp3contabilidade.com.br","907420325966521",87,"2026-12"],
+["4f68c6175df2","Mercado Primo Cerqueira",11,-12.84725,-39.08908,"Rua Ceciliano Gusmão, 55","7536282192","http://supermercadocerqueira1.placeweb.site/","","superprimocerqueiraed@hotmail.com","1797109823903429",84,"2026-12"]
+]);

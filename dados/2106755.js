@@ -1,0 +1,23 @@
+F.receber(2106755,[
+["e9ee885f468e","Ágape Hotel",8,-3.56599,-44.58387,"R. Bom Milagre, 1387","98985584125","https://api.whatsapp.com/send","","agapehotel7@gmail.com","330143394030618",99,"2026-12"],
+["f7b1af8b2c11","Empório Q Bonita",9,-3.56448,-44.58332,"R. do Sol, 40","98981960170","","","emporioqbonita08@gmail.com","100530778212292",91,"2026-12"],
+["26ac960b21fc","C&L Confeccoes",9,-3.56574,-44.58415,"Av. de Carlos Macieira","98985063958","","","","108040914320830",97,"2026-12"],
+["eda3cb92f703","Azeitoneira Bar",1,-3.5608,-44.57302,"Rua do Sol, 202","98984031888","","","","101172634685950",96,"2026-12"],
+["da07ade21595","Hotel Filomena",8,-3.56523,-44.58493,"R. João M Bezerra","98985177346","","","","214129999377219",95,"2026-12"],
+["cc3d794673bf","Vip's Hotel",8,-3.56787,-44.58302,"Miranda do Norte","98985531269","","","vipshotel_ma@hotmail.com","404923759578354",83,"2026-12"],
+["d5edc331757f","MD Confecções",9,-3.56588,-44.58387,"Av. do Comércio, 277","98984809180","","","","1486524321387386",92,"2026-12"],
+["6811e37c5d53","Arari Motos",7,-3.57329,-44.58775,"Rua estrada velha","98991098099","","","","116734774759426",78,"2026-12"],
+["0d3dcac54c1a","Apae - Centro Educacional Irma Conceicao",15,-3.56415,-44.58297,"Travessa Sao Luis, 57 Novo","98984737828","","","","",77,"2026-03"],
+["e2f316e76579","Cabra-Macho Barbearia",3,-3.56345,-44.58161,"Rua do Sol, 84","98981353415","","","marinhonylldo@gmail.com","763191543869335",64,"2026-12"],
+["510c05d94d3d","Hotell Brazil",8,-3.56442,-44.5853,"","98981348195","","","","717796738237395",84,"2026-12"],
+["a7ce64a29fc7","M&M Sorveteria",2,-3.56549,-44.58442,"R. Do Comercio","92994294894","","","","2122611461310272",72,"2026-12"],
+["73f18af322e0","Senhorita Casquinha",2,-3.5652,-44.58662,"R. Velha, 50","98982449658","https://www.instagram.com/senhoritacasquinha_","senhoritacasquinha_","anamariafreire1@hotmail.com","101442959480044",61,"2026-12"],
+["562783e9f066","Esteticista Simone Santos",3,-3.56853,-44.58152,"Rua São Pedro, 4","98985029981","","","","217796945314748",67,"2026-12"],
+["23e2185233a2","Distribuidora KLM",9,-3.56886,-44.5825,"R. Do Comercio, 1","99988161807","","","","1379256285712762",67,"2026-11"],
+["953f9d4fe3f7","Distribuidora MANANCIAL",10,-3.56779,-44.58335,"Rua Tancredo Neves","99988161807","","","","1379256285712762",67,"2026-12"],
+["94f3b5be7152","Virtuosa Boutique",9,-3.56661,-44.57787,"R. da Estrela, 113","98981911154","","","","111593580519403",66,"2026-12"],
+["408ad4199175","Churrascaria 4 Irmaos",0,-3.56706,-44.58438,"Av. de Carlos Macieira, 152","9834641200","","","","548510662209507",94,"2026-12"],
+["df09964b03f9","Hotel Santa Isabel",8,-3.56728,-44.58339,"Av. do Comércio, 327","9834641521","","","","146694608836543",93,"2026-12"],
+["9d69a9a19b61","Ueb Otilia Costa de Souza",15,-3.47788,-44.57405,"Cariongo I","9834641156","","","","",77,"2026-03"],
+["b421b14c46cc","Ateliê do Bolo Cestas e Presentes.",2,-3.56931,-44.58218,"Avenida do Comércio, 399","98981542308","http://www.ateliedobolomiranda.com.br/","","","479434335589477",93,"2026-12"]
+]);

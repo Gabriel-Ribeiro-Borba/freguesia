@@ -1,0 +1,20 @@
+F.receber(2803302,[
+["7698389e0c56","Quality Cell",16,-10.59142,-36.94191,"Calçadão - R. Getúlio Vargas, 173","79999236966","","","brunolima19999@hotmail.com","286935905098995",97,"2026-12"],
+["9c88205e887c","Carvalho Auto Center",7,-10.5913,-36.94849,"Rua Lot. Maria Madalena 558","79998327219","","","claudevanjap@gmail.com","827762710634548",95,"2026-12"],
+["529b4b7b2162","Tok Final Studio",3,-10.59148,-36.94048,"R. Mal. Deodoro da Fonseca, 135","79999292545","https://www.instagram.com/studio_tokfinal","studio_tokfinal","","2085359808177031",98,"2026-12"],
+["52614384d4c0","Churrascaria e Restaurante Carlinhos",0,-10.59123,-36.94441,"Av. Otávio Aciole, 320","79998579639","","","","849912551802473",97,"2026-12"],
+["812a2ee83430","Pousada Japaratuba",8,-10.59872,-36.94301,"R. Jackson Figueiredo","79998576563","","","","754885831257334",89,"2026-12"],
+["45c673e0f98f","Thiers Antenas e Acessórios",16,-10.59207,-36.94258,"Av. Otávio Aciole, 98","79998557550","","","","106714561600087",87,"2026-12"],
+["eae9864cc2b5","Gilenilde Restaurante e Lanchonete",0,-10.5906,-36.94487,"Rod. Lúcio Prado, 147","79999108716","","","","584757995029232",85,"2026-11"],
+["01c4bb0e96b9","Jd de Infancia Chapeuzinho Vermelho",15,-10.62335,-36.97074,"Povoado Forges, Zona Rural","79998155128","","","","",77,"2026-03"],
+["55f765a078cf","Auto Pecas e Acessorios Itabaiana",7,-10.59111,-36.94802,"Rod. Lúcio Prado, 526","79999981029","","","","423951324452857",77,"2026-12"],
+["f28fd0e00971","Oficina de Negão Motos",7,-10.58929,-36.94339,"Praça da Bandeira, 330","79998520890","","","","117022652332505",73,"2026-12"],
+["ca3ddb5f00dd","Espaço Vida Saudável Magna Souza - Japaratuba/SE",12,-10.58888,-36.94231,"Rua Dr. Moacir Sobral Barreto, sala 07","79999836592","","","","1446048579037067",69,"2026-12"],
+["1e036c9adeaf","Academia Arlu",6,-10.58886,-36.94232,"Av Accioly Sobral","79998758460","","","","169990520061469",61,"2026-12"],
+["6b7a43ade35e","Pizzaria Lamassa",0,-10.59311,-36.94204,"","79999229436","","","","445322422235683",61,"2026-12"],
+["95520396b4ed","Irmãos Jesus",11,-10.58727,-36.94305,"Rua São João, 334","7932721353","","","irmaos.jesus@hotmail.com","396452703709920",88,"2026-12"],
+["086451c70638","Creche Dona Elza Carvalho de Oliveira",15,-10.59319,-36.94416,"Avenida Tancredo Neves, 79","7932723233","","","","",77,"2026-03"],
+["61234aeead93","Esc Mul Ver Erundino Moura",15,-10.65746,-36.89741,"Rua Campo do Flamengo, 27 Povoado Sao José. Zona Rural","7932725066","","","","",77,"2026-03"],
+["85193a61a4fc","Casa de Móveis Brasília",10,-10.59208,-36.94118,"Praça Gonçalo Rolemberg, 51","7932721342","","","","1589867591332548",65,"2026-12"],
+["5877f988185a","Alberto Espaço De Beleza",3,-10.65446,-36.89808,"Rod. Seixas Dorea, 309","79991419247","http://keepo.io/albertohairprofissional","","albertoradcliffe@gmail.com","610947359320779",97,"2026-12"]
+]);

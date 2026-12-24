@@ -1,0 +1,20 @@
+F.receber(3541653,[
+["96988f103ad8","Academia Renovation",6,-23.30001,-48.05577,"R. Cândido José de Oliveira, 96","15996242339","","","renovationacademia@gmail.com","1579085035741585",99,"2026-12"],
+["e4b8b6bc99b4","Kadu Farma",12,-23.29892,-48.05535,"R. Cel. Cornélio Vieira de Camargo, 345","15988091375","https://www.facebook.com/profile.php","","drogariaquadra@outlook.com","117278794753456",95,"2026-12"],
+["0f08b245eb6a","Mailson Hair",3,-23.29857,-48.05658,"Rua Julio Prestes","15997486017","","","","540062996144058",97,"2026-12"],
+["4a790e563b83","Casa de carnes São Bento",11,-23.29966,-48.05483,"R. Júlio Prestes, 251","15997844274","","","","160032052402511",97,"2026-12"],
+["c3a5cc9d73eb","Rancho do Alemão",0,-23.24868,-48.07367,"Via Ataíde Vieira Quadra, 30","15996375671","","","","112854568574834",95,"2026-12"],
+["8c498b315ab8","Quadra Imobiliária",14,-23.29961,-48.05767,"Rua Vereador João Manoel Lopes, 751","15998542450","","","imobiliaria.quadra@gmail.com","1173073192785992",83,"2026-12"],
+["6321c018f36e","Mercearia Do Flavio",11,-23.29899,-48.05478,"","15998619426","","","merceariaquadra@gmail.com","261921390341397",83,"2026-12"],
+["5ce430d07b68","Lanches Top 10",2,-23.30125,-48.05477,"R. João Antônio Lobo, 355","15997581310","","","","1451859745110322",81,"2026-12"],
+["bab668e2cd12","Fabi banho e tosa",5,-23.30189,-48.05493,"R. João Antônio Lobo, 448","15996175944","","","","102959926018514",74,"2026-12"],
+["f83e4e300be6","Bar do Eli baiano",1,-23.29896,-48.0549,"R. Cel. Cornélio Vieira de Camargo, 300","15997675320","","","","338041993372378",72,"2026-12"],
+["81054d56fc66","Barbearia MH",3,-23.29977,-48.05469,"Rua Doutor Júlio prestes","15998273982","","","","104342241505122",64,"2026-12"],
+["191824e03886","Recanto do Lobo",8,-23.29891,-48.05536,"Estrada Ataíde Vieira Quadra","1532536666","","","","431818807017310",77,"2026-12"],
+["1382d8a5daa1","Leda Rodrigues da Rocha Profa Cepem",15,-23.29771,-48.05524,"Rua Candido José de Oliveira, 151 Predio. Centro","1532531203","","","","",77,"2026-03"],
+["cc462e6e4a8f","Casa São Judas Tadeu",10,-23.29913,-48.05413,"R. Cel. Cornélio Vieira de Camargo, 218","1532531107","","","","111467134654982",70,"2026-12"],
+["0e919acec758","Drogaria Quadra-Sp",12,-23.29856,-48.05622,"Rua Coronel Vieira de Camargo, 345","1532536353","","","","238354173412228",63,"2026-12"],
+["a27c77a8033f","Sitio São Luiz Quadra",8,-23.29856,-48.05622,"Via Ataíde Vieira","15991093488","https://www.sitiosaoluizquadra.com.br/","","contato@sitiosaoluizquadra.com.br","111832758092181",91,"2026-12"],
+["ca94f185d73b","Ninho Verde I",8,-23.24144,-48.07083,"Castelo Branco, KM-157 - Porangaba, Porangaba","1532539090","http://www.ninhoverderesidence.com.br","","","152490018159174",96,"2026-12"],
+["d8777d55cf6d","Leila Cabeleireiros",3,-23.24109,-48.08135,"Rua 10 Qd 09 Lt 01","6436220829","http://leila-cabeleireiros.com/","","wellikperes@hotmail.com","1454815358082728",65,"2026-12"]
+]);

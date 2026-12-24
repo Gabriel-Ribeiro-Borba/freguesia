@@ -1,0 +1,23 @@
+F.receber(3160900,[
+["c80b5b0ab672","Hotel Muralha",8,-20.62454,-43.94566,"Rua Deputado, R. Francisco Carlos Badaró Júnior, 819","31982412129","","","hotelmuralhasbs@gmail.com","764625293593860",98,"2026-12"],
+["be3d394c173c","Fisio Fisicus",4,-20.62701,-43.95107,"Avenida Aprígio Ribeiro de Oliveira, 192","31995509207","","","fisiofisicusacademia@gmail.com","1017518314944434",94,"2026-12"],
+["4d305731f631","Eletrobras",10,-20.626,-43.94983,"Av. Ribeiro Oliveira, 346 - Lj 3","31998990778","https://www.instagram.com/eletro.bras/","eletro.bras","lojaeletro.bras@gmail.com","135488486308371",88,"2026-12"],
+["dd2f5900e015","Art Modas Boutique",9,-20.6245,-43.94524,"R. Francisco Carlos Badaró Júnior, 864","31998025253","https://instagram.com/artmodasbtque/","artmodasbtque","","222667954535488",97,"2026-12"],
+["38a398486758","Clubim Area de Lazer e Eventos",0,-20.62331,-43.94585,"R. Francisco de Assis","31997028473","","","","238957180032155",93,"2026-12"],
+["038a9e85be8e","Conecta Smart",16,-20.62835,-43.95217,"R. Dr. José Gonçalves da Cunha, 11B","31998796435","https://api.whatsapp.com/send","","fixrepairassistec@gmail.com","294452101045061",80,"2026-12"],
+["300dd40c38aa","Espaço Criarte Eventos",18,-20.6252,-43.94557,"R. Condomínio Bela Vista, 74","31999082399","","","","1746698712238063",88,"2026-12"],
+["6e59471ef7f2","Clínica Patrícia Souza - Harmonização Facial e Corporal",3,-20.62535,-43.95027,"R. Ver. Vicente Marques, 46","31997683943","","","pat.souza.resende@hotmail.com","997465260339402",69,"2026-12"],
+["55a205c15ac3","Gemma Pizzaria e Hamburgueria",0,-20.6249,-43.94847,"R. Francisco Carlos, 517","31971390495","","","","1498612366934692",77,"2026-12"],
+["35cec4e9a461","O Querubim Café",2,-20.6284,-43.9537,"R. Dr. José Gonçalves da Cunha, 164","31972185300","","","","823468030847052",66,"2026-12"],
+["45d41f11ad00","Pousada Alves",8,-20.62562,-43.95001,"R. Ver. Vicente Marques, 26","3137381580","","","","581821155302772",99,"2026-12"],
+["95fe676a1c88","Maria Marta de Melo",0,-20.62375,-43.94746,"Rua Francisco Carlos, 572","3137381446","","","guellespizzaria@outlook.com","736537379789583",89,"2026-12"],
+["6c529a5b50cd","Mercadinho E Acougue Do Tom",11,-20.61819,-43.95354,"Tv. Jeceaba, 415","3137381309","","","","181550282258515",96,"2026-12"],
+["2c21bf1e781f","Padaria Toscana",2,-20.62502,-43.94828,"Av. Ribeiro Oliveira, 532","3137381093","","","","132530440945879",90,"2026-12"],
+["4c646e43359c","Terra Nativa Artesanato",17,-20.62717,-43.95146,"Av. Ribeiro Oliveira, 129","3137381128","","","artesanatoterranativa@gmail.com","689172504546811",73,"2026-12"],
+["b8990fd5777f","São Braz",0,-20.62567,-43.95008,"BR-383","3137381022","","","","1577576069231481",68,"2026-12"],
+["32a8f7bffd91","Magnificat Boutique",9,-20.62659,-43.95063,"","3137381723","","","","386081024855841",66,"2026-12"],
+["82b3025ec389","Copaiba Parque",8,-20.60486,-43.9193,"Rua Quatro, 375","31984419261","http://copaibaparque.placeweb.site/","","","131631903658127",89,"2026-12"],
+["ef8b53b122a6","Hotel Stilo São Brás do Suaçuí",8,-20.62459,-43.94516,"R. Francisco Carlos Badaró Júnior, 874","3137381719","http://www.hotelstilos.com.br/","","hotelstilos@gmail.com","1510432355889197",98,"2026-12"],
+["5d843e4dd690","Pousada Vila Lara",8,-20.62927,-43.95387,"R. Leão Antônio da Silva, 151","3137381670","http://www.pousadavilalara.com.br/","","","184105758318974",99,"2026-12"],
+["db30ddc99fc1","A Legítima Empada",0,-20.62197,-43.93786,"Avenida Gov. Magalhães Pinto, 15","3137381714","http://alegitimaempada2.placeweb.site","","","122377637869610",96,"2026-12"]
+]);

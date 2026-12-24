@@ -1,0 +1,20 @@
+F.receber(3539608,[
+["a1be9a6a8e6e","Borracharia Tio Dony",7,-21.0391,-49.92876,"R. Floriano Peixoto, 1030","18996221755","","","marcio.lila@hotmail.com","262903470713824",88,"2026-12"],
+["d4dd93d94de8","Suelen Mancilia Hair",3,-21.0299,-49.92768,"Avenida Rio Branco, 1342","18997532761","","","suelenmancilia@gmail.com","380503706068849",87,"2026-12"],
+["fb0c35e4056d","Frutydellys Planalto",2,-21.0335,-49.92887,"Av. Rui Barbosa, 994","18998210621","","","","115047416590764",96,"2026-12"],
+["091359265007","Magia di Sorvete",2,-21.03422,-49.92933,"Av. Rui Barbosa","18997178070","","","","722247344614320",95,"2026-12"],
+["95b3c6077772","EvoluSom Som & acessórios",16,-21.03369,-49.92707,"Rua Luiz Cividanez Martinez","18996461542","","","evolusom-planalto@outlook.com","296899167144912",81,"2026-12"],
+["c185c9f96499","Padaria e Confeitaria Doce Mania",2,-21.03305,-49.92994,"Av. Rio Branco, 920","18997935298","","","","106066064520762",80,"2026-12"],
+["3912524b6333","Borracharia Mendes Lyra",7,-21.03109,-49.92276,"R. Pedro de Souza Brandão, 1000","18997229467","https://api.whatsapp.com/send","","ap.mendeslyra@bol.com.br","1415675431625321",68,"2026-12"],
+["073a0b1e317f","Pança Cheia Lanches",0,-21.03434,-49.92835,"R. Luís Américo de Freitas","18996575585","","","","429231030447292",76,"2026-12"],
+["e162d36892be","Luciana Garrio Hair",3,-21.03226,-49.92742,"R:Feliciano Sales Cunha, 1111","18996229998","","","","882527071806850",76,"2026-12"],
+["bcd84565ec95","Sitio Nossa Senhora Aparecida",8,-21.03208,-49.92942,"Supermercado Nossa Senhora Aparecida, Avenida Rio Branco, 1466","17996635398","","","cs6146470@gmail.com","122101484846015370",61,"2026-12"],
+["82beece33328","Dariely Bonfim Salão de Beleza",3,-21.03573,-49.93024,"R. José do Patrocínio, 800","18997924013","","","","325491571710629",65,"2026-12"],
+["b077210d590a","Fornella Pizzaria",0,-21.02847,-49.92702,"Avenida Rio Branco, 1080","18997106963","","","","1957464354529397",63,"2026-12"],
+["dcd370fd456e","Samuel Cabeleireiro",3,-21.03355,-49.92906,"Rua Luiz Américo de Freitas, 509","18997287243","","","","196584377736549",61,"2026-12"],
+["1cf1deee09f6","Papelaria Todo Dia",17,-21.03247,-49.92825,"Av. Rui Barbosa, 892","18996352959","","","contato@papelariatododia.com.br","102246481483497",97,"2026-12"],
+["a33bbbb0f7a4","Casa De Carnes Skinão",11,-21.03446,-49.93047,"Av. Rio Branco, 1131","1836957134","","","","1531708903735027",99,"2026-12"],
+["2e5a7337c33c","Supermercado alviverde",11,-21.02946,-49.92531,"Avenida Carlos Gomes, 1375","1836951252","","","supermercadoalviverdee@gmail.com","111637946850896",85,"2026-12"],
+["3578e7f03c21","Loja Marino Modas",9,-21.03391,-49.92918,"Av. Rui Barbosa, 1032","1836951201","","","","968196999921423",93,"2026-12"],
+["3747a90dd95f","Escritório Freitas & Antunes",13,-21.03118,-49.92843,"Avenida Rio Branco, 1156","1836951362","","","dr.freitas7@hotmail.com","107184597348470",75,"2026-12"]
+]);

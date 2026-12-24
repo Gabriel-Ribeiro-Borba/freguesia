@@ -1,0 +1,21 @@
+F.receber(3510906,[
+["f44698428378","Estância Engenho Coronel",0,-21.274,-47.1659,"R. Clara Maria de Jesus, 1000","16999996429","","","engenhocoronel@gmail.com","630109127070416",100,"2026-12"],
+["3fee3f462424","Barbearia Alves 88",3,-21.27994,-47.16674,"R. Cap. José Rosa dos Santos, 897A","16997309040","","","flavioalves1988@hotmail.com","121000398520531",99,"2026-12"],
+["ce52c7febda8","Pastel da Maria",0,-21.28305,-47.17114,"R. Cel. Narciso, 338","16999657280","","","","397128937571810",99,"2026-12"],
+["13e7e4b7f8a5","Canoa",0,-21.28279,-47.16859,"Rua Abel dos Reis, 364","16996018468","","","","1530612693748994",93,"2026-12"],
+["52860890013f","Smartcolor Tintas e Texturas",10,-21.28562,-47.16938,"Rua Capitão João Mello, 374","16996438646","","","michellyaguiar@hotmail.com","922645347808962",63,"2026-12"],
+["6e3d62abf749","Comercial Nova Casa Santa Rita Materiais E ConstruÇÃO",10,-21.27822,-47.16817,"Zap (16 - 99743.1372","16999721429","","","novacasa.comer@gmail.com","276758422189753",62,"2026-11"],
+["60c82dde6c48","\"Rancho do Edy\" Restaurante, Pousada e Pesqueiro",0,-21.23631,-47.10458,"","19996073050","","","","",77,"2026-10"],
+["38b37e948913","Esmalteria Da Tati",3,-21.28055,-47.16798,"Rua XV de Novembro, 20","16999663889","","","","178998042867918",64,"2026-12"],
+["cacd421919fc","Supermercado Agroval",11,-21.28338,-47.16968,"R. Abel dos Réis, 169","1636691285","","","","716618815109090",99,"2026-12"],
+["c41438faa098","Cridio's Bar",1,-21.28094,-47.16845,"Rua Sete de Setembro, 157","1636691344","","","","1027636993928733",95,"2026-12"],
+["ecd80bd82124","Cachoeira do Itambé",13,-21.29386,-47.14544,"cachoeiradoitambe","1639300417","","","cachoeiradoitambe@gmail.com","171328352720493",83,"2026-12"],
+["166955e92249","Doce Sabor Padaria e Confeitaria",2,-21.28012,-47.16658,"Rua José Benedito Machado, 200","1636691369","","","","646459708876723",85,"2026-12"],
+["51094a3b5857","Joao e Maria Emei",15,-21.28257,-47.17258,"Sao Paulo, 10 Dom Romeu Alberti","1636691352","","","","",77,"2026-03"],
+["6d86205f5c0e","Cantinho Feliz Creche",15,-21.27874,-47.16452,"Antônio dos Reis, 42 Dom Romeu Alberti","1636691419","","","","",77,"2026-03"],
+["8b174de23f31","Paião Bar",1,-21.27959,-47.16391,"Rua: Elizario Cotrin N°221","1636691633","","","","580811062096878",67,"2026-12"],
+["c07dd7caca79","Zadam Gastrobar",1,-21.28289,-47.17074,"R. Joaquim Lopes Ferreira, 409","16996265544","https://trakto.link/zadamgastrobar","","zadamgastrobar@gmail.com","101816668365087",99,"2026-12"],
+["5d79aece9d56","Pousada Roccaporena",8,-21.30952,-47.18732,"Sítio Roccaporena, s/n","16997202700","http://www.roccaporena.com.br/","","site@roccaporena.com.br","198824996964042",98,"2026-12"],
+["fd2aae0c4bb2","Pub da Cervejaria Fat Cat",1,-21.28412,-47.17018,"Rua Coronel N. R. Cizo, 581","16996350609","http://fatcatbeer.com.br/","","pub@fatcatbeer.com.br","102718562847862",88,"2026-12"],
+["e92e14fe49a1","Rancho do Edy/Restaurante e Pesca",0,-21.23631,-47.10458,"Rua Joaquim Lopes Ferreira","16999653010","http://www.ranchodoedy.com.br/","","edyolive@terra.com.br","1098034703555111",77,"2026-11"]
+]);

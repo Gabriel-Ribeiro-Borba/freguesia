@@ -1,0 +1,23 @@
+F.receber(2305654,[
+["e7a532f805d7","Espettos Fiscal",0,-4.8995,-40.76067,"Rua Galdencio Moreira, 98","88981393958","","","espettosfiscal@gmail.com","105803530993134",90,"2026-12"],
+["76387a114132","Junior Variedades",11,-4.90499,-40.76242,"R. Franklin José Vieira, 497","88996544545","","","juniorvariedades71@gmail.com","100120438478625",90,"2026-12"],
+["69db9548ddae","Restaurante e Pizzaria O Gonçalinho",0,-4.90359,-40.76421,"R. João do Carmo","88996186248","","","","112972669384101",99,"2026-12"],
+["0cb2b2377344","Ediney Informática",16,-4.90173,-40.7585,"R. Franklin José Vieira, 12","88996663659","","","edineyinformatica@gmail.com","224856680975341",88,"2026-12"],
+["68b523f7087c","Clínica Sorridente Ipaporanga",4,-4.89978,-40.75836,"Av. Raimundo Evaristo, 147","88996491755","https://instagram.com/clinica_sorridenteipa","clinica_sorridenteipa","","639521606228889",94,"2026-11"],
+["924168976287","Açai e Sorveteria Ponto Certo",2,-4.90312,-40.76535,"","88998229825","","","","518095345344222",95,"2026-12"],
+["39d4d5fb4b8b","cristalina_ipaporanga",1,-4.90629,-40.75703,"Rua Gaudencio Moreira, 9","88996942020","","","","107309070771927",84,"2026-12"],
+["e854ef25c53f","Ótica Mundo dos Óculos - Ipaporanga",12,-4.90228,-40.75915,"Rua Galdencio Moreira, 219","88997366505","","","","221414111538718",81,"2026-11"],
+["099f8e46470b","Pousada Bezerrão",8,-4.90171,-40.76048,"Franklin José Vieira","88997113035","","","ednasandra08@gmail.com","112548401635438",69,"2026-12"],
+["4e47516015bd","Pequeno Principe Emei",15,-4.90745,-40.76366,"Rua Gabriel Rodrigues Junior, 101 Central","88981768671","","","","",77,"2026-03"],
+["432cd30ea513","Centro de Educacao Infantil Maria Vilani Rodrigues Marques",15,-4.89812,-40.76099,"Rua Gabriel Rodrigues, 5","88996689218","","","","",77,"2026-03"],
+["cd3237b0e7d3","Hiper Granfruits",11,-4.90425,-40.76152,"R. Franklin José Vieira, 124","88981020844","","","","103627385087184",77,"2026-12"],
+["3605028468ad","Tendências by Juju Coiffeur",3,-4.90168,-40.75854,"São José","88999775992","","","","275776619812396",69,"2026-12"],
+["202f98db61c0","Panificadora Águas Belas",2,-4.90663,-40.76519,"Rua Franklin José Vieira","88992457252","","","","296333574411363",68,"2026-12"],
+["cc9b4c7d84c5","Sr Cortes Barbearia",3,-4.90487,-40.76398,"Lagoa do Peixe","88993296229","","","","235982983615624",64,"2026-12"],
+["678e482b2bfe","Top Hair.",3,-4.89839,-40.76054,"Av.Pedro Correia Leitão s/n•, ao lado do Laboratório (LAC) em frente a","88999911501","","","","760826960757816",63,"2026-11"],
+["ac4566c19134","Centro Peças Matos",7,-4.90362,-40.76032,"R. Gabriel Rodrigues Júnior","8836841269","http://www.instagram.com/evaldoreal","evaldoreal","centropecasmatos@hotmail.com","645209758995409",84,"2026-12"],
+["abe23d5efe97","Mercantil Casa Cheia",11,-4.90329,-40.76015,"R. Franklin José Vieira, 388","8836841470","","","","142263876206955",74,"2026-12"],
+["42b4f63d4fcf","JM MotoParts",7,-5.17868,-40.67744,"Rua Manoel de Paula, 977","88998668512","https://jmmotoparts.wixsite.com/website","","jm.motoparts@hotmail.com","420760111437587",86,"2026-12"],
+["575640f3ebb7","Restaurante Antonio do Bidé",0,-4.9314,-40.74793,"Br 404","21969206065","http://restauranteantoniobide.com.br/","","","1072772736178107",70,"2026-12"],
+["884cc131ad4a","Restaurante No Limite",0,-4.90339,-40.76005,"Rua Franklin José Vieira, Av. Franklin José Vieria","8836841519","http://restaurantenolimite1.placeweb.site","","wanderleybraga@gmail.com","478587615593899",82,"2026-12"]
+]);

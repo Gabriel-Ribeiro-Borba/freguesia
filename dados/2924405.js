@@ -1,0 +1,20 @@
+F.receber(2924405,[
+["d8823d92bc98","Assistência Técnica AppleDroid",16,-10.00209,-42.4841,"Av. Rodolfo de Queirós Filho, 328","74999995658","","","aappledroid@gmail.com","104007508453979",92,"2026-11"],
+["0f40b55055c8","Churrascaria PEDRA BRANCA",0,-10.00322,-42.48653,"Av. Rodolfo de Queirós Filho, 408-566","74999831859","","","","382307828485801",94,"2026-12"],
+["d9cf5146044b","Açaí Burger",0,-9.9978,-42.49068,"Avenida Rodolfo de Queiroz","74988150503","","","","110977051500092",90,"2026-12"],
+["5ddbf728cb03","Ivoneide Confecções",9,-10.00117,-42.48062,"Av. Rodolfo de Queirós Filho","74999379936","","","","1601134713451993",90,"2026-12"],
+["a3290a81b5e7","Supermercado Devesa",11,-9.99724,-42.48278,"R. Bom Jardim, 174","74988560437","","","","101270688150559",88,"2026-12"],
+["6225d93e6975","LS Copiadora",18,-10.00061,-42.48155,"R. Antônio J . Corrêa","74999178764","","","","2042203905877973",88,"2026-12"],
+["accf183f8e78","Henrique Auto Center",7,-9.9984,-42.49031,"R. das Hortências, 31","74999732522","","","","106088824396515",86,"2026-12"],
+["edc16aa557bf","Erivelton Celulares",18,-10.00209,-42.4841,"Avenida Rodolfo de Queiroz Filho, 328","11966883771","","","aappledroid@gmail.com","104007508453979",75,"2026-12"],
+["4c58b7100eb3","MISTEEMI",9,-10.00117,-42.48111,"","74999801516","","","eva-gildene@hotmail.com","216890412029683",84,"2026-12"],
+["82c658e22137","Bar Aeroporto",1,-10.0009,-42.48104,"TV TRAVESSA SaO RAIMUNDO, 75, CAMPO DE AVIaO, DON TOMAS","21967631186","","","","101115992548403",78,"2026-12"],
+["d93100589d98","Sorvepizza",0,-10.00138,-42.48177,"","74981392440","","","","284455835053858",87,"2026-12"],
+["bba8aef631ed","OdontoClínica PróRiso",4,-10.00091,-42.4814,"R. Antônio J . Corrêa, 2-98","74999951900","","","wilsonalmeida@hotmail.com","221492581230094",63,"2026-12"],
+["8b51e014a4c2","Auto Peças Adailton",7,-9.99904,-42.4811,"R. Silva Jardim, Nº40 - LOJA","74999230193","","","autopecasadailton@hotmail.com","109772514999150",62,"2026-12"],
+["c872036e6676","belocavalheiro",9,-9.99598,-42.48273,"R. Bom Pastor","74988593964","","","janielsantos580@gmail.com","128907528894166",61,"2026-12"],
+["3c5b8b590b42","Auto Posto São Francisco",11,-10.0009,-42.48104,"Rua Central N23, Povoado Passagem","74999726438","","","autopostosaofrancisco01@outlook.com","2314083168667887",61,"2026-12"],
+["7a32ed97e49d","Churrascaria Nova Canoa",0,-10.00271,-42.48594,"R. Santo Antônio","74981378004","","","","100892331407826",69,"2026-12"],
+["d1d17a617128","Comercial da Fonte",11,-10.00081,-42.48042,"R. Joaquim Freitas","74988188619","","","","777317549067200",65,"2026-12"],
+["801551415678","Pousada Supimpa",8,-10.00014,-42.47976,"Praça Da Bíblia - Av. Rodolfo de Queirós Filho, N° 2000","74998056773","","","","1980810868874923",61,"2026-12"]
+]);

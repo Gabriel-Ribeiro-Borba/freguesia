@@ -1,0 +1,20 @@
+F.receber(5209937,[
+["bdaf7e7c241d","Enni Store",9,-18.48895,-49.99253,"Av. Itumbiara, 24 - B","64996677295","","","ennistore19@gmail.com","360712698085170",98,"2026-12"],
+["76cc206f41c9","Lavajato Kabicera",18,-18.48475,-49.99489,"R. Francisco Corrêa Neves","64992216938","","","","130471310155968",97,"2026-12"],
+["c81ee08a042a","Susana Modas",9,-18.489,-49.98717,"Rua Rubens Cardoso, N°02 - Centro","64992698347","","","","107357277405187",91,"2026-12"],
+["94d2ef37071d","Studio Lislaia Freitas",3,-18.4872,-49.99256,"","64996620079","","","lislaia.freitas@hotmail.com","332949317150385",88,"2026-12"],
+["532c710ea37f","Barbearia Marcio Souto",3,-18.49398,-49.99396,"Rua Joaquim Ribeiro da Silva, 8","64999998648","","","","1957851264542585",88,"2026-12"],
+["10d54467acc7","Drogalíder 2",9,-18.49118,-49.98666,"Avenida José Barroso Masson, número 17, Pitangueiras","64997617282","","","","192047104923615",87,"2026-12"],
+["9b9ccf2de8f8","Mercadinho do Abelão",11,-18.48766,-49.99299,"Av Rio dos bois","64999992903","","","","100242191854014",87,"2026-12"],
+["ca7e234b9ffa","Auto Elétrica do Baixinho",7,-18.48999,-49.98846,"","64996604995","","","","114608040299351",97,"2026-12"],
+["e46d37347cc8","Gas Pontual",1,-18.48414,-49.98981,"Rua Ana Rosa de Jesus, 64","64996615273","","","","107195521830011",82,"2026-12"],
+["c606486110ec","D & S Magazine",9,-18.48622,-49.99204,"Av. José Inácio de Barros, 29","64996665675","","","simonefernandesme@hotmail.com","406512789476631",65,"2026-12"],
+["238135bf10f8","Bugueletrico",18,-18.48769,-49.99584,"R. Francisco Corrêa Neves, 5","6434351460","","","bugueletrico@outlook.com","1563437973879759",93,"2026-12"],
+["4d36a05ef0e3","Sorveteria Pikogel",2,-18.48902,-49.98988,"R. Campanhã, 1-71","6434351483","http://www.facebook.com.br/","","","495509200543559",98,"2026-12"],
+["eb9a03567502","Supermercado Lua Nova",11,-18.48814,-49.98827,"R. Lourival Desiderio Alves, 19","6434351286","","","","1781059755461185",96,"2026-12"],
+["98567a3b3577","Laboratorio Sao Paulo",4,-18.48827,-49.99,"Avenida Meia Ponte, 35","6434351393","","","","175904476331024",89,"2026-12"],
+["1c547b8dd393","Drogalider Inaciolandia",12,-18.48795,-49.98955,"Rua Rubens Cardoso, N 26-A","6434351120","","","drogalidercaxu@hotmail.com","491934987595722",73,"2026-12"],
+["4a876204ee92","Escola Tio Patinhas",15,-18.48786,-49.99086,"Avenida Rios dos Bois, 08","6434351354","","","","",77,"2026-03"],
+["78a2eba13926","R&D Papelaria e Variedades",17,-18.48822,-49.99494,"Rua Derli Rodrigues, 35","6434351782","","","","147915252526562",66,"2026-12"],
+["b664c5d325fd","Advogado Criminalista 24h Osmar Callegari",13,-18.48693,-49.99332,"Rua Alberico Rodrigues de Moura 21","64992410347","https://osmarcallegariadvocacia.com.br/","","","",85,"2023-05"]
+]);

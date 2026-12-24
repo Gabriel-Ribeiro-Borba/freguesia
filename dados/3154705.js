@@ -1,0 +1,21 @@
+F.receber(3154705,[
+["147230629720","Tia Nana Pizzaria Delivery",0,-21.18806,-45.05987,"R. José Ramalho, 321","35998834435","http://www.facebook.com/TiaNanaPizza","","pizzastianana@gmail.com","407338769323341",97,"2026-12"],
+["a32acb17c609","Casarão Moda Kids",9,-21.18356,-45.05785,"R. Ervandalo Costa Rios, 230","35997038881","","","casaraomodakids@gmail.com","366710437382182",97,"2026-12"],
+["9741eda0afc8","Bonga Lanches",0,-21.1891,-45.06171,"Av. 26 De Novembro, 124","35998278953","https://instagram.com/bonga_lanches","bonga_lanches","afraniozegrini@gmail.com","788902797920757",94,"2026-12"],
+["9afadc693718","Cervejaria Varanda's",1,-21.18416,-45.06036,"R. Ervandalo Costa Rios","35997654708","","","cervejariavarandasrv@gmail.com","199213293266098",90,"2026-12"],
+["e64b4735dd58","HotDog do Plinaço",2,-21.18236,-45.05628,"Ruo - R. José Lopes Do Amaral, 143","35997654708","","","","600151463473896",94,"2026-12"],
+["dea40c73b2cf","Contacalc Assessoria contábil",13,-21.18324,-45.06021,"R. Ervandalo Costa Rios, 167- B","35998644497","","","contacalc@gmail.com","399418223418123",83,"2026-12"],
+["10ce15e3c33b","Recanto Lanches e Restaurante",0,-21.17824,-45.05675,"rua 1\\nColinas Rio Grande\\nnúmero 68\\n","35999095675","","","","263229210784244",91,"2026-12"],
+["d221d8950880","Padaria Pão com Mel",2,-21.17824,-45.05675,"Rua Nossa Senhora Aparecida","35999792483","","","","251809888493910",88,"2026-12"],
+["bda19d140437","The Garden Beauty/Salão de Beleza",3,-21.19036,-45.06082,"Rua Professor Azarias Ribeiro","35999772927","","","","900823126778406",83,"2026-12"],
+["3939a2f01279","Consultório Odontológico Dra. Marcela Carvalho",4,-21.18742,-45.05929,"Rua José Ramalho, 11","35998718869","","","","1787046008193918",62,"2026-12"],
+["4d987f51bd48","Açaí Mania Rv",2,-21.18794,-45.06069,"av 26 de novembro, 282","35998943290","","","","374017832994018",62,"2026-12"],
+["925cd960c95e","Restaurante e Lanchonete Rio Grande",0,-21.16617,-45.12674,"","35997218487","","","","105536898059426",63,"2026-11"],
+["7e06872bb2ae","Supermercado do Jair",11,-21.18543,-45.06024,"Av. 26 De Novembro, 554","3538671333","","","superjairrv@hotmail.com","1621135614809638",98,"2026-12"],
+["d282091f476a","bar e restaurante do Pedro",0,-21.19105,-45.06111,"Av. Antonio Rocha, Rod. Ribeirão Vermelho, 326","3538671126","","","","1115108148665242",91,"2026-12"],
+["1522b86f8f25","Rede Farmácia de Minas Unidade Ribeirao Vermelho",12,-21.18587,-45.05696,"Rua Miguel Rodrigues Patto, 337","3538671144","","","","",77,"2026-03"],
+["0786c8f945ef","Drogaria Rio Grande 1",12,-21.18827,-45.06314,"Avenida 26 de Novembro, 150","3538671302","","","","",77,"2026-03"],
+["3638a44edc9e","Em José Teodoro de Abreu",15,-21.18481,-45.06076,"Rua Nossa Senhora Aparecida, 05 Predio. Centro","3538671150","","","","",77,"2026-03"],
+["f531cb926929","Kakareco Hambúrgueria",0,-21.18868,-45.06144,"Rua de Nilton Lasmar, Quiosque 5","35998564884","http://www.bompracomer.com.br/HomeCliente/Index/20200015","","cezar.c.mangia@bol.com.br","102918468011130",99,"2026-12"],
+["ca08ac9fef78","Castelo Hotel e Lanchonete",8,-21.16516,-45.12594,"BR 381 Rod Fernao Dias Km 674","3538265995","http://hotelcastelomg.com.br/","","castelo@hotelcastelomg.com.br","1461833524045933",100,"2026-12"]
+]);

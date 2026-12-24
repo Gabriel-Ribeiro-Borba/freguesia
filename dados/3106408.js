@@ -1,0 +1,21 @@
+F.receber(3106408,[
+["596f673f3b6f","Dentista Mírian Fernandes de Castro Braga",4,-20.40826,-44.02473,"R. Gonçalo Álvares, 19","31992135592","","","mirianfcbraga@hotmail.com","758499834161401",99,"2026-12"],
+["903300d31873","Academia R Morais",6,-20.40945,-44.02659,"Rua Antônio de Almeida Filho, 268","31999236573","","","academiarmorais@gmail.com","1443661362567272",96,"2026-12"],
+["8a8b6e03a27c","Loja Doce Lar",17,-20.40939,-44.02605,"Praça Serafim Rodrigues, 57","31996379313","https://instagram.com/lojadocelar.bv","lojadocelar.bv","docelar.bv@gmail.com","258552216006392",94,"2026-12"],
+["94d0fe8a52a6","Drogaria BeloFarma",12,-20.40951,-44.02616,"Rua Antônio Alves Filho, n° 110 - Loja 5","31975549328","","","drogariabelofarma@gmail.com","280530112131850",94,"2026-12"],
+["dd6a400cd109","Loja Noiva do Cordeiro",9,-20.44407,-44.15327,"Rua Maria Senhorinha de Lima, N° 32, Noiva do Cordeiro Belo Vale/ Mina","31975569259","http://instagram.com/lojanoivadocordeiro","lojanoivadocordeiro","marcoantonio@noivadocordeiro.com.br","104714865496980",90,"2026-12"],
+["d280da31ab37","Saudavelmente Empório",11,-20.40859,-44.02365,"R. Padre Jacinto Pinheiro, 4 - Lj 5","31991049858","","","","102484384966225",96,"2026-12"],
+["a2535daadfb3","Hotel Vale Da Serra",8,-20.40824,-44.02695,"Rua tupinambás, 21","31984987700","","","","1454226414858247",96,"2026-12"],
+["ca6b0e2e140e","Frederico Andrade Advocacia e Assessoria Jurídica",13,-20.40886,-44.02452,"R. Gonçalo Álvares, 199","31983570500","https://instagram.com/escritoriofredericoandrade","escritoriofredericoandrade","","113174901156284",90,"2026-12"],
+["6c3e649e99af","Estação Vale dos Pets",5,-20.41015,-44.02256,"R. Pedro Rocha, 180","31994103271","https://www.instagram.com/estacaovdp/","estacaovdp","","109478373971294",90,"2026-12"],
+["17fa4c175439","Studio Fabiana Soares",3,-20.41725,-44.02222,"R. José Ostorgio da Silva, 25","31991733711","","","","102537648278937",84,"2026-12"],
+["d6743ccb4a30","Recanto das Araras Belo Vale",8,-20.41145,-44.02375,"Belo Vale","31996804210","","","","553865581150867",67,"2026-12"],
+["8a1128e84a86","Pizzaria do vale",0,-20.40853,-44.02631,"","31975092451","","","alexandrecarijobv@hotmil.com","107604677579847",79,"2026-12"],
+["a19fcfa326cb","Padaria e Mercearia São Geraldo",11,-20.40894,-44.02547,"Rua Padre Jacinto Pinheiro, 176","3137341085","","","padariamerceariasaogeraldo@gmail.com","203886823108339",82,"2026-12"],
+["c495e8431f72","Casarão das Artes de Belo Vale",17,-20.40891,-44.02294,"Praça Cláudio Pinheiro, 64","3137341649","","","","199461297483876",90,"2026-12"],
+["4335f24b6306","Preta Presente Moda",9,-20.40886,-44.02511,"R. Padre Jacinto Pinheiro, 127","3137341413","","","","1383309581685171",83,"2026-12"],
+["14f9ace5fcd0","Vitarelli Fotografia",18,-20.41031,-44.02349,"Praça Prefeito José Vitarelli, 90 Centro","31988008600","http://www.vitarellifotografia.com.br/","","juniorvitarelli@gmail.com","255077308002118",82,"2026-12"],
+["27949748bf09","Hotel Fazenda Balneário Cachoeira do Moinho",8,-20.39001,-44.1623,"Area RuralI","31999688320","http://www.hotelcachoeiradomoinho.com.br/novo/hospedagem/","","contato@hotelcachoeiradomoinho.com.br","195844157125418",80,"2026-12"],
+["e446f85b4e03","Barbearia Guido",3,-20.40889,-44.02513,"R. Padre Jacinto Pinheiro, 147","31991747927","http://jguidor.lojaintegrada.com.br/","","","109271394556067",90,"2026-12"],
+["42f73b0932ef","Pousada Rural Vargem do Cedro",8,-20.43389,-43.97559,"MG-442, Km 17 - s/n - Trevo de, Belo Vale - MG, 35473-000","31996025506","Https://pousadavargemdocedro.com.br/","","atendimento@pousadavargemdocedro.com.br","256741877522900",75,"2026-12"]
+]);

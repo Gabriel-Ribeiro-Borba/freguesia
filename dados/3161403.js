@@ -1,0 +1,20 @@
+F.receber(3161403,[
+["a2f2ec3e726b","Studio Jorge Costta",1,-20.78461,-42.27584,"R. Primeiro de Fevereiro","32984047065","","","jorgecosttalaviola@outlook.com","1868584726796619",91,"2026-12"],
+["9e74d093ef94","Full House Petiscaria e Pizzaria",1,-20.78986,-42.26811,"Pr. São Francisco de Assis, 39","32984526862","","","","201945490534898",97,"2026-12"],
+["e39c2e3cd9c0","Restaurante & Pesque-Pague Genorim",0,-20.78372,-42.27259,"Fazenda santo Emídio - Bairro zona rural","32984110998","","","pesqueepaguegenorim@gmail.com","754104941123555",78,"2026-12"],
+["a627ca0c6bf5","Mirante do Glória",8,-20.84763,-42.32549,"BR 116 KM 667","12988022074","","mirante.dogloria","jcpaivam@gmail.com","",77,"2025-12"],
+["1ff0bd9a4726","Palú Panificadora",2,-20.7842,-42.27158,"","32984718611","","","","1511616225832910",95,"2026-12"],
+["faaeec04523a","Pesque Pague Santa Helena",0,-21.13715,-42.38639,"BR-116, 8246 próximo a Polícia rodoviária Federal","32988596201","","","","468999730121108",77,"2026-12"],
+["b39f95fa691f","Salão da Marcilene",3,-20.79037,-42.26756,"Pr. São Francisco de Assis, 60","32999126454","","","","1060874877289316",72,"2026-12"],
+["950c213d3e45","DrogaLu",12,-20.78401,-42.27359,"Rua Primeiro de Fevereiro, nº 272 Loja A","32999044141","","","","177814941002730",72,"2026-11"],
+["c0f2f522e2a5","Bar e Pizzaria Ponto de Encontro",0,-20.78977,-42.26935,"Rua Coronel Brandão, 39","32984083806","","","","1815812725111438",62,"2026-12"],
+["fd869b006427","Supermercado Irmãos Andrade",11,-20.78544,-42.27068,"R. Primeiro de Fevereiro, 381","3237541239","","","casaandrade@yahoo.com.br","322865324587174",99,"2026-12"],
+["a840eefff9f3","Full House - Pizzaria e Petiscaria",0,-20.78347,-42.27047,"Travessa Santo Antônio","3534352129","","","","250021855474100",85,"2026-12"],
+["06bf71d2f30d","Rede Farmácia de Minas de Sao Francisco do Gloria",12,-20.789,-42.268,"Rua Dona Nenen Dornelas, 335","3237541465","","","","",77,"2026-03"],
+["019f4ce8dd19","Nathan Academia",6,-20.79109,-42.26817,"Rua Raimundo Pereira Baía, 5","3237541148","","","","380600135370080",76,"2026-12"],
+["c5c5f00125ed","Saloon Festas e Eventos",18,-20.79122,-42.26751,"Rua Raimundo Pereira Baía, 80","3237541101","","","","234923873315867",71,"2026-12"],
+["fad322c507fc","Souza Rede Uai",11,-20.78393,-42.27198,"Rua Primeiro de Fevereiro, 553","32991241306","https://supermercadossouza.instabio.cc/","","supermercadossouzaredeuai@gmail.com","100137865195859",95,"2026-12"],
+["f463ed31261b","Vanderson Andrade Advogados",13,-20.78395,-42.27435,"R. Primeiro de Fevereiro, 810","32998144634","https://vandersonandradeadvogados.com.br/","","vandersonandradeadvogados@gmail.com","611492772057057",82,"2026-12"],
+["fa5fd66525a3","Opaba Praia Hotel",8,-20.78757,-42.26752,"Av. Nossa Sra. Aparecida, 1 - São Francisco","7332348810","http://www.opabahotel.com.br/","","reservas@opabahotel.com.br","110196005504775",94,"2026-11"],
+["5ef5381deddb","Meo Móveis",10,-20.79027,-42.26797,"Rua Jacinto Antônio Biciati, 5","3237541101","http://meomoveis.com.br/","","meomoveis@gmail.com","101955241509083",89,"2026-12"]
+]);

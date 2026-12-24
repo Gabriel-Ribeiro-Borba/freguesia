@@ -1,0 +1,21 @@
+F.receber(4123204,[
+["e09b47dc0709","JD Máquinas e Refrigeração",18,-23.51913,-50.79094,"R. Cícero José dos Santos","43998531873","","","joana_fugisaki96@outlook.com","607703599321034",98,"2026-12"],
+["23976af044f2","Floricultura Campanucci",17,-23.51794,-50.78482,"Av. Gen. Osório","43991177531","","","floriculturacampanucci@gmail.com","1137615116357326",95,"2026-12"],
+["826e69786753","Dr. Fernando Dutra Clinic",3,-23.51977,-50.78936,"R. Cícero Rodrigues, 479","43991815474","","","fernando_dutra@hotmail.com","495941566925144",91,"2026-12"],
+["fde8ed07afef","Segundo expediente",1,-23.51819,-50.78469,"R. Manoel Mendonça Filho, 626","43991832287","","","","108759021258182",99,"2026-12"],
+["4c1ed37ce94d","Chácara Tio tico",18,-23.51304,-50.78165,"R. Tiradentes","43991199507","","","walneigoncalves_12345@hotmail.com","101210785288713",88,"2026-12"],
+["c1a5ff208af8","Toca dos Sabores",0,-23.51835,-50.78637,"R. Cícero Rodrigues, 141 - Fundo","43991557251","https://wa.me/c/554391557251","","lm_gavioli@hotmail.com","113640433708876",85,"2026-12"],
+["5191e95cf2fa","Kim Art Ink Tattoo",3,-23.51553,-50.78319,"Av. Pres. Getúlio Vargas, 575","43991415429","","","kim_redhot@hotmail.com","321681491318321",83,"2026-12"],
+["6dd3d7ccc89c","Arco-Iris Presentes",17,-23.51614,-50.78355,"R. Jerônimo Farias Martins, 477","43996686242","","","","109130074683579",93,"2026-12"],
+["70f7348febf2","Brito Eletro",16,-23.51657,-50.78241,"Av. Pres. Getúlio Vargas, 547","43996291837","","","","147046852468255",90,"2026-10"],
+["a091bddc1750","WM manutenção automotiva",7,-23.51347,-50.78688,"Rua José Elias de Almeida, 63","43991628767","","","wgm1@live.com","111172761375491",79,"2026-12"],
+["04b9173340f9","Ponto dos acessórios",16,-23.51599,-50.78315,"R. Jerônimo Farias Martins, 1353","43996574431","","","fernandocorreia472@gmail.com","106544290816434",75,"2026-12"],
+["2656688743fc","Savio e Comida Caseiras",0,-23.51638,-50.78367,"Rua Jeronimo Farias Martins","43991892863","","","","1662281767348800",80,"2026-12"],
+["c859793bd5bb","Ponto.Cão Agropecuária",5,-23.51745,-50.78516,"Av. Gen. Osório, 555","43984390562","","","","242111672318891",76,"2026-12"],
+["fe6000cf70d4","Supermercado Tamaki",11,-23.51849,-50.78859,"R. Cícero José dos Santos, 241","43991742994","","","","2322540224639414",75,"2026-12"],
+["1f14ed72359c","Casa da Bebida Maximo",11,-23.51544,-50.78308,"Av. Pres. Getúlio Vargas","43996767128","","","","177456026322062",70,"2026-10"],
+["7833136b6e9f","Casa Fortaleza",10,-23.51719,-50.78197,"R. José Ferreira de Melo, n 170","4332701304","","","","2001997206734627",98,"2026-12"],
+["85d9ea909fca","Mh Supermercados",11,-23.51322,-50.78574,"Rua Marechal Floriano, 1287","4332701456","","","","1335729306453655",82,"2026-12"],
+["646a48d7efb2","Ceciliense e Ei Ef Mod Ed Esp",15,-23.51477,-50.78051,"Rua Jeronimo Farias Martins, 126 Fraternidade","4332701155","","","","",77,"2026-03"],
+["b4da45f92402","Policena M Mello CME I",15,-23.51795,-50.7854,"Rua Cicero Rodrigues, 33","4332701630","","","","",77,"2026-03"]
+]);

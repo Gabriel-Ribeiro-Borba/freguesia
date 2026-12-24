@@ -1,0 +1,21 @@
+F.receber(3200136,[
+["dd65b11be991","Dra Luanna Guariza Nobre",4,-18.98479,-40.73955,"R. São José, 221","27997371672","","","draluannaguariza@gmail.com","264267917313330",99,"2026-12"],
+["12c5c43aa4ac","Águia Fit Academia",6,-18.9834,-40.73903,"R. Guarani, 78","27998047750","https://www.instagram.com/aguiafit.academia","aguiafit.academia","aguiafit.academia@gmail.com","108988748385622",98,"2026-12"],
+["2f958f75f117","É Show Magazine",9,-18.98463,-40.73801,"Rodovia do Café, 416, PÃO DE MEL","27999570025","https://www.facebook.com/ESHOWMAGAZINE.AB","","eshow.ab@hotmail.com.br","520951804693226",96,"2026-12"],
+["33943d218f75","Thaynan Modas",9,-18.98398,-40.74148,"Rua Guarani, 67, Taynan Modas","27997900428","https://www.instagram.com/thaynanmodas/","thaynanmodas","thaynanmodas1@gmail.com","544175575678391",94,"2026-11"],
+["ba8e9a756705","Uniodonto Águia Branca",4,-18.98459,-40.73838,"Rua São Gabriel, 95","27999669969","","","uniodontoaguiabranca@outlook.com","104206358047615",89,"2026-12"],
+["70bcbfe3110e","Clínica Veterinária Dr. Pedro Paulo Torás",5,-18.98304,-40.73708,"R. São Gabriel, 135","27997984098","","","","341179923310739",97,"2026-12"],
+["d6b355fbb298","Bar do Djalma",1,-18.99244,-40.67336,"São Pedro \"Águia Branca\"","27999684237","","","","537617006398639",94,"2026-12"],
+["51d1e8e3a13f","Psicóloga Natali",4,-18.98677,-40.73809,"Rod. Gether Lopes de Farias, 920","27999247277","https://www.instagram.com/psinatalilima/","psinatalilima","psicologanatalisantoslima@gmail.com","1688622974532805",82,"2026-12"],
+["b96c7583e380","ACF ADVOCACIA-Dra. ANALU' CAPA'CIO CUERCI FALCAO",13,-18.98669,-40.73809,"Av. João Quiuqui","27996463277","https://www.instagram.com/analucapacio","analucapacio","","1850603555189841",87,"2026-11"],
+["6b187c87f51d","Padaria Do Ju",2,-18.98306,-40.7384,"Rod. Gether Lopes de Farias, 1193","27998534043","","","","173067866640332",79,"2026-12"],
+["fccb974d80da","Caee Bem Viver-Pestalozzi",15,-18.9743,-40.74076,"Rodovia ES-080, Km 213,5, S/N Antigo Laticinio. Zona Rural","27996636421","","","","",77,"2026-03"],
+["ff845e6d091e","Churrascaria Peixoto",0,-18.98937,-40.73752,"","27999523015","","","","183567712169628",86,"2026-12"],
+["805e5fef4753","Restaurante e Lanchonete da Vania",0,-18.9835,-40.73844,"Av. João Quiuqui, 553","27999431170","","","","1979667698967210",67,"2026-12"],
+["e38466c86f4c","Supermercado Norte Atacado",11,-18.98562,-40.73804,"AV JOAO QUIUQUI","2737451144","","","norteatacado@hotmail.com","139683420074399",94,"2026-12"],
+["324d1237c15a","Sala o do Zezinho",3,-18.98366,-40.73946,"Rua Guarani, 47","2737451327","","","","116447882235477",89,"2026-10"],
+["6d931f61e67e","Cmei Professora Helenisa Mota do Prado",15,-18.98955,-40.73816,"Rua Vista Linda, 212 -. João Paulo Ii","2737451085","","","","",77,"2026-03"],
+["a23b50ebb641","Mg Auto Peças E Mecânica",7,-18.98477,-40.73818,"","2737451331","","","","169384477066289",78,"2026-12"],
+["d3ad13800f4a","Cfc Sao Pedro",15,-18.97954,-40.73882,"Rua São Gabriel, 75","2737271347","","","","153604021931280",61,"2026-12"],
+["d43c6e955564","Kubit Café",2,-18.99827,-40.73268,"Zona Rual 79, Rod. do Café, S/N","2737451007","http://www.kubitcafe.com.br/","","contato@kubitcafe.com.br","338303333585910",95,"2026-12"]
+]);

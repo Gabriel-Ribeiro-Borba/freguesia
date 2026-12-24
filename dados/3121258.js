@@ -1,0 +1,21 @@
+F.receber(3121258,[
+["5888ab0f7d0e","Ângela Lima Cabeleireira",3,-19.97365,-47.78109,"R. Palmira Tasca da Silva","34984167098","","","angelalima-2007@hotmail.com","285170761612513",99,"2026-12"],
+["1bb87daa3250","Drogaria Poupe Já de Delta",12,-19.97266,-47.78053,"Av Geraldo Rosa Pereira 1900","34997976630","","","nfedrogariadelta@gmail.com","104021571363140",89,"2026-12"],
+["bd251948082a","Buteco Sertanejo",1,-19.97977,-47.77225,"R. Quarenta e Cinco, 1-89","34984321518","","","","353288625005635",97,"2026-12"],
+["976e5ce4c8bd","Ponto COM Assistência Técnica",16,-19.97785,-47.77076,"Av. José Agostinho Filho, 329","34996808482","","","","1444600349153212",92,"2026-12"],
+["f232dd8b855b","Souza Agro Pet",5,-19.97971,-47.77067,"Av. José Agostinho Filho, 113","34984256838","https://www.instagram.com/souzaagropetdelta/","souzaagropetdelta","souzaagropet2023@gmail.com","105505536512762",78,"2026-12"],
+["b5a68ffcf5a2","Clínica de Estética Eduarda Rodrigues",3,-19.96722,-47.77777,"Rua Altivo Balbino de Oliveira 396","34984435300","","","eduardaarodriguess20@gmail.com","318112328917022",73,"2026-12"],
+["fbf939c36281","Studio boneca de luxo",3,-19.97468,-47.77528,"R. João Roque Saldanha Marinho, 481","34984222478","","","","112485470570935",66,"2026-12"],
+["26f9870b8385","Restaurante Daklarice",0,-19.97552,-47.77093,"","82982366117","","","","1849993508659028",66,"2026-12"],
+["161b0f5293ad","California Casa de Carnes & Mercearia",11,-19.97239,-47.77436,"Av. Maria Odete Roque Marinho, 367","3433251829","https://linktr.ee/californiacem","","mktcaliforniacem@gmail.com","173008765890447",95,"2026-12"],
+["e04b373d7027","Empório 770",11,-19.97971,-47.77176,"Av. Geraldo Rosa Pereira, 770","3433251228","","","emporio770.delta@gmail.com","104010509288930",94,"2026-12"],
+["3aeaec77da0d","Supermercado J. Silva",11,-19.97956,-47.77218,"Av. Geraldo Rosa Pereira, 818","3433251177","","","","109553578892905",98,"2026-12"],
+["2390975a021f","Fornnalha Pizzaria",0,-19.98003,-47.77245,"Rua Vilmontes, Rua Ezio Rosa Pereira","3433250367","","","","1931150323821644",90,"2026-12"],
+["b85d22cebdc5","Cemei Patricia Aparecida Dias",15,-19.96799,-47.77814,"Rua Ezio Rosa Pereira, 400 Novo Horizonte","3433251129","","","","",77,"2026-03"],
+["0484e5f61840","Popular Carnes",11,-19.97258,-47.77315,"Rua Marica Kodama, 367","3433361000","","","popularcarnesdelta@gmail.com","109138622242705",63,"2026-12"],
+["69f2a4a898ba","Supermercado Ideal Delta Ltda",11,-19.97759,-47.77384,"Rua Geralda Cândida de Jesus, 61","3433251967","","","","346302103123262",68,"2026-12"],
+["f159462caede","Luar Moveis E Presentes",10,-19.97862,-47.77368,"Av. Geraldo Rosa Pereira 991","3433251369","","","","161664611112455",61,"2026-10"],
+["849ff4614bb7","Empório do Açaí Delta",2,-19.97113,-47.77628,"R. Cinqüenta e Seis, 77","34984194554","https://whatsmenu.com.br/emporiodoacai","","","580858828987557",95,"2026-12"],
+["8ac909ecdce3","Ana Fashion",9,-19.97394,-47.77935,"Av. Geraldo Rosa Pereira","34991163752","http://Www.floxyconcept.com/","","","227685214603839",82,"2026-12"],
+["e80c09c1874a","Usina Caeté",18,-19.97051,-47.77049,"Avenida José Agostinho Filho, 750","3433251211","http://www.carloslyra.com.br","","","101989476554797",94,"2026-12"]
+]);

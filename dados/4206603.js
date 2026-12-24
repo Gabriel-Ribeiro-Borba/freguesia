@@ -1,0 +1,21 @@
+F.receber(4206603,[
+["7c2d19c96a46","Autoescola Guarujá",15,-26.39572,-53.53276,"Rua Otávio Diehl, 318","49999328957","","","cfcguarujadosul@gmail.com","112026967601038",89,"2026-12"],
+["05d8c260f7bf","Hotel Omega",8,-26.38727,-53.52642,"R. Otávio Diehl, 606","49991342288","","","","512102049147195",95,"2026-12"],
+["80fa083042f9","Farmácia Brasil Poupa Lar - Guarujá do Sul",12,-26.38526,-53.52645,"Av. João Pessoa","49991200555","","","","111037184568523",95,"2026-12"],
+["7c40bd8e0077","KingCell",16,-26.38269,-53.528,"Avenida João Pessoa, 1330","49998014199","","","celularnovodenovo@hotmail.com","110056210375310",82,"2026-12"],
+["def1ab5894a4","Mecânica Eder",7,-26.38318,-53.52484,"R. Paraná, 182","49991361803","","","fernanda1.g.diehl@outlook.com","145268202847993",80,"2026-12"],
+["56b5b009d9e9","Mecânica Favretto",7,-26.38304,-53.52039,"","49991622391","","","","215522959227882",90,"2026-12"],
+["4a07b9b12f71","Sananda Espaço Terapêutico",4,-26.38196,-53.52618,"Antônio Dillmann, 372","47988234645","","","","2228223657448945",76,"2026-12"],
+["2968861fb10c","Mecânica L.B.",7,-26.387,-53.52516,"R. Otávio Diehl, 482","4936420727","","","","624459674260222",94,"2026-12"],
+["3c517c883e35","Restaurante do Carlinhos",0,-26.38709,-53.52633,"Av. João Pessoa, 1330","4636420567","","","","355803581687510",90,"2026-12"],
+["7305f59eb274","Loja Dallas",9,-26.38618,-53.52647,"Av. João Pessoa, 1174","4936420302","","","","624415574375965",86,"2026-12"],
+["39e22550fb31","Educacao Inf Profº Balduino Antônio Heck",15,-26.38774,-53.52757,"Urbano, 740 Rua Otavio Dihel. Centro","4936420286","","","","",77,"2026-03"],
+["6cf3bad70be8","Creche Fofura de Gente",15,-26.38982,-53.52964,"Rua Otávio Diehl, 735","4936420662","","","","470944973110687",76,"2026-12"],
+["1fe333ef24aa","Advocacia Rose Winter",13,-26.38086,-53.52784,"Avenida João Pessoa, 1035","4936420583","","","","1985735861637857",71,"2026-11"],
+["625f7c4d8244","Jaja Móveis e Eletrodomésticos",10,-26.38915,-53.529,"R. Otávio Diehl, 900","4936420478","","","","153282462103504",66,"2026-12"],
+["c4238634c408","Poko Preço Guarujá",11,-26.38543,-53.52751,"Rua São Paulo","4936420348","","","","1585099538271742",64,"2026-12"],
+["c54819ea2f4a","Iva Bordados",17,-26.38528,-53.52682,"Próximo ao SICOOB - Av. João Pessoa, 1099","49999506906","http://www.eldecoracoes.com.br/","","ivanetefreider@gmail.com","2029164183981563",90,"2026-12"],
+["141f84f63790","Ridere Clínica Odontológica",4,-26.38683,-53.52489,"Esquina com a - Rua Otávio Diehl, R. Rui Barbosa","49991990281","https://www.ridere.com.br/","","","105197018599623",98,"2026-12"],
+["79946ff63d7c","Madrugas",0,-26.38602,-53.52328,"R. Otávio Diehl, 1158-1252","49991888989","http://madrugas.placeweb.site","","","846063148868545",79,"2026-12"],
+["45393f2c7127","Estofados Djulia",10,-26.385,-53.52639,"Bairro Industrial","4936420391","http://djuliaestofados.com.br/","","estofadosdjulia@hotmail.com","1089976864368887",69,"2026-11"]
+]);

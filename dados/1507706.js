@@ -1,0 +1,22 @@
+F.receber(1507706,[
+["3af23364002b","Hotel Marajó Gold",8,-1.71865,-49.53225,"Av. Coronel Monfredo, 42","91991211075","","","hotelmarajogold@gmail.com","245107969154417",100,"2026-12"],
+["c41141939594","Cirurgião Dentista Diego Costa.",4,-1.71273,-49.53153,"Tabelião Valentim esquina com a Lídia Dorotéia Tavares","91993263671","","","dmaik13@gmail.com","697281717141795",98,"2026-12"],
+["75b17be5cb66","Pousada dos Igarapés",8,-1.71904,-49.53055,"R. Renato Brabo, S/N","91991220344","","","igarapetur@hotmail.com","491142321076074",97,"2026-12"],
+["94b8b4aa8314","Studio Coelho Produções",18,-1.71806,-49.53173,"R. Manoel Peres","91991133013","","","coelhos.studio@gmail.com","1969697556587600",89,"2026-12"],
+["0e5a95b5c98e","Bar e Restaurante Por do Sol",0,-1.71803,-49.5328,"Avenida Presidente Vargas","91992536313","","","","1043035062405478",97,"2026-12"],
+["f40dd0441c90","Otica Popular Paraense",12,-1.71766,-49.5329,"R. Lídia Dorotéia Tavares, 165","91984955345","","","","101295991491117",96,"2026-12"],
+["679c4bdf54eb","Mercantil Wando Teixeira",11,-1.71836,-49.53143,"R. Gov. F. Guilhon","91991430382","","","","108791167541934",96,"2026-12"],
+["f313617717a6","Academia Wando Teixeira",6,-1.71414,-49.53239,"R. Dezoito de Novembro","91991430382","","","","1917200241630876",96,"2026-12"],
+["ccefa57377df","Mattim Calçados",9,-1.71818,-49.53152,"Av. Coronel Monfredo, 72","91992787043","","","","221998728675213",92,"2026-12"],
+["3dcdfc954fcd","Academia Marajó Fitness",6,-1.71902,-49.53271,"Tv. T. Camarão, 2-58","91992999724","","","","293636194573687",90,"2026-12"],
+["e4eb96b9f806","Conveniência Colorado",11,-1.71481,-49.53271,"R. Lídia Dorotéia Tavares","91992153125","","","","108171672110760",87,"2026-12"],
+["5f01cc29f2e9","Pizzaria e Restaurante Nossa Casa",0,-1.71883,-49.5319,"96, - Travessa Salvador Loureiro, 55","91992669365","","","","424243360992477",84,"2026-12"],
+["5f983649c747","Sávio tattoo",3,-1.71291,-49.53054,"R. Frutuoso de Jesus","41996823041","","","saviomacedo235@gmail.com","1149726671786571",67,"2026-12"],
+["e8a61cbee365","C M Professor Odinamar Oliveira Gomes",15,-1.72173,-49.52736,"Avenida das Acacias, Sn Prox Forum. Centro","91992328803","","","","",77,"2026-03"],
+["2ff4d23cdc59","Emei F Exp Francisco Marinho Mesquita",15,-1.56886,-49.55331,"Rio Juruacu, S/N Zona Rural","91991674616","","","","",77,"2026-03"],
+["05146c2863a9","Maricota Um toque de beleza",3,-1.7193,-49.53069,"Avenida das Acácias, 83","91992192813","","","maricota.ssbv2018@gmail.com","503800253471811",62,"2026-12"],
+["fa3594080e28","Praia's Bar",1,-1.7191,-49.53297,"Av. Pres. Vargas, 89-167","91991426348","","","","321864101522925",70,"2026-12"],
+["e704eab42df6","ESPIA",1,-1.71558,-49.53313,"Em frente à orla","91991890618","","","","186772125384209",70,"2026-12"],
+["66afe1242c31","Farma Simone",12,-1.71575,-49.53255,"R. Dezoito de Novembro","91993529745","","","","140557999908433",65,"2026-12"],
+["9594773f05a1","Eletrônica Barreto's",16,-1.71601,-49.52925,"R. Gabriel Marquês, 2-330","9137641203","","","","1287852607977890",86,"2026-12"]
+]);

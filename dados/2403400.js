@@ -1,0 +1,20 @@
+F.receber(2403400,[
+["abf7d0922c41","Allana Diniz",3,-6.94678,-36.71365,"R. São Sebastião","84987034229","","","allana.diasdiniz@gmail.com","369580123112227",98,"2026-12"],
+["6cfb2cd66f40","Rede Seridó Equador Supermercado Irmãos Cantalice",11,-6.94471,-36.71778,"Rua Caetano Simão, 56","84986312933","","","redeseridoequador@gmail.com","518697868143435",96,"2026-12"],
+["4c55cce736a3","Bar e restaurante o boateiro",1,-6.94383,-36.71982,"Rua Neuza Marcelino de Oliveira, 9","84988558254","","","jordaniadantasdemorais@gmail.com","914509875233036",89,"2026-12"],
+["5aecb8391b17","Studio Glamour Ch",3,-6.94442,-36.71765,"R. São Sebastião","84988833519","","","","133922440601107",97,"2026-12"],
+["4bb93e51bf28","Dodoka Pousada",8,-6.94593,-36.71807,"R. São Sebastião, 122","84988655900","","","","213497535937198",94,"2026-12"],
+["4af7256c01ff","Restaurante e Pousada Sertanejo",0,-6.94945,-36.71884,"Rua Epifânio Leopoldino, nº 205","84988545115","","","","270527343441189",92,"2026-12"],
+["a7994a5efc95","Ouzzada Luxo",9,-6.94822,-36.71453,"R. Ageu de Castro, 530","84987042616","","","","102887571529887",89,"2026-12"],
+["f7ac063a545e","Loja Essencial Fashion",9,-6.94498,-36.71768,"","84987954858","","","","1740888256174972",99,"2026-12"],
+["66b815dfe9c3","Material de Construção Aliança",10,-6.94914,-36.71867,"Rua Epifanio Leopoldino da Nóbrega, 181","84987342066","","","rclaudianome@gmail.com","102992004446965",79,"2026-12"],
+["cf800fafffeb","Pontes Araujo Advocacia",13,-6.94552,-36.71588,"da - Rua Nicolau Bezerra, R. Valdomiro Meira da Trindade, 243","84988721022","","","","102375328273676",88,"2026-12"],
+["486b4656c9aa","Rebeca Eva",3,-6.9441,-36.71896,"Rua: Neuza Marcelino, N° 161","84986217066","https://instagram.com/_rebecaeva","_rebecaeva","rebecaeva07@gmail.com","108060992154227",74,"2026-12"],
+["5ce097455341","Marly Informática",18,-6.94589,-36.71748,"R. São Sebastião, 233","84987162108","","","marlyinfor@gmail.com","598706643585122",74,"2026-12"],
+["1bb8008a3c49","Estética Saúde E Bem Estar",3,-6.94513,-36.71639,"Rua José Francisco, 254","83988517700","","","","258220554810544",69,"2026-12"],
+["634fcfaeca7f","Rita Nails Manicure",3,-6.94263,-36.71667,"R. Valmir Sabino de Oliveira","84987961767","","","","102415601651482",69,"2026-12"],
+["6376d992dab9","Barraca da Geu",11,-6.947,-36.71499,"R. Trinta e Um De Marco, 634","84991734252","","","","1270393959725345",67,"2026-12"],
+["ccac308db374","Movelar - Rede Nordeste em Equador - RN",10,-6.94595,-36.71477,"Rua Neuza Marcelino de Oliveira, 338","84987474249","","","","1888884424480748",63,"2026-12"],
+["92bd3a5fcbdd","Sayonara Calçados & Acessórios",9,-6.94348,-36.7169,"Travessa Simões Gomes, 87","84987481145","","","","138593353313977",62,"2026-12"],
+["707c668919df","Jeferson Morais Advocacia",13,-6.94333,-36.71742,"Rua Berto Sabino de Oliveira, R. José Marcelino de Oliveira","84981356973","https://jefersonmorais.adv.br/","","contato@jefersonmorais.adv.br","100269259296008",81,"2026-12"]
+]);

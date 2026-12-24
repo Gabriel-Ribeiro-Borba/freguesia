@@ -1,0 +1,22 @@
+F.receber(3524204,[
+["fb6d2bc98b76","Jhonne Morasco Boutique",9,-20.68845,-48.41438,"Alexandre de Ávila Borges","17992421503","","","exclusiva.closet@outlook.com","105879694092389",99,"2026-12"],
+["280db531f88d","Salão Beleza Mulher",3,-20.68917,-48.41776,"R: Ulisses de Andreis, 438","17991502899","","","adrianavieirra@hotmail.com","1055764257845972",97,"2026-12"],
+["9eabe2a3a715","Oficina do Correia",7,-20.68625,-48.41431,"R. Luís Daniel, 784","17991773774","","","jccorreajaborandi@gmail.com","114722151472603",93,"2026-12"],
+["f5e2095cb906","Apn Advocacia",13,-20.69407,-48.41303,"R. Antônio Bruno, 1111","17981141790","https://www.instagram.com/advocacia.apn/","advocacia.apn","anajuliapn@outlook.com","114322096928532",80,"2026-12"],
+["65527eede796","Padaria e Conveniência Jabóra",11,-20.68438,-48.41621,"Rua Inácio Máximo Diniz Junqueira, 393","17991670060","","","","122101160288006626",85,"2026-12"],
+["68330818da57","Brunozi's Padaria & Cia",2,-20.68835,-48.41488,"Rua Alexandre de Ávila, R. Alexandre A Borges, n° 679","17992542625","","","caiobrunozi1987@gmail.com","104294124322882",75,"2026-12"],
+["34eaf11f1a19","Studio de Beleza Ana Martins",3,-20.69178,-48.41257,"Rua Justino Fazzuolli, 524","17991838627","","","","408945159209841",84,"2026-12"],
+["88a422415497","Atelie Doce Artesanato",17,-20.69683,-48.41674,"Rua Omar Sforcine, 1115","17991410499","","","atelieartemimo644@gmail.com","1077486155636300",70,"2026-12"],
+["8c60f15f47f3","Ateliê Maria Cheirosa",17,-20.68656,-48.41491,"R. Antônio Bruno, 158","17992132496","","","ateliemariacheirosa@gmail.com","367039596798205",66,"2026-12"],
+["72a38d58759d","Lava Dog's Banho e Tosa - Jaborandi Sp",5,-20.69818,-48.41194,"","17991767251","","","dsmoreirajaba@gmail.com","104636928288843",74,"2026-12"],
+["9ed9684f667f","Mine Mercado Do Renato",11,-20.69398,-48.41127,"Rua Sete de Setembro, 931","17991368475","","","","1594481937438966",74,"2026-12"],
+["1ba4df7e4f71","Barbearia Seu Rosalves",3,-20.69471,-48.41388,"Inácio Diniz Junqueira","17992146735","","","","345731549294090",71,"2026-12"],
+["3985b6c39229","Buteco Da Bocha N1",1,-20.69295,-48.41517,"Rua Colina, 1","17992751916","","","","107279061912656",70,"2026-12"],
+["e4c524fa8bca","Bullys Burguer",0,-20.69399,-48.41068,"R. Ausonia, 992","17992801598","","","","1028583897273159",68,"2026-12"],
+["ad0009df21da","Metta Farma",12,-20.69051,-48.41375,"R. Antônio Bruno, 577","1733471812","","","mettafarmajaborandi@hotmail.com","1838517033041941",92,"2026-12"],
+["056b28bf22d6","Zé Roberto Lanchonete",0,-20.69402,-48.41054,"R. Sete de Setembro, 999","1733471834","http://linktr.ee/zerobertolanchonete","","","893447864115125",98,"2026-12"],
+["fcae0fdd71cf","Farmácia São Gabriel Jaborandi",12,-20.68522,-48.41629,"Rua Inácio Máximo Diniz Junqueira, 510","1733471628","","","","106736275474015",95,"2026-11"],
+["f1f4e460672e","Supermarket Tiquinho",11,-20.69707,-48.41267,"R. Antônio Bruno, 1248-1358","1733471159","","","","206273079737974",76,"2026-11"],
+["268ce6e1bb49","Studio Gabriel Garcia",3,-20.68598,-48.4128,"R. Luís Daniel, 954","1733471569","","","","761744020690657",66,"2026-12"],
+["4bb21a1fdf58","Ateliê De Arte E Costura",18,-20.69271,-48.41196,"Rua Jaime Nicolau Martins, 829","17992076409","http://hotmail.com/","","erica_araci@hotmail.com","1268333943212976",63,"2026-12"]
+]);

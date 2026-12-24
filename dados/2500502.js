@@ -1,0 +1,23 @@
+F.receber(2500502,[
+["7d18e931f1a8","Botekim choperia e petiscaria",0,-6.95081,-35.54504,"R. Padre Afonso","83987055179","","","claudetecacalmotos@gmail.com","104952004432019",92,"2026-12"],
+["3aacfb0e03cd","Barbearia Cabelinho",3,-6.95028,-35.54462,"Rua Projetada, Box 13","83988511174","","","wandersonfbrito212@gmail.com","101002841337043",89,"2026-12"],
+["57e94ef5ab16","Serra do Boi Restaurante e Churrascaria",0,-6.95055,-35.5452,"R. Padre Afonso, 485","83986287509","","","","102038794949711",91,"2026-12"],
+["1c514eafc58d","Bar do Coco",0,-6.95171,-35.54504,"R. Padre Afonso, 362","73998414000","","","","218285161647258",90,"2026-12"],
+["f1c8cb6bca24","Pousada Santa Ana",8,-6.94638,-35.54293,"","83988152608","","","","695474783866377",91,"2026-12"],
+["05122e6b97d5","Coração da Serra Ecoville",8,-6.94555,-35.54484,"Rodovia Chã de Alagoinha - PB087","95981118995","","","","412303281971115",78,"2026-12"],
+["35866e2d124a","Creche Maria José Barbosa de Lucena",15,-6.9507,-35.54681,"Rua Padre Afonso","83987646417","","","","",77,"2026-03"],
+["5d832396d23b","Nylcell Celulares",16,-6.94971,-35.54514,"R. Moura Filho","83987786333","","","","1469308776615659",77,"2026-12"],
+["098a3681a458","Adriano Moto Peças",7,-6.95014,-35.54518,"R. Projetada","83988741966","","","","267586937231173",71,"2026-12"],
+["fd31f5d21d35","Mercantil Bandeirantes",11,-6.95064,-35.54628,"","83987301244","","","castronathalia52@gmail.com","101206416155469",67,"2026-12"],
+["17723dbad47f","Clínica Neutralize Fisioterapia Especializada",4,-6.94812,-35.54502,"R. Irene Martins","83986509933","https://www.instagram.com/clinicaneutralize","clinicaneutralize","","211261742063078",65,"2026-12"],
+["71c2ae840155","Espaço de Beleza Rita kbllos",3,-6.95334,-35.54728,"Rua Doutor João Pequeno Rua Dr, R. João Pequeno","83988653159","","","","105684314691400",64,"2026-12"],
+["58fcb1fb83be","FloraPantaGael",17,-6.95136,-35.54268,"R. João Alves da Silva","83986315815","","","","100655825635910",64,"2026-12"],
+["e08f25370307","Confecc o es Fabine",9,-6.95235,-35.54899,"R. Francisco Barbosa de Lucena","83987981370","","","","1022215517857889",62,"2026-12"],
+["da03cc1b3ad8","Salão Destaque",3,-6.94667,-35.54432,"","83987333117","","","","2010847948973600",66,"2026-12"],
+["d6f0b7e13f78","Pizzaria 4 Irmãos",0,-6.95015,-35.54642,"","83982264051","","","","354311004760540",63,"2026-12"],
+["29c294b5f7ad","MK Variedades",9,-6.9503,-35.54628,"Rua Deputado Francisco Antônio, 48","8332781311","","","","965291913545634",78,"2026-12"],
+["a27e1694f38b","Farmácia 2 Irmãos",12,-6.95061,-35.5463,"Rua Irene Moura, 47","8332781472","","","","636685576471839",72,"2026-12"],
+["c6278721beb4","Loja Malagueta",9,-6.94984,-35.54578,"Rua Irene Moura, 50","7534221563","","","","908466442594370",61,"2026-12"],
+["8a71bacdb33e","Borracharia S E J",7,-6.94904,-35.54486,"","83987230867","http://gmail.com/","","","564273553715924",83,"2026-12"],
+["21a5835afc2f","Alagoinha - PB",2,-6.95028,-35.54585,"R. Jaime Elói Cavalcante","8332789999","http://alagoinhaemfoco.blogspot.com/","","cledemilsonsousa@gmail.com","279922905357675",72,"2026-12"]
+]);

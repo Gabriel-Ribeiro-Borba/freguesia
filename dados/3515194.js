@@ -1,0 +1,21 @@
+F.receber(3515194,[
+["675a86a5b71b","Planeta Atacado e Varejo",11,-22.69341,-49.42888,"Av. João Dias Junior","14998126188","https://www.instagram.com/planeta.das.bebidas/","planeta.das.bebidas","planetadasbebidas4@gmail.com","106094264064015",98,"2026-12"],
+["12dc82250638","Cores Estúdio Fotográfico",18,-22.69187,-49.42997,"Rua Maria P. P. Gonçalves, 2","14996366179","https://www.instagram.com/coresestudiofotografico","coresestudiofotografico","thalitaamarques@live.com","122252398244574",96,"2026-12"],
+["01274ab28cb1","Maranata Auto Center",7,-22.69329,-49.42808,"R. Idarilio Gonçalves Nascimento","14998201216","","","poliana_psc@hotmail.com","236232253203255",90,"2026-12"],
+["ee1769ce88cc","Atelie Margarida",17,-22.69168,-49.42971,"Av. João Dias Junior, 382","14998878507","","","","910930812371885",97,"2026-12"],
+["8a3b778bc3d4","Studio Valeria Andrade",3,-22.69703,-49.43272,"R. João Eugênio, 432","14996588338","","","","139572770108015",96,"2026-12"],
+["3bca5c52e277","Loja VITTA",9,-22.69168,-49.42966,"João dias Júnior","14997565575","","","pretator_hieros@hotmail.com","419167891517168",84,"2026-12"],
+["12f3d0f900d7","Santo Fogo Choperia Esturvo",0,-22.69324,-49.4304,"Rua Francisco José Martins, 50","14997897519","","","","353689467838135",90,"2026-12"],
+["e65d0a859461","Studio Regina Miranda",3,-22.70109,-49.43395,"R. Sônia Regina do Nascimento, 421","14996593249","","","reh_miranda@hotmail.com","336982027187117",74,"2026-12"],
+["837fd761b788","Funilaria e Pintura do Misael",18,-22.69417,-49.43175,"R. Francisco José Martins","14996794865","","","","1481543318747896",84,"2026-12"],
+["61bbe4016de4","Bar São João do Turvo - Patrinhani",1,-22.69135,-49.43026,"Rua João Dias Júnior, 48","14996962770","","","josecarlospatrinhani@gmail.com","447789482295854",67,"2026-12"],
+["ff570413c2a5","Consultório Odontológico Dr. Paulo Rossinholi",4,-22.69333,-49.43081,"R. Francisco José Martins, 401","14997152502","","","","599202523287055",72,"2026-12"],
+["f14b03c17a0d","Brechique Brechó",9,-22.69586,-49.43052,"Rua João Eugenio, 401","14996192577","","","","545963072179374",71,"2026-12"],
+["c9a7baf93589","Boteco do 10",1,-22.69797,-49.42996,"R. José Gonçalves, 1","14998874569","","","","106963998024434",62,"2026-12"],
+["b9f8af0e9fa2","Barbearia Marcelo Jr",3,-22.69217,-49.4288,"","14991739007","","","","151062399177550",65,"2026-12"],
+["e4b72c4ffb80","Santa Luzia Supermercados",11,-22.69106,-49.42934,"Rua Maria P. P. Gonçalves, 2","1433751304","","","nfe_jmpaivanegrao@hotmail.com","2298426526861072",98,"2026-12"],
+["0863fc810806","Advocacia Paiva",13,-22.69902,-49.43219,"Rua Sônia Regina do Nascimento, 302","1433751196","","","jjrpaiva@hotmail.com","590058844458323",85,"2026-12"],
+["10c048665cbf","Empório Agricola",5,-22.6928,-49.43014,"Rua José Gonçalves, 323","1433751301","","","","822758601114369",86,"2026-12"],
+["57503ba77e45","Maycon Douglas Godoy Americo Creche",15,-22.69209,-49.42747,"Dante Manfrim, 111 Casa. Jardim Canaa","1433759505","","","","",77,"2026-03"],
+["749f46f44310","JP Mecânica e Manutenções Agrícolas",7,-22.6905,-49.42766,"Rua André Luciano, 232","14997671747","http://Jpmecanica.com/","","jinacioaragao@gmail.com","106287512185990",65,"2026-12"]
+]);

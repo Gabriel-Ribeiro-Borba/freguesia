@@ -1,0 +1,20 @@
+F.receber(2708907,[
+["b291bf11d20c","Comercial Nunes Satuba",10,-9.57369,-35.82807,"R. Dezessete de Agosto, 183A","82996080587","","","ronaldo22_bernardo@hotmail.com","1194874297270377",98,"2026-12"],
+["8b303a8f39fb","Barbearia AC",3,-9.57187,-35.82597,"Av. Santos Dumont, 104","82987092476","","","cicerokblos@hotmail.com","557823508008377",91,"2026-12"],
+["37e072e7e3f5","Celia Bronze 2020- Bronzeamento Natural",3,-9.55098,-35.80787,"Avenida em projeto 13 CONDOMÍNIO RECANTO DOS VALES RUA G 349\\n","82988288749","https://www.instagram.com/celiabronze2020","celiabronze2020","celiabronzemcz2020@gmail.com","100996245144416",89,"2026-12"],
+["4c55bf395f88","Diogo Tertuliano barbearia",3,-9.57137,-35.82562,"R. Amélia Pontes","82981176715","","","","1881589892078942",97,"2026-12"],
+["553d76d8adb0","Churrascaria Família Fernando",0,-9.57175,-35.82391,"BR-316","82988980929","","","","276334646093226",96,"2026-12"],
+["b5c0ab98419d","OralCard",4,-9.5729,-35.82482,"R. Dezessete de Agosto, 56","82987539835","","","","153290362101010",96,"2026-12"],
+["e131d6f79ef0","HipperBebidas",11,-9.57288,-35.82804,"R. Santos Dumont, 3 B","82988510432","","","","613597902088963",94,"2026-12"],
+["f2ae242da573","Laticínio Sabor e Cia",0,-9.57202,-35.82645,"BR-316, 96","82996348668","","","pizzariasaboreciastbb@gmail.com","728956933641179",81,"2026-12"],
+["a61168ff4d86","Supermercado Recanto",11,-9.54394,-35.81277,"Av. Prof. Paulo Bandeira","82999162488","","","","254614181929321",91,"2026-12"],
+["d6cee05f8efe","Bar e restaurante do Aurino",1,-9.5726,-35.8271,"R. Alm. Tamandaré","82988130489","","","","608838995919342",86,"2026-12"],
+["36893c195974","Barber Shop Nicanor Stanley",3,-9.54741,-35.81173,"Condomínio Residencial Recanto Dos Rios - Rua: Rio Niquim 468- Centro","82994355456","","","barbershopnicanorstanley@gmail.com","103355049348438",74,"2026-12"],
+["146b170c201f","Studio Luane Gomes",3,-9.53413,-35.79791,"R. B Cj Res. Renascer, 15","82996171081","https://www.instagram.com/luanegomes.studio/","luanegomes.studio","","102914125672500",69,"2026-12"],
+["08952aebd539","Fino's Tattoo",3,-9.57178,-35.8233,"Av. Professor Paulo Bandeira (FOOK PARK)","82999449458","","","","100456028040331",69,"2026-12"],
+["7da6e646d67e","Espaço Adriana Marques",3,-9.54943,-35.81126,"recanto da rosas - Residencial Recanto das Rosas, Av. Prof. Paulo Band","82987265784","","","","106313381206410",66,"2026-12"],
+["6f4f02f115ca","ACR Contabilidade",13,-9.57386,-35.82584,"Av. Teotônio Viléla","82999717872","","","","1588512934811769",61,"2026-12"],
+["0840d516f767","Creche Professor Cicero Alexandre",15,-9.58824,-35.87399,"Fazenda Primavera Rua A, S/N Zona Rural","8232661398","","","","",77,"2026-03"],
+["334087c8a9fc","Sr. Comilão Hamburgueria",0,-9.53545,-35.80291,"Loteamento - Q. E, 10","82991003589","https://srcomilao.millerdelivery.com.br/","","ocomilao10@gmail.com","234495180224214",99,"2026-12"],
+["5b5557b5b71f","Tradicional Padaria Satuba Ltda",2,-9.57175,-35.8257,"Rua Santos Dumont, 112","8232661280","http://www.telelistas.net/locais/al/satuba/docerias/188142205/tradicional+padaria+e+pizzar","","tradicionalpadariaepizzaria@gmail.com","497495386948154",99,"2026-12"]
+]);

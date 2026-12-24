@@ -1,0 +1,20 @@
+F.receber(4101150,[
+["508540056cec","Madri GastroBar - Angulo Pr",0,-23.19809,-51.91576,"Avenida Valério Osmar Estevão, 54","44984328581","https://www.instagram.com/madrigastrobar/","madrigastrobar","madrigastrobar@gmail.com","645294545343825",94,"2026-12"],
+["d91f83a6862d","JBR Presentes",17,-23.19535,-51.91396,"Av. Brasil, 44","46999400884","","","bruh.thauany18@gmail.com","101428098228823",90,"2026-11"],
+["a966fbfcb76b","Sorveteria Beguetto",2,-23.19768,-51.91446,"Rod. Benedito Manuel da Silva, 86","44997701929","","","","460490284353351",97,"2026-12"],
+["5720cd238976","Galpão 3J",18,-23.1962,-51.90973,"Av. Valério Osmar Estevão","44998044673","","","","1515402478671414",96,"2026-12"],
+["7f27640c2dec","Don Mostacho Barbearia",3,-23.19547,-51.9167,"Av. Valério Osmar Estevão, 89","44997327423","","","donmostachobarber@hotmail.com","2045794998974884",76,"2026-12"],
+["c2560c7326f2","Sol e Lua - Escola de Música",15,-23.198,-51.91432,"Avenida Paraná, 2","44998291979","","","","841583366031632",84,"2026-12"],
+["7c9c24b5495c","Barzinhos beer",1,-23.16553,-51.92862,"R PIRAPO VALENCIA, N/S, CENTRO","44998080741","","","","108119618382214",81,"2026-12"],
+["2e251a69c99f","Zavatini Móveis",10,-23.1962,-51.91008,"","44998774107","","","","225955841248342",90,"2026-12"],
+["bd01a92d837a","Beguetto Ângulo",2,-23.19781,-51.91431,"Avenida Valerio Osmar Estevan","44997113889","","","","1195026534008712",73,"2026-10"],
+["b3c4843d8d7d","CMTEC Assistencia Tecnica",16,-23.19548,-51.9142,"Av. Brasil, 45","44997222816","https://wa.me/message/DKRDU5JAWCK6A1","","cmtecassistencia@gmail.com","100554822198534",63,"2026-12"],
+["6c28e090b1c3","Auto Eletrica São Paulo",18,-23.19773,-51.91413,"Av. Valério Osmar Estevão, 97","44999334501","","","","592532720943173",68,"2026-12"],
+["8af47d700a5d","Ótica Ângulo",12,-23.19478,-51.90627,"Av: Valério Osmar Estevão, 39","44999461459","","","contato@oticaangulo.com.br","367253546467987",77,"2026-12"],
+["26be9cd15dbf","Loja Constrular",10,-23.19749,-51.91392,"","4432561503","","","depositoconstrularlp@gmail.com","111335490275788",82,"2026-12"],
+["2b4554b28332","Chapeuzinho Vermelho CME I",15,-23.19762,-51.90909,"Rua Delmiro Costa de Oliveira, 43","4431354033","","","","",77,"2026-03"],
+["5d0e89970e91","Godoi Presentes",17,-23.19509,-51.91669,"Avenida Brasil, 14, Ângulo - PR, 86755-000, Brasil","4432561252","","","godoipresentes@hotmail.com","451831401617178",66,"2026-12"],
+["6f2e514b5c9b","Oliveira Western",9,-23.19555,-51.90989,"Praça Beata Kuschner, 06 - Sl 2","44997094000","http://oliveirawestern.com.br/","","oliveirawestern@hotmail.com","904363969653885",95,"2026-12"],
+["ae1801d7ec43","Casa De Carnes Zavatini",11,-23.19615,-51.9101,"Rod. Benedito Manuel da Silva, 57","44999302885","http://casadecarnescentral4.placeweb.site/","","","182036595551464",83,"2026-12"],
+["45135802a4ec","Bellasstore Modas e Acessorios",9,-23.19826,-51.91617,"Avenida Valério Osmar Estevão, 82","44998249337","https://bellasstore.com/","","bellasstoreangulo@gmail.com","110755295209809",61,"2026-12"]
+]);

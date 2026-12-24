@@ -1,0 +1,20 @@
+F.receber(1508050,[
+["cfcd56af000e","AgroVida Caracol",5,-5.01921,-56.18534,"Bela vista do Caracol, travessa principal","93991575517","","","agrovidaav@gmail.com","101147205986974",91,"2026-12"],
+["9267edd66309","Hotel Point",8,-4.70076,-55.99473,"ao lado do posto/ sem número - Av. Ulisses Guimarães","93984246296","","","","108519128108366",98,"2026-12"],
+["5b9979402963","Passos de Seda",9,-4.69801,-55.99706,"Tv. Horizonte","93991434826","","","","2311173659126731",94,"2026-12"],
+["e76e01f6d8fb","Miguel Farma",12,-4.70545,-55.99153,"Av. João Paulo II","93992103646","https://instagram.com/miguel_farma","miguel_farma","","456642494727512",93,"2026-12"],
+["6e16d52c4560","Hotel Prata",8,-4.6991,-55.994,"Av. Castelo Branco","93991706346","","","","106550618039330",89,"2026-12"],
+["b97e1bda7c8a","Eletro & Máquinas",10,-4.70025,-55.99486,"Av. Ulisses Guimarães","93984094318","https://instagram.com/maquinas.stihl.trairao","maquinas.stihl.trairao","","151258235514342",87,"2026-12"],
+["31d6bdf32cc6","Araújo Variedades",17,-4.69778,-55.99735,"Tv. Horizonte, 308","93991753689","","","","315849002604652",83,"2026-12"],
+["1e38d85bd3b9","Barbearia Dunamis",3,-4.6984,-55.9965,"Travessa horizonte Ao lado da layne variedades Jardim amadeus-centro","93991930219","","","","105165594647591",80,"2026-12"],
+["3cb5ab70cfac","Salão do Delegado",3,-4.69843,-55.99772,"Tv. Castelo Branco","93984102144","","","","136504086834678",78,"2026-12"],
+["6be55efba202","Drogaria Asa Bela",12,-4.69942,-55.99492,"Avenida Castelo Branco","93984246101","","drog.asabela","","",77,"2025-10"],
+["942a3596f286","Dra. Thaís Fiamma Harmonização Facial e Odontologia",4,-4.69765,-55.99759,"Travessa Horizonte, Tv. Jardim Amadeus, 333","93984207919","","","","112165791281982",76,"2026-12"],
+["f15e3b3fb9ff","Casa dos Pararfusos",10,-4.69829,-55.99781,"Av. Castelo Branco","93992162386","","","","306604230236023",73,"2026-12"],
+["f57b2532431f","La belle cosméticos Trairão",9,-4.70089,-55.99665,"Av. Castelo Branco","93984215184","","","","104172415901651",65,"2026-12"],
+["8c31c461f5df","Clinica Corpus Fisioterapia e Pilates",4,-4.69885,-55.99589,"Tv. Horizonte","93984186573","","","","101436195305931",64,"2026-12"],
+["72d5c43491ac","Biju Variedades",9,-4.69945,-55.99503,"","93991179643","","","","1806863202967840",71,"2026-12"],
+["7a2a66a3e0a3","Loja Só Presente",17,-4.69671,-55.99903,"Tv. Horizonte (Centro)","93991604374","","","","629227040541565",60,"2026-12"],
+["ef75242dcb29","EME I Pequeno Principe",15,-4.70828,-55.99242,"Rua Fernando Guilhon, S/ Industrial","9335591574","","","","",77,"2026-03"],
+["1b9917a217c3","Tapajós Projetos e Consultoria",18,-4.70277,-55.99435,"Av. João Paulo II","93991889490","https://whats.link/tapajosprojetositb","","tapajosprojetostr@gmail.com","116579689739525",92,"2026-12"]
+]);

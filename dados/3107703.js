@@ -1,0 +1,23 @@
+F.receber(3107703,[
+["f1dd09cbd923","Russo Style",3,-19.70435,-43.47558,"R. Cap. Francisco R Cunha, 160","31993847575","","","","323707091701236",97,"2026-12"],
+["91943fb134f3","Delta Pub",1,-19.70543,-43.47437,"R. Cel. José Mota, 101 c","31971880981","http://instagram.com/_deltapub_/","_deltapub_","","401897749675539",94,"2026-12"],
+["408cae487257","Moveis Reis Planejados",10,-19.70484,-43.47663,"R. Cel. João da Mota Ribeiro, 287","31986146330","","","fabricademoveisreis@gmail.com","322238067974265",76,"2026-12"],
+["68b23fed23c1","Empório Peixe Nobre",11,-19.63336,-43.22619,"Rua Mestre Virgílio, 331","31993148593","","","epeixenobre@gmail.com","1222168071225141",74,"2026-12"],
+["af349ffe83ad","BioFisio",3,-19.70463,-43.47647,"Rua Major Pedro Mota, 279","31987844268","","","","128851381162946",81,"2026-12"],
+["2c1d940776ac","Fisioterapia e Pilates Nycole Rocha",4,-19.70436,-43.47534,"Pr. Cardeal Motta, 16 - Loja 2","31998909467","","","nycole_rocha@yahoo.com","102187972761095",71,"2026-12"],
+["88d3f6b477cb","Sertec Madeiras",10,-19.75215,-43.48133,"BR-381, km 398,3 Acesso trevo Itabira Condomínio Recanto do Trevo","31992359640","","","contatosertectelecon@gmail.com","110274475246021",63,"2026-12"],
+["0aede3e0e3a7","Recanto do Trevo - Chácaras",14,-19.75215,-43.48133,"Trevo de Itabira BR 381","31999652288","","","","104265534760857",73,"2026-12"],
+["5c74aba8ac35","Açougue Bom Jesus",11,-19.70406,-43.4759,"Rua Alferes P. Farias, 43","31987496525","","","","1255450901185559",71,"2026-12"],
+["1c056c7ec251","Haras Portão Dos Motta",5,-19.70501,-43.4751,"Rua Coronel A. Ernesto, 3","31999568998","","","","240675729660315",66,"2026-12"],
+["f8dccde82d45","Pousada Mineiro Uai",8,-19.71331,-43.47686,"","31994361406","","","","104815177742267",63,"2026-12"],
+["517dae41bc17","Supermarket Tio Antonio",11,-19.70979,-43.47588,"R. Pref. Geraldo Pessoa, 100","3138331181","","","supermercadotioantonio@yahoo.com.br","502125236516395",100,"2026-12"],
+["904f7010840c","Supermercado K-Rogerio",11,-19.70468,-43.47504,"Pr. Cardeal Motta, 356","3138331585","http://instagram.com/supermercadokrogerio","supermercadokrogerio","cbp.empreendimentos@gmail.com","161655257777785",98,"2026-12"],
+["572b5f0582c0","Drogaria Lívia",12,-19.70502,-43.47538,"Pr. Cardeal Motta, 282","3138331104","http://instagram.com/drogaria_livia","drogaria_livia","drogarialivia.ltda@gmail.com","185230215748205",92,"2026-12"],
+["90c51757c1ec","Certo Odontologia",4,-19.7048,-43.47491,"Rua Coronel - R. Joaquim Camilo, 11 - Sl 101","3138331426","","","","347306359440639",99,"2026-12"],
+["e4366813164f","Ótica do Beto",12,-19.70275,-43.47664,"Praça Dom Antônio Viçoso, 10","3138331374","","","","127087774582735",97,"2026-12"],
+["1e3170182d2e","Sacolão Bom Jesus",11,-19.70508,-43.47522,"Pr. Cardeal Motta, 282","3138331454","","","","651583478537945",77,"2026-12"],
+["0245be3713d5","Nucleo Infantil Dona Maria Claudina Dias Duarte",15,-19.76701,-43.45408,"Comunidade Rural do Campolar, 345 Comunidade de Campolar","3138331222","","","","",77,"2026-03"],
+["2295736c429b","Hotel Kr - Bom Jesus do Amparo",8,-19.70459,-43.47512,"Pr. Cardeal Motta, 344","31980178562","http://hotelkr.com.br/","","krhotelbja@yahoo.com.br","971840806227692",96,"2026-12"],
+["58045ea83d05","Sítio Entre Serras de Minas - Pousada rural",8,-19.76129,-43.52861,"","31999546131","http://www.airbnb.com.br/rooms/13092976","","helo.c.borges@hotmail.com","1777791339111227",94,"2026-12"],
+["49f2556b1894","O Gauchão",0,-19.75361,-43.52896,"BR 381 Km 395","3138407603","http://postogauchao3.placeweb.site/","","","988713751199982",82,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(2923407,[
+["cb12c04ccb0c","Padaria e Lanchonete Souza",2,-14.25808,-43.16618,"Av. Castro Alves, 730","77981065662","","","laineneves21@hotmail.com","456054431220493",98,"2026-12"],
+["ae0b4002657e","Mina Calçados",9,-14.26545,-43.16438,"R. Joana Angélica, 138-192","77998548323","https://wa.me/5577999991577","","minacalcadospma@gmail.com","1378384575566009",98,"2026-12"],
+["1d16bea13642","Academia Local Wellness",6,-14.26461,-43.16316,"R. Dois de Julho, 136","77999092051","","","jou59@hotmail.com","319336868447346",96,"2026-12"],
+["54fac02b3b5c","Supermarket André Luís",11,-14.26192,-43.1663,"Tv. Wilson Lins, 350","77999146385","","","supermercadoandreluis@hotmail.com","1736466786447344",96,"2026-12"],
+["423d226377da","Ponto das Massas Pizzaria",0,-14.26698,-43.16389,"R. Joana Angélica, 34 Centro","77999924958","https://www.instagram.com/pontodamassas/","pontodamassas","","512744622394534",91,"2026-12"],
+["b92bd57a51ab","Ótica Eunice",12,-14.2667,-43.16671,"https://www.google.com.br/maps/place/Mercado,+Bahia/@-14.2660192,-43.1","77998505612","","","","889147641095831",83,"2026-12"],
+["047573553f89","Pizzaria Bonamassa",0,-14.26645,-43.16321,"R. Francisco P. de Barros, 154-198","77999065458","","","","371501929691186",78,"2026-12"],
+["95fefb6413f2","Educative Palmas",15,-14.26038,-43.16486,"Travessa João Ribeiro da Silva, 34 Predio. Bonfim","77999942688","","","","",77,"2026-03"],
+["430ad79125dd","João Pedro Arquitetura e Urbanismo",13,-14.2655,-43.16175,"Pça. Cel. Juvêncio Moura, 04","71997177278","","","","110928287120084",75,"2026-12"],
+["0ac655e70fd2","Bar e lanchonete Pimentel em pinga fogo",1,-14.26833,-43.16136,"Palmas de Monte Alto, BA, Brasil","77998619461","","","","101745121774626",75,"2026-12"],
+["0a366b877b6f","Drogaria e Farmácia Universo",12,-14.26456,-43.16476,"Rua Doutor Alcebíades Laranjeiras, 330","77981613613","","","","1116313748408237",74,"2026-12"],
+["b0c72cf77991","Salão de Beleza RMJ Novos Stilos Unissex",3,-14.26504,-43.16447,"Praça Dr. Alcebíades Laranjeiras, 262","77999672280","","","rutesouza.pma@gmail.com","102325195574624",64,"2026-12"],
+["08b2e81f3dbd","Tetê Unhas & Designer de Beleza",3,-14.26383,-43.15863,"Tv. Santos Dumont, 107","77999377987","","","","1372514356196528",73,"2026-12"],
+["a44a1b843eda","Zefa Studio Z",3,-14.26476,-43.16625,"R. Maria Augusta da Conceição","77999947960","","","","1882998261950777",66,"2026-12"],
+["fa0e44f58274","Pousada e Restaurante Primavera",0,-14.24966,-43.16877,"Rod. BR 030","7736622141","","","","108024107507689",97,"2026-10"],
+["f786822e2511","INTERGRIFF",9,-14.26485,-43.16379,"R. do Rosário","7736622996","","","intergriffpalmas@gmail.com","649591788576227",81,"2026-12"],
+["228d6aef06f5","Panificadora Montealtense",2,-14.2639,-43.16489,"Av. Castro Alves","7736622135","","","panificadoramontealtense@hotmail.com","313288735426002",61,"2026-12"],
+["4d7428102173","Bar Churrascaria e Pizzaria do Rominho",0,-14.26448,-43.1639,"Praça Bandeira, 342","7736622157","","","","1310514695705247",67,"2026-12"],
+["e9e70e68afec","Mercearia Neris",11,-14.26337,-43.16734,"","7736622489","","","","158666421527678",65,"2026-12"],
+["fa5013d1796c","Farmácia Castro",12,-14.26464,-43.16473,"Av. Castro Alves, 29","77998302550","https://is.gd/farmaciacastro1","","farmaciacastro01@gmail.com","149919225162476",93,"2026-12"],
+["f2393b32bd99","Espaço Primo",18,-14.25917,-43.16051,"Av. Manoel Vicente da Cruz Júnior, 188","77999775349","http://rosamineira.com.br/","","","541191172711324",68,"2026-12"]
+]);

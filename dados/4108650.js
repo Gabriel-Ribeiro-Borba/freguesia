@@ -1,0 +1,20 @@
+F.receber(4108650,[
+["08270e6d8989","Rhema móveis",10,-25.1989,-51.99535,"R. São Sebastião","42991121314","","","helainechsmarques@gmail.com","101597501393275",96,"2026-10"],
+["7f4c32050e86","Stop distribuidora bebidas",1,-25.19656,-51.99178,"Rua 7 de Setembro","42999875242","","","","1053948381406422",98,"2026-12"],
+["8e84b2379ce2","Pizzaria Millano",0,-25.20362,-51.98816,"Pizzaria Milano","42999827555","","","","350577305354461",91,"2026-12"],
+["f2b804a6faac","Marcella Modas Roupas",9,-25.19604,-51.99159,"Rua Laurindo Cordeiro de Souza","42991429938","","","","169375656930717",88,"2026-12"],
+["f293323a464b","Espaço by Gleice Kelly",3,-25.20366,-51.98824,"Rua Antônio Narciso cechin","42991270380","","","kellilgk88@gmail.com","1668028396833596",78,"2026-10"],
+["f8fb10bd948d","Clínica Dra. Tifane Fernanda",3,-25.19635,-51.99175,"R. São Sebastião","42998457139","https://instagram.com/tifane_fernanda","tifane_fernanda","","102168596212656",83,"2026-12"],
+["1b15014d1246","1988 Lanches & Drink's",0,-25.20226,-51.99776,"","42991185282","","","","122284811892840",87,"2026-12"],
+["3c4683a577f4","Loja tend tudo",9,-25.19509,-51.99182,"rua Laurindo cordeiro de Souza","42991253572","","","","1066528120052006",77,"2026-11"],
+["2d57662a1529","Lanchonete Ki Lanches",0,-25.19684,-51.99253,"Rua Doutor João Ferreira Neves","42991241653","","","","1298412773668953",70,"2026-12"],
+["5c4f8843f4a4","Supermercado Colonial",11,-25.19786,-51.9922,"Rua Erminda Pereira Boava, 130","42998060705","","","","107430627651108",67,"2026-12"],
+["c4c35f40d31a","Loja Realce",9,-25.19833,-51.99296,"","42991359850","","","","1529338094053005",73,"2026-12"],
+["029adfd02390","Relojoaria Sophia",9,-25.18846,-51.99113,"Rua Laurindo Cordeiro de Souza","42991239870","","","","760557537348464",63,"2026-12"],
+["d71cd196d7dd","Goiocenter Centro automotivo LTDA",7,-25.20171,-51.98881,"Rod. Engenheiro Luiz Douglas de Araujo 2012","42998718905","","","","105116534882636",60,"2026-12"],
+["b5dc80cf627c","Supermercado Tauscher",11,-25.197,-51.99139,"R. Laurindo Cordeiro de Souza, 363","4236561137","","","supertauschergoioxim@yahoo.com.br","101699181554989",94,"2026-12"],
+["6348ca3c9688","Sorveteria Ribas",2,-25.19814,-51.99309,"Rua Mato Grosso (Centro)","4236561158","","","","208429266221552",95,"2026-12"],
+["4d2a14c18434","Santa Ana e Ei Ef Mod Ed Esp",15,-25.19948,-51.9946,"Rua Antônio Esteche, 129","4236561030","","","","",77,"2026-03"],
+["b34a7a5a3104","Sonho Encantado CME I",15,-25.19801,-51.99419,"Rodovia PR-364, 280 Km 51","4236561113","","","","",77,"2026-03"],
+["07c8ce417438","NC Reabilitação Oral",4,-25.19611,-51.99169,"R. São Sebastião","42991563408","http://Instagram.com/ncreabilitacaooral","","","101352998904939",75,"2026-12"]
+]);

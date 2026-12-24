@@ -1,0 +1,21 @@
+F.receber(4202131,[
+["9848fc3fce00","Espaço Saúde e Movimento",4,-26.27365,-50.46555,"R. Estanislau Schumann, 1046","47996343606","","","ana_claudia-k@hotmail.com","1751683031508628",99,"2026-12"],
+["affff659d206","Farmácia Desconto Fácil I Bela Vista do Toldo",12,-26.27569,-50.46457,"R. Estanislau Schumann, 1182","47999946778","","","farmaciabiofarma_belavista@yahoo.com.br","813894855292014",98,"2026-12"],
+["415e31f5a66f","Restaurante Sapori-Sabores e Emoções",0,-26.27511,-50.4649,"SC 280, km 243, 5 Bela Vista do Toldo - SC","47997383820","","","","112587653439370",94,"2026-12"],
+["7b9904228b36","Recanto Mario & Maria",18,-26.26659,-50.46687,"R. Estanislau Schumann, 235-49","47999619829","","","","475739422286829",89,"2026-12"],
+["184b14b25f99","Farmácia e Drogaria Mais Saúde - Bela Vista do Toldo/SC",12,-26.27533,-50.46616,"R. Prof. Alfredo Ludka, 119","47996533329","","","","103333216038090",87,"2026-11"],
+["51fc5cfc048a","Mizwa Móveis Novos e Usados",11,-26.27552,-50.46716,"Rua Adão Tisczka","47996714655","","","mercadomizwa@gmail.com","276986036063493",68,"2026-12"],
+["63c5256a6ca8","Creche Mun Prof Delfino Correa da Maia",15,-26.27298,-50.46468,"Bela Vista do Toldo, S/N Predio. Centro","47997849177","","","","",77,"2026-03"],
+["6b4b50cab465","Dra Bárbara Damaso Odontologia",4,-26.27598,-50.46569,"R. Prof. Alfredo Ludka, 137","47997251122","","","","107804151490015",76,"2026-12"],
+["c067776f812b","WM conserto de maquinas",18,-26.27386,-50.46546,"R. Estanislau Schumann, 946","47999233678","","","wmconsertodemaquinas@gmail.com","110487873663220",66,"2026-12"],
+["b33ebb4d2b45","Supermercado Ponto Forte",11,-26.27511,-50.4649,"","47996345915","","","","109592937572463",85,"2026-12"],
+["d946bb8310e4","Eletromecânica Schiessl",7,-26.27511,-50.4649,"Rodovia Ovídio Damaso da Silveira","47996267789","","","camilavieira.mv@gmail.com","315460795928086",61,"2026-12"],
+["bd1128168487","Container Conveniência BVT",11,-26.25659,-50.46236,"Rua Estanislau Schumann","47999121540","","","","503528362853160",70,"2026-12"],
+["ae2abf0a515f","Silvano Mercado e Distribuidora de Bebidas",11,-26.27731,-50.46374,"","47999619829","","","","969137876534628",75,"2026-12"],
+["acb91ad31428","Pesque e Pague dos Krauss",8,-26.38114,-50.44416,"","47999548319","","","","1485836221659096",71,"2026-12"],
+["4fb3982112a7","Padilha Barber Shop",3,-26.27357,-50.46527,"Rua Leopoldo Koch, 111","47984745293","","","","511842439315622",61,"2026-12"],
+["d79273bcd1cb","Agropecuária Koch",5,-26.27342,-50.46537,"R. Estanislau Schumann, 915","4736290179","","","agropetkoch1@gmail.com","1780966965498655",99,"2026-12"],
+["dc7b55f76369","Comercial Borges",10,-26.27603,-50.46568,"R. Prof. Alfredo Ludka, 137","4736290029","","","nfe.lojacomercialborges@gmail.com","109789674229014",89,"2026-12"],
+["49b37fa95eb2","Casa da Agricultura Nossa Senhora da Glória",5,-26.27259,-50.46539,"Rua Estanislau Schumann, 838","4736290040","http://casadaagriculturanossasenhoradagloria.placeweb.site","","","597117760447365",90,"2026-12"],
+["20e196391355","Eletrônica Schroeder",10,-26.27335,-50.46447,"Rua Francisco Karvat, 245","4736290084","http://eletronicaschroeder.com.br","","","",77,"2026-03"]
+]);

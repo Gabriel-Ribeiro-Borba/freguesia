@@ -1,0 +1,20 @@
+F.receber(3108107,[
+["bf78d32fd277","Dudu Lanches Hamburgueria e Pizzaria",0,-20.33299,-44.23236,"R. Antônio Dias da Cunha, 119","31997791658","https://instagram.com/dudulanchespizzaria","dudulanchespizzaria","dudulanchespizzaria@gmail.com","2129894910364781",98,"2026-12"],
+["1bd1b9c781ec","Consultório Odontológico Dra. Débora Monteiro",4,-20.32717,-44.24064,"R. Cel. Olívio Villefort, 105 - loja1","31999955680","","","","102382571310677",97,"2026-12"],
+["fef1a0a712ab","Clínica e PetShop Reino Animal",5,-20.3276,-44.24078,"R. Dr. Moreira da Rocha, 47","31997537192","https://www.instagram.com/clinicareino/","clinicareino","","1412862048931680",94,"2026-12"],
+["9aae98075bd7","Depósito Irmãos Rocha",10,-20.32408,-44.24071,"R. Rui Barbosa, 125","31996745930","","","","779461092184493",91,"2026-11"],
+["831cb610e8e4","Cantina Ô de casa",0,-20.32816,-44.24007,"AV governador benedito valadares","31996015833","","","","244620042564031",90,"2026-12"],
+["2bb7621617be","Drogaria Vital Saúde",12,-20.32809,-44.24008,"Avenida Governador, Av. Benedito Valadares, 106","31971052515","","","","111748654521627",90,"2026-11"],
+["f1b78222b2bc","Bar do Pekinês",1,-20.32695,-44.24234,"R. Cel. Olívio Vilefort, 115","31999935359","","","","102283865096947",79,"2026-12"],
+["406d8c621a30","Inovação",9,-20.32763,-44.23921,"R. Dr. José da Silva Martins, 55","31999690980","","","inovacaobf@gmail.com","1750089845285155",69,"2026-12"],
+["e955798e8800","Karla Simone Studio",3,-20.32596,-44.24299,"RUA DOUTOR MELO VIANA 158CA","31999957482","","","cacassimone17@live.com","414931472045720",65,"2026-12"],
+["b205459be461","Floricultura Arte Minha",17,-20.32796,-44.23999,"Av. Benedito Valadares, 90","31997458597","https://instagram.com/floriculturaarteminha","floriculturaarteminha","floriculturaarteminha@gmail.com","1920508554886009",63,"2026-12"],
+["6424101675c8","Empório da Rocinha",11,-20.47059,-44.22297,"Fazenda Cachoeira dos Pássaros","31971410076","","","selmalcampos@yahoo.com.br","1761135024120882",62,"2026-12"],
+["f5bc98703348","Churrascaria e Restaurante Senhor do Bonfim",0,-20.32727,-44.23995,"R. Cel. Olívio Vilefort, 31","31996640715","","","","1510969939128259",72,"2026-12"],
+["2be862702c33","Pizzaria da Patrícia",0,-20.32788,-44.23128,"","31996694561","","","","2085969685050203",64,"2026-12"],
+["e12efea954f1","Magazine Bonfim",17,-20.32931,-44.24063,"Av. Benedito Valadares, 245","3135761831","https://bit.ly/whatsappmagazinebonfim","","magazinebonfim@yahoo.com.br","1230003767118688",91,"2026-12"],
+["3f58ffc257ce","Supermercado Preço Justo",11,-20.32509,-44.24051,"","3135761177","","","","",77,"2025-09"],
+["9d4be050697b","Studio de Beleza Grazi Aguiar",3,-20.31998,-44.23948,"Rua Antônio Silva, 84","31998363196","https://whats.link/studiograziaguiar","","","133264463873738",89,"2026-12"],
+["1ad5dc725521","Casa de Veraneio Villa Lopes",8,-20.3324,-44.23291,"Rua Estanislau Carmo, 31","31999538772","https://www.airbnb.com.br/rooms/30921550","","","107004371823474",71,"2026-12"],
+["f88617d126d9","Hotel Fazenda Paraiso dos Pavoes",8,-20.32662,-44.24689,"Rodovia BR-040 - Km.476 Estrada Calsete","3137995245","http://www.paraisodospavoes.com.br","","","465590507210109",84,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(4323770,[
+["637410ca7525","Espaco Andreia e Marcos",3,-29.43583,-51.77389,"Unnamed Road","51999798221","","","andreiaahlert@gmail.com","100113785816529",98,"2026-12"],
+["98f177fdf698","Viviane Fritzen Beauty & Equipe",3,-29.42356,-51.76635,"R. Henrique Uebel, 939 - Sl 201","51998514248","https://wa.me/555198514248","","vivi_fritzen@hotmail.com","687358831400534",97,"2026-12"],
+["c4ae1868b2b0","Divino Charme",9,-29.42352,-51.7663,"R. Henrique Uebel, 939","51998076407","","","lojadivinocharme@hotmail.com","1265461790217801",97,"2026-12"],
+["db98c2bdc2db","Padaria e Confeitaria Giru",2,-29.42881,-51.76702,"R. Reinoldo Dahmer, 178","51997555147","","","aneruhrviem@gmail.com","1676373835943769",96,"2026-12"],
+["3728015fbee0","M10 Informatica",16,-29.42398,-51.7663,"R. Henrique Uebel, 989 - Sl 2","51998879988","","","m10inf@hotmail.com","165595467282370",96,"2026-12"],
+["1c601d1797b5","Heemann Vet Haus",5,-29.4181,-51.76657,"R. Henrique Uebel, 451","51995924343","","","sam.heemann@gmail.com","693243480773760",92,"2026-12"],
+["c71598323fb5","Academia Habitus",6,-29.42601,-51.76631,"R. Henrique Uebel, 1229","54999220663","","","","104979808079068",96,"2026-12"],
+["7cc932637921","Bikes VK",7,-29.42086,-51.7651,"R. Alfredo Dahmer, 645","51991597242","","","","1639291053028332",96,"2026-12"],
+["cf65e1a425d4","Mahori Produções",18,-29.42828,-51.7678,"R. Arnildo Dahmer","51981525213","","","mahoriproducoes@gmail.com","499576096564172",82,"2026-12"],
+["557e535f1ab0","Salete klein Fiegenbaum Beauty Care",3,-29.42354,-51.76635,"R. Henrique Uebel, 939 - Sl 203","51998295984","","","","1958557824381265",90,"2026-12"],
+["0463d59c81d3","Tempo Espaço Arte",17,-29.48327,-51.96331,"Rua Henrique Uebel, 1115","48991490432","http://instagram.com/tempoespacoarte","tempoespacoarte","jpjuniorw@gmail.com","106446367931393",77,"2026-12"],
+["76849d468998","Estação 88",0,-29.43141,-51.76643,"R. Frederico Ahlert","51997014308","","","","111381841451397",78,"2026-12"],
+["249ffbf02453","Comércio Jaime Grave",10,-29.42047,-51.7661,"Rua Henrique Uebel, 860","51990177726","","","jaime.grave@outlook.com","110431495388189",67,"2026-12"],
+["05f99cc4fd96","Restaurante e Confeitaria da Rejane",0,-29.43134,-51.77028,"R. Frederico Ahlert","51992698614","","","","2046706675541906",74,"2026-12"],
+["639983a63709","Hollmann & Bagio",10,-29.42714,-51.76566,"R. Adolfo Hollmann, 521","5137624635","","","hollmannebagio@yahoo.com.br","234811523265657",91,"2026-12"],
+["35ffa9ebe684","Minimercado e Padaria GH Center",11,-29.41759,-51.76654,"R. Henrique Uebel, 401","5137624473","","","mercadoghcenter@outlook.com","1266330240091121",85,"2026-12"],
+["492cf4bbbf5e","Escola de Educação Infantil Mônica",15,-29.42414,-51.76487,"","5137624691","","","","138944513480988",97,"2026-12"],
+["13b303c1a07a","Divercytá",9,-29.42502,-51.76625,"","5137624355","","","","595168483975354",94,"2026-12"],
+["09662a9e9493","Mercado e Açougue Avenida",11,-29.42809,-51.76576,"Rua Henrique Uebel, 1586","5137624806","","","","1100794766673078",67,"2026-12"],
+["8b7b7ae65f48","Klain Alimentos",2,-29.42495,-51.7625,"Av. Enio Grave, 1190","5137625000","https://biscoitosechocolatesklain.goomer.app/menu","","atendimento@biscoitosklain.com.br","2195680063848048",96,"2026-12"],
+["a78e8ef77c25","Metalúrgica Wagner",18,-29.42436,-51.76618,"R. Henrique Uebel, 1040","5137624251","http://www.metalwagner.com.br/","","metalwagner@metalwagner.com.br","116923720044525",96,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2906600,[
+["8af4c97e5633","Salão Neres",3,-14.41242,-42.8689,"Rua Presidente Getulio Vargas, 102","77981201621","","","salao.neres@outlook.com","260308361103678",95,"2026-12"],
+["d1d39ac24457","Sorveteria Pinguins",2,-14.41354,-42.87159,"R. Abelina Neves, 54-130","77981525075","","","anaclara1501003@gmail.com","277512809513441",93,"2026-12"],
+["c779365e69cb","Rede Construir - Roced Materiais de Construção",10,-14.41856,-42.87507,"R. Ana Maria Réis, 210","77981147353","","","","372235549560559",97,"2026-12"],
+["b9e65ff7e35d","Martins - Móveis - Eletros - Candiba",10,-14.41144,-42.86726,"Praça da Matriz, 71","77981578197","","","mm.candiba@gmail.com","466078073256215",85,"2026-12"],
+["99ff7f813b45","Clínica Odontológica Dra. Daniela Cruz",4,-14.40903,-42.86651,"R. Padre Moreira, 18","77981200070","","","","931521776911151",93,"2026-12"],
+["bf394a8af81c","Viana Materiais para Construcao",10,-14.41417,-42.86749,"R. José Neves, 22","77981511656","https://www.instagram.com/vianamateriais_on/","vianamateriais_on","vianamateriaisparaconstru1@hotmail.com","412351999521173",82,"2026-12"],
+["d8daffd9c8ae","Lanchonete e Pizzaria de Mazinha",0,-14.40974,-42.86655,"R. Padre Moreira, 53","77981433884","","","","1783143238619362",91,"2026-12"],
+["751bd5fe7336","Lanchonete Mega Lanches",0,-14.41086,-42.8693,"praça de eventos","77981000329","","","","1815794918696054",91,"2026-12"],
+["41347d7ee97a","Centro Estético Di Costa",3,-14.41017,-42.87108,"Travessa Joaquim Moreira, n.9","77981004860","","","","100371758613246",90,"2026-12"],
+["1e1c16aa91ca","Exata Modas",9,-14.40973,-42.8661,"Tv. Kenedy, 35","77981001670","","","","529152747157075",90,"2026-12"],
+["45eed1a6dec5","Amélia Móveis Candiba",10,-14.41138,-42.86659,"R. Padre Moreira, 3","77981274340","","","ameliamoveis@hotmail.com","471214593075231",79,"2026-12"],
+["c872c8f0e901","Big World Lanches",0,-14.41137,-42.86724,"46380-000","77981509808","","","","2243141499251074",71,"2026-12"],
+["2739a41aafc2","Pousada Pop Mais",8,-14.36195,-42.78183,"Br 122 Pilões","77998009624","","","","358773538110460",62,"2026-12"],
+["073f360aeca7","Agropecuária RR",12,-14.32626,-43.00135,"av guanambi km 17 pilões","7736615098","","","agropecuariarr@hotmail.com","228671093956894",87,"2026-11"],
+["a448585f4abf","Calçados Nayonara",9,-14.41306,-42.86919,"R. Pres. Getúlio Vargas, 119","7736612475","","","","331448013999903",79,"2026-12"],
+["a11c10e05760","Creche Vereador Helio José de Oliveira",15,-14.37385,-42.77483,"Rua Rui Barbosa, Sn Vila Neves Distrito de Piloes","7736612010","","","","",77,"2026-03"],
+["5c67880b21c1","Quatro Estações Modas",9,-14.41364,-42.87151,"Tv. Pres. Getúlio Vargas, 02A","77981447061","http://www.lojaqem.com.br/","","loja.qem.cba@gmail.com","1117342838400821",91,"2026-12"],
+["165b4450c177","Borrachass Burguer",0,-14.38195,-42.76694,"BR-122, Km 17","77988290222","https://linklist.bio/borrachasburguer","","","107782009019654",78,"2026-12"],
+["4055931c4230","RWB Cosméticos",3,-14.40641,-42.86179,"Rua Ceará, 111","77981384422","http://fidelidade.rwbcosmeticos.com.br/","","contato@rwbcosmeticos.com.br","105044782254501",62,"2026-12"],
+["b419f19b010e","Marcos Candmec",7,-14.41417,-42.86867,"Rua Doutor Lauro de Freitas, 215","7736612147","https://www.canaldapeca.com.br/loja/candmec-auto-pecas","","","521770368027471",93,"2026-12"]
+]);

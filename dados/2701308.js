@@ -1,0 +1,20 @@
+F.receber(2701308,[
+["e75f72b4b7bd","Encantos Moda",9,-9.39787,-36.14689,"R. São Silvestre, 104","82996460102","","","encantosmoda@hotmail.com","413430828867939",99,"2026-12"],
+["3c6f3273813b","VitalÓtica",12,-9.39857,-36.15231,"Rua Lauro Casado Costa, 73","82996015733","","","vytaloptica@gmail.com","171790412945020",90,"2026-12"],
+["8471bd72cefe","Loja Sempre Linda",9,-9.39725,-36.15233,"Av. Industrial Cicero Toledo, 17","82996367047","","","semprelinda_cajueiro@hotmail.com","234525460075207",89,"2026-12"],
+["553e42c3ba3f","Farmácia do Trabalhador de Cajueiro",12,-9.39377,-36.1526,"Av. Guadalajara","82999082393","","","","265886570901756",95,"2026-12"],
+["f66574d3b369","Escritório Moreira Advogados",13,-9.39799,-36.15476,"Rua Oliveira Albuquerque Pontes, 1","82996644115","https://l.facebook.com/l.php","","natanmoreiraadv@gmail.com","358102790717965",85,"2026-12"],
+["3904ed1ee600","Sue Ellen Santos Multiestética",3,-9.39886,-36.15166,"R. Miguel Viêira Costa, 107","82996901428","","","","385731495320703",94,"2026-12"],
+["e3637ed04c66","Armarinho Wanessa",9,-9.39813,-36.14776,"Avenida Aloisio Pereira Da Silva","82999284927","","","","805530786164199",91,"2026-12"],
+["75896519fc6d","Star Modas e Variedades",9,-9.39317,-36.15297,"Av. Guadalajara, 82","82999197683","","","","1379102385645508",88,"2026-12"],
+["5699cf4ba997","Ary Fashion Hair",3,-9.39174,-36.1535,"Conj frei fernando rua G ( ao lado do Pitanhas club)","82998018866","","","accjesusefiel@gmail.com","1449646338644962",77,"2026-12"],
+["705ac499bb43","Studio Hernandes Soares",3,-9.38903,-36.15596,"R. Manoel Alves, 143","82999285563","","","","1275556722460912",87,"2026-12"],
+["7c30d9581c71","Dona Drika",9,-9.39055,-36.15319,"R. Aloísio Pereira da Silva Tolêdo, 16","82999802680","http://api.whatsapp.com/send","","","1630373553949331",84,"2026-12"],
+["1f3ebd6b232e","Hugo Motos - Peças e Serviços em Cajueiro AL",7,-9.39814,-36.15144,"R. Leonel Gomes","82999852169","http://wa.me/5582999852169","","","100927671801441",82,"2026-12"],
+["3c026fa31174","Peter Beer",1,-9.39455,-36.15194,"Rua Manoel Alves, 368","82981185444","","","peterbeer2014@hotmail.com","1565176527044986",68,"2026-12"],
+["e7605e31732c","Gilmar Bebidas",11,-9.39502,-36.15199,"Rua Lauro Casado Costa, Centro","82996843236","","","","2302243153333357",75,"2026-12"],
+["d529712af3a6","Too Dent",4,-9.39802,-36.15314,"","82999543310","","","","102070007191342",83,"2026-12"],
+["70ae0687b90b","Studio Dielly Santos",3,-9.39977,-36.1522,"R. Floriano Peixoto, 45","82996079897","","","","160388737930794",67,"2026-12"],
+["0739555a5e98","Churrascaria Bomme",0,-9.39291,-36.15331,"206,, Av. Guadalajara, 2","82999135527","","","","172310480000904",67,"2026-12"],
+["4fd0e49f3fbe","Janua comedoria",0,-9.39832,-36.15105,"R. Leonel Gomes","82996299009","https://whats.link/janua","","nilda-marques@hotmail.com","1016830588361956",92,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(4201802,[
+["c4b7d3680306","Estúdio Funcional F",6,-27.41898,-49.78156,"Av. XV de Novembro","47988131348","","","fabioefranci@gmail.com","705628246135964",99,"2026-12"],
+["d622e8a3dde5","Esmalteria Nenci Nail Art",3,-27.41977,-49.78217,"R. XV de Novembro, 769","47988550078","http://wa.me/5547988550078","","nencidanuta@yahoo.com.br","1110410502319440",99,"2026-12"],
+["796abb569d35","Fitness Life Academia",6,-27.42127,-49.7831,"R. José Paglioli","47988544349","https://www.instagram.com/academia.fitnesslife/","academia.fitnesslife","tavares_aug@hotmail.com","1883197505317414",97,"2026-12"],
+["ed4f44cf0c9b","Bacana Pizzaria & Choperia",0,-27.42028,-49.78107,"R. São José","47988110601","","","","101015542030630",99,"2026-12"],
+["0b79b69dce5c","Marmoraria Pedro Scharf",10,-27.41973,-49.78214,"Av. XV de Novembro","47988083757","","","","107982084148952",99,"2026-12"],
+["30690424bc72","Bar Curva Do Rio",1,-27.42126,-49.78462,"Rua Doutor Ernesto Beck, 590","47996917192","","","","984176418362810",89,"2026-12"],
+["725e4179f9b3","Payol 's Bar",1,-27.42043,-49.78105,"Rua Xv de novembro","47988132133","","","","1009644135783041",84,"2026-12"],
+["5236ab7b19ac","Unidade de Educacao Infantil Chapeuzinho Vermelho",15,-27.41924,-49.78367,"Ernesto Becker, 364","47988350526","","","","",77,"2026-03"],
+["d831ea28e8bd","Unidade de Educacao Infantil Tia Tereza I",15,-27.43266,-49.71256,"Estrada Geral, Rural","47988353991","","","","",77,"2026-03"],
+["bb5efaeec055","Floricultura Magia das Flores",17,-27.41888,-49.78131,"Av. XV de Novembro, 648","47989030006","","","","1203187876398189",74,"2026-12"],
+["51702aa1cc3f","Oficina Mecânica Ender",7,-27.42305,-49.78297,"Rua Constâncio Krummel, 350","47999710764","","","","101303487977212",73,"2026-12"],
+["17f88c0cdd50","Bento Materiais de Construção",10,-27.41934,-49.78148,"Av. XV de Novembro, 705","4735350149","","","bentomc@hotmail.com","1745739985744385",99,"2026-12"],
+["8ac6ca299929","Supermercado Dona Benta",11,-27.42024,-49.78105,"Rua São José, 248","4735350147","http://wa.me/554735350147","","smdonabenta@hotmail.com","335986896999557",97,"2026-12"],
+["8b9c367ffa34","Consultório Odontológico Dr. Paulo Roberto França de Matos",4,-27.41975,-49.7823,"Av. XV de Novembro","4735350277","","","paulorfdm@hotmail.com","150896895578270",94,"2026-12"],
+["44a5f7e04adf","Farmácia Mariano Atalanta",12,-27.4191,-49.78264,"R. São José, 108","4733002227","https://www.instagram.com/marianoatalanta/","marianoatalanta","farmacia23@grupomariano.com.br","497163786813879",84,"2026-12"],
+["80ec199847e8","HS Grotinha Centro Automotivo",7,-27.41753,-49.78152,"Avenida Dr Ernesto Becker, 80","4735350532","","","hsgautocenter@outlook.com","244103479404476",81,"2026-12"],
+["16bfddb3f2ee","Rede Mais Vale Atalanta",12,-27.41942,-49.78178,"Avenida XV de Novembro, 713","4735350011","","","","2357378907921386",91,"2026-10"],
+["8a774fc6eaeb","Advocacia Saade",13,-27.42125,-49.78383,"","4735350616","","","saadeadvogadas@gmail.com","399363333761040",85,"2026-12"],
+["951e738933e0","Centro de Educacao Infantil Montao de Carinho",15,-27.42218,-49.78425,"Xv de Novembro, 1084 Predio. Centro","4735350400","","","","",77,"2026-03"],
+["a6abf2588a12","Eger Supermercado",11,-27.41876,-49.78094,"Av. XV de Novembro, 629","4735350157","http://www.mastervale.com.br/","","super.volmar@dimapel.com.br","185209715284654",99,"2026-12"]
+]);

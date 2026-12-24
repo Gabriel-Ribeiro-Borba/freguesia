@@ -1,0 +1,20 @@
+F.receber(2107803,[
+["bc67d8dc5198","Parnarama Papelaria, Esportivos e Informática",17,-5.68307,-43.09077,"R. Carolina, 145 - B","99984029726","","","papelariaparnarama@gmail.com","134606370649158",99,"2026-12"],
+["1fea5532c180","Marcos Personalizados",17,-5.68099,-43.09233,"R. Buriti Bravo, 142","99984027381","","","marcospapelinfor@gmail.com","747526081928607",97,"2026-12"],
+["864331aaab9f","Escola Integrada Remir De Brito Lima",15,-5.68327,-43.09174,"R. Pedreiras, 235","99984340690","","","epp_rbl@outlook.com","108947022867039",95,"2026-12"],
+["2daf91ebd726","Kelson Conveniencia",11,-5.68081,-43.09178,"Rua Imperatriz","99984132281","","","kelson_cosme@hotmail.com","110372040647353",89,"2026-12"],
+["90807322fb5f","Cafe garagem",2,-5.68257,-43.0909,"R. Carolina","99984041828","","","elizabeth.moura@hotmail.com","109141153783070",88,"2026-12"],
+["b810b49a1c94","Janaína Cabelos",3,-5.68103,-43.09327,"Rua Codó, 130","99984125508","","","","184181392187274",95,"2026-12"],
+["3ef824f683a0","Elite Pizza",0,-5.68366,-43.11071,"Av. Vitórino Freire, 2145-2267","99984463114","","","","511979778987508",93,"2026-12"],
+["fd33b2518a93","Odonto Company Parnarama",4,-5.68145,-43.09243,"R. Brejo, 78","98981323523","","","","302996992889834",89,"2026-12"],
+["8e90b0f6526b","Churrascarr Potiguar",0,-5.68495,-43.11045,"R R. AEROPORTO, 01, AEROPORTO, AEROPORTO","99985417173","","","jc195353@gmail.com","101250605714988",73,"2026-12"],
+["450bbf51795f","Instituto Realiza",15,-5.6865,-43.09064,"Rua Sao Francisco, 20","99984827623","","","","",77,"2026-03"],
+["b476b6e9de10","Hotel Esmeralda",8,-5.68166,-43.09026,"Avenida imperatriz","99984120056","","","","720057191397646",75,"2026-12"],
+["8b437849e4f4","Loja charmosa \"o charme da moda\"",9,-5.68286,-43.09129,"Avenida Caxias, 211","99984215720","","","","475073209205254",74,"2026-12"],
+["a327e7ef9d51","Genuides Variedades",9,-5.68421,-43.09268,"Rua Passagem Franca, 105","99984065989","","","","290052008025861",72,"2026-12"],
+["9bfe573347c9","AM Fashion",9,-5.68431,-43.09277,"","86995370349","","","samira1999.2017@gmail.com","2248331212122954",70,"2026-12"],
+["5da3913224a2","Churrasquinho do Helio \"Chapadão\"",0,-5.68089,-43.09166,"Av.Imperatriz","99984289468","","","","573450599524631",69,"2026-12"],
+["6508484d9bfd","Inst Educ Castro Alves",15,-5.6854,-43.10046,"Avenida Vitorino Freire, 705 Agrovema","9935771621","","","","",77,"2026-03"],
+["af2b0729f33c","Centro de Ensino Iramar Araujo Barbosa",15,-5.68042,-43.09221,"Avenida Imperatriz, 278","9935771020","","","","",77,"2026-03"],
+["4821a8d336dd","Net Print",16,-5.68553,-43.10987,"R. do Aeroporto","99984000220","http://netprint1.placeweb.site","","","189632941509270",61,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(2512408,[
+["37f3202c8fd1","MG Rainhas do Alisamento",3,-7.18417,-35.96723,"R. Nossa Sra. Aparecida, 607","83988129369","","","mg71830@gmail.com","634070603733151",94,"2026-11"],
+["ac859a9b2591","Soares Sabor",0,-7.14718,-35.96897,"R. Justino Alves de Azevedo, 905","83991995299","","","","616139685139299",100,"2026-12"],
+["4cdd569e939a","Flávio Farma",12,-7.14649,-35.96295,"Rua Antônio Gomes do Nascimento, 3","83988810346","https://www.instagram.com/flaviofarmaa/","flaviofarmaa","flaviofarma.nfe@gmail.com","695622836961509",89,"2026-12"],
+["b1e30fed8bce","Seu Antônio Bar e Restaurante",1,-7.14767,-35.96107,"Sítio Antas","83986645578","https://wa.me/message/MS3WLNDR4OAUJ1","","jalaurentino@hotmail.com","1909443969275390",88,"2026-12"],
+["bbc895adcdff","Bar e Restaurante do Heraldo",0,-7.14723,-35.96783,"R. Justino Alves de Azevedo, 352-512","83986233969","","","","775993975823111",95,"2026-12"],
+["26601b8c1052","Jullelimanails1",3,-7.14719,-35.96824,"Rua Justino Alves de Azevedo","83988814083","https://instagram.com/jullelimanails","jullelimanails","jullemayara50@gmail.com","122741667492004",84,"2026-12"],
+["0bb24d1f924b","Morena Tropicana Moda e Acessórios",9,-7.14715,-35.96432,"R. Getúlio Vargas","83981654169","","","","108338587309756",89,"2026-12"],
+["6666605ccd81","New Life Academia Feminina",6,-7.14717,-35.96278,"R. Antônio Gomes do Nascimento, 146A","83987079960","","","","1777558629193013",82,"2026-12"],
+["327d464770ef","Bar E Lanchonete Do Salmi",1,-7.14697,-35.96321,"Mercado Boi Bom, Rua Justino Alves de Azevedo, 751","83988991190","","","","367795206758474",79,"2026-12"],
+["e1158600ba70","Gr Esc Joao Vicente de Araujo",15,-7.13682,-35.98878,"Sitio Malhada de Areia","83989012205","","","","",77,"2026-03"],
+["4becf45f158c","Seu Zé Barbearia",3,-7.14613,-35.96139,"Rua João Pereira de Andrade, 18","83986535287","","","faheleagle@gmail.com","316930405077208",66,"2026-12"],
+["1eef9465c5e9","Restaurante Recanto Do Aconchego",1,-7.14252,-35.98702,"","83988137298","","","","244619922349440",86,"2026-11"],
+["dc7d131f91ee","Açogue do Léo",11,-7.16749,-35.91426,"","83998670455","","","","104284135649358",82,"2026-12"],
+["0f1cd1f87c32","Lojas Porto",10,-7.14681,-35.96215,"Av. Vinte e Oito de Janeiro, 17","8333801043","https://api.whatsapp.com/send","","lojasportoe@hotmal.com","189601621450364",95,"2026-12"],
+["da2b0385912f","Espaço da Beleza Adriana Soares",3,-7.14733,-35.96911,"Rua Justino Alves de Azevedo, 905","8333801399","","","","719213718116706",79,"2026-12"],
+["6fa59b523753","Bola Motos",7,-7.14741,-35.96501,"R. Justino Alves de Azevedo, 429","8333801129","","","","530055380513146",67,"2026-12"],
+["fcf166e3b290","Drogaria Rosa Mística",12,-7.14712,-35.96388,"Avenida Vinte e Oito de Janeiro, 36","8333801188","","","","584798598365127",64,"2026-12"],
+["6c8292522780","Ótica Catedral",12,-7.14632,-35.96575,"Praça João Suassuna, 9","8333801382","","","","503955179792297",64,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(5213004,[
+["52ea24e47980","Almeida Rodrigues Advogados Associados",13,-17.97361,-50.33846,"Av. Brasil, 605","64992449655","http://www.instagram.com/almeidaradvogados","almeidaradvogados","chayaannerodriguesadv@gmail.com","2286910524900686",95,"2026-12"],
+["7056ff1b66be","Coyote Bar e Pizzaria",0,-17.97188,-50.33739,"Av. Goiás, 425","64992921182","","","","317311931801310",99,"2026-12"],
+["68f0d3729030","Supermercado Prático",11,-17.97306,-50.3378,"R. Ondina Rodrigues Cunha Rezende, 393","64992854715","","","","105265654177610",99,"2026-12"],
+["ac9019c597aa","Pinguim Bebidas Geladas LTDA",1,-17.97149,-50.3381,"Avenida Jucelino Kubitscheck, 409","64996465708","","","","100244538031745",98,"2026-12"],
+["f50ec41f5837","Consultório Odontológico Dr. Cláudia Aparecida de Souza",4,-17.97183,-50.33757,"Av. Goiás, 412 - centro","64999876045","","","","492995714469863",95,"2026-12"],
+["7b2a6c325fc8","Amorinha Sorvetes e Açaí",2,-17.97333,-50.33757,"Av. Goiás, Quadra 46 lote 3 numero 543","64996086211","https://instagram.com/amorinha_maurilandia","amorinha_maurilandia","","116177588053523",93,"2026-12"],
+["25ee4ff2c57f","Presentes Chocolates & Cia",17,-17.97107,-50.33749,"Av: Goiás, N: 392","64992202686","","","presenteschocolatesecia@hotmail.com","105531851200047",73,"2026-12"],
+["9274423349e1","Mega Supermercados",11,-17.97173,-50.33635,"Av. Joaquim Martins Ribeiro, 1","64993203707","","","","1204083816290001",83,"2026-12"],
+["aec2211f4803","Feirão Goiano",9,-17.97238,-50.33955,"Rua Antônio Rezende dos Santos, 7","62993220201","","","","1156735014341790",82,"2026-12"],
+["6a46e37266f3","Deberth Ribeiro Espaço de Beleza",3,-17.97239,-50.34171,"R. Ondina R da Cunha Rezende, 777","64993123159","","","","1829150264025616",82,"2026-12"],
+["199a88a338f3","Geladão Bebidas",11,-17.97733,-50.3419,"Avenida Bahia, 511","64992240641","","","","279132529665137",69,"2026-12"],
+["b3f8d6f617be","Super prático supermercado",11,-17.96766,-50.33683,"Av.goias centro","64992672647","","","","337640503409953",67,"2026-12"],
+["04fe1164e777","Monalisa Calçados e Confecções",9,-17.97252,-50.33842,"Av. Brasil, 500","6436471106","https://www.instagram.com/monalisa_maurilandia/","monalisa_maurilandia","lojamonalisa.contato@gmail.com","1035688899837167",96,"2026-12"],
+["7f4aae6fdc18","Barros & Santos ADVOGADOS",13,-17.97379,-50.33961,"Av. Amazonas","6436472317","","","","273673339820534",99,"2026-12"],
+["e02c161b472d","Hotel e Restaurante Mundial",0,-17.97381,-50.33819,"Avenida Brasil, 96","6436234049","","","","136857820345439",88,"2026-12"],
+["4ef96529a816","Magazine Cecília",9,-17.9721,-50.33819,"Av. Brasil, 457","6436471213","","","","102891222756239",83,"2026-12"],
+["cd08e7bc9299","Escola Opcao",15,-17.96943,-50.33882,"Rua Osvaldo Araujo Pimpim, 89 Perto do Itau. Centro","6436472264","","","","",77,"2026-03"],
+["610f4a115d07","Vava Motos peças",7,-17.96848,-50.487,"Avenida Goias, 398","6436471180","","","","1040648319285178",66,"2026-12"],
+["47a99485c3b4","Art de Sorrir Odontologia",4,-17.97163,-50.33809,"Av. Brasil, 413","64992939568","https://bio.site/dra.andressa","","","493501733847901",94,"2026-12"]
+]);

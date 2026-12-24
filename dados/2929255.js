@@ -1,0 +1,23 @@
+F.receber(2929255,[
+["6a78320e4630","Academia Moldados a Ferro",18,-11.22933,-41.87608,"Av. Raul Ferreira das Vírgens","74981018084","","","1981pati@gmail.com","794673980687013",98,"2026-12"],
+["5b5b229a2228","Academia Aqua Fitness",6,-11.23001,-41.87797,"R. Alfredo Alves Barreto, 56","74999756373","","","arilton_barreto@yahoo.com.br","254969077939004",98,"2026-12"],
+["d17f1877cb92","Mercadinho Leticia",11,-11.2257,-41.87085,"R. Ladislau José de Brito","74981078288","","","jailtondos@hotmail.com","1273443712764803",97,"2026-12"],
+["6d7c701628c2","Sertão Tecnologia e BA Gráfica Rápida",16,-11.22908,-41.88011,"Largo Amélia Batista, n° 296","74998032152","","","sertaotecnologia@hotmail.com","1477643865789697",96,"2026-12"],
+["8dd0ca2e819e","Oficina Vaz",7,-11.23024,-41.8809,"R. São Miguel, n49","74999576521","","","oficinavaz21@gmail.com","1078885858870520",95,"2026-12"],
+["d3c7e0361109","Fogo Rústico",0,-11.22522,-41.88267,"R. Adalberto Barreto","74999655215","https://www.instagram.com/fogorustico_sg","fogorustico_sg","fogorustico832@gmail.com","107225162261732",93,"2026-12"],
+["0ce6f0006783","Supermercado Casa da Sogra",11,-11.2284,-41.87868,"Av. Dois de Julho, 151","74999344343","","","","102357732363490",95,"2026-12"],
+["fb85e2120aa0","Vitorio Celulares",16,-11.06813,-41.68949,"Gameleira do jacaré - R. Tiradentes, 20","74999819549","","","","559693881046938",93,"2026-12"],
+["2d10b936b61e","Bar do FLUXO",1,-11.22741,-41.88229,"R. 01, 16","74998028859","","","","160591951355947",88,"2026-12"],
+["20eca097e29b","A Taberna Petiscaria",1,-11.22977,-41.88117,"Largo Amélia Batista, 290","74998004576","","","","329639054615532",86,"2026-12"],
+["6f2a374327de","Centro de Treinamento Wolf Palace",6,-11.22896,-41.87879,"AV Dois de Julho","74999564497","","","","112312291973939",80,"2026-12"],
+["b0f0206ba9a5","Chácara da Dinda",18,-11.22664,-41.87574,"R. União","74999448477","","","","1552156301537297",79,"2026-12"],
+["bf179399e35b","Creche Joana Gomes Ferreira",15,-11.23414,-41.88102,"Rua Firmicio Evaristo Figueiredo, Sn Loteamento Olivio Alecrim","74998099818","","","","",77,"2026-03"],
+["d342e6e2df10","Bar Do Pingo",1,-11.22422,-41.87527,"Praça Pedro Pereira, 2","74981077780","","","","1245988742205750",76,"2026-12"],
+["c4d5cf42d2a2","Papelaria Rabisk",17,-11.22829,-41.87784,"Praça Minervino José Vaz, 224","74999835168","","","","331950707382447",73,"2026-12"],
+["6f055adf8f11","Quintal Bistrô da Lucia",0,-11.22712,-41.86954,"Praça Pedro Gama, 191-275","74999986049","","","","1815088402119412",72,"2026-12"],
+["f6fa64ee30aa","Carlos Celulares",16,-11.22826,-41.87788,"","74999965894","","","carlosjurerevitalvital@gmail.com","1479795312312150",68,"2026-12"],
+["7bc2a364311b","SuperTech",16,-11.23008,-41.88124,"Av. Pres. Dutra, 93","74998094069","","","contato@supertechsolucoes.com","100547902715235",69,"2026-12"],
+["891220bf1ef0","Cerealista Souza",11,-11.22849,-41.87912,"Avenida Dois de Julho","7436202215","","","","110287233664456",91,"2026-12"],
+["313aaf750416","Pizzaria Baio",0,-11.22731,-41.87731,"R. União, 232","74999023897","https://apptuts.bio/pizzariabaio","","donbaiaco@gmail.com","538908593164587",81,"2026-12"],
+["789ece03018b","Supermercado e Atacadista Barreto",11,-11.22769,-41.87704,"","74999614511","http://supermercadobaratoeaki.placeweb.site","","","1672262636378717",83,"2026-12"]
+]);

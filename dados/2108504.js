@@ -1,0 +1,22 @@
+F.receber(2108504,[
+["06201eda951b","Pousada Rosa Morena",8,-3.6072,-45.34108,"R. do Feijão","98984737481","https://instagram.com/pousada.rosamorena","pousada.rosamorena","pousada.rosamorena@gmail.com","109035575549925",96,"2026-12"],
+["5aee15e2b0fd","Estética Automotiva e Lava Jato DNA",18,-3.61759,-45.34822,"Av. Pres. Getúlio Vargas","98999062327","","","furtadoreinald@gmail.com","114124526808474",93,"2026-12"],
+["fb01f8d5417a","Damas fitness",6,-3.61463,-45.34138,"R. da Estrela","98987448999","","","keila70lima@gmail.com","100986025753788",92,"2026-12"],
+["7966b7114788","Jk Acessórios E Variedades",9,-3.60588,-45.34229,"Praça Florindo Silva","98984618928","","","jkacessorios2109@gmail.com","1896152447370998",88,"2026-12"],
+["6c9d167b388f","Dr. Thiago Andrade Cirurgião Dentista",4,-3.60718,-45.34389,"Av. Pres. Getúlio Vargas","98981668776","","","","1296464783761536",97,"2026-12"],
+["968c7cc2264a","Hotel Chalé Rio Pindaré",8,-3.60343,-45.34098,"R. São Pedro, 15","98982447878","https://www.instagram.com/hotelchaleriopindare","hotelchaleriopindare","hotelchaleriopindare@outlook.com","332677803272953",84,"2026-12"],
+["3e612c70f3bd","Drika Sorvetes e Açaí",2,-3.60612,-45.34178,"R. Elías Haickel","98985021460","","","","356541514207822",93,"2026-12"],
+["0bada8a8f801","Gra'fica Impre",17,-3.61924,-45.34254,"\"Rua 1, R. Nova Cibrazem\"","98985758292","","","","102685299024309",89,"2026-12"],
+["847c2203747f","Estacao Acai Uai Pindare",0,-3.60604,-45.34178,"Praça F. Silva, 311","98984919465","","","","424122154649785",85,"2026-12"],
+["a50de64c76a0","Comercial Pitombeira",1,-3.62188,-45.35482,"Estrada da Pitombeira 46 Pitombas Bar","98996139673","","","","124788251579732",81,"2026-12"],
+["9a84784b8761","Village beer & petis",1,-3.61099,-45.3342,"Rua São Francisco de Assis, 3","98987006164","","","","105186502208422",79,"2026-11"],
+["a3f997015cad","Espaço de Beleza Pimenta Cabelos",3,-3.60555,-45.34558,"Rua São José, 29","98999691464","","","","750525308647199",73,"2026-12"],
+["644a7dcc6b67","MR Variedades",18,-3.60696,-45.33942,"R. da Boa Vista, 24","98981337575","https://www.instagram.com/ipersonalizei_","ipersonalizei_","ipersonalizei.ip@gmail.com","917680111662844",62,"2026-12"],
+["914b89720749","Lanchonete Gostinho de Quero Mais",2,-3.60704,-45.34107,"R. Elías Haickel, 10-62","98988366715","https://instagram.com/gostinhodequeromais___2","gostinhodequeromais___2","","368176176972435",66,"2026-12"],
+["19fd52650e4d","TonyBarbearia",3,-3.61712,-45.34655,"Av. Pres. Getúlio Vargas","98984467397","","","","103603425524186",65,"2026-12"],
+["79a0cbb0855e","Escola Nhozinho Garcia",15,-3.61733,-45.3399,"Travessa da Rua Um, 604","9836530812","","","","330752667402758",74,"2026-10"],
+["12ce839a2eb1","Carcará Móveis e Eletro",10,-3.60505,-45.34273,"R. da Balança, 21","9836544202","https://www.instagram.com/carcarasantaines","carcarasantaines","","1860129870917953",68,"2026-12"],
+["27f0381b01ef","Escola Campo de Mandinga Capoeira",6,-3.61976,-45.33775,"R. 2","98988980986","https://sites.google.com/view/campodemandingacapoeira/iii-concurso-da-beleza-negra","","escolacampodemandingacapoeira@gmail.com","990622291084849",81,"2026-12"],
+["cc7e97509099","Comercial Bomaré",11,-3.61162,-45.3413,"Rua da Palmeira, 92","98988647303","https://querodelivery.app.link/xtKLzizhi9","","comercialbomare723@gmail.com","1726378764305229",64,"2026-12"],
+["f1ccfb0ed844","Supermercado Batalha",11,-3.60586,-45.3431,"R. da Balança, 1","98986299051","http://supermercadobatalha1.placeweb.site/","","","255159811630940",62,"2026-12"]
+]);

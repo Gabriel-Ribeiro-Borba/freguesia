@@ -1,0 +1,23 @@
+F.receber(3525805,[
+["09ddcd15b136","Boutique GOLD",9,-22.01196,-49.78889,"Rua Sete de Setembro, 473","14998179988","","","boutiquegoldjm@hotmail.com","439900756068261",93,"2026-12"],
+["13394925b87c","La Mama - Pizzaria & Esfiharia",0,-22.01077,-49.79011,"Avenida Dr. Horácio Sabino, 774","14998604998","","","micaelataicyelen@gmail.com","101226568086497",89,"2026-12"],
+["7c1aa60e3bfb","Esplendor Salão de Beleza",3,-22.00895,-49.78376,"R. Maranhão, n.110","14997114479","","","","100669861295596",98,"2026-12"],
+["a2b594fdad02","Multidrogas Júlio Mesquita",12,-22.01215,-49.79163,"Avenida Doutor Horácio Sabino - 471 A","14996442454","","","","101651509311607",92,"2026-12"],
+["e9787ba4061b","Lanchonete Cristo Rei",0,-22.0075,-49.78746,"","14997835371","","","ala.mi.isa.1989@gmail.com","113354556874522",90,"2026-12"],
+["338dae77e724","DepÓSito De Bebidas James",1,-22.01019,-49.78939,"R Agenor Rog rio Dos Santos, 605, CENTRO","14997835371","","","","111052958157028",89,"2026-12"],
+["800006cc4c8c","Poliferros- Serralheria e Materiais Para Construção",10,-22.01591,-49.79144,"Rua Saída para Garça, 116","14997051512","https://wa.me/message/IU6R6RKCTAKDB1","","poliferros@hotmail.com","104844254843432",77,"2026-12"],
+["84d66117a4ff","Barbearia Willian",3,-22.00995,-49.78944,"Av. Dr. Horácio Sabino, 610","14998822183","","","","203822163658629",86,"2026-12"],
+["0db342614466","Chantebled Dog Resort",8,-22.00746,-49.78719,"","14997841067","","","monicavoss.petresort@gmail.com","1703073689938478",81,"2026-12"],
+["44b5fcf225c4","Lanchonete O Bom Samaritano",0,-22.0064,-49.78732,"R. Santino Vieira Jacaranda","14998608169","","","","100851905530960",81,"2026-12"],
+["7621afd9614e","Supermercado Pontual",11,-22.01173,-49.79124,"Av. Dr. Horácio Sabino, 347","14991642231","","","","1714842908771615",77,"2026-12"],
+["a641643aa5a3","Techneves Assistência Acessórios E Presentes",16,-22.01501,-49.79098,"Laércio José Romero 35","14988175256","","","","",77,"2026-10"],
+["16b125580b00","Unicar - peças, acessórios e serviços em geral",7,-22.01269,-49.79345,"Rua Heliodoro Cavalcante, 342","14996509057","","","","660771737451333",69,"2026-12"],
+["2109479e4a08","Barbearia Bruno Oliveira ️",3,-22.00916,-49.79042,"Rua Agenor Rogério dos Santos, 354","14996100115","","","","787835368006280",66,"2026-12"],
+["c5402d422ec3","Syssy cabeleireira",3,-22.00894,-49.79084,"R. Agenor Rogerio dos Santos, 478","14997373265","","","","104591785134199",62,"2026-12"],
+["caa319f0e529","Cristina Cavalcante Estética Saúde",3,-22.01288,-49.79096,"R. Jorge Moraes Barros, 265","14996961723","","","","114987419902313",61,"2026-12"],
+["5bb59de21c8f","Oliveira Lanchonete e Pizzaria",0,-22.01131,-49.79042,"Avenida Dr. Horácio Sabino, 978","14996942566","","","","102956305877661",60,"2026-12"],
+["19be274861a0","Pousada Mira",8,-22.0151,-49.79114,"Rua Saída de Garça, 52","1434871333","","","autopostomira@hotmail.com","1514865771948450",99,"2026-12"],
+["2db4d9d65032","Material de Construção Inácio",10,-22.00981,-49.78959,"Av. Dr. Horácio Sabino 623","1434871401","","","","",85,"2025-08"],
+["a70bb552e4e3","Gustavo Garcia Professor Cemei",15,-22.01523,-49.79008,"Rua Etelvino da Costa, 269 Rua Nova Julio Mesquita Iii","1434871275","","","","",77,"2026-03"],
+["06bddd28261e","Drog. Farmasete",12,-22.01084,-49.79037,"Av. Dr. Horácio Sabino, 471 A","1434871183","","","","1703523816580824",74,"2026-12"]
+]);

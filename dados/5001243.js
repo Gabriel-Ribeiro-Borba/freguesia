@@ -1,0 +1,23 @@
+F.receber(5001243,[
+["074bb7254ae7","Loja Jaqueline",9,-22.95073,-55.62938,"Rua Trinta e Um de Março, 767","67996023284","","","jaquelinecalcados.loja@hotmail.com","107876468568427",97,"2026-12"],
+["f647e60b9135","Sttilus - Perfumaria, Calçados e Acessórios",9,-22.95323,-55.62429,"Rua Welington Cordeiro, 8","67996160751","","","loja.sttilus@gmail.com","104604804236799",94,"2026-12"],
+["cfcd22cb1ae4","Sorveteria do Bairro",2,-22.9436,-55.62562,"rua natalio da silva miranda","67996312899","","","toplink@gmail.com","104767337962085",90,"2026-12"],
+["3ecbb434e42d","Açaíteria e sorveteria Dona Rosi",2,-22.95056,-55.62679,"R. Dom Pedro II","67996535695","https://www.instagram.com/acaiteriadonarosi","acaiteriadonarosi","","2180102675649172",99,"2026-12"],
+["3d98465d906f","São Francisco Veterinária e Pet Shop",5,-22.95209,-55.63269,"Rua 31 de Março n: 1040","67999477121","","","","1696358160665490",97,"2026-12"],
+["abac3ffd0f8a","Agripel Auto Peças",7,-22.95067,-55.62648,"R. Mato Grosso do Sul, 951","67996311077","","","agripel.com.pc@hotmail.com","2318152495079460",87,"2026-12"],
+["78b3fd933e47","A&R Cosméticos",9,-22.95632,-55.62645,"Rua Dois de Maio, 1161","67992991496","","","ar_cosmeticos@hotmail.com","1535987883284468",87,"2026-12"],
+["bc7b541213e0","Agab Modas",9,-22.95267,-55.6292,"781 Centro","67996354842","","","","1860040227646185",97,"2026-12"],
+["3a023bb309ce","Loivo Lanches",0,-22.94985,-55.62705,"Zap (67 - 99900, 2083","67999147393","","","loivolanches@hotmail.com","421832751216581",85,"2026-12"],
+["9aa915b91955","Loja Mulher Bonita",9,-22.95082,-55.62922,"Rua Trinta e Um de Março, 671","67996112830","","","","753830774698083",94,"2026-12"],
+["024bef9eb0b2","Fvk Panificadora E Confeitaria",2,-22.95001,-55.62959,"","67999767305","http://instagram.com/sabor.e.sabores","sabor.e.sabores","","624038021083294",95,"2026-12"],
+["05f0a1d4ede6","Orsa Contabilidade Rural e Empresarial",13,-22.95006,-55.62802,"Rua Trinta e Um de Março 945","67991862882","","","","",85,"2025-09"],
+["8b20cc8167a9","Espaço de Beleza Azaide Coiffeur",3,-22.95393,-55.62631,"Rua General Dutra, 845","67996196250","","","","527734930713749",84,"2026-12"],
+["b98f8b90558b","Conveniência GPS",11,-22.94624,-55.63238,"R. Limeira Sobrinho","67998552375","","","","104059601278856",79,"2026-12"],
+["2fb7dfe6e747","Espaço Unique",3,-22.94938,-55.6249,"R. Mato Grosso do Sul, 186","67993075129","","","","108579315563577",79,"2026-12"],
+["180f6b459afa","Supermercado Arroyo",11,-22.95213,-55.63142,"R. 31 de Março, 642","6734881136","","","comarroyo@gmail.com","1912203099038327",97,"2026-12"],
+["13f00c49539d","Mariner Modas",9,-22.9514,-55.63073,"R. 31 de Março, 871","6734881128","","","","196189107425963",87,"2026-12"],
+["67b9d94558f8","Maciel Móveis Aral Moreira",10,-22.95085,-55.62981,"R. 31 de Março, 733","6734882200","https://api.whatsapp.com/send","","","113901737198161",85,"2026-12"],
+["b3dc26ccad61","Centro de Educacao Infantil Geraldo Antônio Lopes",15,-22.95383,-55.62666,"Rua General Dutra, 1300 Educacao Infantil. Centro","6734882173","","","","",77,"2026-03"],
+["48cfd3480361","Centro de Atendimento Especial Luz e Vida - Apae",15,-22.9552,-55.62825,"Rua Gilberto Bertola, 505 Predio. Jardim Ouro Verde","6734882136","","","","",77,"2026-03"],
+["5bfaed9412f5","Loja Aline",9,-22.94993,-55.62767,"Rua Trinta e Um de Março","6734881786","https://lojaaline.gpages.com.br/mkt-lojaaline-com-br/","","","",99,"2025-09"]
+]);

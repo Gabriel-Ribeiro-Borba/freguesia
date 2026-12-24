@@ -1,0 +1,20 @@
+F.receber(4313391,[
+["001ca20442d6","Adega 28",1,-29.73678,-52.9499,"Avenida 28 de dezembro, 880","51995560422","","","atendimentoadega28@gmail.com","105602378207246",99,"2026-12"],
+["a710c78e3c6b","Lunisa Materiais de construção",10,-29.73292,-52.94658,"Av. A, 142-554","51996950047","","","vendas.lunisa@gmail.com","103756905137054",90,"2026-12"],
+["5e3bb2b9c873","NC Auto Center",7,-29.73383,-52.94786,"Av. Rodolfo Buss","51998027523","","","autocenternc@outlook.com","142817862252982",87,"2026-12"],
+["cfac3022aa0e","Bredow's Lanches",0,-29.73741,-52.95161,"Av 28 de dezembro","51980517998","","","","1507998022569995",96,"2026-12"],
+["189e74801946","Casa Pecan",0,-29.73593,-52.95443,"Rua H, 20","51997117142","http://www.instagram.com/casapecan/","casapecan","","106993062155993",95,"2026-12"],
+["963e904be6fd","Auto Elétrica Gehres",7,-29.73496,-52.94935,"Av. Rodolfo Buss","51999436041","https://www.instagram.com/autoeletricagehres/","autoeletricagehres","","265562723808151",93,"2026-12"],
+["00bc69d96dd2","Barbearia Novo Cabrais",3,-29.73546,-52.95068,"Av. Rodolfo Buss","55996476744","","","","661807517517137",89,"2026-12"],
+["801320ec1842","JL Estética Canina",5,-29.73524,-52.95148,"Av. Dorval Carlos Muller, SN","51995289942","https://wa.me/5551995289942","","","387837664417438",88,"2026-11"],
+["ce4ed772d3bb","Farmacentro Novo Cabrais",12,-29.73643,-52.95181,"Carlos Pedro Alberto","51985164224","","","farmacentronovocabrais@gmail.com","508768372892791",76,"2026-12"],
+["275665f1b338","Hotel e Restaurante Novo Cabrais",8,-29.73221,-52.9474,"BR-287, 130","55997579990","","","","157479041304803",73,"2026-11"],
+["626b9379810b","Puntel",4,-29.73717,-52.95064,"Avenida 28 de Dezembro, nº 925","51995085140","","","atendimento@clinicapuntel.com.br","1491625427782782",99,"2026-12"],
+["0ab5e70b020a","Emei Nossa Senhora de Fatima",15,-29.73765,-52.95434,"Avenida 25 de Julho, 120","5136165013","","","","",77,"2026-03"],
+["2a0595892cb0","Restaurante da Rodoviária Novo Cabrais",0,-29.73211,-52.94738,"RSC 287, KM 157","5136165004","","","","969571516468656",63,"2026-12"],
+["066dead5f20b","Salão da Nedi",3,-29.73141,-52.94443,"Centro","51999117238","http://www.nedicabeleireira.com/","","nedistreck.cabeleireira@hotmail.com","1428561794079074",82,"2026-12"],
+["ea3a12f503c5","Lojas Braatz",10,-29.73295,-52.94755,"Av. Benício Carlos Rodrigues","51996319527","http://www.lojasbraatz.com.br/","","lojasbraatz@hotmail.com","172695712938002",80,"2026-12"],
+["5143d280c025","Borracharia Carvalho",7,-29.73178,-52.94551,"96545-000, BR-287","55999629240","https://g.page/borracharia-carvalho-rs/review","","","",77,"2026-07"],
+["f5d6320f8228","Magia Móveis",10,-29.74643,-52.99818,"Rodovia RSC-287 KM 161,4","51986341537","http://www.magiamoveis.com.br/","","ml@moveismenezes.com.br","1923353131239538",65,"2026-12"],
+["c9d5ab621405","Posto Dal ri",13,-29.73977,-52.9619,"Rod. Rsc 287 Km 166 SN Localidade Cortado","5137223231","http://postodalri.placeweb.site","","","198902044009485",62,"2026-12"]
+]);

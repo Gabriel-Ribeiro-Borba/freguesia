@@ -1,0 +1,21 @@
+F.receber(2300606,[
+["6ee51d23e9a0","Vânia Auto Peças",7,-7.00234,-39.74066,"R. Apolônio de Oliveira","88992823270","","","vaniaautopecas@hotmail.com","394218073970427",96,"2026-12"],
+["8c5fc2b64e2b","Barbearia_sr.will",3,-6.99655,-39.73661,"Rua Antônio Rufino de Oliveira, 27","88997903392","https://www.instagram.com/barbearia_srwill","barbearia_srwill","","274342406408782",97,"2026-12"],
+["f079be2cce4e","Madereira Pio",10,-6.99933,-39.73839,"R. José Rufino de Oliveira, 330","88992044372","","","","639894599480163",96,"2026-12"],
+["002da709c992","Casa Amorim De Altaneira.",10,-6.99994,-39.74027,"R. Dep. Furtado Leite, 143","88996718765","","","","962939980473467",95,"2026-12"],
+["14ce2669c3dd","Panificadora panialta",2,-6.99646,-39.73697,"R. Manoel Romão de Lucena, 600-620","88992415748","","","","144796839334548",93,"2026-12"],
+["3065ba445038","Frigofrios",11,-6.99937,-39.73881,"R. José Rufino de Oliveira, 305","88999399667","","","","1884009165256998",88,"2026-12"],
+["490307b844c4","Studio de beleza marleide Delmondes",3,-7.00302,-39.73734,"vereador joao rufino de Oliveira","88994325646","","","","692586177825005",88,"2026-12"],
+["cf9284300960","Pizzaria e Pastelaria Canarinho",0,-7.00111,-39.74156,"R. Apolônio de Oliveira","88993595976","","","","100669951342623",83,"2026-12"],
+["566f7d185064","Rosa Mística cactos e suculentas",10,-6.99988,-39.73929,"R. José Rufino de Oliveira, 230","11966527022","","","","811470602045114",82,"2026-12"],
+["33306474e508","Ciranda do Saber Centro de Referencia de Educacao Infantil",15,-6.99836,-39.73528,"Rua Padre Luiz Antônio, 598 Predio. Santa Tereza","88999458736","","","","",77,"2026-03"],
+["2d86bbad2faf","Mercantil Fernandes",11,-6.99905,-39.74188,"Padre agamenon Coelho, R. Joaquim Soares da Silva, 682","88993579775","","","","349927365123511",76,"2026-12"],
+["6d3f00c7c69d","@barao_bar_espetos",1,-6.99926,-39.73892,"","88999399667","","","","106383577689558",85,"2026-12"],
+["e41eec3e0401","Parada Obrigatória Churrascaria e Lanchonete",0,-6.99834,-39.7382,"Rua Paulo Furtado Leite, 443","88994324494","","","","620459094998173",72,"2026-12"],
+["88b55d70d3f2","Espaço Gambiarras",0,-6.99753,-39.7373,"R. Dep. Furtado Leite, 440","88993167814","","","","100866276148769",68,"2026-12"],
+["731ba88abee0","Farmácia Droga Jack",12,-7.00126,-39.74064,"R. Joaquim Soares da Silva, 310-372","8835481148","","","","419901608096021",96,"2026-12"],
+["cbbfa4607973","Lanchonete Padre Cícero",0,-6.99848,-39.73857,"Rua Furtado Leite, 74","8835481168","","","","354037894666295",85,"2026-12"],
+["ba64daa78355","Lojão das Novidades",9,-7.00081,-39.74089,"R. Joaquim Soares Da Silva 436","8835481175","","","","374157459696969",76,"2026-12"],
+["0f5c39e9e770","Pio Construções",10,-6.99939,-39.73847,"Rua José Rufino de Oliveira, 330","8835481438","","","","1502348120087798",70,"2026-12"],
+["785c09e8e302","Mix Delícias",2,-7.00222,-39.73935,"R. Padre Agamenon Coelho, 305","88992741129","https://cardapiomixdelicias.ola.click/products","","","1550849645218104",98,"2026-10"]
+]);

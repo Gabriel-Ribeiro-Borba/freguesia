@@ -1,0 +1,22 @@
+F.receber(1303304,[
+["019b9cea4ca4","David Barber Shop",3,-5.12663,-60.37423,"Av. Cônego Bento","97991373901","","","davidsrzx@gmail.com","839563839745325",96,"2026-12"],
+["483be282a720","Consultório Odontológico Dr. Cássio Coutinho",4,-5.12695,-60.3774,"R. Cel. Paes","92984115434","","","cassiocout@gmail.com","103123874889610",96,"2026-12"],
+["2d9a59d8911b","Hotel Gonçalves",8,-5.11977,-60.37876,"Rua Castelo Branco, 22","92992893925","","","widsong858@gmail.com","2092870957405345",96,"2026-12"],
+["16e65b807d49","Açaipuanã",2,-5.12026,-60.38113,"Av. Dezenove de Dezembro, 114","97984236277","","","acaipuana@gmail.com","373309266741633",95,"2026-12"],
+["f938fb3c4f87","JUCY MODAS",9,-5.12795,-60.38008,"Rua João de Oliveira, nº 42, Bairro Tucumã","92993448915","","","jucilenerochamar@gmail.com","1085862174793196",91,"2026-10"],
+["f551bbe27a05","Vital Sorvetes",2,-5.12054,-60.37868,"Av 16 de fevereiro N 128 Centro","97984352768","","","","108481220997911",98,"2026-12"],
+["fe5650988665","Vitrine VIP Menswear",9,-5.1194,-60.37892,"Av. Castelo Branco","92992536118","","","","571116606635148",97,"2026-12"],
+["e7f83bb3512b","HD Clinica Medica Odontologica e Laboratorio",4,-5.12006,-60.37728,"R. Getúlio Vargas, 19","92994209117","","","","282901392377152",97,"2026-12"],
+["5d33008ffc78","Sorveteria Kika Mindi",2,-5.1247,-60.37893,"R. Cel. Paes","97991785075","","","grbentes.2010@gmail.com","104524784393257",87,"2026-12"],
+["0a1d9077fa1f","Hotel Macurany",8,-5.11936,-60.37489,"R. Álvaro Maia","97991578798","","","","1013822535332229",93,"2026-12"],
+["4925fe22ae97","Barbearia Dr. Celson",3,-5.12877,-60.3736,"rua","92984058582","","","celsonn442@gmail.com","220573378488236",82,"2026-12"],
+["ab19ba0e3e84","Drogaria Conquista",12,-5.12641,-60.37553,"Av. Cônego Bento, 642-686","92992391648","","","","2175845252656592",90,"2026-12"],
+["1a2b68690464","Willcon Celulares",16,-5.12417,-60.37831,"Rua: - Beco Pres. Figueiredo, N° 95","92992935067","","","","1690619484363052",87,"2026-12"],
+["2fbca121236d","Academia BM Novo Aripuanã Jiu-Jitsu MMA",6,-5.12634,-60.3787,"Rua Isaac Alfon S/N","97991622875","","","","448566145187835",85,"2026-12"],
+["401db8714214","Centro de Educação Infantil Nossa Senhora de Lourdes",15,-5.12174,-60.38068,"R. Dezesseis de Fevereiro","97984603477","","","","102407256156258",78,"2026-12"],
+["9bf641af2910","Creche Camilo da Fonseca Goncalves",15,-5.12503,-60.37731,"Rua Conego Bento, S/N Escola. Japiim","97991885403","","","","",77,"2026-03"],
+["2ddf3eb14b7b","Consultório Odontológico Orto Dente",4,-5.12,-60.37661,"Rua Getúlio Vargas","92992696945","","","","1842250432498911",73,"2026-12"],
+["77800ca60d9a","Studio A.C. Fitness",6,-5.12026,-60.37864,"R. Dezesseis de Fevereiro","92992766768","","","branquinho.na@gmail.com","2383606508543667",61,"2026-12"],
+["bcbb038d764d","Ricardo Borges",1,-5.12068,-60.37889,"Rua 16 de Fevereiro com Conego Bento - Na esquina da Praça - Centro","92993794681","","","","2153947554883739",70,"2026-12"],
+["1f095e33f39c","AC Farma - Novo Aripuanã",12,-5.1188,-60.37912,"","97991439399","","","drogariaacfarma@gmail.com","109952800966330",62,"2026-12"]
+]);

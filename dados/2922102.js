@@ -1,0 +1,23 @@
+F.receber(2922102,[
+["4e9adb6cf92e","Funerária Plasmar Pró-Vida",18,-11.85865,-40.47079,"Av. Eliza Nery","74999347837","","","funerariaprovida@hotmail.com","359674424237991",94,"2026-12"],
+["ab620b96474b","Foto Color MS",18,-11.85976,-40.47066,"Av. Eliza Nery, 284-304","74999228725","","","fotocolormms@hotmail.com","1729011684013061",92,"2026-12"],
+["9db092df5127","Muritiba Minimercado",11,-11.85943,-40.4705,"Av. Eliza Nery","74999352295","https://www.instagram.com/muritibaminimercado/","muritibaminimercado","","106897924864017",99,"2026-12"],
+["0f2785d41aa4","Academia Power Fitnes MN",6,-11.86351,-40.47055,"R. José Carlos da Mota, 87","74999162430","","","","1650557291864968",98,"2026-11"],
+["bca0cf046962","Pastelaria Aprisco",0,-11.85865,-40.47351,"R. Cel. Francisco Lima","74999811476","","","myleidejgm@gmail.com","742610765750957",86,"2026-12"],
+["33cf2c785e32","Escritório - Bar e Lanchonete",1,-11.85466,-40.47169,"Praça Arlindo Antunes de Lima, 92","74999647984","","","","437806383224038",96,"2026-12"],
+["8980a46f80a7","Ls Lava Car",7,-11.85962,-40.47204,"Travessa Numa Alves Barreto","74999271084","","","contatosiaraserra@gmail.com","102681278902661",86,"2026-12"],
+["c78d64fa23bd","Adi Farma Drogaria Mendes",12,-11.85725,-40.4718,"","71987164546","","","drogariamendesmn@hotmail.com","1512746725474890",93,"2026-12"],
+["94e2cf7463fc","Isis Cabeleireira",3,-11.85466,-40.47169,"Av.Numa Alves Barretos","74998073061","","","isisgomes34@hotmail.com","1009336422497974",83,"2026-12"],
+["0d6c76fa2b55","Studio Alana Pena",3,-11.8614,-40.47044,"Rua Min. Francisco Sá","74998175758","","","","112882834380367",90,"2026-12"],
+["eaa314c9392f","Pizzaria da Dira",0,-11.8592,-40.46753,"Tv. Nilton Matos Pomponet, 235","74999997274","","","gabrielvaldira24@gmail.com","245911088818299",76,"2026-12"],
+["7477ffd3a8d3","Restaurante da Vivenda",0,-11.8596,-40.47409,"Rua do Cajueiro No, 78","74999624595","","","","1956465844431493",84,"2026-12"],
+["8b8e0649fca2","Pastel tentação",0,-11.85466,-40.47169,"Praça senador Coinh","74999915669","","","","863744473703721",81,"2026-12"],
+["7787e4369bdd","Creche Risco e Rabisco",15,-11.66964,-40.37181,"Rua Augusto de Oliveira Souza, Sn Predio. Umbuzeiro","74999473264","","","","",77,"2026-03"],
+["3110db5d5b67","Jailson Bar",1,-11.85279,-40.47127,"","74999565442","","","","1680019825558460",80,"2026-12"],
+["93a5d7f95f00","Fazenda Ipueira",5,-11.85962,-40.47204,"BA052, Entrada da Barra","7530230373","","","","1465590487081528",81,"2026-12"],
+["85fb851289ea","Creche Cantinho da Amizade",15,-12.01575,-40.55088,"Rua da Creche, S/N Casa. Indai","7436852015","","","","",77,"2026-03"],
+["bc06d03df9dd","Creche Trenzinho Feliz",15,-11.86716,-40.51649,"Praça José Pereira Lima, S/N Predio Escolar. Povoado de Barra","7436854003","","","","",77,"2026-03"],
+["9ac6f7ece365","Creche Casinha de Sape",15,-11.8585,-40.47825,"Rua do Sape, 340 Sape","7436262797","","","","",77,"2026-03"],
+["fc0e416b78c2","Assistencia Farmaceutica de Mundo Novo",12,-11.85894,-40.47134,"Rua Ministro Francisco Sa, 19","7436262526","","","","",77,"2026-03"],
+["d6b1554800a7","Hotel Solar da Cidade",8,-11.85805,-40.47362,"Hotel Solar - centro - 149","74999953847","https://hotelsolar96.wixsite.com/nossosolar","","","1458146454488661",86,"2026-12"]
+]);

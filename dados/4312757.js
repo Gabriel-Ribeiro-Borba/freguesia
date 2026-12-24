@@ -1,0 +1,23 @@
+F.receber(4312757,[
+["70f1b054f048","MF Serviços de Engenharia",13,-28.67531,-52.16554,"Av. Edilio Luis Chesties, 1662 Centro","54991801265","https://www.instagram.com/seng.mf/","seng.mf","eng.mf@outlook.com.br","109506170910389",97,"2026-12"],
+["31e9a3f70946","Hotel Nova Alvorada",8,-28.67193,-52.16607,"Av. Edilio Luiz Chesties, 2036","54991058930","","","","209847479800840",99,"2026-12"],
+["1049b1a47ccc","Imperial Casa De Eventos",18,-28.6736,-52.16578,"","54984003805","","","imperialcasadeeventos@hotmail.com","194568318155665",99,"2026-12"],
+["6d8ba3aca81e","Nova Alvorada Supermercado",11,-28.67583,-52.16688,"Rua João Romanini, 1122","54991861141","","","","352622515398369",88,"2026-12"],
+["681c8e23606e","Lancheria Andriolli",0,-28.67467,-52.16692,"","54992226046","","","","991734520836734",97,"2026-12"],
+["77476ae1a28c","Leticia Pancotte Odontologia",4,-28.67661,-52.1632,"R. João Romanini, 1286","54984129590","","","","172644686528933",85,"2026-12"],
+["2bbefda6ee54","Clínica Saúde Ativa",3,-28.67885,-52.16589,"R. Ferminio Basso, 1006","54999222277","https://www.instagram.com/saudeativaclinica","saudeativaclinica","","417210584810932",85,"2026-12"],
+["570cf9e2091c","Bicho Chique Pet Shop",5,-28.6775,-52.16661,"Avenida Vicente Guerra 1770","54984332859","","","bicho.chique@hotmail.com","2358569747693642",73,"2026-12"],
+["15178a505868","Mercado Carolina",11,-28.67669,-52.16639,"","54991099070","","","","893935807452241",77,"2026-12"],
+["5491b8b0816f","Corpo Ativo Academia",6,-28.67873,-52.16628,"Avenida Vicente Guerra, 1298","54991000871","","","","680517872042860",66,"2026-12"],
+["06a18b56b10c","Mad Fashion",9,-28.67673,-52.16618,"R. João Romanini","54984329242","","","","424480648025317",61,"2026-12"],
+["f76068c5a0e7","Zilli Car Repintura Automotiva e Auto Center",7,-28.67322,-52.16574,"Av. Três Edílio Luiz Chesties - 1904 Centro","5433231104","","","zillicar@hotmail.com","172060452918527",95,"2026-12"],
+["6f53b971a1b1","Hotel e Restaurante Pelegrini",0,-28.67836,-52.16626,"Avenida Vicente Guerra, 1325","5433231150","","","","235900736562312",93,"2026-12"],
+["3f48e138914a","Lojas do Gildo",10,-28.6789,-52.16655,"Avenida 1 - Vicente Guerra, 1290","5433231110","","","","1072329959480193",90,"2026-12"],
+["4874bd3865f4","Martello Materiais",10,-28.6739,-52.1666,"Avenida Vicente Guerra, 1556","5422230007","","","","2168146649937626",88,"2026-12"],
+["43895fd0934c","Chapeação Alvorada",7,-28.67921,-52.16625,"Avenida Vicente Guerra, 948","5433231136","","","","324345841761141",79,"2026-12"],
+["e370b377a068","Emei Edilio Luiz Chesties",15,-28.67443,-52.16812,"Avenida Frei Manoel, 810 Predio. Centro","5433231217","","","","",77,"2026-03"],
+["e13aa23ce5e5","Iva Confecções Nova Alvorada",9,-28.67863,-52.16664,"Avenida Vicente Guerra, 1298","5433231155","","","","394213464013846",63,"2026-12"],
+["b3af399a46f6","Bellacasanovaalvorada",10,-28.67337,-52.16663,"Avenida Vicente Guerra, 1594","54984345969","https://bellacasanovaalvorada.bagy12.app/","","bellacasa.novaalvorada@gmail.com","106300638346791",96,"2026-12"],
+["f534c9f86554","Lojas Reunidas",10,-28.67594,-52.16535,"av 3 - Edílio Luiz Chesties, 1599","5433231048","http://www.coral.com.br","","lojasreunidas@hotmail.com.br","636410123070702",98,"2026-12"],
+["e2860f9c27cd","Zanette Corretora de Seguros",13,-28.68147,-52.16636,"Av. Vicente Guerra, 980 - Sala 01","5433231138","http://www.zanetteseguros.net/","","comercial@zanetteseguros.net","723383471778701",97,"2026-12"]
+]);

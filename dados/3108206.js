@@ -1,0 +1,22 @@
+F.receber(3108206,[
+["d47c173570cf","Oscar Hotel",8,-16.56671,-45.98674,"AVENIDA ARGEMIRO BARBOSA DA SILVA","38999076034","","","oscarhotel2014@gmail.com","1658243707797716",99,"2026-12"],
+["6f45058aada8","Bruna Baby Kids",9,-16.56509,-45.98657,"Av. Argemiro Barbosa da Silva, 676","38997231955","","","brunababykids@gmail.com","104546855060233",97,"2026-12"],
+["6b553434ff15","Araújo e Alves Advocacia",13,-16.56842,-45.98625,"Av. Argemiro Barbosa da Silva, 236","38999421302","","","araujoalvesadvocacia@gmail.com","117305689668497",95,"2026-12"],
+["2db7104bcc90","Lili Materiais de Construção",10,-16.56479,-45.98664,"Av. Argemiro Barbosa da Silva, 640","38999144595","","","lili.ltda1@bol.com.br","2054778844793446",91,"2026-12"],
+["a819c7a30787","Drogaria Nossa Pharma",12,-16.56755,-45.98662,"","38999384179","","","drogarianossapharmabfs@gmail.com","110985393997400",96,"2026-12"],
+["e0fadd150d39","COB - Centro Odontologico Bonfinopolitano",4,-16.56883,-45.98779,"Rua Abilio Moreira, 66","38998770296","","","","106726960857014",93,"2026-12"],
+["c36669966212","Ediney Pereira Advocacia e Consultoria Jurídica",13,-16.56399,-45.98666,"Av. Argemiro Barbosa da Silva","38998947384","https://instagram.com/adv.edineypereira","adv.edineypereira","adv.ediney@gmail.com","102723045827989",78,"2026-12"],
+["b36133856050","Maradona Materiais para Construcao",10,-16.56791,-45.9866,"Av. Argemiro Barbosa da Silva, 255","38998925257","https://instagram.com/maradona.mpc","maradona.mpc","maradona.mpc@hotmail.com","102877498539987",77,"2026-12"],
+["a75b0710ff7c","Maria Clara Modas",9,-16.56414,-45.98664,"Av. Argemiro Barbosa da Silva, 711","38998231828","https://www.instagram.com/mariaclaramodasoficial","mariaclaramodasoficial","ediney61@gmail.com","1254764091260212",77,"2026-12"],
+["0970972b56a4","Barbearia Etiqueta Masculina - Barber Shop",3,-16.56159,-45.98248,"R. João Palma","38998248844","","","","233574400734381",85,"2026-12"],
+["d2d6a5c6d6bd","Tupiróti",11,-16.56564,-45.98657,"","38999823379","https://www.instagram.com/tupiroti_supermercados/","tupiroti_supermercados","","101809969015396",95,"2026-12"],
+["1f5eb1fd7bbe","celcitaangelo",3,-16.55581,-45.98152,"Rua Sebastião do Arlindo, 181","38999630302","","","celcita318@gmail.com","100197411359652",71,"2026-12"],
+["305324d17f7f","Silvésia Contabilidade Ltda",13,-16.56892,-45.98681,"R. Manoel Luís Brandão, 322","3836751266","","","sil.contab@uol.com.br","2268908516694230",95,"2026-12"],
+["ebf77acd824e","Contabilidade Bezerra",13,-16.56945,-45.98771,"","3836751419","","","contab.bezerra@uol.com.br","113274200043700",93,"2026-12"],
+["2c109f0b6e17","Miranda Calçados",9,-16.56839,-45.98794,"Rua Abilio Moreira, 122","3836751699","","","","623380771113671",78,"2026-12"],
+["6a93a10895ca","Rede Farmácia de Minas Unidade Farmácia de Minas",12,-16.567,-45.99,"Avenida Tenente João Bispo, S/N","3836751503","","","","",77,"2026-03"],
+["4e6a03ae6112","Apae Educandario Senhor do Bonfim",15,-16.57205,-45.98776,"Rua Padre Chiquinho, 18","3836751646","","","","",77,"2026-03"],
+["8638d96439b7","Serralheria Estrela do Sul",18,-16.56467,-45.98653,"Av. Argemiro Barbosa da Silva, 696","3836751432","","","","428109963984957",64,"2026-12"],
+["5fc4472d7f7a","Hotel Mota",8,-16.56377,-45.98635,"Avenida Argemiro Barbosa da Silva, 28","38998772510","http://bit.ly/hotelmota","","hotelmota38@gmail.com","567380113119344",87,"2026-12"],
+["6be1f3d62a0e","Noroeste Hotel",8,-16.56614,-45.98609,"R. Santa Cruz, 333","3836751208","http://noroestehotel.placeweb.site","","","798469436925216",94,"2026-12"]
+]);

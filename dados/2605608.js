@@ -1,0 +1,21 @@
+F.receber(2605608,[
+["aa756ec6413e","VivaFit Acadmeia",6,-7.86717,-37.97508,"Tv. Djalma Dutra","87981060686","","","academia.vivafit1@gmail.com","106175111340298",98,"2026-12"],
+["168b7e264fe3","Consultório Odontológico Jaime Pereira",4,-7.94939,-37.78857,"R. Dr. Santana Filho, 31","87999949599","https://www.instagram.com/hp.odontologia/","hp.odontologia","odonto.helo@hotmail.com","102803021095106",97,"2026-12"],
+["d9fe5c0c5ab8","Avistão Freire Supermercado",11,-7.86636,-37.97473,"Rua Quintino Bocaiúva, 28","87998053083","https://www.instagram.com/avistaofreire/","avistaofreire","avistaofreire@hotmail.com","1235620053174831",97,"2026-12"],
+["66e4d4b090e4","Pousada Cajá",8,-7.86479,-37.97417,"Tv. Princesa Isabel, 10","87996283000","https://pt-br.facebook.com/pages/pousada-cajc3a1/1173975676075691","","postocaja@hotmail.com.br","1173975676075691",93,"2026-12"],
+["db95288d083d","Treino Fitness Academia",6,-7.86395,-37.97297,"R. Cleto Campêlo, 49","87999751442","https://www.instagram.com/academia.treinofitness/","academia.treinofitness","treino_fitness@hotmail.com","2254533284664492",92,"2026-11"],
+["fed1ca555201","Loja Movelar",10,-7.86751,-37.97451,"Praça - R. Padre Dr. Santana Filho, 19","87996201010","","","lojasplmoveis@gmail.com","111564564629292",91,"2026-10"],
+["f33acd9090c1","Farmácia Pro-Saúde",12,-7.86732,-37.975,"Tv. Djalma Dutra, 09","87981404546","https://www.instagram.com/farmaciapro_saude","farmaciapro_saude","","137062520228225",99,"2026-12"],
+["005b6386556f","Loja Fick Chick",9,-7.86685,-37.97461,"Praca Dr. Santana Filho, 16","87996706997","https://wa.me/5587996706997","","lojafickchick@gmail.com","2221455378103791",88,"2026-12"],
+["b03462e9e9de","Arcadenoe",5,-7.86096,-37.97461,"Rua: Lindaura Santana, 38","87999488018","","","jvfilho130@gmail.com","100572261371102",86,"2026-12"],
+["d2cd4da3d860","Pajeu Cells",16,-7.86639,-37.97447,"Rua Quintino Bocaiúva, 22","87996708391","","","","1800982910183806",88,"2026-10"],
+["201065c0d041","Pizzaria Recanto das Flores",0,-7.86352,-37.97517,"Estr. de Acesso Flôres","87999096626","","","","529929920709030",88,"2026-12"],
+["5a5c5ee82bc8","Dimas Barbeiro",3,-7.86361,-37.9749,"R. Lindaura Santana, Nº30","87999133775","http://instagram.com/odimasbarbeiro","odimasbarbeiro","","100407795418212",83,"2026-12"],
+["4009dff74da3","Du Miranda",10,-7.86426,-37.97472,"Tv. Princesa Isabel","87999456487","https://wa.me/message/5I5MRWU73F42K1","","","1429398327070674",82,"2026-12"],
+["b93d655aed0a","Denise Santos",3,-7.86392,-37.9717,"R. Dagmar Pereira dos Santos","87996273820","","","denisejskdkdo@gmail.com","296396384138690",69,"2026-12"],
+["4567e8996845","Atual Eletro Móveis",10,-7.86571,-37.97353,"R. Nova, 10","87999458840","","","cida.atualeletromoveis@hotmail.com","190202857797771",66,"2026-12"],
+["33e5a1a7f078","Caja Moveis",10,-7.86655,-37.97437,"Rua Quintino Bocaiúva","87996060606","","","","340756256338070",72,"2026-12"],
+["73205c06ad1c","Restaurante e Churrascaria Sabor em Familia",0,-7.86251,-37.96964,"Rua: Manoel Sabino Mendes 1949 próx a Cagece","88996065350","","","","1426049610967682",60,"2026-12"],
+["de960fcef52d","Inforcenter",16,-7.86672,-37.97491,"Rua Doutor Santana Filho, 22","8738571687","","","","183409651868725",96,"2026-12"],
+["3cad27a99c02","Pitstop Cajá",0,-7.865,-37.97415,"Avenida Princesa Isabel, 8","8738571304","","","","358055494221282",87,"2026-12"]
+]);

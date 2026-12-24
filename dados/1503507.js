@@ -1,0 +1,22 @@
+F.receber(1503507,[
+["8b620b666bc6","Clínica Odontológica SorriDentes",4,-1.77309,-47.43956,"Travessa Vinte e Nove de Dezembro, 29","91987268410","","","clinicaodontosorridents@gmail.com","352295775233118",97,"2026-12"],
+["c1234d6844ef","Amanda Variedades",9,-1.77018,-47.43853,"Av. Cel. João Câncio","91992772720","","","lojaamandavariedadesirituia@gmail.com","415366191657773",83,"2026-12"],
+["8faa8cdaf888","Churrascaria Parada Top",0,-1.74515,-47.50341,"BR-010, km 14","91981450098","","","","1446882875404430",93,"2026-12"],
+["8bb2516682b3","Churrascaria & Lanchonete Bom Sucesso",0,-1.74508,-47.50328,"BR-010, 14","91992607388","","","","252964938713925",91,"2026-12"],
+["647c96f48ef6","Churrascaria do Km 14",0,-1.74457,-47.50238,"Av. Aluizio Chaves Vila São Francisco","91982246269","","","","178443675556145",91,"2026-12"],
+["eca4e7261267","Bárbara Caldeira Studio",9,-1.77252,-47.43877,"Av. Júlio Ribeiro Tavares, 20","91988747274","","","","105389231329940",87,"2026-12"],
+["879871ae2801","Flor Do Serrado",10,-1.74357,-47.50259,"Av. Aluizio Chaves","91986370086","","","","811634762334130",85,"2026-12"],
+["bd1a7cb6d614","Dom Diego Salon",3,-1.77154,-47.44128,"TV. Vinte e Sete de Dezembro","91992090733","","","","806087466256188",85,"2026-12"],
+["d701a4bf2c0b","Hally Modas",9,-1.77195,-47.44044,"Av. Cel. João Câncio","91987710523","https://chat.whatsapp.com/KKfxjw84Tm70vasgZW66xt","","hallyferreira@gmail.com","1785031401816186",70,"2026-12"],
+["ecd177a4c6d8","Alofarma",12,-1.76939,-47.43899,"","91992627342","","","","383379374855811",85,"2026-12"],
+["597ffa21e40f","Bar Raio de Luar",1,-1.77254,-47.43896,"Irituia - State of Pará","91980770584","","","","100328568342749",71,"2026-11"],
+["bedc8d9a7289","Allison Celulares",16,-1.77005,-47.43813,"Av. João dos Anjos Réis","91991879903","","","allisoncelularess@gmail.com","105420134882263",60,"2026-12"],
+["d6bd98281e77","Studio Hair Paula Tamylle",3,-1.74311,-47.50019,"Av. Aluizio Chaves","91996129199","","","","477503386140866",67,"2026-12"],
+["c2902b3a6fa8","Balneário Canaã",1,-1.77294,-47.43975,"Vila Canaã passando o Bangu","91996027248","","","","1006558319512056",65,"2026-12"],
+["56948d57de31","Colde Beer Bar",1,-1.76913,-47.43673,"Rua Joaquim Nepomuceno, 2","91985499736","","","","100189112598464",60,"2026-12"],
+["fe4a0f8866fd","Supermercado Sta Ana",11,-1.7722,-47.43792,"Rua Marciano Rodrigues, 298","9134431044","","","walesonmaia@gmail.com","104861987676900",77,"2026-12"],
+["08d063b23ec4","Arrozteria da Antonia",1,-1.77214,-47.4383,"PA-253","2126192000","","","","118664165422614",61,"2026-12"],
+["b466a6c8adc9","Raízes • Restaurante e Pizzaria",0,-1.77086,-47.43697,"Av. Cel. João Câncio","91985005806","https://linknabio.gg/raizesrestaurante","","pizzariaraizes2016@gmail.com","1041122465998139",99,"2026-12"],
+["095d2a8000ee","Irituia City-PA",8,-1.773,-47.43967,"Centro","91987114209","http://hotmail.com/","","","1089220237942995",77,"2026-12"],
+["9866d68ed795","Hotel Infocus",8,-1.74318,-47.50115,"Avenida Aluízio Chaves","9138523045","http://infocushotel1.placeweb.site","","","1712626645640884",67,"2026-12"]
+]);

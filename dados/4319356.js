@@ -1,0 +1,22 @@
+F.receber(4319356,[
+["bd2abb7dbc49","Floricultura Graff",17,-29.42103,-51.50117,"Av. Pedro Chies","51980496340","","","andreia.neumann@bol.com.br","657787234365213",99,"2026-12"],
+["80227d527d7d","Eder Mecânica Automotiva",7,-29.42055,-51.50636,"Rua Elizabeth Cornelius, 27","51995034767","","","mecanicaedersps@gmail.com","1394772424165467",98,"2026-12"],
+["cae393033f14","Bela Visão",9,-29.42128,-51.50587,"Av. Pedro Chies, 354","51990089285","","","aopticabelavisao@gmail.com","101618792380745",97,"2026-12"],
+["659665942381","Bebidas JR",11,-29.41884,-51.50632,"R. Elisabeth Cornelius, 110","51995015419","http://www.instagram.com/jr_chopps/","jr_chopps","","101320181607510",99,"2026-12"],
+["aa81cc675345","auto_primee",7,-29.42634,-51.51469,"Avenida Duque de Caxias, 1819","51996892576","","","","100293571909471",92,"2026-12"],
+["b5603d627d4c","G&R Calçados",9,-29.42026,-51.51201,"Estrada do Alecrim/ São Pedro da Aldeia -RJ/ N° 632","22996036391","","","gsantos84cf@gmail.com","269875890193018",82,"2026-11"],
+["eb834125a166","Espaço Joana Puhl",3,-29.42554,-51.51609,"Av. Duque de Caxias, 1345","51999746090","","","","117756691252375",88,"2026-12"],
+["1eec3b59b195","Avenida Restaurante e Lancheria",0,-29.42105,-51.50793,"Avenida Pedro Chies, 366","51996166078","","","","364852280279583",86,"2026-12"],
+["f1f034f25c68","Mecânica Central LJM Werner",7,-29.41892,-51.51266,"R. Germano Hartman, 27","51998593344","","","","747702628698824",85,"2026-12"],
+["1542902b1c6c","Serralheria São Pedro",18,-29.42573,-51.51529,"","38984235692","","","serralheria.als@hotmail.com","741357082599194",74,"2026-12"],
+["54fde1f70c1b","Vidraçaria Inovar",10,-29.42177,-51.51611,"R. Benno Eidelwein","51997246008","","","","187051231877125",73,"2026-12"],
+["3ee8928479da","Nicelle Moda Feminina",9,-29.42253,-51.50569,"R. das Catleias, 164","51996452668","","","","655556408389828",68,"2026-12"],
+["9daafdb5c9fc","Hensel Lanches Delivery",0,-29.42075,-51.51194,"Rua Boa Vista 101","51997450458","","","","1277215705731875",66,"2026-12"],
+["250e6fff1fa8","jaquelinelubenow",3,-29.42203,-51.5131,"Avenida Duque de Caxias, 1635","51980152294","","","","1065756666965624",62,"2026-12"],
+["b72bf7e44fb4","Certel São Pedro da Serra",10,-29.4209,-51.51012,"Av. Pedro Chies, 159","51991894242","","","fil137@certel.com.br","102307259234962",97,"2026-12"],
+["b2b1c0412d39","Rauschkolb Materiais e Construções",10,-29.4209,-51.50496,"Av. Pedro Chies, 657","5136451001","","","","1848352838769340",91,"2026-12"],
+["e5599fad9a38","Maranello Indústria de Móveis",10,-29.42281,-51.5071,"R. das Catleias, 38","51992616079","http://www.moveismaranello.com.br/","","maranello@maranello.com.br","380544502316871",99,"2026-12"],
+["52feed0a10d1","Pousada Bocaina",8,-29.42075,-51.51194,"Estrada Neemezio Schmidt","22997700584","http://www.pousadabocaina.com.br/","","pousadabocaina@hotmail.com","457831964324016",93,"2026-12"],
+["3862b8c35c89","Restaurante e Pizzaria Avenida",0,-29.42088,-51.50794,"Avenida Cula Mangabeira, 485","3832126844","http://avenidarestauranteepizzaria.placeweb.site","","","385811108217543",87,"2026-12"],
+["648336b76db9","Móveis Kochhann",10,-29.41956,-51.51215,"Av. Duque de Caxias, 1794","5136451048","http://www.moveiskochhann.com.br/","","moveiskochhann@uol.com.br","114391420320934",66,"2026-12"]
+]);

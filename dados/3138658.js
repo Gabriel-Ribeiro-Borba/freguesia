@@ -1,0 +1,22 @@
+F.receber(3138658,[
+["8d6cc84d2b4f","Primora Odontologia e Saude",4,-15.90663,-44.2987,"R. Crisanto Pinto Montes Claros, 576","38997387259","","","doutora.milene@gmail.com","1379431415707143",97,"2026-12"],
+["aeb873904ba7","Espaço Lílian Alves",3,-15.90722,-44.29967,"R. João Alves, 58","11999576310","https://wa.me/message/3WQU2OB7HS5FK1","","","1546661195411803",95,"2026-12"],
+["f8552d0cdc48","Juraci Modas",9,-15.90485,-44.30204,"R. Crisanto Pinto Montes Claros, 188","38999329254","","","juracy.modas@gmail.com","122510094974164",85,"2026-12"],
+["a6743b8b02dd","Espetinho do João Víctor",0,-15.9033,-44.30619,"Rua Juquinha Pinto, 365","38999465962","","","joaovictor.diasbarbosa@yahoo.com.br","308932886155141",79,"2026-12"],
+["ea4bce17cddf","Styllus Celulares / Acessórios e Presentes",16,-15.9036,-44.30212,"Rua Olímpio Campos, 180","38998924338","https://linktr.ee/stylluscelulares","","","375730142585334",87,"2026-12"],
+["8a7e0057b488","Casa de Carnes e Comercial Leite",11,-15.90251,-44.3063,"Avenida Montes Claros, 251","38999002612","","","","103371957935390",87,"2026-12"],
+["293adfeb331a","Açougue E Comercial Di Do Luiz",11,-15.90999,-44.29762,"39437-000","38999773124","","","","560506977426859",81,"2026-12"],
+["dc38b1a8dff3","The GodFather Barber Shop",3,-15.90766,-44.29861,"Rua João Alves, 162","38999474950","","","","101330894842644",77,"2026-12"],
+["9e3b1c58e8d9","FBS Auto Center",7,-15.90406,-44.30001,"Rua Ouro Branco, 134","38999436616","https://api.whatsapp.com/send","","","116332889755686",75,"2026-12"],
+["9e0ebcba02c4","Rodri-Car Autopeças e Mecânica",7,-15.90582,-44.30101,"Avenida Belo Horizonte, 260","38999706659","","","rodri-car@hotmail.com","1396261523935635",63,"2026-12"],
+["f555b0889fee","Conted Contabilidade",13,-15.90495,-44.30117,"Av. Belo Horizonte, 173","38999164698","","","contec.servicoscontabeis@hotmail.com","118295599577765",60,"2026-12"],
+["d40b843f246e","Márcio bar",1,-15.90692,-44.29528,"Rua Dona Messias, 439","31971633586","","","","101024832717665",67,"2026-12"],
+["e1fc1ad81997","Cantinho Cheiro De Mel",9,-15.90562,-44.30217,"R. Dep. Edgar Pereira, 297","38998080734","","","","973123122721962",66,"2026-12"],
+["45a280f26e65","CafeBar Astur",0,-15.90917,-44.29564,"Rua Três, 55","38999305252","","","","366423413772614",62,"2026-12"],
+["e4734fd754b3","Drogaria Imperfarma",12,-15.9046,-44.30256,"AV MONTES CLAROS, 132","3834740804","","","","2181446975432298",98,"2026-12"],
+["074573195624","Na Hora Supermercado",11,-15.90356,-44.30214,"R. Olimpio Campos, 119","3834740373","","","","110508413938180",87,"2026-12"],
+["de1e59f56f3f","Drogaria Vipfarma",12,-15.90482,-44.30121,"Av. Belo Horizonte, 137","3832348179","","","","2000427396684394",81,"2026-12"],
+["0cdc338cbb39","BendiCasa Lontra",10,-15.90559,-44.30075,"Avenida Montes Claros, 378","3832348184","","","","",77,"2026-10"],
+["0a04726c1837","Cemei Cantinho da Esperanca",15,-15.81645,-44.26654,"Praça Ramiro Mendes, Area Rural","3832348182","","","","",77,"2026-03"],
+["498c1bd95d93","Varejão Da Fazenda",11,-15.90658,-44.3008,"","38997334443","http://www.Facebook.com.br/","","","1689329504621488",82,"2026-12"]
+]);

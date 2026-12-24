@@ -1,0 +1,3 @@
+F.receber(5102694,[
+["f6791e9d4ddb","Drogaria TRÊS Américas",12,-11.05105,-51.83167,"RUA DR. SEBASTIÃO JUNIOR S/N - CENTRO","6635771163","","","","1258077647576990",75,"2026-12"]
+]);

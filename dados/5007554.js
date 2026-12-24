@@ -1,0 +1,21 @@
+F.receber(5007554,[
+["68d471e0f5ae","Ana Boutique",9,-21.30372,-52.82755,"R. Dep. Júlio César Paulino Maia","67991473497","https://api.whatsapp.com/send","","ana.rosacbh@gmail.com","102335924817209",94,"2026-12"],
+["25fa95571157","Pantanal West",9,-21.30375,-52.82713,"Rua Deputado Julio Cesar Paulino Maia, 1361","67998615335","","","pantanal_west@hotmail.com","620591364634292",88,"2026-12"],
+["b7683ca3407d","Car Center Automotivo",7,-21.30159,-52.83016,"Av. Julião de Lima Maia, 1199","67998263958","","","demircorte@hotmail.com","105565899166724",86,"2026-12"],
+["5b3f2f79de75","Ecoenergi Solar",18,-21.30328,-52.82896,"R. Dep. Júlio César Paulino Maia, 1346","67998042961","https://linktr.ee/ecoenergisolar","","contato@ecoenergisolar.com.br","107804289666747",84,"2026-12"],
+["a13a225f490e","Lemes Beer",1,-21.30162,-52.8295,"Rua José Alves Barroso, N 733","67996061379","","","","102494578504075",92,"2026-12"],
+["c594d6c510b3","Sorveteria Milk Ice",2,-21.30246,-52.82799,"Padre Tadeu, 678","67996530552","","","","328677931301149",92,"2026-12"],
+["be6e9c686642","Papelaria Santa Rita",17,-21.3036,-52.82771,"R. Dep. Júlio César Paulino Maia, 1519","67999643967","","","adailtonribeirosrp@hotmail.com","1684325285177687",80,"2026-12"],
+["9d16ce78bc61","Academia Iron Fitness",6,-21.30227,-52.82833,"","67998512546","","","","1602066333382847",99,"2026-12"],
+["a9cb9b48f304","Satélite de Promoções",11,-21.30176,-52.82934,"Rua Pedro Marcelino de Souza 891","67998465333","","","lucasssvl@gmail.com","383918141753026",77,"2026-12"],
+["f043313de7e1","Escola Especial Agripino Costa Lima",15,-21.30455,-52.83062,"Rua Padre Tadeu Kolodyezck, 424 Predio. Centro","67998537989","","","","",77,"2026-05"],
+["077525d511c4","Lanchonete Da Paz",0,-21.30361,-52.82806,"R. Dep. Júlio César Paulino Maia, 1492","67998272584","","","","1778246659071274",71,"2026-12"],
+["9b3258ad1f95","Floricultura e artigos para presente renascer",17,-21.29937,-52.82533,"Rua Marechal Cândido Mariano Rondon, 694","67999259317","","","","751438118300815",62,"2026-12"],
+["d465aa4a9b2d","Moria Papelaria e Celulares",9,-21.30301,-52.82661,"Av. Julião de Lima Maia, 1580","67999301465","","","","1267892926558205",62,"2026-12"],
+["9833e4cf34ec","lava car veiculos",18,-21.30362,-52.8274,"R. Mal. Cândido Mariano Rondon, 675","67996311414","","","","109455267194635",61,"2026-12"],
+["64ce007ae641","Hotel e Restaurante Alvorada",8,-21.30341,-52.82787,"Rua Deputado Julio Cesar Paulino Maia, 1495","6735911158","","","","474114186110682",95,"2026-12"],
+["b55d189193cc","Padaria Vitana",2,-21.30161,-52.82998,"Av. Julião de Lima Maia, 786","6735911000","","","","834210733435949",91,"2026-12"],
+["4e6fd01d2c4f","Apantaneira",5,-21.30392,-52.82668,"Rua Deputado Julio Cesar Paulino Maia, 1429","6735911170","","","apantaneiraagropecuaria@gmail.com","442643082814823",80,"2026-12"],
+["cebb658ae3f5","Fazenda Estrela do Oeste",5,-21.29821,-52.82397,"Rua Marechal Floriano Peixoto, 771","6735911412","","","","1069271813113885",88,"2026-12"],
+["d78a6786d9fa","Home Fast",14,-21.30395,-52.82681,"R. Dep. Júlio César Paulino Maia, 1617 - Sl 1","67999581001","https://www.homefastsi.com.br/","","homefastsi@gmail.com","104066485641062",94,"2026-12"]
+]);

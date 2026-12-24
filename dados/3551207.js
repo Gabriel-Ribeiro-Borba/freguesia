@@ -1,0 +1,20 @@
+F.receber(3551207,[
+["95d4b2362dc5","Edvaldo barbeiro",3,-23.27587,-49.47466,"Rua José Ribeiro, 271","14997644132","","","edvaldonegrao40@gmail.com","220791752104490",92,"2026-12"],
+["cf668aeab8f0","ProTech Assistência Técnica",16,-23.2723,-49.48186,"R. Tomás Lucente, 254","14998191035","","","protechatendimentoonline@gmail.com","283927358142770",88,"2026-12"],
+["592a77e320c6","Spider Lanches",0,-23.27518,-49.47394,"R. Pedro Alher","14997085776","","","","463869243982700",98,"2026-12"],
+["3189f8376bc1","Valdir Lanches -Sarutaiá",0,-23.27482,-49.47412,"PRAÇA ADOLFO RAMOS DA SILVA","14996591158","","","williamims@hotmail.com","141672375990258",85,"2026-12"],
+["68ee9ebaffe1","Jcom Materiais de Construção",10,-23.27835,-49.47322,"Rua Catarina Milani Malluli, 390","14996580639","","","jcommatcom@terra.com","102528785236915",82,"2026-12"],
+["23ca60d91b17","Helptech assistência tecnica",16,-23.27689,-49.47387,"R. Alfredo Vechia, 93","14997545062","","","","395288977701221",82,"2026-12"],
+["365ea2bd29cb","Barber shop Júnior",3,-23.27491,-49.47528,"R. João Silva, 121","14997336720","","","","396721824282224",77,"2026-12"],
+["5b57b5303f9c","Mp Vendas Produtos Diversos",11,-23.27795,-49.47543,"R. José Martins Gomes","14997664115","","","mpvendasprodutosdiversos@gmail.com","110344751791288",65,"2026-12"],
+["61cf93e0ff8e","Top Fitness Club Atlético Sarutaiá",6,-23.27242,-49.48002,"Rua 13 de maio","14996354234","","","","159033338016564",72,"2026-12"],
+["11b5a45a221c","Celeiro AgroPet",5,-23.27596,-49.47495,"Rua José Ribeiro, 290","14998711505","https://www.instagram.com/_celeiroagropet/","_celeiroagropet","","173696819881617",71,"2026-12"],
+["cdd72f570f41","Becar Automotive",7,-23.27446,-49.47338,"R. Zilda Miguel Martins, 123","14998356245","","","","106587595027916",69,"2026-12"],
+["7d51b97f5d69","Loja Coisas de Casa",10,-23.26863,-49.48106,"R. Adão Freitas de Andrade, 360","14998965448","","","","1875725355976078",61,"2026-12"],
+["1acfa16c8f39","Panificadora Delicias & Sabores",2,-23.27432,-49.47742,"Rua Catarina Milani Malluli, 48","1433871337","","","","1494047894237848",97,"2026-12"],
+["6474b906ae24","Ótica e Relojoaria HR Sarutaiá",12,-23.27539,-49.47822,"Rua Catarina Milani Malluli, 200","1433871317","","","","916334715155883",94,"2026-12"],
+["d2117bc91be4","Pizzaria Planalto",0,-23.27262,-49.48443,"R. Joaquim Franco de Godói, 327","1433871289","","","","1827023834277638",93,"2026-12"],
+["1c25230a0a01","Pedro Pneus",7,-23.27155,-49.48199,"Rua Treze de Maio","1433877192","","","","811454495732491",87,"2026-12"],
+["181168d9f760","Margarida Alher de Goes Emei",15,-23.27414,-49.47646,"Rua Santa Catarina, 51 Rua Centro","1433332018","","","","",77,"2026-07"],
+["0b0467dc52e0","Restaurante Gigabar",0,-23.2761,-49.4742,"Praça Adolfo Ramos da Silva, 68","1433871200","","","","591988224274132",66,"2026-12"]
+]);

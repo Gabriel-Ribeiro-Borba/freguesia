@@ -1,0 +1,21 @@
+F.receber(2615805,[
+["3e884d7bd2ca","Papelaria Santa Clara",17,-8.75305,-37.34401,"Rua Jardim, R. Santa Clara, n°10","87996075683","https://instagram.com/papelariasantaclaraoficial","papelariasantaclaraoficial","papelariasantaclara@hotmail.com","225481700872833",99,"2026-12"],
+["0b6c38e532ba","Loja Real Confecções",9,-8.75464,-37.34091,"R. Sao Jose, 02","87999459110","","","realconfeccoestup@gmail.com","777355809087340",98,"2026-12"],
+["cb2f7fd6b998","Delicatessen Freitas",0,-8.75398,-37.3399,"Praça Cel. José Emídio de Melo, 54","87999434434","","","alex_tupan@hotmail.com","264872603715579",94,"2026-12"],
+["912f869897a1","Drogarias Poupe Já Tupanatinga",12,-8.75445,-37.34043,"Rua Santos Dumont, 15","87999640129","","","","163597911152661",99,"2026-12"],
+["74bb86796a8f","Hotel viana",8,-8.75378,-37.34046,"Praça Cel. José Emilío","87996589256","https://www.instagram.com/hotel_viana01","hotel_viana01","","204344262751672",94,"2026-12"],
+["cd772e1c36fe","Consultório de Fisioterapia Espaço Drª Rosana Barros",4,-8.75433,-37.33936,"Rua Largo do Comércio N 60","87996633550","","","rosanabarroos-@outlook.com","992426994142774",83,"2026-12"],
+["8dc3fb517589","Consultório Odontológico Dra. Thamyres Teixeira",4,-8.75288,-37.34335,"Travessa Jardim Santa Clara, 10","87999843037","","","","1006428906121353",92,"2026-12"],
+["c6c03f8da086","Vitoria Supermercado",11,-8.75506,-37.34023,"R. Sao Jose, 47","87999927039","","","","105484165204737",81,"2026-12"],
+["c9effa18c261","Bar Da Galinha",1,-8.75308,-37.34101,"Sitio Monteiro","87981693795","","","","1309715802457557",81,"2026-12"],
+["921ac3b7fecd","Mix Sorveteria e petiscaria",2,-8.75363,-37.34145,"Rua do Pau d'Arco, 31","87999996393","","","valcleidelima.laura@gmail.com","392403571316624",70,"2026-12"],
+["dd629c2ab803","Afrodite Cosméticos",9,-8.7537,-37.34064,"Rua Santos Dumont","87999511088","","","","355400034795765",79,"2026-12"],
+["01e337938e92","Consultório De Fisioterapia Dra. Lúcia Helena Cavalcante",4,-8.75544,-37.34059,"Rua Arcelino Cursino, 58","87998016858","","","","1473552569640676",77,"2026-12"],
+["4d7044877fee","Ritagomescabeleireira",3,-8.75229,-37.34084,"R. Alto Sao Felix","87996528496","http://wa.me/5587996528496","","","110548441292599",72,"2026-12"],
+["071cddc890ba","Camilla Supermercado",11,-8.75619,-37.33968,"Rua Eleuzina Teixeira, 80","87999117225","","","camillasupermercado@gmail.com","107692131128759",60,"2026-12"],
+["8d17b643ee77","Daniel Calçados",9,-8.7538,-37.34051,"Rua Santos Dumont, 46","87999424643","","","danieltupanatinga@hotmail.com","110085647397517",60,"2026-12"],
+["809787e76daa","Fernando construções",10,-8.75448,-37.33968,"R. Emidio Pereira","87999643625","","","","195580257546939",67,"2026-12"],
+["ec7b797be720","Eletrônica Lenosom",16,-8.75589,-37.33789,"Rua Presidente Kennedy","8738561484","","","","1458366247781150",93,"2026-10"],
+["9d7f2f6fd59a","Gráfica Estilo",18,-8.75318,-37.34038,"Rua Arcelino Cursino, 58","87996146974","http://estilografica.com.br/","","estilocv@bol.com.br","570685282962061",64,"2026-12"],
+["0dedcb814084","Cheia de Charme Boutique",9,-8.74932,-37.34589,"av. 31 de março","87999546261","http://edilmaalves.com.br/","","","1737252866536072",69,"2026-12"]
+]);

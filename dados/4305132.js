@@ -1,0 +1,20 @@
+F.receber(4305132,[
+["19fb0dd0697c","Betina Beskow",4,-29.66621,-52.93412,"Av. Doze de Maio, 314","51991189800","https://www.instagram.com/cirurgiadentistabetinabesko/","cirurgiadentistabetinabesko","tinabeskow@hotmail.com","102025098149238",98,"2026-12"],
+["5faf4e5a8729","Loja Da Mika",9,-29.66582,-52.93433,"Avenida Doze de Maio, 320","51993315112","","","lojadamika@hotmail.com","1800707506807660",95,"2026-12"],
+["c002f2b6ad23","Escritório Müller",13,-29.66868,-52.93323,"Avenida Doze de Maio, 386","51998171353","","","escritoriomuller74@gmail.com","112997563898427",95,"2026-12"],
+["a84d0081eed5","Mi Au Pet Shop",5,-29.66511,-52.93613,"R. Henrique Hubner, nº270","51998802316","","","","545300388997026",99,"2026-12"],
+["ee7929d8f817","Restaurante ServBom Cerro Branco",0,-29.66294,-52.93568,"Avenida 12 de maio","51992076040","","","","665198966892834",94,"2026-12"],
+["c779095b8d81","Refrigeração Cerro Branco",10,-29.66852,-52.93726,"","51996211745","","","refrigeracaocerrobranco@hotmail.com","1641180129474635",93,"2026-12"],
+["ad9b5c500ed6","Farmácia Cerro Branco",12,-29.66641,-52.93484,"","51998220815","","","farmaciacb@hotmail.com","168675407126070",93,"2026-12"],
+["b71112dc743c","Lojas Züge",10,-29.66587,-52.93584,"R. Henrique Hubner, 165","51980518021","","","","1236182963063791",92,"2026-12"],
+["3967395a48d7","Loja de Móveis lange",10,-29.66573,-52.93593,"R. Henrique Hubner, 121","51995540868","","","","1144848112220285",92,"2026-11"],
+["e4cbd969f363","Estilo Infantil",9,-29.6669,-52.93544,"","51993627556","","","vandreiarodriguesdelemos@gmail.com","288003561697700",89,"2026-12"],
+["4e9857990cc1","Andi unhas",3,-29.65973,-52.93676,"Rua Guanabara","51992632348","","","","652861688083357",81,"2026-12"],
+["a5e2d550343b","Salão De Beleza Isane",3,-29.6671,-52.93505,"Rua Henrique Hübner","51996578833","","","","187855111363287",79,"2026-12"],
+["e4ac5261646a","On Digital",16,-29.66583,-52.93429,"Av. Doze de Maio","51992237900","https://www.instagram.com/ondigital.cb/","ondigital.cb","","124211117445018",76,"2026-12"],
+["b99d3373baba","Balneario Tia Zina",0,-29.66772,-52.93557,"Rua Caetan Skolaude, 95","51997199294","","","","773446376019480",63,"2026-12"],
+["8d713e4aabe3","Pousada Varandas da Tia Lili",8,-29.66348,-52.93584,"Av 12 de maio, 615","51994634403","","","rosana@varandas.tur.br","336980582981288",98,"2026-12"],
+["161339597ac2","Super Mercado Sabin",11,-29.66622,-52.93416,"Av. Doze de Maio","5137251044","","","","1944991575553152",97,"2026-12"],
+["a2fada3e588e","Agafarma Cerro Branco",12,-29.66476,-52.93504,"Avenida Doze de Maio, 405","51996347953","http://www.agafarma.com.br/","","","1434869006730989",99,"2026-12"],
+["a0e6df1a0221","Inqs",16,-29.66792,-52.9372,"R. Oscár Lamb","51991237423","http://www.inqs.com.br/","","inqsinformatica@gmail.com","1586897911573688",83,"2026-12"]
+]);

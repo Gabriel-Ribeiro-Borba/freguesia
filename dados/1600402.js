@@ -1,0 +1,20 @@
+F.receber(1600402,[
+["454ca324b1af","Metro Certo Materiais De Construção",10,-0.11338,-51.28587,"R. Veiga Cabral, 316-398","96991361672","https://instagram.com/metrocerto_","metrocerto_","metrocertome@yahoo.com.br","108993208008431",96,"2026-12"],
+["05f7bfd86767","Açaí do Preto",0,-0.11147,-51.28613,"Av: Pedro Aires Aleluia","96991219238","","","acaidopreto60@gmail.com","863290970211933",91,"2026-12"],
+["7e74e1b70c90","Mazagao Modas Fashion",9,-0.11673,-51.28401,"R. Pres. Getúlio Vargas, 109-1071","96991722987","","","mazagao-m.f@hotmail.com","100746251319226",90,"2026-12"],
+["741a23a940d3","Laboratório Bioclin Diagnósticos",12,-0.11353,-51.28569,"R. Veiga Cabral, 929 - A","96991537282","","","bioclin.ap@gmail.com","100155551626874",88,"2026-12"],
+["c5d6731cc100","Centro De Beleza Mulher",3,-0.11662,-51.28651,"R. Veiga Cabral, 1180","96991116309","","","","109528146334467",98,"2026-12"],
+["28eded40fc3f","Hotel Sao Tiago",8,-0.11448,-51.29339,"Av. Intendente Alfredo Pinto","96991468442","","","1313elias@gmail.com","105498824192812",87,"2026-12"],
+["19368056d854","Mercantil Sao Jorge",11,-0.11512,-51.29007,"EM FRENTE AO FÓRUN - Av. Intendente Alfredo Pinto","96991443680","","","msaojorge17@gmail.com","602246656313581",86,"2026-12"],
+["2a0bbeb08c88","Comercial LiDER",11,-0.10647,-51.28629,"Av. 5 de Novembro, 410","96991926626","","","comerciallidermazagao@gmail.com","100684522477327",83,"2026-12"],
+["d0900aad2d50","Ciclo Lima",7,-0.11856,-51.28674,"R. Veiga Cabral","96991983009","","","","882258015131974",84,"2026-12"],
+["4e79276fd860","Pre Esc Tia Iracema da Penha Viana",15,-0.10656,-51.28693,"Rua Santa Rita, 530 Bom Jesus","96991168699","","","","",77,"2026-03"],
+["a8e29c774c21","Esc Familia Agroextrativista do Carvao",15,-0.1967,-51.36627,"Ramal da Queimada, S/N Carvao","96991582002","","","","",77,"2026-03"],
+["816154f27ed8","Esc Familia Agroextrativista do Maraca",15,-0.18135,-51.73104,"Rodovia Macapa - Jari, KM-130, Esc Familia. Vila do Maraca","96991533417","","","","",77,"2026-03"],
+["85423f542d7c","Academia Fit Way silva",6,-0.11967,-51.28689,"R. Veiga Cabral, 1375","96991757155","","","","1703487136636756",74,"2026-12"],
+["66847440af46","Bar Executivo Bier",1,-0.11214,-51.2851,"Rua Veiga Cabral","96991589211","","","amistrong007@gmail.com","109254708618993",61,"2026-12"],
+["a910287e5c03","Bar e Restaurante Alvorada",1,-0.21842,-51.43319,"Travessa Nossa Senhora da Assunção, 110","96991553305","","","","1720730191482660",64,"2026-12"],
+["51f20a1a9147","Pre Esc Tia Raimunda Pureza",15,-0.11648,-51.28649,"Avenida Veiga Cabral, S/N Centro","9632711668","","","","",77,"2026-03"],
+["6e54a1ef168c","Calçadão do Pastel",0,-0.11137,-51.28538,"Rua Veiga Cabral","9632711749","","","","",77,"2026-07"],
+["8e6df85da94c","Pousada Cadan",8,-0.11079,-51.28374,"B: São Tiago - R. Barão do Rio Branco, 161","96991987831","http://pousadacadan.placeweb.site","","","171759166282358",95,"2026-12"]
+]);

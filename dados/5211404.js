@@ -1,0 +1,20 @@
+F.receber(5211404,[
+["47ee5bbe9872","Lanchonete e Restaurante Big House",0,-16.2022,-49.60113,"Av. Euripedes Ferreira de Assis","62991114440","","","jaquemoraismorais@hotmail.com","1161130533977134",100,"2026-12"],
+["32e45612e8cc","Fênix Saúde Odontologia",4,-16.20227,-49.60348,"Praça Ilete Bueno, Quadra 30, Lote 19, Centro","62986365721","","","fsaudeodontologia@gmail.com","142886505579128",79,"2026-12"],
+["85313cb18c8b","Kiosque Sabor da Terra",2,-16.12885,-49.6495,"GO-070, km 70","62999925898","","","","1710885319230013",85,"2026-12"],
+["72a1380b5ce5","Super 10 Supermercados",11,-16.19791,-49.60428,"Av. Eurípedes Ferreira de Assis","62991608107","","","","103778736114586",73,"2026-12"],
+["e75e2f599bbe","Bem Feitinho Bar e Espetinhos",1,-16.20237,-49.6049,"Avenida Cruzeiro do Sul, 60","62992169065","","","","1409338045830944",71,"2026-12"],
+["6a480c1e947a","Supermarket Father and Son",11,-16.20441,-49.60604,"R. Ezequiel Lino, 356","6233781558","","","","107396897411341",96,"2026-12"],
+["9a1817a255bc","Restaurante Sinhá Rosa",0,-16.2055,-49.5975,"GO-070, km 59","6233781287","","","","1176568085767000",93,"2026-12"],
+["fb37008da3a8","Agroforte LTDA",5,-16.20114,-49.60476,"Rua Porto Alegre, 30","6233781407","","","agroforte-ltda@hotmail.com","132074640246100",83,"2026-12"],
+["366df26a4228","Cmei Heliugo Cardoso de Souza",15,-16.20785,-49.60247,"Rua Avenida D Esquina Com Avenida Vidal Alves Pereira, 00 Cruzeiro do","6233781230","","","","",77,"2026-03"],
+["5ebed4e59859","Escolinha Pequeno Principe",15,-16.20502,-49.60818,"Rua Ezequiel Lino, 571 qd 39 A lt 03. CENTRAL","6233781567","","","","",77,"2026-03"],
+["a891f945556e","Almeida Tecidos",9,-16.20227,-49.60348,"Pc Ilete Bueno, 17 - S Central, Itauçu - GO","6233781285","","","","1795725337406818",64,"2026-12"],
+["6d67059cfec0","Pepper Moda Íntima",9,-16.2023,-49.60142,"Av. Eurípedes Ferreira de Assis, 1185-1305","62993514801","http://www.negocioperto.com/peppermodaintima/","","peppermodaintima@gmail.com","867114163371467",99,"2026-12"],
+["daa410c0e1d7","Brittos Lanchonete",0,-16.20197,-49.60158,"Av. Eurípedes Ferreira de Assis, 870 - GO 070","62999109453","https://brittoslanchonete.com.br/cardapio","","brittosgo070@gmail.com","510721339433864",97,"2026-12"],
+["50386896f96d","Ana Julia Moda Intima",9,-16.19802,-49.60459,"Av. Eurípedes Ferreira de Assis","62991484338","http://www.anajuliamodaintima.com/","","clovisjrhank@hotmail.com","104814805705871",85,"2026-12"],
+["1881b6fa8015","Tuconte Cafe com Arte",2,-16.20284,-49.60081,"Av. Eurípedes Ferreira de Assis, nº 1400","62998479420","http://negocioperto.com/tuconte/","","trezehamburgueria@yahoo.com.br","756068854856210",69,"2026-12"],
+["7de776e3efd6","Lanchonete Bambuí",0,-16.20399,-49.59931,"Av. Eurípedes Ferreira de Assis","6233782269","http://www.lanchonetebambui.com.br/","","bambuilanches@hotmail.com","359126340925577",99,"2026-12"],
+["38812e62befc","CIC Contabilidade",13,-16.20097,-49.60625,"R. Miguel Freire, 122-230","6233782401","http://www.ciccontabilidade.com/","","contato@ciccontabilidade.com","100446359712760",91,"2026-12"],
+["d393dfded30e","Lanchonete Porta Aberta",0,-16.20496,-49.59819,"Av. Eurípedes Ferreira de Assis, 176","6233781227","http://lanchoneteportaaberta1.placeweb.site/","","","1988233181458559",98,"2026-12"]
+]);

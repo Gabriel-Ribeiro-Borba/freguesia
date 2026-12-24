@@ -1,0 +1,23 @@
+F.receber(2929602,[
+["35139139c48d","Ótica Fernandes Sapeaçú",12,-12.73082,-39.1857,"Rua Orlando Souza, 40","75997103171","","","oticafernandes.sape@gmail.com","325675790639331",95,"2026-12"],
+["838e2de66eb6","Rancho Hugo Serra",8,-12.74455,-39.17828,"Rancho Hugo Serra, 459","75981060500","","","brunonatan@hotmail.com","1757622567877015",94,"2026-12"],
+["cf6bf73d7630","Espaço Chácara Dos Menezes",18,-12.73321,-39.19057,"Rua Gustavo de Menezes, 0","75982836559","https://instagram.com/chacaradosmenezes","chacaradosmenezes","","981864738644167",99,"2026-12"],
+["eb020ebbde51","Salão Ciça Manicure",3,-12.735,-39.19542,"Rua heraldo, R. Tinoco","75981090648","","","","429094280804342",90,"2026-12"],
+["95bfb7e68fc8","Branca Modas",9,-12.73168,-39.18747,"","75999226390","https://api.whatsapp.com/send","","beatrice.b.lima@hotmail.com","103580604795944",90,"2026-12"],
+["f0bcc66a97d3","Studio Rayla Lopes",3,-12.7308,-39.18703,"Praça do Mercado, n° 60","75981768103","https://www.instagram.com/invites/contact/","invites","studioraylalopes@gmail.com","102263589108573",74,"2026-12"],
+["d152224681d0","Verona Guerra Advocacia",13,-12.72849,-39.18468,"R. Zoila Zulmira Reis, 54","75981053498","","","veronaguerra@hotmail.com","201089893091417",73,"2026-12"],
+["05e586120eab","Lv modas",9,-12.73095,-39.18703,"municipal 08 - Praça do Mercado","75981298511","","","lvmodas@hotmail.com","677749002236476",72,"2026-12"],
+["a6bc3c8b0d0a","Espaço Fisio Vida",4,-12.72908,-39.18393,"R. Ubaldino de Assis, 254, 44530-000","75997101808","","","","203228450431829",82,"2026-12"],
+["f9b4e65443ce","Creche Maria de Nazare",15,-12.72869,-39.18683,"Rua Joaquim Barreto de Araujo","75981593334","","","","",77,"2026-03"],
+["f64f4985f463","Pizzaria Emanuel",0,-12.73223,-39.18671,"","71996862853","","","","1665575770404044",87,"2026-12"],
+["28a299c4f6d3","AdilsonCabeleireiro",3,-12.73116,-39.18524,"R. Quinze de Novembro, 19","75981492557","","","","125854277967482",63,"2026-12"],
+["705f4558de29","FAcademia Bella Vista",6,-12.73205,-39.1883,"R. Quinze de Novembro, 330","7536272414","","","rosarithiago@gmail.com","185415901649000",98,"2026-12"],
+["88c7b76d737e","Supermercado Confiança Ltda",11,-12.73199,-39.18659,"Rua 15 Novembro, 163","7536272210","","","superconfianca.rh@gmail.com","566140870140460",83,"2026-12"],
+["9cbfbd96678d","Sobral Materiais para Construção",10,-12.73189,-39.18779,"Rua Professora Lucília Gerard","7536272445","","","sobralmpc@hotmail.com","174671242656789",79,"2026-12"],
+["a86831e09a10","Farmácia Castro Alves",12,-12.73129,-39.18701,"R. Trajano de Andrade, 284","7536272132","","","","186055158982071",88,"2026-12"],
+["9a5cd8c50a3b","Tende Tudo",17,-12.73179,-39.18759,"Professora Lucíla Gerard","7536272054","","","","945011182029750",83,"2026-12"],
+["e418c09efca2","Escolinha Piu Piu",15,-12.73137,-39.18628,"Travessa Xv de Novembro, Sn Centro","7536272172","","","","",77,"2026-03"],
+["31edb6cf9a5c","L & L Calçados",9,-12.73044,-39.18361,"RUA CORONEL TRAJANO ANDRADE ( AO LADO BANCO DO BRASIL )","7536272646","","","llcalcados01@hotmail.com","575571805859209",66,"2026-12"],
+["35ff810ee341","Farmácia Sapeaçu",12,-12.73214,-39.18823,"R. Prof. Lucíla, Gerard , 313","7536272042","","","farmaciasapeacu@gmail.com","2400104946921665",65,"2026-12"],
+["41e9e767821e","Panificadora e Lanchonete Q Massa",2,-12.72761,-39.18188,"Praça J. J. Seabra, 9","7536272101","","","","209969229383321",65,"2026-12"]
+]);

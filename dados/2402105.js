@@ -1,0 +1,20 @@
+F.receber(2402105,[
+["97972c5af807","AgroCampoCR",10,-6.2164,-36.1749,"Sítio Ramal, 34","84987286646","","","agrocampocr@hotmail.com","100811442740017",94,"2026-12"],
+["4fb655c51916","SOS Assistencia Tecnica em Informatica",16,-6.2401,-36.18257,"R. Cel. Severino Bezerra, 102","84987194930","","","erizelto@hotmail.com","1838859553005451",89,"2026-12"],
+["424749dfd51e","Ótica Jamil",12,-6.23549,-36.1807,"R. das Aroeiras, 46","84988537909","","","","128567300979978",99,"2026-12"],
+["37fbba4c84ab","Waldyr Barbershop",3,-6.24319,-36.18454,"R. Pres. Vagas","84988900448","","","","650655611939029",97,"2026-12"],
+["d5d6357f3e9c","Clinaff - Clínica Francisco Anominondas Filho",3,-6.24493,-36.18473,"Rua Otacílio José dos Santos","84987868605","","","clinaffcr@hotmail.com","726689874189026",81,"2026-12"],
+["83fe4a6ad2a2","Telma Variedades",9,-6.23401,-36.18039,"rua dos araçais 26\\n\\n","64987643066","","","","102858064745204",90,"2026-12"],
+["1e4ba7564174","Gk Pneus E Autopeças",7,-6.20417,-36.19274,"BR-226","84987147237","https://instagram.com/gk_pneus","gk_pneus","","103567401897593",90,"2026-12"],
+["f37f489bddc5","Barbearia Jeferson Barber",3,-6.24531,-36.18311,"R. Francisco Justino da Silva, 22","84987039053","","","","100153105059291",85,"2026-12"],
+["9e2cf5fbab6e","R&R Construções",10,-6.24213,-36.18408,"Av. Sen. Joao Camara, 250","84987069790","","","rerconstrucoes@hotmail.com","2267125256859296",71,"2026-12"],
+["863085b75e6e","Ladejane Perfumaria",9,-6.24051,-36.18251,"R. Cipriano Pacheco da Silva","84987406849","https://www.instagram.com/ladejaneperfumaria","ladejaneperfumaria","","322291638221690",67,"2026-12"],
+["dff65e448fe6","Mercadinho do Neto",11,-6.24183,-36.18334,"","84987021162","","","","789486197834091",76,"2026-12"],
+["a53b4ec5110a","Mercadinho do Eliel",11,-6.24285,-36.1843,"R. Dr. Jose Borges de Oliveira, 60","84988916596","","","","581837358868015",65,"2026-12"],
+["9063d71c40f2","Pousada Serrana",8,-6.23507,-36.18148,"","84988840493","","","","103395725267688",64,"2026-12"],
+["5c2863d94533","Panificadora Serrana",2,-6.23517,-36.18123,"Rua das Manicobas 121 cj Lauro Maia","8432320230","","","panificadoraserrana10@gmail.com","101946361204850",93,"2026-12"],
+["02353aadb0aa","Academia Movimente-se",6,-6.24286,-36.18417,"R. Dr. Jose Borges de Oliveira","84986209286","http://academiamovimentese2.placeweb.site","","","1657368547884511",98,"2026-12"],
+["952324d5e516","Pizzaria Sabor do Campo",0,-6.24179,-36.18277,"Avenida Senador João Camara 68 Jd Valo Velho","84988825069","http://pizzariasabordocampo1.placeweb.site","","","124707917726285",88,"2026-12"],
+["0aeeffdda18b","EF Soluções Empresariais",13,-6.23514,-36.18143,"R. Adauto Ferreira da Rocha, 146","84987045059","http://www.efsolucoesempresariais.com/","","escritorioefcr@gmail.com","104086122532847",74,"2026-12"],
+["d624504de1c7","Len's Variedades",17,-6.24269,-36.18368,"Rua Presidente Vargas, 15","84988691817","http://hotmail.com/","","","1386961511615697",79,"2026-12"]
+]);

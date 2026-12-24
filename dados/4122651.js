@@ -1,0 +1,23 @@
+F.receber(4122651,[
+["e52958a61340","Auto serviço Rosário",7,-24.2575,-51.25705,"Posto novo millenio - R. Alvina Barreto Pereira, 18","43996827162","","","salatiellealrocha077@gmail.com","1547094685528328",94,"2026-12"],
+["eec8b6690df0","Reche Odontologia",4,-24.3194,-51.31219,"Av. Rio Branco","43996406284","","","odontologia_reche@hotmail.com","1442094802748262",87,"2026-12"],
+["1f083b2e96cb","Ducattão supermercado",11,-24.25556,-51.25042,"PR-082, 144","43996675708","","","","103310688803036",96,"2026-12"],
+["1e29800690ad","Vanessa Monteiro Outlet",9,-24.25578,-51.24986,"Av. Curitiba","43999788909","","","","107275207663104",95,"2026-12"],
+["fe1b0b265136","Farmácia e Laboratório Rosário",12,-24.2552,-51.24998,"Rua Cornélio Procópio, 583","43999121206","","","","435523539905880",94,"2026-12"],
+["fc73946b85e5","Hotel E Restaurante Dona Chica",8,-24.25472,-51.25314,"Av. São Paulo, 262","43984770725","","","donachicahotelerestaurante@gmail.com","104072491134872",84,"2026-12"],
+["95d8bc6cf39a","Studio Maria Luiza",3,-24.25509,-51.25189,"Rua Cornélio Procópio, 583","43984772386","","","","208966542942948",92,"2026-12"],
+["4610aecd7c06","Loja bella moça",9,-24.25712,-51.25019,"R. Cornélio Procópio, 499","43996081935","","","","105557171591875",85,"2026-12"],
+["56f15ef595ea","Barberia Lorena Magrin",3,-24.25347,-51.25135,"R. Antônina","43984938646","","","","100683808681174",78,"2026-12"],
+["79d95ce2250f","Consultorio veterinario Sao Francisco",5,-24.25542,-51.24817,"R. Rio Grande do Sul","43999787483","","","","101051862298160",74,"2026-12"],
+["7fe03217dd19","Cantinho Oba-Oba",0,-24.25541,-51.25112,"PR-082","43996330919","","","","2273798939554728",64,"2026-12"],
+["4ccc2b7cef95","Casa Progresso",11,-24.25437,-51.2511,"R. Ivaipora, 115","4334651243","https://wa.me/message/ztd4dfpwsm5ce1","","casaprogresso.info@gmail.com","1981104565464290",93,"2026-12"],
+["93d9b1b4e5d4","PARDAL home center",10,-24.25509,-51.25208,"Av. São Paulo, 150","4334651053","","","homecenterrosario@gmail.com","100539744942373",93,"2026-12"],
+["2ac1d5dc8dd9","Farmácia Enzo Farma",12,-24.25561,-51.25051,"R. Mato Grosso, 128","4334651005","","","","1592436050985552",96,"2026-12"],
+["f9fe1695c572","Dona Lourdes Supermercado",11,-24.25523,-51.24993,"Av. Curitiba, 534","4334651704","","","","145832556073299",94,"2026-12"],
+["5093b203a65a","Panificadora e Confeitaria Pandelícia",2,-24.25592,-51.25086,"Rua Cornélio Procópio, 505","4334651836","","","","150518395139930",89,"2026-12"],
+["edc2e9e7f7f6","Nalva Confecções",9,-24.25542,-51.24989,"Av. Curitiba, 520","4334651444","","","","298830573826268",84,"2026-12"],
+["a18519521c8b","Mina Antunes Ribeiro CME I",15,-24.25459,-51.25195,"Ana Benedita de Jesus Ribeiro, 114","4334651793","","","","",77,"2026-03"],
+["8c226872a29d","Rosario do Ivai e Ei Ef Mod Ed Esp",15,-24.25931,-51.24893,"Rua Arapongas, 96","4334651217","","","","",77,"2026-03"],
+["179d2d3a1a8e","Hamburgueria e Choperia Pointer",0,-24.2556,-51.25063,"Rua Mato Grosso, 112","43996550272","https://hamburgueria-e-choperia-pointer.ola.click/","","hcpoiinter@gmail.com","108960593916141",99,"2026-12"],
+["9f8ccac48033","Hotel Gelaguela",8,-24.25579,-51.25105,"Rua Mato Grosso, 64","4334651240","http://hotelerestaurantegelagoela.placeweb.site","","","540263012757714",81,"2026-12"]
+]);

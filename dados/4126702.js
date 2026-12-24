@@ -1,0 +1,20 @@
+F.receber(4126702,[
+["accd13337e3a","Auto Center Andrescar",7,-23.19992,-52.5026,"Rua : Estevan Isnaldo Delgado 1170","44991045377","","","andrescarls@hotmail.com","363688207564358",99,"2026-12"],
+["9c987e56a373","TOPO Informatica E Papelaria",17,-23.20466,-52.50806,"Avenida Paraná, 2162","44991347091","https://www.instagram.com/topopapelaria","topopapelaria","topoimpressoes@gmail.com","314339988596829",99,"2026-12"],
+["fe5d2fb9e94a","Studio Hair Sidinea Bofeti",3,-23.19684,-52.49715,"R. Eng. Rebouças, 1261","44991460874","","","sidineabofeti@gmail.com","106138851844445",96,"2026-12"],
+["f26d6b225716","Barbearia Don Markao",3,-23.19844,-52.50073,"Avenida Paraná","44991292071","https://www.instagram.com/markuscauneto/","markuscauneto","markuscauneto123@gmail.com","226839218128596",91,"2026-12"],
+["4360f20eec54","Farmácia Vita Farma",12,-23.20049,-52.50212,"Av. Paraná, 2.162, sala lateral","44991254293","","","","1437381643147084",97,"2026-12"],
+["6abb956812cc","Açougue e Mini Mercado Garrido",11,-23.20072,-52.5018,"Av. Paraná, sn","44991560279","","","","160953157891551",96,"2026-12"],
+["074b417f650f","K-rabina's Beer",1,-23.1996,-52.49667,"Av. Eng. Keler, 226","44991635217","","","","1470291713029538",93,"2026-12"],
+["99c8f1db6e11","Espaço Dani Costa",3,-23.19534,-52.49817,"R. Eng. Rebouças, 1222","44991066077","","","","1927112944032816",91,"2026-12"],
+["334265d80ac9","Mega Byte Lanches",0,-23.19967,-52.50093,"","44991161404","","","","251242512093610",96,"2026-12"],
+["f03ca8d57d51","Panificadora Doce Aroma",2,-23.19647,-52.49615,"Av. Paraná, 1325","44991376564","","","","1358637557489777",81,"2026-12"],
+["4a5a6d1968a3","Looks Perfeitos",9,-23.20198,-52.50421,"Rua Manoel Ribas 804","44991040748","","","loana.22rg@hotmail.com","1661589604069608",67,"2026-11"],
+["68fa307431cf","Espaço Amanda Osipov",3,-23.19437,-52.49319,"Rua Marechal Cândido Rondon 1147","44999481233","","","","738801782902653",71,"2026-12"],
+["eedb4ee3c274","Recanto Tamboara",18,-23.20508,-52.49767,"","4434601661","","","","195723500874567",95,"2026-12"],
+["fae6b434cb72","Idalba Abreu Pierin e Ei Ef Mod Ed Esp",15,-23.19457,-52.49635,"Rua Engenheiro Francisco Beltrao, 1414","4434601360","","","","",77,"2026-03"],
+["a617ac2614ba","Simoni CME I",15,-23.20396,-52.50489,"Rua Mal Floriano Peixoto, 2244","4434601522","","","","",77,"2026-03"],
+["edc55eabbd49","Cabana Do Vinho",0,-23.19899,-52.49926,"Rod. Mário Antonio de Lima, 1585-1599","4434601580","","","","802862613094877",68,"2026-12"],
+["ade68867f503","Supermercado .Pluss",11,-23.20197,-52.5042,"Avenida Paraná, 1476","4434601694","","","","103492062607301",65,"2026-12"],
+["23c66ea7e631","Princesa Calçados",9,-23.20294,-52.50489,"Avenida Paraná, 1801","4434601231","","","","526248690811441",61,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(3167806,[
+["d995185d0b6b","Pousada Solar das Montanhas",8,-22.06295,-45.04634,"R. Alexandre Pinto, 26","35991278562","","","atendimento.solardasmontanhas@gmail.com","364682866933212",99,"2026-12"],
+["f6f9f7352714","Banho E Tosa Animal Feliz",5,-22.06063,-45.04664,"R. Alexandre Pinto, 229","35991424726","","","magnomesquita@hotmail.com","1526619800884260",96,"2026-12"],
+["eec33da85a6f","Estação Supermercado",11,-22.05908,-45.04523,"Rua Professora Rosinha M. Ferreira, 17","35991746592","","","estacaosupermercado19@gmail.com","108102747636378",90,"2026-12"],
+["1223fa6129ec","Fábrica de Móveis São Cosme e Damião",10,-22.05903,-45.04465,"Rua Professora Rosina Magalhães de Ferreira N","35998957776","","","","471443420267883",94,"2026-12"],
+["09b229e39842","HOT DOG Renatinho",0,-22.05918,-45.04315,"Rua Manoel Guimarães, 400","35992635607","https://wa.me/553592635607","","re90nato@hotmail.com","108332643869836",81,"2026-12"],
+["bc5b4efb5cc5","RevêDpvat Prev",13,-22.05943,-45.04386,"Caixa Postal n°08","35999931373","http://linktr.ee/revedpvat","","adv.aida.adv@gmail.com","110116495131199",81,"2026-12"],
+["86b5b2855887","Motel JR",8,-22.05943,-45.04386,"Endereço: MGC-383","35998928104","","","","108036622265045",80,"2026-12"],
+["fbe7ddd88c36","Bar Lanchonete e Restaurante Bico da Pedra",1,-22.05941,-45.04013,"Rua Conego José Borges Maia, 43","35988869088","","","","920219698022852",76,"2026-12"],
+["cb739176c8a3","Nova Casa Materiais para Construcao",10,-22.05907,-45.04533,"R. José Afonso de Souza, 78","35991766175","","","","374216346409556",75,"2026-12"],
+["d9ebf8e813cd","Cia do Alho",11,-22.05029,-45.04548,"R. Justo Antônio Maciel, 217","35997673765","","","","470206949509082",61,"2026-12"],
+["34047e6c0159","Andréa Rada - estética, saúde e emagrecimento",3,-22.06224,-45.04742,"Rua Maria Francisca de Carvalho, 113","35988551322","","","contato@andrearada.com.br","1419786524911668",69,"2026-12"],
+["11f48b549a03","Adailton Matias de Paiva",13,-22.05905,-45.04263,"R. Manoel Guimarães, 462","3533331207","","","adailtonmatias@uol.com.br","100120341423879",93,"2026-12"],
+["a9a4c95707a9","Centro de Educ Inf Sta Beatriz",15,-22.06181,-45.04791,"Rua Maria Francisca de Carvalho, 185 Predio Escolar. Centro","3533331178","","","","",77,"2026-03"],
+["eac369db57ac","Apae Esc Conego José Borges Maia",15,-22.06194,-45.04801,"Rua Maria Franciscade Carvalho, 195 Predio. Centro","3533331477","","","","",77,"2026-03"],
+["96e626bdd57b","Big burg lanches",0,-22.06135,-45.04576,"Rua Alexandre Pinto, 169","3533331684","","","","509525592522995",64,"2026-12"],
+["a5706e1db0df","Pousada Doce Recanto",8,-22.04784,-45.04345,"R. José Ambrósio Filho, 0","35997720276","http://www.pousadadocerecanto.com.br/","","","535731133234970",99,"2026-12"],
+["e4a480a230b2","Croma",9,-22.05888,-45.04815,"Rua Rafael da Silva Costa, 106","35991201234","http://cromaofc.com.br/","","atendimento@cromaofc.com.br","103578752324679",67,"2026-12"],
+["842deb774db0","Val Di Fiemme",11,-22.0667,-45.05001,"Casa da Fazenda, Rua Professora Rosinha M. Ferreira, 43","35998903438","http://www.valdifiemme.com.br/","","marinvicentemz@gmail.com","556900684336174",64,"2026-12"]
+]);

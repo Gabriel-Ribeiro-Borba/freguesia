@@ -1,0 +1,22 @@
+F.receber(4101309,[
+["4c39564b2827","Loja da Taci",10,-25.9865,-50.19615,"Machiavelli - Av. Reinaldo Machiaveli, N°: 328","42988348502","https://www.instagram.com/lojadataciutilidades","lojadataciutilidades","irineu.wolochen@hotmail.com","205505979941822",99,"2026-12"],
+["284f7e8a2f7e","Camila Embelezamentos",3,-25.9843,-50.19706,"R. Edgar Train Schafhauser, 391 - sala 2","47988358597","","","camilla.collaco2@gmail.com","674464472968179",98,"2026-12"],
+["29aca2067c04","Loja Aparecida",9,-25.98409,-50.19853,"Rua Amálio Ferreira da Silva, 360","42998523363","","","lojaoaparecida@gmail.com","446499938846288",97,"2026-12"],
+["0361fbca6008","Empório d Olinto - Produtos Naturais",11,-25.9868,-50.19752,"Rua Gasparina Simas Milleo, 210","42988071152","","","emporiodeolinto@hotmail.com","104520335140528",96,"2026-12"],
+["70144137b0af","Maxifarma - Antônio Olinto",12,-25.9867,-50.19655,"AV. REINALDO MACHIAVELLI, Nº88.","42988380935","","","farmalinto@outlook.com","1845921085736356",93,"2026-12"],
+["0bcc539fe007","Km-kotarski Motos",11,-25.98355,-50.1972,"pr 281","42988219884","","","jonaskotarskimotos992@gmail.com","1672992502774170",91,"2026-10"],
+["ded0b170e84f","Vini Bikes e Acessorios",7,-25.98649,-50.19593,"AV Reinaldo F Machiavelli","42988029294","","","vinibikes2018@outlook.com","106235348109998",82,"2026-12"],
+["f4025d8e47e2","Hotel e Restaurante Cordeiro",8,-25.98521,-50.19851,"Rua Gasparina Simas Milleo, 225","42988335851","","","","704997489558714",91,"2026-12"],
+["418244d27df1","Rancho do Zé Imbuial",1,-25.9833,-50.2,"Imbuial Antônio Olinto","42988616444","","","","877981278927010",90,"2026-12"],
+["da7e35f9be73","GE Lanches&Confeitaria",2,-25.98499,-50.20055,"R. Adélino Cordeiro","42988649405","","","","112269848120885",88,"2026-12"],
+["f323c9de3f24","Lava Car Lagoa da Cruz",7,-25.93421,-50.20681,"Rodovia João Francisco Siqueira, 4","42988690197","","","lagoadacruzlavacar@gmail.com","267442257534034",73,"2026-10"],
+["79d1194f18db","Nossa Senhora dos Corais",2,-25.98678,-50.19672,"Av. Reinaldo Machiaveli, Antônio Olinto - PR, 83980-000. PedidosWpp&(4","42999357326","","","","106244024489157",83,"2026-12"],
+["e4859caff50c","W&A Calçados",9,-25.98602,-50.19825,"R. Profa. Ernestina W da Silveira","41991535983","","","","106683145536635",82,"2026-10"],
+["fc977bff2945","Autoescola Antônio Olinto",15,-25.9358,-50.20703,"Rod João Francisco Siqueira","42988677909","","","cfcantonioolinto@gmail.com","130131246846008",69,"2026-12"],
+["43a4cb11ffd8","JM Distribuidora De Bebidas",11,-25.90289,-50.2206,"Rodovia João Francisco Siqueira","42988288157","","","","1625903861036738",69,"2026-12"],
+["fd9e5a40f41c","Mercado e Açougue JeM",11,-25.90097,-50.22105,"","42988692577","","","","111767414063176",62,"2026-11"],
+["5ec346c1a308","Maia Odontologia",4,-25.98615,-50.19825,"Rua Julieta Mayer Guimarães, 343","4235331512","","","","669988156411043",99,"2026-12"],
+["cc84329afa18","Oficina e Autopeças GM",7,-25.98341,-50.19847,"R. Adir F Machiaveli, 17","4235331506","","","gm.altp@hotmail.com","1837036773243143",78,"2026-12"],
+["2265a360e27d","Raio de Sol e Ei Ef Mod Ed Esp",15,-25.9859,-50.19572,"Rua Reinaldo Machiavelli, 708 an 000tônio Olinto","4235331475","","","","",77,"2026-03"],
+["a2ea0626a5b8","Comercial Lagoa",11,-25.98137,-50.19751,"Rod. Pr-281 Km 02","4235335028","","","","579107945584898",60,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(4213351,[
+["70f0070f58ad","La Casa Della Pizza",0,-27.15902,-50.46834,"R. Anercindo da Silva Calomeno, 213","49991139637","http://api.whatsapp.com/send","","","567442173764067",99,"2026-12"],
+["78ac75d2362b","Osiris Pastelaria",0,-27.15899,-50.4653,"Br 116, km 166 - Ao lado Banco do Brasil","49991316007","","","","351543349051514",97,"2026-11"],
+["b16ee342676f","Loja Mais Bonita",9,-27.16124,-50.47002,"Rua Santa Catarina","49991045913","","","andreiapereira2006@hotmail.com","965571826936066",82,"2026-12"],
+["0744bf457927","Recanto Dona Polva",0,-27.16028,-50.46759,"","49999408503","","","recantodonapolva@gmail.com","120089259899230",87,"2026-12"],
+["98c44cced38f","ALK Lavação",18,-27.16072,-50.46837,"Rua: Santa Catarina","49991869376","","","kainan26@hotmail.com","111931257138693",72,"2026-12"],
+["5c631c07d8fa","França Barbearia",3,-27.15917,-50.46544,"","49991684570","","","barbershoplucasfranca@gmail.com","107133834807319",81,"2026-12"],
+["cf8674560f9e","Agropecuária Amigos de Patas",5,-27.16383,-50.46717,"Rua: Pedro Antônio Casagrande","49991337750","","","amigosdepatas2017@hotmail.com","146156732604412",69,"2026-12"],
+["08a3368e5f82","Pousada Rural Gralha Azul",8,-27.35686,-50.38594,"Estr. Geral Faxinalzinho S/N S N","49991246722","","","","1765167970444224",77,"2026-12"],
+["5335f9f324fe","Ponte do Trigo Panificadora",2,-27.16599,-50.47068,"Avenida São Francisco","61994118993","","","pontedotrigo@gmail.com","152487607945241",60,"2026-12"],
+["0578fc177854","Restaurante e Conveniência Bom Café",2,-27.15852,-50.4664,"BR-116, km 166","49991136382","https://instagram.com/bomcoffe","bomcoffe","","102082371529142",70,"2026-12"],
+["58969a771370","JLTech Soluções Tecnológicas",16,-27.16147,-50.4705,"R. Santa Catarina, nº 427","49991184338","","","contato@jltechsolucoestecnologicas.com.br","524940510953707",83,"2026-12"],
+["8be593336d96","Supermercado Terral",11,-27.16172,-50.47094,"R. Luís Rauen, 242","4931911977","","","terraladm@gmail.com","414081652034892",97,"2026-12"],
+["513de15fced7","BOM JESUS Supermercado",11,-27.16171,-50.46876,"Rua Nossa Senhora da Luz, 308","4932541111","","","comercialcalomeno@gmail.com","1597658383882365",93,"2026-12"],
+["efc070edf89b","O Baratão Pan",9,-27.16461,-50.46811,"Av. Anercindo da silva Calomeno - sala 36","4932541009","","","","727139337398265",79,"2026-12"],
+["93fdc757f33a","Cei Tia Rose",15,-27.15628,-50.46745,"30 de Marco, 552 Sao Sebastiao","4932541480","","","","",77,"2026-03"],
+["db4ffb56ac06","baytacas bar",1,-27.16447,-50.46793,"R. João da Silva Calomeno","4932541242","","","","972943366115981",75,"2026-12"],
+["c3b6048d108c","Gele's Lanches",0,-27.16159,-50.46849,"R. Nossa Sra. da Luz, 313","49991816973","https://pedir.delivery/app/geleslanches/menu","","","100731798652448",89,"2026-12"],
+["f97d40d9419c","Softgraf Eletrônicos Ltda.",10,-27.16402,-50.46809,"Rua João da Silva Calomeno, 222","4932541205","http://www.softgraf.net/","","softgraf@softgraf.net","1478446622398208",68,"2026-12"],
+["56d614aa58f7","Comercio de Madeiras Norte Pontealtense",10,-27.16274,-50.46823,"R. João da Silva Calomeno, 250","4932541192","http://comerciodemadeirasnortepontealtense.placeweb.site","","","438548139669971",74,"2026-12"],
+["1672b4bd078a","Supermercado Limaster",11,-27.16162,-50.46685,"R. Nossa Sra. da Luz, 283","4932541230","http://supermercadolimaster.placeweb.site","","","876905019085646",72,"2026-12"]
+]);

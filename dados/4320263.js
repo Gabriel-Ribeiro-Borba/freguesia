@@ -1,0 +1,20 @@
+F.receber(4320263,[
+["ef0e40f1f2f1","Compucell AssistÊNcia TÉCnica",16,-29.34369,-52.97988,"R. Angelico Carniel, N° 207","51996417233","https://www.facebook.com/compucellsegredo1/","","joel.batera34@gmail.com","105010944561843",100,"2026-12"],
+["8db1bd35f822","Loja Edemilson Antenas",16,-29.34222,-52.97934,"R. Padre João Pasa, 41","51980348381","","","edemilsonantenas@gmail.com","523406108140686",99,"2026-12"],
+["4469df6023b8","Escritorio de Advocacia Monica Fischborn",13,-29.34433,-52.98179,"R. Angelico Carniel","51995510749","","","monicafischborn@gmail.com","2311119865645693",97,"2026-12"],
+["7228c8a41162","AgroCred Contábil Contabilidade e Projetos Rurais",13,-29.34102,-52.9804,"R. dos Imigrantes","51995950844","https://linktr.ee/CertificadosDigitais","","agrocredcontabil20@gmail.com","106936867752846",97,"2026-12"],
+["378542563e19","Supermercado Letícia Redefort",11,-29.34242,-52.97787,"Rua dos Imigrantes, 885","51998156191","","","mercadoleticia@yahoo.com.br","104305768971285",94,"2026-12"],
+["ec73784ac9f4","Farmácia Associadas Segredo",12,-29.34203,-52.97923,"R. dos Imigrantes","51996708223","","","","484346251735757",97,"2026-12"],
+["ca52e3ca0960","PC Lancheria - Bela Vista.",0,-29.27309,-52.93108,"Bela Vista","51995842218","","","cesaroliveira34@yahoo.com.br","372316766892339",84,"2026-12"],
+["69e54af7f806","Zago Estúdio Automotivo",7,-29.34215,-52.97842,"R. dos Imigrantes","51999416943","","","leonaatam13@gmail.com","430671560131774",83,"2026-12"],
+["22bd6324c048","Kaká Kids Segredo",9,-29.34232,-52.98169,"Rua Augusto P. Marion, 284","51999306106","https://wa.me/51999306106","","naiarapaulinha@yahoo.com.br","247001255713647",83,"2026-12"],
+["d886b2e57ba9","Gh Fitness Academia",6,-29.34638,-52.98022,"Avenida Hugo Bavaresco, 375","55999633816","","","","120138106240720",87,"2026-12"],
+["f53e2d4d637a","Sabor Supremo",0,-29.34182,-52.97906,"Rua dos Imigrantes","51997089087","","","","745342035507947",87,"2026-12"],
+["b92080875049","Ferrari Motos",7,-29.3439,-52.97292,"Rua dos Imigrantes, 1394","51997265376","","","","",77,"2026-07"],
+["0d134b902227","JP Terapias & Mentorias",4,-29.34273,-52.98027,"Rua João Pasa, 145","51999981603","","","jesus@jpterapiasmentorias.com","109269998223989",67,"2026-12"],
+["34520d52c6ba","Mercado Letícia REDEFORT",11,-29.34242,-52.97787,"R. dos Imigrantes, 885","5137451222","","","mercadoleticia@yahoo.com.br","104305768971285",97,"2026-11"],
+["7605278909e9","Mercado CMK",11,-29.34594,-52.96966,"R. dos Imigrantes, 1-79","5137451148","","","","634368876766858",84,"2026-12"],
+["d9e8136de161","Emei Chuquinha",15,-29.34633,-52.97963,"Avenida Hugo Bavaresco, 617 Escola. Renascer","5137451060","","","","",77,"2026-03"],
+["8bc22c26da52","Emei Tia Antoninha",15,-29.2684,-53.00996,"Vila Tamandua, Sn Casa. Interior","5137451070","","","","",77,"2026-03"],
+["84f54bdbdbe6","Drogaria Marion",12,-29.34183,-52.97883,"Rua dos Imigrantes, 677","5137451115","http://moacirmarionme.placeweb.site","","","642519492566898",81,"2026-12"]
+]);

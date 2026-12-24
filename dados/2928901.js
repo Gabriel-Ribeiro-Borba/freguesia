@@ -1,0 +1,20 @@
+F.receber(2928901,[
+["4d506c2d4a28","Pousada Ecológica do Brasília",8,-12.32816,-45.00345,"Rua D, lote 38","77999727171","","","pousadaecologica2019@gmail.com","1957555267810970",99,"2026-12"],
+["c364b7df0e29","Pet House Serena",5,-12.36184,-44.97498,"R. das Palmeiras, 249","77999386934","","","serena.pethouse@gmail.com","112251950400247",96,"2026-12"],
+["45d9d4277988","Sola's Bar",1,-12.36491,-45.05312,"Rua Beira Rio, 100","77999043185","http://www.instagram.com/solasbar","solasbar","","1577228869019896",98,"2026-12"],
+["56b293db2ae4","Eletromóveis Muniz",10,-12.36142,-44.97483,"Av. J. K.","77998302714","https://www.instagram.com/eletromoveismuniz","eletromoveismuniz","","105468034591954",92,"2026-12"],
+["c5c516e1dc69","Farmácia Castro Alves",12,-12.36315,-44.97564,"R. Dr. Valério de Brito, 529","75988445476","","","","1287146348026608",90,"2026-12"],
+["d0f51e76a843","Morada dos Tapuias Escalada",13,-12.43096,-45.08506,"Rua Duque de Caxias, 40","77998089044","","","sguilaro@hotmail.com","527387894069885",69,"2026-12"],
+["2a34ed13562f","Claudia Cabeleireira Studio Hair",3,-12.36633,-44.97581,"Rua Umbelina Campos, 315","77998416652","","","","107899487239247",79,"2026-12"],
+["e4eedd55f64a","Supermercado Avistao Brasil SD",11,-12.46742,-45.01648,"AVENIDA BRASIL","77999661519","","","avistaobrasil01@gmail.com","103756748351701",66,"2026-12"],
+["9e76dca75da6","Gtodontologiaespecializada",4,-12.3565,-44.97965,"Praça Juarez de Souza - Centro","77991754509","","","","108141001116961",74,"2026-12"],
+["f5f3f8294c0e","Fast Sanduiches Delivery",0,-12.35583,-44.98013,"R. Abdias Rodrigues de Souza, 191","77999228687","","","f.sanduiches.d@hotmail.com","808710562618450",62,"2026-12"],
+["2c4981b6367c","Clínica Inovare: Sorriso, Face e Corpo",4,-12.36414,-44.97651,"R. Dr. Valério de Brito, 40","77998777005","","","","171570719362250",71,"2026-12"],
+["17a5d92b8800","Empório La Mama",2,-12.36052,-44.97546,"Travessa Jk, 131","77999261020","","","","1922879694615754",68,"2026-12"],
+["a7b6fd264ed8","Casa dos Móveis São Desidério",10,-12.36175,-44.97462,"Av. J. K., 37","77999402334","https://linktr.ee/casadosmoveissaodesiderio","","","103950032521870",67,"2026-12"],
+["bc3ec96a9438","Odontologia Plena - Dra Wandeany Nunes",4,-12.36091,-44.97509,"","77999771811","","","deanyodonto@hotmail.com","103953908868043",61,"2026-12"],
+["fc37fedc9852","Pousada Dolys",8,-12.35632,-44.97863,"Rua Secundaria 12 Por do Sol","7736122903","","","","",77,"2026-10"],
+["e210fa94f3b6","Vidraçaria Amorim e Materiais de Construção",10,-12.36422,-44.97702,"","7736232200","","","vidracariaamorim@hotmail.com","535380336478205",69,"2026-12"],
+["184277b03480","Churrascaria rio grande",11,-12.42875,-45.08427,"Rua Dois de Julho","7736235138","","","","455556864547706",61,"2026-12"],
+["09fb7c94409d","Porto Rico Loteamento",14,-12.36093,-44.97509,"","77998376712","http://loteamentoportorico.com.br/","","","514154072393549",73,"2026-12"]
+]);

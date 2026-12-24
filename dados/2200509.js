@@ -1,0 +1,21 @@
+F.receber(2200509,[
+["5bb1e3f96a11","Super Calçados",9,-6.24517,-42.85404,"R. Luis Puca, 130","86999123261","https://www.instagram.com/vip_calcados","vip_calcados","supercalcados@outlook.com","1520979118214132",98,"2026-12"],
+["484ea3c172c8","RB Carnes",11,-6.24162,-42.85618,"Rua 13 de Junho n°139 Centro","86999223217","","","rbcarnesamarante@gmail.com","105120244278371",98,"2026-12"],
+["f9fd4c70be37","Shalon Construções",10,-6.24483,-42.85496,"R. Cel. Borges, 54","86998405375","https://linktr.ee/ShalonConstrucoes","","shalonjustina@gmail.com","104017772168745",97,"2026-12"],
+["759a1ade6894","Pizzaria Velho Monge",0,-6.24757,-42.85435,"R. Sen. Ribeiro Goncalves, 35","86994755447","","","deilde.mendes@hotmail.com","229360567254643",93,"2026-12"],
+["d9fee6434a48","Bar do cleidilson",1,-6.23358,-42.85672,"R. Sao Pedro, 103-77","86994822432","","","","1434079386727664",99,"2026-12"],
+["2f70a61699eb","Laura Calçados Amarante",9,-6.24437,-42.85599,"R. Eng. Mamede Rodrigues","86995479396","https://www.instagram.com/laura_calcados66/","laura_calcados66","lauracalcados6677@gmail.com","214084748463871",86,"2026-12"],
+["b2eab799702b","Loja Lys",11,-6.24522,-42.85393,"Rua Luis Puca, 199","86998477608","","","alannysousa77@gmail.com","107438745604588",84,"2026-12"],
+["a953bedc8ef8","Vip Calça dos",9,-6.24495,-42.85407,"R. Luis Puca, 149","86994369843","https://www.instagram.com/vip_calcados/","vip_calcados","vip_calcados149@gmail.com","555688507784141",84,"2026-12"],
+["69e855adea70","Mirante do Poeta",0,-6.24502,-42.85246,"Rua Maria Angélica, 42","86995036521","","","","1613806461963234",93,"2026-12"],
+["5116ed7233cc","Lustosa e Moura",13,-6.24563,-42.8534,"Av. Des. Amaral","86994694942","","","","105140610894653",85,"2026-12"],
+["19feaad4e9c3","Casa da Roça and Pet Amarante",5,-6.24224,-42.84586,"Av. Afranio Filho, 511 D","86999830706","","","","294556771383192",83,"2026-12"],
+["33e2287a92ed","Epa Beiju",0,-6.24247,-42.84347,"Conjunto sinhá Ayres quadra A","86995112334","","","valdenilson-vidaloka1@hotmail.com","2440638429490415",73,"2026-10"],
+["8eb2855ad350","Epa Beiju",2,-6.24247,-42.84347,"Conjunto sinhá Ayres quadra A","86995112334","","","valdenilson-vidaloka1@hotmail.com","2440638429490415",72,"2026-12"],
+["3add9ddf9cb3","Cantinho da Poliana Sena",9,-6.23359,-42.85676,"R. Sao Pedro","86994822432","","","","111215673995572",77,"2026-12"],
+["fe9c0764c505","Elite dos pés",9,-6.24522,-42.853,"R. Anisio de Abreu, 31","86994067061","https://www.instagram.com/_elitedospes18/","_elitedospes18","adoniaspaz@live.com","769215613478547",67,"2026-12"],
+["c89670221e2f","Rancho Burger",0,-6.24139,-42.85728,"R. Eng. Mamede Rodrigues","86999345970","","","","2000089393630875",69,"2026-12"],
+["3135b89bcb17","Bar e Restaurante o Paraiba",1,-6.2455,-42.8421,"Avenida Afranio Filho, 1128","86999939555","","","","1567114550196631",69,"2026-12"],
+["e20f9706934d","Restaurante e Pousada Serra Azul",0,-6.24384,-42.85076,"Rodovia BR-343, KM 507 Floresta","8632921154","","","","",77,"2026-10"],
+["97249aba99d5","Pier RestoBar",1,-6.24605,-42.85518,"R. Zeca Correia, 180","86994550881","https://delivery.yooga.app/pier-restobar/tabs/home","","pierrestobar@gmail.com","102359355610416",87,"2026-12"]
+]);

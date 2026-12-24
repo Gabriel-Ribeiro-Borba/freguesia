@@ -1,0 +1,23 @@
+F.receber(4309654,[
+["77226a7eb163","Espaço da Beleza Crizelem Quadros",3,-31.40557,-53.87033,"Av. Álvaro Lopes Brasil, 639","53999624113","","","crizelemquadros@gmail.com","1352428491495303",98,"2026-12"],
+["9ce42dc6b1b8","Center Confecções",9,-31.41103,-53.87008,"Av. Getúlio Vargas, 1181","53991160890","","","center.hulha@gmail.com","101495442084958",98,"2026-12"],
+["f778515988f2","Dany Variedades e Confecções",9,-31.40691,-53.87095,"R. Pedro Rabione Sacco, 687 _ B","53991461449","","","jjminimercado@outlook.com","124656802528329",91,"2026-12"],
+["ac767b30d045","Restaurante Jaques Gourmet",0,-31.40529,-53.87107,"Av. Getúlio Vargas, 1702","53999670446","","","","2713146918714174",100,"2026-12"],
+["03b3e7a7ca18","Vip's Auto Lavagem",18,-31.4109,-53.8695,"R. Josemar Games, 529","53999991895","","","","577215362347786",99,"2026-12"],
+["ce9717cc1812","Studio de Beleza Cíntia Borges",3,-31.41053,-53.86862,"Rua Laudelino da Costa Medeiros, 1239","53991208323","","","ciciborgesg@gmail.com","425407987663418",88,"2026-12"],
+["c6fd864f559b","Barbearia_Medeiros",3,-31.40405,-53.86729,"Avenida Álvaro Lopes Brasil, 709, Hulha Negra - RS, 96460-000, Brasil","53991794506","","","e.medeirosbarber@gmail.com","438161120291959",87,"2026-12"],
+["780c6b12eae5","Loja Berger",9,-31.40485,-53.87113,"Av. Getúlio Vargas, 2","53999911718","","","alessandra.bergerhulha@hotmail.com","891645170889840",83,"2026-12"],
+["6099567ae67a","Lancheria e Sorveteria Mundial",2,-31.40649,-53.87067,"Rua Getúlio Vargas","53999075938","","","","1554981201455886",91,"2026-12"],
+["b2e8b2949258","Fronteira Materiais de Construção Hulha Negra",10,-31.40405,-53.87131,"Avenida Getúlio Vargas, 1067","53997108618","","","barretoesantos@hotmail.com","374232259110145",80,"2026-12"],
+["98f8593a8ac3","Don Benedetto",0,-31.4086,-53.87066,"","53999594710","","","","107455304958100",97,"2026-12"],
+["4015986770b4","Hotel Pousada Friedenau - Hulha Negra",8,-31.40341,-53.8712,"Trigolandia Rua Franscisco Kraenziger","53999718715","","","pousadafriedenau@gmail.com","299415737181145",77,"2026-12"],
+["8313d4aaa4a5","Veterinária Pampa",5,-31.40851,-53.87068,"","53999715203","","","","282644825779448",88,"2026-12"],
+["b697e40f73ba","Maguilinha Lanches",2,-31.4053,-53.8707,"","53999488350","","","","1744262389141252",81,"2026-12"],
+["ee9c575f48ac","Lancheria Nueva Esperanza",1,-31.40854,-53.87067,"Avenida Getulio Vargas","53999927585","","","","1038451116245880",66,"2026-12"],
+["12c66c9289e3","Salão JJ Cabeleireiro",3,-31.40667,-53.86809,"Rua Pedro Rabione Sacco, 687","5332491390","","","","862581323773702",79,"2026-12"],
+["38998b0c7865","Cm Tia Elaine Bastos Oyarzabal",15,-31.40672,-53.87014,"Pedro Rabione Sacco, 527","5332491330","","","","",77,"2026-03"],
+["a0475bed8e49","Padaria kloppenburg",2,-31.40676,-53.87065,"","5332491011","","","","382176605217825",77,"2026-12"],
+["3ad714aa348b","Mercado Léo",11,-31.40322,-53.87107,"Avenida Getúlio Vargas, 1326","5332491008","","","","1511108015871385",65,"2026-12"],
+["4f149ca8c95d","CRIE Clinica & Reprodução Intensiva de Equinos",5,-31.38585,-53.89379,"ERS 473","53981188666","http://www.criequinos.com/","","criequinos@hotmail.com","376776552532328",76,"2026-12"],
+["6dc43e3076b7","Mercado Trak'n",11,-31.40647,-53.87093,"","5332491076","http://biscoitostrakn.blogspot.com.br/","","mercadotrakn@hotmail.com.br","1098362506930047",94,"2026-12"]
+]);

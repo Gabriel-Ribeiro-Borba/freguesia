@@ -1,0 +1,20 @@
+F.receber(3516507,[
+["5f480ae18604","Padaria Dona Benta",2,-21.52809,-50.55535,"Av. Nova Olímpia, 666","18996244451","","","mavidoto2015@hotmail.com","1832820900301673",98,"2026-12"],
+["b78d8fb85dff","mercado peccin 1",11,-21.53077,-50.55728,"Rua da Glória, 52","18996465253","","","peccin776@gmail.com","195554206969251",93,"2026-12"],
+["19aed2263dca","Agromont Produtos Agropecuários",5,-21.52982,-50.55564,"Rua Ipiranga, 487","18997223820","","","agromontgabriel@outlook.com","966658516698043",91,"2026-12"],
+["48a92829a291","Cantina Estádio",0,-21.53231,-50.5558,"Rua dos Fundadores, 88","18996691616","","","cantinaestadio@gmail.com","371400886204121",88,"2026-12"],
+["521c1b39450d","Barbearia Jhoow Mollina",3,-21.53026,-50.55763,"Rua Severino Perina, n° 329","18998140695","","","","241482816525433",96,"2026-10"],
+["c951ba9353b9","Realce Confecções",9,-21.52888,-50.55494,"R. Joaquim Manoel Píres, 83","18997886279","","","","104198918507998",96,"2026-12"],
+["654f7f4b6182","Sal Doce",2,-21.52927,-50.55632,"Av. José Lopes Péres, 369","18996074388","","","","232822127253930",96,"2026-12"],
+["2a0d294db9f8","Frutydellys Gabriel Monteiro",2,-21.5288,-50.55556,"R. Joaquim Manoel Píres, 12","18997246239","","","frutydellysgabrielmonteiro@gmail.com","107335474473396",85,"2026-12"],
+["e3fc23c895c3","Academia Força & Saude",6,-21.52929,-50.55248,"Rua Doutor Carlos Gama, 351","18996665866","","","","253440795373855",91,"2026-12"],
+["3e4039288ed8","Marcia Modas - Gabriel Monteiro",9,-21.53184,-50.5573,"Avenida José Lopes Peres, 307","18997333656","","","","979072458929626",89,"2026-12"],
+["c8058ae916d0","Sd Sorvetes E Açaí",2,-21.53079,-50.55804,"Avenida Nova Olímpia","18996250565","","","","1998745850350191",79,"2026-12"],
+["69862ca10ae1","Bazar Sao Judas Tadeu",9,-21.52983,-50.55294,"R. Joaquim Manoel Píres","18996214546","","","","1747795782186236",64,"2026-12"],
+["323da07f4cf3","Visagem Marcia Finco",3,-21.53092,-50.5582,"Av: Nova Olímpia, 222","18997901048","","","","531522346902808",63,"2026-12"],
+["a48d0459fed0","Dgb Multimarcas",9,-21.52805,-50.55533,"Av. Nova Olímpia, 660","18996477484","","","","104264971934264",61,"2026-12"],
+["a63259cc609e","Brogin Materiais de Construção",10,-21.52749,-50.5548,"Av. Padre Tiago Jacujus Buner, 760","1836021341","","","","100504878916853",95,"2026-12"],
+["88786da49ad2","Cassimed Drogaria e Perfumaria",12,-21.52967,-50.55283,"","1836021220","","","","1578441302475198",95,"2026-12"],
+["8623088f5460","Rancho da Tirolesa II",13,-21.53099,-50.55684,"rodovia Ulisses Guimarães, km 2,5","1934831191","","","","1840517289507480",76,"2026-10"],
+["64b9acc2e78a","Grupo Macali",2,-21.5295,-50.55363,"RODOVIA ELISEU BERNABÉ S/N, KM 18.470, 30 M","1836029999","http://www.grupomacali.com.br/","","","178389039293877",82,"2026-12"]
+]);

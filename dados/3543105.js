@@ -1,0 +1,22 @@
+F.receber(3543105,[
+["351f80021a7b","Auto Elétrica e Mecânica do Thalis",7,-20.46153,-47.5916,"Joaquim Lourenço","16999998791","","","pb.sumbem@bol.com.br","102659884565435",99,"2026-12"],
+["f1c92856be70","Zilda Faria",9,-20.4594,-47.58969,"R. Francisco Franco, 826","16999874733","https://linktr.ee/usezildafaria","","contato.superacaom@gmail.com","107938187252501",97,"2026-12"],
+["a0c7fd67248d","Supermercado do Fernandinho",11,-20.46486,-47.58801,"Mariano Ribeiro Orestes","16992329242","https://instagram.com/supermercado_do_fernandinho","supermercado_do_fernandinho","supermercadofernandinho01@yahoo.com","114308161605460",95,"2026-12"],
+["82051d5a76bc","Sandra Lourenço Modas",9,-20.45952,-47.58921,"Rua Marechal Deodoro da Fonseca, 793","16994627045","http://wa.me/55994627045","","sandralourencomodas@gmail.com","257932114320463",92,"2026-12"],
+["dc6bb3ad308c","Drogaria Central Popular Ribeirão Corrente",12,-20.45726,-47.59109,"R. Rui Barbosa, 720","16993963928","","","","266976309824206",99,"2026-12"],
+["e63c530fc4fb","Suzani Costa Estética Facial",3,-20.45928,-47.59187,"Rua Agenor Leite, 521","16991244620","","","","104814597634132",95,"2026-12"],
+["16dee10abb4f","Barril 77",1,-20.46333,-47.5884,"800, Av. Perimetral","16993676152","","","","253908608139417",94,"2026-12"],
+["1580236b2733","Boutique dos Pés RC",9,-20.46255,-47.59102,"Rua Marechal Deodoro da Fonseca, 727","16993035626","","","boutiquedospesrc@gmail.com","100954584955986",80,"2026-12"],
+["63ec4087bff1","Quitanda da Karina",11,-20.4571,-47.58952,"R. Firmino Franco, 726","16991689592","","","","320802805008105",88,"2026-12"],
+["48f4d2950500","Casa Do Produtor Emanuel LTDA",5,-20.45598,-47.59012,"R. Rui Barbosa, 640","16992180965","","","dpaulaloja01@gmail.com","296757304530756",77,"2026-12"],
+["71d746ad1dd3","Andressa Carrijo Beleza e Estética",3,-20.46352,-47.58747,"R. Felipe Calixto, n° 1063","16993007749","https://www.instagram.com/p/CNbLP24HYkF/","","","100124833675893",84,"2026-12"],
+["9969eee84a45","Pâmela Mello Boutique",9,-20.46026,-47.5884,"R. Rita Cândida da Silveira, 144","16993439410","","","","713104108882487",79,"2026-12"],
+["5ec944220086","Débora Peixoto Makeup",3,-20.46137,-47.59002,"Residencial - Joaquim Policarpo Da Silva, R. Farid Salomão, 764","16993446498","","","","619903611212743",67,"2026-12"],
+["ec35a340d3f0","Supermercado Romeu",11,-20.46194,-47.58883,"R. Azis Salomão","1637491300","","","rbertanha@hotmail.com","355065617961654",98,"2026-12"],
+["482ee85cf82c","Supermecado Ideal",11,-20.46385,-47.58609,"R. Fortunato Messias Nunes","1634061482","","","","1890028007683663",96,"2026-12"],
+["36d8b88b6e1b","Creche Maria Silveira Mattos",15,-20.45579,-47.58848,"R. Joaquim Lorenço, 475","1637491013","","","","353933948350571",92,"2026-12"],
+["234e708014de","Supermercado Roberto",11,-20.4581,-47.59076,"","1637491311","","","","1866244156986798",100,"2026-12"],
+["9d17e87ff1d0","Emei Emily de Oliveira Silva",15,-20.46319,-47.5861,"Joaquim Policarpo da Silva, 1000 Residencial Farid Salomao","1637491036","","","","",77,"2026-03"],
+["bf2d5375ca47","La Finca Brazil",2,-20.4546,-47.59061,"Sítio Três Reis","16991781640","http://www.lafincabrazil.com.br/","","atendimento@lafincabrazil.com.br","1661566334071452",66,"2026-12"],
+["c93c1be77a0d","Sr. Creme Sorvetes",2,-20.45763,-47.58934,"R. Joaquim Lorenço, 655","1637491289","http://www.srcreme.com.br/","","sac@srcreme.com.br","409313352500517",99,"2026-12"]
+]);

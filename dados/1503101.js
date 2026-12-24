@@ -1,0 +1,21 @@
+F.receber(1503101,[
+["ac3643ab2254","Computer House Gurupá",16,-1.40774,-51.64751,"R. Francisco Lima, nº 1761","91998061933","","","escritoriocomputerhouse@gmail.com","289518661744982",91,"2026-12"],
+["3330bf07883d","Hotel Beira Rio Gurupa",8,-1.4073,-51.64902,"Av. São Benedito, 1088-1232","91980754163","","","","159933041067729",96,"2026-12"],
+["ac93b69c9e4a","Restaurante do Zeca",0,-1.4066,-51.64647,"Tv. Washington Luiz, 777","91984921886","","","","2195346983809012",94,"2026-12"],
+["2971466262ef","Perfumaria Encanto da Natureza",9,-1.40657,-51.64273,"Tv. Cel. Rabêlo Mendes, 1607","91980739019","","","","378009952841581",92,"2026-11"],
+["be75eb2ab830","MHM Eventos",18,-1.40506,-51.64461,"Av. Santo Antônio, 1245","91983544731","","","mhm_eventos@yahoo.com.br","138006943386991",75,"2026-12"],
+["9bae4f8ad914","Serra_treinamentopersonalizado",6,-1.40709,-51.64355,"RUA ANTÔNIA NEVES S/N","91982895976","","","serraedfc94@gmail.com","336323483956506",73,"2026-12"],
+["285f9c2ddebf","Essencial Moda e Acessórios",9,-1.40615,-51.64583,"Tv. São Sebastião, 847","91985805871","","","essencialmoficial@outlook.com.br","571538769585358",73,"2026-12"],
+["89a9061d1750","Meguins Burgers",2,-1.40678,-51.64769,"Tv. Cap. Lib Borralho","91982216948","http://instagram.com/meguins_burgers","meguins_burgers","degmeguins@gmail.com","109920403871477",70,"2026-12"],
+["79006cffc845","Sereia Urbana- Gurupá-PA",9,-1.40744,-51.64734,"Rua francisco Lima","91982925289","","","","401421729982929",76,"2026-12"],
+["1968ccabd346","Dr. Jabaquara Beer Pub",1,-1.4071,-51.64528,"Tv. São Sebastião","91981759074","","","","134054359788072",74,"2026-12"],
+["a228544b3bfc","Ferrari Veículos",7,-1.41384,-51.64363,"Trav.Dom Erwin, 2182","91984467692","","","","108564584602321",73,"2026-12"],
+["822abd43566e","Club Amazonas",1,-1.40233,-51.64116,"Club Amazonas","91985402798","","","","112048880213547",73,"2026-12"],
+["63f77bac713f","Academia Alfaia",6,-1.40619,-51.64627,"Av. Santo Antônio, 1090","91985557871","","","","1061865113679418",71,"2026-12"],
+["7dea732cffe3","Consultório Odontológico Sorriso Saudável",4,-1.40711,-51.6464,"R. Francisco Lima","91980713205","","","","1063630503742115",71,"2026-12"],
+["73aec3c68688","Marajó Auto Center",7,-1.40839,-51.64579,"Tv. Dulcicléia Tôrres, 308-406","91982005537","","","","916660095128471",70,"2026-12"],
+["e5f074e3438f","Pastelaria ki-sabor",0,-1.40792,-51.6388,"Rod. Gurupá-Pucurui, número 1636","91981710932","","","","106888031996892",68,"2026-12"],
+["32f4d61b662e","Champion PUB",1,-1.40651,-51.6469,"","91980566969","","","","223807608501654",78,"2026-12"],
+["d134536c5e66","Emei Creche Casulo",15,-1.40429,-51.64458,"Travessa Caito Fonseca, Sn Cidade. Zona Urbana","9136921258","","","","",77,"2026-03"],
+["289c339c0332","Drogaria Baixa Renda",12,-1.40801,-51.64899,"Av. Santo Antônio, 700","9136921455","","","","170730203313652",72,"2026-12"]
+]);

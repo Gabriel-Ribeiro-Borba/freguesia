@@ -1,0 +1,22 @@
+F.receber(2508000,[
+["fd7651aee90b","Bárbara Center",9,-7.53725,-37.81838,"Av. Cap. Dalmo Teixeira, 233","83996828393","","","helena_torres38@hotmail.com","110694855215540",97,"2026-12"],
+["35065718b8c9","Informacell",16,-7.53749,-37.81862,"Praça Manoel Florentino, 286","83999628688","","","informacelljurupb@gmail.com","511249035585463",97,"2026-12"],
+["44f34bf8af20","Gráfica Criart",18,-7.53968,-37.81961,"Av. Cap. Dalmo Teixeira","83999570756","https://api.whatsapp.com/send","","criartservicos@hotmail.com","950985951614643",95,"2026-12"],
+["05cfc4ba5fcd","Barato Farma",12,-7.53952,-37.81964,"Av. Cap. Dalmo Teixeira","83996525234","","","baratofarmapb@gmail.com","401366089735127",92,"2026-12"],
+["44933301fb20","Filipe Farma",12,-7.53673,-37.81824,"Tv. Manoel Carneiro da Silva, 195","83999977788","","","","1817754538455374",95,"2026-12"],
+["af804dad9911","Restaurante Novo Horizonte",0,-7.54677,-37.81779,"R. Manoel Domingos, 59","83998698014","","","","1095216340548538",91,"2026-12"],
+["f09f155a717c","Barbearia Bruno e Deda",3,-7.53326,-37.8173,"Rua Maria da Roca Grande, 26","83999311614","","","","108771643801606",87,"2026-12"],
+["d595a335a420","ICS Assessoria Contabil",13,-7.53857,-37.81756,"R. Valeriano Alves, 19","83999903494","","","","1524917041164693",85,"2026-12"],
+["29bb7eb314ca","Clinica Sorrir Mais juru",4,-7.5386,-37.81857,"R. Antônio Souza de Lima","83996305692","http://instagram.com/clinicasorrirmaisjuru","clinicasorrirmaisjuru","","471073733034752",81,"2026-12"],
+["8a3e716e774b","Santos Construções",10,-7.53521,-37.81804,"85 Rua - Tv. Manoel Carneiro da Silva","83999621595","https://l.instagram.com/","","","101658088247928",81,"2026-11"],
+["52654ca2ce2b","Churrascaria Manoel Candido",0,-7.53581,-37.81849,"Sitio brejo","83999541880","","","","1686702234992741",79,"2026-12"],
+["b4ba9fb4a8a4","Emei Professora Rita Pires Teixeira",15,-7.54532,-37.81795,"Loteamento Novo Horizonte, S/N Predio. Bairro do Acude","83996073905","","","","",77,"2026-03"],
+["717386e26e19","ART doceria",2,-7.54208,-37.82027,"R. João Nunes Siqueira, n°63","83999176870","","","raquel.nunesferreira@yahoo.com.br","505152642898968",63,"2026-12"],
+["2fde736f4e14","Churrascaria Recanto do Serta o",0,-7.53794,-37.81856,"Juru - State of Paraíba","83996571549","","","","139253003316226",66,"2026-12"],
+["123033fcd8e8","Juru Eletromóveis 1",10,-7.53485,-37.81851,"Travessa Manoel Carneiro da Silva, 118","83996801300","","","","1712966539007293",60,"2026-12"],
+["f8a74b16055c","Farmácia Sta Terezinha",12,-7.53817,-37.81791,"R. Tertuliana Alves","8334841256","","","","798028877008691",94,"2026-12"],
+["71eb45689aa9","Farmácia Basica de Juru Pb",12,-7.53678,-37.81836,"Rua Manoel Carneiro, 248","8334841254","","","","",77,"2026-03"],
+["3cb1b9a591a9","Eny Farma",12,-7.53783,-37.81868,"","8334841064","","","","1623792680977708",67,"2026-12"],
+["aa07dde527e3","Mayara & Marcos Variedades",9,-7.53818,-37.81785,"R. Tertuliana Alves, 470","83999809755","https://shopee.com.br/lojammvariedades","","mayps20@gmail.com","525460004283400",93,"2026-12"],
+["c52669ae0afd","MultiCoisas Acessórios",16,-7.53935,-37.81976,"Avenida Capitão Dalmo Teixeira, 564","8334841144","https://www.multicoisastem.com.br/","","multicoisastem@gmail.com","527815500727951",88,"2026-12"]
+]);

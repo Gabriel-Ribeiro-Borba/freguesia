@@ -1,0 +1,21 @@
+F.receber(4216354,[
+["363e97a5cfab","Consultório Odontológico Regione Girardi Lisboa",4,-26.61423,-48.766,"R. José Bonifácio Píres, 640","47999663794","","","consulsaojoao@gmail.com","109566723916288",91,"2026-12"],
+["06267f5f0ac2","Js metal",10,-26.6204,-48.7685,"rod sc 415 km 81","47999440541","","","usinagemjs@gmail.com","305468229588404",87,"2026-12"],
+["bc6062608f3f","Oficina do véio",7,-26.60747,-48.72361,"SC-415, n•455","47999166849","","","fagundes2550@gmail.com","1582721648693264",81,"2026-12"],
+["edcc13b6b206","Recanto Dona Franscisca",2,-26.59975,-48.83704,"","47984698338","","","","714130182101746",97,"2026-12"],
+["0149521f66b7","World Celulares",16,-26.61758,-48.76777,"Rua João Bonifácio Pires, 325","47992462323","","","anderson_avila_@hotmail.com","1614865912111967",74,"2026-12"],
+["4c25d0254215","Marcenaria Espaço Nobre",18,-26.61595,-48.76845,"R. Estefano Gustzaki, 5","47997512985","http://instagram.com/marcenariaespaconobre","marcenariaespaconobre","marcenariaespaconobre127@yahoo.com","110630070586083",70,"2026-12"],
+["97fcf8f26123","Mini Charme",9,-26.61665,-48.7672,"R. José Bonifácio Píres, 414","47996548674","","","","1392473597485705",71,"2026-12"],
+["f791eef09a22","Pizzaria Nonno Tchetcho",0,-26.62003,-48.77386,"Rodovia 415 - KM05, N 2395","47996863504","","","jessicaklug816@gmail.com","145620351960718",61,"2026-12"],
+["1abda6e4e30b","Supermercado Barrim",11,-26.61391,-48.76599,"R. José Bonifácio Píres, 678","4734580357","","","ebarrim@hotmail.com","1098577160210685",99,"2026-12"],
+["31afde3bb00e","Matrix Contabilidade",13,-26.61751,-48.77073,"R. José Romão de Souza, 753","4734580470","","","matrix.contador@gmail.com","1577584952505494",96,"2026-12"],
+["4cd26539a23a","S.A. Ferragens e Ferramentas",10,-26.61299,-48.76622,"R. José Bonifácio Píres, 817","4735110927","","","","106460444903941",88,"2026-12"],
+["05cafdbd4826","Centro de Educacao Infantil Eliane Kuszkowski",15,-26.61355,-48.8078,"Rua Alcides Mello, S/N Santa Cruz","4734580498","","","","",77,"2026-03"],
+["7dff1ad036d4","Mercado Ramos",11,-26.59994,-48.83907,"R. Serafim Ronchi, 31","4734581115","","","","256701381329484",74,"2026-11"],
+["a1f814eaa869","Mercado Popular São João do Itaperiú",11,-26.61436,-48.81552,"Rodovia SC 415 - KM 05","4734580373","","","mercadopopularsaojoao@hotmail.com","2087392018189960",63,"2026-12"],
+["98aaf6dff612","Cardoso Materiais de Construcao e Agropecuaria",10,-26.61297,-48.76595,"R. José Bonifácio Píres, 860","4734580848","","","","125542338840378",70,"2026-12"],
+["f60c1307de5b","Açougue São João",11,-26.61814,-48.76754,"","4734580099","","","","",77,"2025-10"],
+["5d9b55fdaf1b","Agrolima Comercial",18,-26.61436,-48.81552,"Rodovia SC 415 KM 75 nº 2330","4734580167","","","agrolima.comercial@superig.com.br","1793189177427012",67,"2026-12"],
+["e44e0190251d","Borba Terraplanagem",9,-26.5641,-48.75421,"Rua Romário de Souza Borges,6205","47988012866","http://Instagram.com/borba.terraplanagem","","monikehelene@hotmail.com","101967818767075",93,"2026-12"],
+["5a7d4c828c71","Belas Unhas Paty Lima",3,-26.63695,-48.68515,"José Diogo de Souza 284","47996287423","https://business.google.com/site/l/15061662107875557635","","paty40lima@gmail.com","293066208173122",61,"2026-12"]
+]);

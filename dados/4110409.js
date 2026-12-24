@@ -1,0 +1,20 @@
+F.receber(4110409,[
+["17723868ab6d","Centro de Tratamentos Estéticos Suzana de Cássia",3,-23.47823,-52.69912,"Rua Luiz Cassaro 56\\n","44997566257","","","sudecassia1988@hotmail.com","148704068628066",93,"2026-12"],
+["7c2135088ab7","Barbearia Janunzzi",3,-23.48069,-52.69962,"Av. Ivaí","44984086208","","","","960481470715460",97,"2026-12"],
+["76e86ed6aa0f","Supermercado J Maia",11,-23.48133,-52.69865,"Av. Tupinambás, 372","44984154474","","","lucianasantanam@hotmail.com","109025838941876",86,"2026-12"],
+["d51661f3dd56","Studio Paloma Aragão",3,-23.48096,-52.70279,"Av. Goitacazes","44984598642","https://instagram.com/studiopalomaaragao","studiopalomaaragao","","115941530248747",90,"2026-12"],
+["2bb171ca0803","Lanchonete Marcondes",2,-23.48026,-52.69896,"Av. Xavantes","44984482995","","","","280914458726496",89,"2026-12"],
+["643e29d880ad","Barbearia MR Style's",3,-23.47828,-52.69328,"R. Tamôios","44984392609","","","","214851732586676",83,"2026-12"],
+["c064dcdea9d0","Larissa Moniely Photostudio",18,-23.48268,-52.69829,"Avenida Tupinambás, 577","44999002169","","","larissamonielyphotostudio@gmail.com","103253730114246",68,"2026-12"],
+["c0c03ca8866d","Casa de Carnes Indianópolis",11,-23.48107,-52.6984,"Rod. Pref. João Pereira Pinto, 323","44974000955","","","","1915156281847663",69,"2026-11"],
+["fecb0703bacc","Agropet Melhor Amigo",5,-23.47964,-52.69814,"Praça Caramuru, 37","44984341342","","","","160499967995081",63,"2026-11"],
+["9ceac117f648","Odontologia Fernandes",4,-23.48108,-52.69817,"R. Guaicurus","4436741629","","","orto.fernandes@gmail.com","122338141244349",98,"2026-12"],
+["37c526124de7","Pro Casa",10,-23.4831,-52.69957,"Av. Ivaí, 240","4436741541","","","cjalbanez@yahoo.com.br","713148022123507",97,"2026-12"],
+["1246abaaeca7","Conexão TOTAL Indianópolis",16,-23.48094,-52.69838,"Avenida Tupinambás, 360","4436741400","","","conexaototal.indianopolis@gmail.com","409739352701657",95,"2026-11"],
+["e524bc268ffb","Crianca Esperanca e Ei Ef Mod Ed Esp",15,-23.48256,-52.69688,"Rua Maipures, 172","4436741118","","","","",77,"2026-03"],
+["bc15fea12802","Panificadora A Italiana",2,-23.47936,-52.69825,"Avenida Felisberto Nunes Gonçalves, S/N","4436741085","","","","504495392958626",74,"2026-12"],
+["a8d5e22012b4","Casa de Carnes Corrêa",11,-23.48158,-52.69838,"Av. Tupinambás","4436741077","","","","1915156281847663",70,"2026-12"],
+["31565f9c2a6a","Advocacia Assessoria Jurídica RSS",13,-23.48044,-52.69843,"Av. Xavantes, 983","4436441415","","","","214210712381859",61,"2026-12"],
+["445a8b788b29","Gouveia Calçados",9,-23.48039,-52.69928,"Av. Xavantes, 158","44999196553","https://www.gouveiacalcados.com.br/","","lojasgouveiacalcados@gmail.com","113783078457511",89,"2026-12"],
+["91de2c03c0d7","Hotel e Restaurante Mucajaí",8,-23.48029,-52.69818,"Praça Caramuru","4436741274","http://hotelerestaurantemucajai1.placeweb.site","","","961613967286157",92,"2026-12"]
+]);

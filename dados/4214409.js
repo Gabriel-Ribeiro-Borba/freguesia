@@ -1,0 +1,22 @@
+F.receber(4214409,[
+["ea4cda6c4f1f","Suelen Dallazem Fisioterapia e Estética",4,-26.89878,-51.07532,"R. do Comércio, 875 - Subsolo","49998018113","","","suelend.fisio@gmail.com","157632988243864",95,"2026-12"],
+["a92dcbb82aa5","Vana Pub Bar",1,-26.89754,-51.0768,"R. Beira Rio","49991654443","","","","103581774387519",97,"2026-12"],
+["fe5096984c3f","Barbearia J.B.",3,-26.89981,-51.07576,"RUA DO COMÉRCIO","49991347000","","","","2124280207793092",87,"2026-10"],
+["ca41d9bdf923","DS Celular",16,-26.93826,-51.10519,"Rua Ivo Daquino, 168","49991412005","","","","631070650236388",81,"2026-12"],
+["3a7c589e2148","Astrid Cervejaria",1,-26.90673,-51.07256,"","49991790850","","","astrid.cervejaria@gmail.com","219970098183365",73,"2026-12"],
+["57ec86714744","Cavalet",0,-26.89088,-51.07762,"Rua Beira Rio","49991188976","","","","231654287028197",69,"2026-12"],
+["a316bdca6436","NK Informática SC",16,-26.89984,-51.07572,"Esquina - Rua J R Krukoski, R. do Comércio, 20","49991366816","","","","252410441292177",68,"2026-12"],
+["35b80c6c0926","Agropecuária Ipoméia",5,-26.93834,-51.10966,"","49991312291","","","","236704510316073",64,"2026-12"],
+["6f398db8d8ca","Panificadora E Lanchonete Bom Sabor",2,-26.93715,-51.10576,"R. Princesa Isabel, 284","4935642181","","","","1201320236642429",99,"2026-12"],
+["10d246b81233","MS Moveis",10,-26.89894,-51.07542,"R. do Comércio, 845","4935640187","","","","1428510384035052",97,"2026-12"],
+["850dddce2429","Eeb Especial Meu Recanto",15,-26.89673,-51.07421,"Rua Paulino Ferreira de Andrade, 1070","4935640662","","","","",77,"2026-03"],
+["e58ed841d334","Fiola Indústria de Calçados",9,-26.89796,-51.07521,"Rua Napoleão Poeta Moraes, S/N","4935640628","","","","209955559360469",72,"2026-12"],
+["6ddf6bbefe40","Marwal Material de Construção",10,-26.89844,-51.07495,"R. do Comércio, 900","4935640575","","","","104349507936542",71,"2026-12"],
+["4c2bba63a71c","Escritório de Contabilidade Cris",13,-26.89769,-51.07699,"R. Beira Rio, 233","4935640366","","","sjtadeu88@gmail.com","1968788213164386",61,"2026-12"],
+["a08e17144848","Auto Mecânica Stolz",7,-26.89591,-51.07438,"Rua do Comércio, 319","4935640284","","","","215658735665163",65,"2026-12"],
+["279a63887c16","Zornitta",11,-26.89587,-51.07639,"Rua Sergipe, 72","4935640130","","","","740471702651912",62,"2026-12"],
+["2af2547a4ae1","Portal Fit -Centro de Saúde e Treinamento",6,-26.89429,-51.07603,"Rua Beira Rio, 607","49991625140","https://app.nextfit.com.br/site/academia_portalfit","","portalfitgm@gmail.com","105032625444643",94,"2026-12"],
+["c76142370365","Bonna Massa Pizzaria Delivery",0,-26.90176,-51.07524,"R. do Comércio, 506","49999836402","https://app.anota.ai/p/bonna-massa-pizzaria-delivery","","","113111760439736",76,"2026-12"],
+["5a48465b9c11","Farmácia Cherobin",12,-26.89849,-51.07499,"R. do Comércio, 888","4935640592","https://linkerfit.me/farmaefarmariodasantas","","farmaefarmarda@gmail.com","375297632545233",88,"2026-12"],
+["fc1b08ca5487","Imóveis Rio das Antas",14,-26.89539,-51.07605,"Rua Beira Rio 439","4935640248","https://imoveisriodasantas.com.br/","","","",89,"2025-08"]
+]);

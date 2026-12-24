@@ -1,0 +1,20 @@
+F.receber(2928406,[
+["8ce4cb1a25bd","Rubem Cabeleireiro",3,-11.00545,-44.52377,"Em frente ao Baratão Tintas✓ - Av. Santos Dumont, 288","77998515510","","","cabeleireiror623@gmail.com","385447091648755",98,"2026-12"],
+["e485a4e5f53b","Estética Thamiris Lima",3,-11.0081,-44.52068,"Nascimento Pinturas, Rua Professor Elpídio Santana, 207","77999829758","","","limaathamires@outlook.com","743394348860809",82,"2026-12"],
+["a87d9bdd813c","Bier House",1,-11.00577,-44.52454,"Av. Santos Dumont, 191","77999070884","","","","1219140418181098",90,"2026-12"],
+["dc5036ecceff","Pousada Riviera",8,-11.00427,-44.52602,"R. São Gonçalo, 109","73999298221","","","","123248231403687",88,"2026-12"],
+["fca8acdad235","Supermercado Distac",11,-10.99949,-44.52214,"R. Raimundo Soares e Silva","77999677638","","","","852268898215949",82,"2026-12"],
+["447d2e008d66","Distribuidora e Conveniência Rebaixada",11,-11.00217,-44.52361,"Av. Santos Dumont","77998275394","","","","2041648706163515",79,"2026-12"],
+["4c7bba000183","Super Motos - Peças e Acessórios",7,-11.0,-44.53331,"Rua Professora Helena","77999340078","http://instagram.com/supermotos.src","supermotos.src","supermotosbahia@gmail.com","118745864844565",69,"2026-12"],
+["56098d2a486d","Escola Alegria do Saber",15,-11.00535,-44.52195,"Rua Presidente Costa e Silva, 312","77999660871","","","","",77,"2026-03"],
+["2235d7b88365","Colegio Santa Rita",15,-11.00882,-44.52044,"Rua Castro Alves, 20 Predio. Centro","77998514721","","","","",77,"2026-03"],
+["5546f2793108","Adauto Karate Dojo",6,-11.00351,-44.52076,"Rua Tancredo Neves, 100","71983874315","","","adauto-akd@hotmail.com","113026465128071",66,"2026-12"],
+["dd14506913d2","Guedes & Bezerra - Advocacia e Consultoria",13,-11.00593,-44.52296,"Praça Rui Barbosa","77998558600","","","","111162288677776",71,"2026-12"],
+["0474b849f9f0","Lanchonete DIAS",0,-11.00421,-44.52258,"Rua Pedro Caldeira s/n ao lado da rodoviária.","77999363563","","","","984556711580080",66,"2026-12"],
+["9fe172d8de26","Altas Horas- Convêniencia",11,-11.0,-44.53331,"Ao lado da academia NewLlife","77999134171","","","","594258427321957",61,"2026-12"],
+["6a2e6fc4fce3","Supermercado Nova Imperial",11,-11.00573,-44.52437,"Av. Santos Dumont, 172","7736251040","","","","121636705293027",97,"2026-12"],
+["50bac3428c2b","Scala Hotel",8,-11.00865,-44.52185,"Rua Castro Alves, 45","7736251220","","","","2301219236821169",97,"2026-12"],
+["68a995098b8f","Escola Ver Crescer",15,-11.00056,-44.525,"Avenida Osvaldo Fidelis","7736252611","","","","",77,"2026-03"],
+["922c55f94de4","Pousada Bella Avenida",8,-11.0073,-44.52171,"Tv. Profa. Helena, 75","2223504055","","","","109139858306144",68,"2026-11"],
+["b521f834c95e","Materiais para Construção - Organizações Melo",10,-11.00524,-44.5208,"215 Tv. Profa. Helena","7736251535","https://www.organizacoesmelo.com/","","","",99,"2017-11"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2926103,[
+["ff1f111bca4b","Supermini Irmãos Almeida",11,-11.49461,-39.4253,"Pr. 27 de Julho, 195","75983680090","","","robson-almeida1@hotmail.com","441653449352919",98,"2026-12"],
+["6962b59a89fa","Iuritan Materiais de Construção e Madeireira",10,-11.49457,-39.42278,"Av. Luís Eduardo Magalhães","75982372765","http://linktr.ee/iuritan","","iuritanretiro@gmail.com","102043966031552",97,"2026-12"],
+["409485cf771a","Blitz Mercado",11,-11.49215,-39.42709,"R. Belo Horizonte, 523-591","75981331123","","","blitzsupermercado6@gmail.com","107369548410661",96,"2026-12"],
+["3180adbb91d6","Guga Mercado",0,-11.49407,-39.42511,"R. Mané Garrincha, 18","75991692863","","","gugamercadoo@hotmail.com","341394710593953",93,"2026-12"],
+["9a00205cab71","Eletroshow Retirolândia",16,-11.49642,-39.42049,"Rua Antônio Militão Rodrigues","75981726198","https://api.whatsapp.com/send","","eletroshowretiro@gmail.com","101962224550758",91,"2026-12"],
+["f5d9eb8e0174","Consultório Dr. Gustavo - Retiro",4,-11.49534,-39.42419,"Pr. 27 de Julho, 417","75982960471","","","prosaudeodonto3@gmail.com","1161247113906570",85,"2026-12"],
+["e35a2983daaa","SobMedida Confeções",18,-11.49187,-39.43182,"Tv. 31 de Março","75981169602","","","sobmedida.vendas@hotmail.com","143341376072374",81,"2026-12"],
+["03856dbea960","Di Beco Pizza Bar",0,-11.49393,-39.426,"Praça da Zebrinha","75981136524","","","","487912061642527",89,"2026-12"],
+["f7f0d9963e78","Import Shopp",11,-11.49617,-39.42817,"R. Castro Alves","75982393442","","","","102442022924756",89,"2026-12"],
+["86d083b99c86","Batore Beer",1,-11.4956,-39.42644,"R. João Araújo","75981459799","","","","189635595158576",81,"2026-12"],
+["4f72063f5837","Armarinho Manancial",9,-11.4952,-39.426,"R. Argemiro Evaristo da Costa, 107","75983519853","","","","489592227881082",78,"2026-12"],
+["b246a2880e6f","J.A Confecçoés E Produtos naturais",9,-11.49117,-39.42902,"Rua Getúlio Vargas, 70","75981508301","","","araujojoelson2@gmail.com","866954476738117",61,"2026-12"],
+["2c67c89c2153","Carpe Diem Motel",8,-11.5667,-39.3167,"Av. Cascalheira, n° 1010","75991562714","","","","847234692020789",67,"2026-12"],
+["2293799f4f9c","Pizzaria Prazeres Da Massa",0,-11.49688,-39.42617,"R. Ao Lado do Estádio, 63-1","75983422204","","","","119626378509494",66,"2026-12"],
+["2086e4d66451","Sidy Moto Peças",7,-11.49179,-39.42469,"R. Joana Angélica","75981425155","","","","142276889968497",65,"2026-12"],
+["c9b117e2eab0","Centro de Educacao Santo Antônio",15,-11.49794,-39.42558,"Travessa Otavio Mangabeira, S/N Predio. Centro","7532021615","","","","",77,"2026-10"],
+["db12503a89df","Retiro Moveis Quero Bahia",10,-11.49361,-39.42778,"Travessa Getúlio Vargas, 69","7532021277","","","","104660294611068",69,"2026-12"],
+["87c626b2423f","ótica RETIRO",12,-11.49475,-39.42591,"R. Otávio Mangabeira","7532021431","","","","812460148900282",60,"2026-12"],
+["a01054321586","JG.motos",7,-11.49429,-39.4226,"BA-412","75981095762","https://achadosshopping.my.canva.site/jgmotopecas","","","102337809404798",61,"2026-12"],
+["60b6bea84e40","Neneu Perfumaria",9,-11.49716,-39.42752,"Tv. Castro Alves, 95","7532021255","http://rede.natura.net/espaco/neneunatura","","edineuzacmo@hotmail.com","373353992825509",67,"2026-12"]
+]);

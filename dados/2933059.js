@@ -1,0 +1,23 @@
+F.receber(2933059,[
+["fa69effb177d","Dalis Burger",0,-11.61044,-40.13594,"Avenida Josias São Rios, 280","74999716502","https://www.instagram.com/burgerhousevr/","burgerhousevr","vrburgerhouse@gmail.com","113703336760444",99,"2026-12"],
+["c65665d09661","Moda Men's",9,-11.60772,-40.13687,"Praça Alfredo Navarro, N° 149","74988531090","","","wgame26@hotmail.com","107732257753157",98,"2026-12"],
+["328d59040de5","Vicente Odontologia e Saúde",4,-11.61074,-40.13601,"Av. Josias de Souza Rios, 304 - 1º andar","74988633574","https://instagram.com/vicente_saude","vicente_saude","","108638981611554",92,"2026-12"],
+["91498a4cd64d","Várzea Cell",16,-11.60854,-40.13525,"Bem próximo a praça da igreja católica - R. Cláudio Gomes","74988365201","https://instagram.com/varzea.cell","varzea.cell","","1995451584060500",86,"2026-12"],
+["583479c3b6c0","Grafica Mais",18,-11.6081,-40.13574,"R. Leone Rios","74988322710","","","artefinal.graficamais@gmail.com","727490277390862",76,"2026-12"],
+["591388bd623c","Sorveteria SABOR DAKI",2,-11.59486,-40.01698,"Várzea do Meio","74999458545","","","sabordaki@gmail.com","590589704472309",76,"2026-12"],
+["684924c35f8d","Salão Pai & Filho",3,-11.60814,-40.13666,"Praça Alfredo Navarro, 80","74999148545","","","","2009056069375060",85,"2026-12"],
+["d1c934bdbd30","Academia Stillo",6,-11.60208,-40.13385,"Rua Elioterio Souza RIOS","74988176169","","","academiastillo@hotmail.com","149308355224588",72,"2026-12"],
+["90d633752b4b","Mercado Colina",11,-11.61206,-40.13498,"Av. Eleotério","74999282622","","","colinamercado@hotmail.com","106665232368889",68,"2026-12"],
+["a602f39c5df4","dratamiresteixeira",4,-11.60865,-40.13535,"Travessa Cláudio Gomes","74981390691","","","tamirescavalcante.15@hotmail.com","112326533904378",66,"2026-12"],
+["4254593f39b5","Vikings Pizzas",0,-11.61003,-40.13484,"Av. Josias de Souza Rios, 177-209","74999984064","","","","103377338771386",66,"2026-12"],
+["83e59500e5fd","Agropecuária Bela vista",5,-11.6084,-40.1337,"","74999377980","","","","1501653036765577",74,"2026-12"],
+["d96ade049c3a","Minamac Material de Construcao",10,-11.60855,-40.13632,"Praça José Coelho","7436692369","","","","417995458300906",93,"2026-12"],
+["f45937f3c5aa","Móveis Colorado",10,-11.60738,-40.13591,"R. Leone Rios","7436692077","","","","1521230544623807",81,"2026-12"],
+["5d690687a12e","Assistencia Farmaceutica de Varzea da Roca",12,-11.60773,-40.13789,"Praça Top Pedro Magalhaes, S/N","7436692154","","","","",77,"2026-03"],
+["51cd0ba5b859","Centro Educacional José Carneiro Oliveira",15,-11.595,-40.01722,"Praça Daniel Carneiro, S/N Predio. Centro","7436692175","","","","",77,"2026-03"],
+["73ded9a5afe8","Mahakeshi Brand",9,-11.60886,-40.13636,"Praça Jos[e Coelho, 123","71999741992","http://www.mahakeshi.com.br/","","mahakeshi@hotmail.com","596990544088125",96,"2026-12"],
+["83cf1f7585cb","Construvárzea Material de Construção",10,-11.6067,-40.13673,"R. Leone Rios, 66","74981385381","https://wa.link/5fikdd","","construvarzea@hotmail.com","101779245099189",89,"2026-12"],
+["d8ccdbb9ca61","Farmácia Mais Família",12,-11.6076,-40.13682,"Praça Alfredo Navarro","74988018164","http://Instagram.com/farmaciamaisfamilia","","","101583269059079",96,"2026-12"],
+["441839fcfc34","Peniel Biju & Acessorios",9,-11.60798,-40.13564,"R. José Araújo","74988278343","http://biju.com/","","","1594253870841881",65,"2026-12"],
+["00c74680c69d","Recanto do Xuitão",0,-11.60208,-40.13385,"","74999616505","http://palcomp3.com/forrozaomp3","","","481545658631913",73,"2026-12"]
+]);

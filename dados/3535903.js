@@ -1,0 +1,21 @@
+F.receber(3535903,[
+["edf773ce0050","Bazar Franzzato",9,-20.10417,-50.58695,"Av. Ângelo Takaki, 2398","17997271748","","","lene_franzzato@hotmail.com","105494746926482",99,"2026-12"],
+["4326c034fac0","Auto Escola Paranapuã",15,-20.10429,-50.58706,"Av. Ângelo Takaki","17997389217","https://instagram.com/hotel_paranapua","hotel_paranapua","cfcafama@gmail.com","102222944787577",97,"2026-12"],
+["49d1fee7d561","Rolemã Supermercado",11,-20.10312,-50.58519,"Avenida Luizete, Paranapuã - SP, 15745-000, Brasil","17997613056","","","neuzasoler@hotmail.com","104098078808045",96,"2026-12"],
+["7c55a8028595","Vistocar Paranapuã",7,-20.10652,-50.58211,"Rua Cachoeira dos Índios 2406, Centro","17996232406","https://www.instagram.com/vistocar.vistorias/","vistocar.vistorias","vitor@cmparanapua.sp.gov.br","101886215353300",93,"2026-12"],
+["8022e69bd0d0","Auto Family",7,-20.10275,-50.58598,"Av. Luizete, 2720","17996607069","","","autofamily2020@hotmail.com","107982850989706",92,"2026-12"],
+["6b3f45895e3e","Le Santos Unhas",3,-20.10394,-50.58625,"Av. Antônio Gomes Castro, 2945","17997643368","","","selessandra527@gmail.com","1628358380539047",89,"2026-12"],
+["cb613662a4b1","Motofrança",7,-20.10485,-50.58582,"Av - R. Dr. Júlio Amaral, n°2620","17997019314","","","","1498573780382475",97,"2026-12"],
+["72d96f6f2379","Leve Mais Supermercado",11,-20.10794,-50.5849,"Av. João Cardoso, 2255","17996832886","","","levemaisminiatacado@gmail.com","329576796910736",85,"2026-12"],
+["ee73f4748a81","Restaurante Ramos",0,-20.10097,-50.58427,"Av. Ângelo Takaki","17997559873","","","","130802770974525",94,"2026-12"],
+["185e73ac61ce","Roma Oral e Estética",4,-20.10177,-50.58857,"R. dos Patrícios, 2485","17997617765","","","","144468932092815",92,"2026-12"],
+["0ad2809c0b6e","Restaurante Paranapua",0,-20.10198,-50.58326,"Rua Doutor Júlio Amaral, 2576","17997539186","","","","110311413925119",78,"2026-12"],
+["35a0a7ae7c11","Hamburgueria Bar Da Lata",0,-20.10447,-50.58572,"acho - R. Dr. Júlio Amaral","17996325561","","","","1006059169480329",68,"2026-12"],
+["485574f89f6b","Hotel Paranapua",8,-20.104,-50.58676,"Av. Ângelo Takaki, 2426","17996636009","","","","100723442756257",66,"2026-12"],
+["89f0d7443b26","Mundial Comunicacao e Tecnologia",18,-20.10508,-50.58965,"Av. Pedro Lanzoni, 2152","17996032264","","","contato@mundialct.com.br","104422811092971",78,"2026-12"],
+["73b76b9b9e08","Supermercado Pinatto",11,-20.10356,-50.58685,"Av. Ângelo Takaki, 2461","1736481390","","","supermercadopinatto@hotmail.com","588375731190407",97,"2026-12"],
+["7d0ac5d2ffa7","Escritório Marte",13,-20.10435,-50.58716,"Rua Ângelo Takaki , 2676","1736481192","","","","287283771872054",99,"2026-12"],
+["e32bf1ff3c03","Casa Matos Supermercado",11,-20.10397,-50.58703,"Av. Ângelo Takaki, 2405","1736481174","","","","107847804272938",79,"2026-12"],
+["a2170ba472cf","Escritorio e Despachante Batista",13,-20.10225,-50.58622,"Av. Luizete, 2774","17997851317","https://bit.ly/2LiTLTM","","contato@escritoriobatista.com","331481467591341",99,"2026-12"],
+["9306ef56d34a","Bela Confecções",9,-20.10283,-50.585,"Avenida Luizete, 2644","1736481317","http://igrejaderachadel.placeweb.site/","","","1404080569894340",87,"2026-12"]
+]);

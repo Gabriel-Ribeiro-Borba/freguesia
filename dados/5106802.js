@@ -1,0 +1,23 @@
+F.receber(5106802,[
+["f0db60bfa189","Bolô Beer",1,-11.53584,-57.40968,"Avenida Guilherme Meyer, 1088 - Quadra 16, Lote 1","66984418802","","","bolobeer879@gmail.com","113134501802351",96,"2026-12"],
+["50e03fc96a56","Dra Natália Teles Ayala",4,-11.53666,-57.40754,"Rua Paulo Rezer, 940","66984450621","","","nataliatayala@hotmail.com","332003450610134",93,"2026-12"],
+["f25f3a0c7a5e","Odontologia Basso",4,-11.53547,-57.40715,"Av. Guilherme Meyer","66984535655","","","","532400970144588",99,"2026-12"],
+["5165b14e45dd","Corpore Estética Avançada",3,-11.4833,-57.36671,"Rua Paulo Rezer - Centro","66984144149","","","corporeesteticaenutricao@hotmail.com","270826173089965",81,"2026-12"],
+["d6eaa71e2016","Tina Hambúrgueria",0,-11.53463,-57.40973,"Av. Diamantino, 1080","66984448873","","","","105710847918655",86,"2026-12"],
+["7079ce8cc115","IKA Hotel",8,-11.53551,-57.40574,"Av. Guilherme Meier, 1505","66984453318","","","ika.hotel@hotmail.com","111463467087268",62,"2026-12"],
+["8adaf0c50d74","Studio S Pilates Funcional e Musculação",6,-11.53547,-57.41122,"Avenida Guilherme Meyer, 989","64992078167","","","","272048903712480",63,"2026-12"],
+["28b64e185b57","Metalúrgica BRITO",18,-11.53572,-57.40884,"Rua Florianópolis avenida Guilherme Mayer","66984084877","","","","469249596900925",60,"2026-12"],
+["bc140f5bc9e5","Moveis Quiles",10,-11.53546,-57.40911,"","65999725526","","","","536844489745299",66,"2026-12"],
+["0e40d694aae1","Renova Estética Avançada e Saúde integrada",3,-11.53687,-57.40718,"Av. Teodoro Rezer, n° 1342","66984514890","","","clinica@renovaestetica.com.br","102104381755443",97,"2026-12"],
+["51776bac0c8a","Dra Ana Daminelli - Saúde e Estética Avançada",4,-11.53478,-57.41166,"Av. Diamantino, 890","66999898977","","","contato@anadaminelli.com.br","524030330971525",94,"2026-12"],
+["4e5753d19977","KNN Idiomas - Porto Dos Gaúchos",15,-11.53355,-57.41255,"Avenida Rio Grande do Sul, 740","66999400145","","","portodosgauchos@knnidiomas.com.br","106100895340134",65,"2026-12"],
+["bc37cef60ba5","São José Supermercado Porto dos Gaúchos",11,-11.53639,-57.40771,"RUA PAULO REZER","6635261288","https://www.instagram.com/saojoseporto/","saojoseporto","saojoseporto02@gmail.com","106082048364430",97,"2026-12"],
+["75cd09852461","Lanchonete e Restaurante Tropical",0,-11.53591,-57.41258,"Praça Leopoldina wilke, 198","6635261307","","","krepszcleiton@gmail.com","1790549661253136",95,"2026-10"],
+["69c8e475e490","Braun Palace Hotel",8,-11.53547,-57.41222,"Avenida Guilherme Meyer, 855","6635261160","","","","110706827003128",95,"2026-12"],
+["7113d88dc506","Comercial Canaã",11,-11.53038,-57.41039,"Av. Passo Fundo","6635261724","","","","282569915425642",86,"2026-12"],
+["907832f5d568","Supermercado Zanovello",11,-11.53266,-57.40641,"Rua Paulo Rezer, 916","6635261283","","","","154220635211948",80,"2026-12"],
+["ad9192177c64","Bike Moto Santa Luzia",7,-11.53514,-57.40773,"R. Paulo Rezer, 1291","6635261136","","","","279816762542600",78,"2026-12"],
+["15d104353163","Loja Erilenne's",9,-11.53914,-57.4077,"Rua Paulo Rezer, 940","6635261286","","","","679434115426008",70,"2026-12"],
+["bda600a3ebd7","Dpaula confecções e cosméticos",9,-11.53914,-57.4077,"Rua Paulo Rezer, 589","6635261243","","","","171299296901763",62,"2026-12"],
+["b41a31505f02","Serafini Engenharia",13,-11.53237,-57.40617,"Rua Paulo Rezer, 950","6635261739","http://www.baganha.com.br/","","eng.marcianaserafini@gmail.com","157603551029757",61,"2026-12"]
+]);

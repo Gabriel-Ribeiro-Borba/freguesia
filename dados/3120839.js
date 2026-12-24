@@ -1,0 +1,20 @@
+F.receber(3120839,[
+["f60d86a509e4","Peg's Smart",11,-18.96751,-41.09906,"R. Olímpio Agostinho Santos, 536","33988502794","https://www.instagram.com/pegssupermercados/","pegssupermercados","pegssmartsupermercado@hotmail.com","499835726874328",99,"2026-12"],
+["69c00a1ac720","Trailer do Toinzin",0,-18.96973,-41.09903,"R. Rodrigues, 759A","33988311153","https://wa.me/message/KJR3KYHLCXUWI1","","trailertoinzin@gmail.com","100376875113559",99,"2026-12"],
+["2df798f57340","Demétrio Contabilidade",13,-18.96896,-41.09641,"Av. Moacir Albuquerque, 278","33999795199","","","demetrio.contabilidade@gmail.com","994373060747710",97,"2026-12"],
+["a7abb88f015e","Rodrigues Odontologia",4,-18.97085,-41.10062,"Av. Moacir Albuquerque, 769-833","33988689763","","","","1863827870395894",98,"2026-12"],
+["4aff17a6b5e1","Sorveteria Pantaleão",2,-18.97035,-41.09921,"Av. Moacir Albuquerque, 627","33988814341","","","","201363370673179",96,"2026-12"],
+["07b7d6a341c5","Studiobarbeariald",3,-18.96922,-41.10204,"Rua jk36","33987208786","","","","1335018686559271",95,"2026-11"],
+["5d37428a944f","Biophytos Suplementos Alimentares",12,-18.97267,-41.09692,"R. Heliodora Rosa de Jesus","33998314027","","","biophytos2018@gmail.com","250673661464093",83,"2026-12"],
+["51eee3b2eca0","Padaria e Pizzaria : Recanto de Minas",0,-18.96989,-41.09845,"Avenida Moacir Albuquerque, 478","33987311962","","","","805719942857300",92,"2026-12"],
+["104238b3ffed","Paloma Galdino Advocacia e Consultoria Jurídica",13,-18.96938,-41.09734,"R. Antônio Alves de Paula, n°794","33988202733","","","","105607414262123",91,"2026-12"],
+["8c032b69c968","Shekinah auto center",7,-18.97253,-41.09865,"R. Adjalma Rodrigues","33987142398","","","","461001224326303",89,"2026-12"],
+["8a00a4de4f44","Marques Lanchonete e Sorveteria",2,-18.96646,-41.10093,"R. Francisco Sousa Ramos, 232","33999613808","","","","159374021389411",82,"2026-12"],
+["d333b11428d1","Garagem Toledo",7,-18.97352,-41.09689,"R. Manoel José Furtado, 288","33988345785","http://instagram.com/OFICINAGARAGEMTOLEDO","OFICINAGARAGEMTOLEDO","","107223428553904",80,"2026-12"],
+["36fac4d223ea","Cmei Sebastiao Domingos de Oliveira",15,-18.96476,-41.10115,"Rua Olimpio Agostinho dos Santos, 130","33988293989","","","","",77,"2026-03"],
+["eb3aa56e54f3","Apae-Escola José Dias Bitencourt",15,-18.96947,-41.09399,"Rua Pedro Luciano Pinto, 989","33998429543","","","","",77,"2026-03"],
+["1c7931ee3e46","Centro Automotivo Prata Auto Clean",18,-18.96943,-41.10179,"R. Jk","33988758512","","","","410977142659349",69,"2026-12"],
+["df83301c0cfe","Rações Leal",18,-19.00947,-41.11559,"Av. Pedro Ferreira Tomé, 281","3332626182","","","racoesleal@hotmail.com","1672519326380528",98,"2026-12"],
+["30f16bce159f","Dra. Verônica Vilela",4,-18.96907,-41.09665,"Av. Moacir Albuquerque, 512","33988174630","http://draveronicavilela.com.br/","","veronica.odonto@outlook.com","172132723615871",80,"2026-12"],
+["126df0adb814","Farmácia Gideões Manipulações",12,-18.97112,-41.099,"R. Marcílio Fernandes","3332625600","http://farmaciagideoesmanipulacoes1.placeweb.site","","","1185162444841598",89,"2026-12"]
+]);

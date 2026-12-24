@@ -1,0 +1,21 @@
+F.receber(2306801,[
+["62d12a03419f","Óptica Diaz",12,-5.45921,-38.46362,"Av. Francisco Melanias Bezerra, 178b","88997291771","","","opticadiaz03@gmail.com","1016232008468035",98,"2026-12"],
+["b55bb282f22b","Dr. Reuber Araújo",13,-5.46107,-38.46104,"Rua Paula Clotilde, n° 369 - Sl 08","85998671128","","","reuberaraujoadv@hotmail.com","284193335591699",97,"2026-12"],
+["12d73c0360db","Loja Tok Final",9,-5.4606,-38.4613,"Av. Pergentino Almino Pinheiro, 302","88999999800","https://www.instagram.com/lojatokfinaloficial","lojatokfinaloficial","vanderlicarvalho590@gmail.com","354057747960592",97,"2026-12"],
+["4abc351a0148","Bono",9,-5.45947,-38.46321,"Bono, Avenida Francisco Melanias Bezerra, 418","88999261479","https://www.instagram.com/bono.marca/","bono.marca","everlandiobotao@gmail.com","1393686574033666",93,"2026-12"],
+["0bee3ff7934f","O Codó",2,-5.46014,-38.45911,"Av. Manuel Rodrigues Pinheiro, 114","88981853066","","","","237641106953850",97,"2026-12"],
+["81918708af2b","Pousada O Codó",8,-5.46223,-38.46444,"Av. Porcino Maia","88999581940","","","pousadaocodo@gmail.com","395399001218422",87,"2026-12"],
+["0e4ac19761a4","Barbearia Do Moisés",3,-5.45385,-38.46251,"Av. Ver. Sobrinho, N° 980","88981163531","http://instagram.com/barbeariadomoises_/","barbeariadomoises_","","344058052115939",97,"2026-12"],
+["7ac2bc055ad6","Espetinho do João Paulo",0,-5.45596,-38.46052,"Av. Ver. Sobrinho","88997330854","","","","1708088736126373",95,"2026-12"],
+["3b9b32c2a6f7","Recanto do Queijo",1,-5.74733,-38.51794,"triangulo de jaguaribara","88996759938","","","","449939721714310",94,"2026-12"],
+["7c55d01dc3e6","Palazzo Eventus",18,-5.46107,-38.45702,"avenida Vereador Sobrinho 650","88996534948","","","carol_fcrs@yahoo.com.br","1715165578808406",84,"2026-12"],
+["b5cdf8f1c434","AD Assistência Técnica",18,-5.4543,-38.46228,"Av. Ver. Sobrinho, 264","88997004225","","","artur.soares82@gmail.com","406221916546010",82,"2026-12"],
+["34b087da9022","Zezito Motos",7,-5.46314,-38.45985,"Av. Porcino Maia, 334","88996779708","","","zezitomotos@gmail.com","101029768107480",72,"2026-12"],
+["930c09ba8edf","Maria Elza Rodrigues Escola",15,-5.46308,-38.4642,"Avenida Marcelina Clementina, 825","88998491819","","","","",77,"2026-10"],
+["379e67d87823","Maria Monica Maia Batista Eei",15,-5.4574,-38.46129,"Rua Cicero Fernandes, 501 Escola. Centro","88981079979","","","","",77,"2026-03"],
+["7431f0bee867","Joao Saldanha Creche",15,-5.45359,-38.46603,"Rua Zacarias Silveira, S/N Predio. Centro","88997751818","","","","",77,"2026-03"],
+["84d74204ddb3","Farmácia Dona Zilá",12,-5.45989,-38.46122,"Rua Ulisses Oliveira da Silva, 57","8835681262","","","","637616489721408",88,"2026-12"],
+["a74ddc6ce187","Motocar Dantas",7,-5.45765,-38.45942,"Avenida Vereador Sobrinho, 944, Centro","8821731057","","","motocardantas@gmail.com","183927224811993",76,"2026-12"],
+["0362b09fb669","Livraria e Papelaria Modelo",17,-5.46069,-38.46083,"Avenida Pergentino Almino Pinheiro, 208","88997332322","http://www.livrariamodelo.com.br/","","livrariaepapelariamodelo@outlook.com","604813289610608",61,"2026-12"],
+["c0e80cf193bd","Casa Moraes",11,-5.45817,-38.46475,"Avenida Francisco Melanías Bezerra, 100 Mercado Central","8835680180","http://www.casamoraes.wix.com/loja","","casasmoraes@gmail.com","160055130738394",80,"2026-12"]
+]);

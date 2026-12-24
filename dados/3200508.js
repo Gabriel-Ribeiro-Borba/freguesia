@@ -1,0 +1,22 @@
+F.receber(3200508,[
+["7bbf61426bfe","CSP Contabilidade",13,-21.15424,-41.56759,"Av. Carolina Silveira, 01","28999049678","","","contabilidadepires2@gmail.com","389901698052672",94,"2026-12"],
+["b05c364d77a6","Milani Vidrobox",10,-21.15134,-41.56882,"Av. Carolina Silveira, 61","28999393013","","","milanividrobox@hotmail.com","1997022567197866",89,"2026-12"],
+["276b80eae5de","Supermercado Marcelino",11,-21.15402,-41.56631,"R. Jerônimo Monteiro, 39","28988146337","","","","158777264530507",98,"2026-12"],
+["f08efc5cf25b","Churrasquinho do Amendoim",0,-21.15446,-41.56578,"Rua Cândido Peralva, 2","28999076450","","","","329109341000581",96,"2026-11"],
+["607f05036b7b","Primos Lava Jato",7,-21.15877,-41.56348,"Rua João Miranda, 37","22998508874","","","robertlimadasilva2@hotmail.com","1713807915571917",85,"2026-12"],
+["bd6d443e247b","Mercearia nacional apiaca es",11,-21.15307,-41.56682,"R. Jerônimo Monteiro, 55","28999062414","","","","238389793649412",94,"2026-12"],
+["a15c9b62473a","Prainha e Quiosque Do Beto",1,-21.13925,-41.64313,"Loteamento Wadson Gomes","22999731156","","","","111283857033626",89,"2026-12"],
+["f612c20d0afb","Mercearia Pacheco",1,-21.1525,-41.56881,"Rua Olímpio Corrêa Miranda, 54","28999950127","","","","101591412418726",89,"2026-12"],
+["50ffc1154a01","Garagem GB Lanches",0,-21.14971,-41.56945,"Rua Carolina Silveira, 77","28999797943","","","","2061116977507640",84,"2026-12"],
+["370851be1a3b","Studio De Beleza Andreza Andrade",3,-21.15198,-41.56844,"Avn Carolina Silveira , loja 19","21980771486","","","","2163433420644204",83,"2026-12"],
+["dceed7b4095c","Nara Alves - Nail Designer",3,-21.15848,-41.56495,"Rua Maria Inacia da Silva, 18","28999713650","","","naraalves_a@hotmail.com","459120704508705",68,"2026-12"],
+["129019a1429b","Rancho do Fernandinho",1,-21.13916,-41.64188,"","22998825206","","","","1014129128755284",87,"2026-12"],
+["845453e56b3b","Denise Castilho Store",9,-21.15323,-41.56651,"Avenida Jerônimo Monteiro, 21","28988084576","","","dfcastilho@gmail.com","1572872856116645",61,"2026-12"],
+["48a18046ab9d","X-Tudão Lanches",0,-21.15396,-41.56654,"Rua José Monteiro, 17","22997957995","","","","461057561373897",65,"2026-12"],
+["5c67c2f2b7c2","Odonto Apiaca",4,-21.157,-41.56488,"R. Jader Pinto, 2","2835571836","","","","129657890981288",97,"2026-12"],
+["0b2195c931a2","Padaria e Lanchonete Ki-Pão",2,-21.15318,-41.56784,"Av. Carolina Silveira, 21","2835571006","","","","440034973008965",96,"2026-12"],
+["866e2a3669b2","Sorveteria Delizia",2,-21.15198,-41.56844,"Avenida Carolina Silveira, 49","2835571264","","","","348623789180733",92,"2026-12"],
+["1eb3d2538b74","Espaço De Beleza Viviane Monteiro",3,-21.14916,-41.56764,"Rua Augusto Cezário, 74","2835571691","","","","151515682073842",80,"2026-12"],
+["a24b7259c9f0","Cmei Casinha Feliz",15,-21.15885,-41.56504,"Jader Pinto, 21","2835570143","","","","",77,"2026-03"],
+["1407ec083cc6","Suélen Presentes",17,-21.15186,-41.56874,"Rua Lino Saloto","28999736471","http://www.natura.com.br/consultoria/suelenpiresrodrigues","","suelenpiresrodrigues@hotmail.com","1498596207125272",68,"2026-12"]
+]);

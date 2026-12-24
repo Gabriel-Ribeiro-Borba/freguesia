@@ -1,0 +1,20 @@
+F.receber(1300102,[
+["55840323b0b2","Estética Geliade ferreira",3,-3.74429,-61.65379,"R. Raimundo Pinto Brandão","92993091463","","","geliadealves.anori@gmail.com","245360556372709",96,"2026-12"],
+["9bd50967f1f1","Julio Eletro",16,-3.74702,-61.66162,"Av. Nossa Senhora do Perpétuo Socorro Centro","92993527254","","","julioandradee2@gmail.com","774314799365351",95,"2026-12"],
+["29524e3e8ec2","Drogaria Brandão Freitas",12,-3.74801,-61.65998,"R. Cap. Pedro Silva, 2-114","92991439223","","","assis.freitas81@gmail.com","101811734706419",93,"2026-12"],
+["2f903dd26e7d","Sema informática",16,-3.74746,-61.66008,"R. Manoel Pinto Brandão, 160","97991562206","","","","102348084711010",97,"2026-12"],
+["20886496149f","Lanche Bastos",0,-3.74684,-61.66208,"Av. Nossa Sra. do Pertuo Socorro","97991856633","","","","288050278444722",87,"2026-12"],
+["deed5ce0f9af","Restaurante Dona Lucia",0,-3.74791,-61.66027,"R. Manoel Pinto Brandão","97991728751","","","","1711080102488270",86,"2026-12"],
+["f10a25302435","WS Suplementos",12,-3.74625,-61.65826,"R. São Pedro","92994264735","https://instagram.com/wssuplementos2023","wssuplementos2023","","319952211192876",82,"2026-11"],
+["232c33482aaf","Boteco do Pretinho",1,-3.745,-61.6574,"Rua Augusto Grijó","92993001409","","","","377644142419562",79,"2026-12"],
+["fdb0f9ad33fc","Márcio Pinheiro Câmara",4,-3.74655,-61.66213,"Av. Nossa Senhora do P. Socorro, n.1338-A, Centro","92992884683","http://api.whatsapp.com/send","","","793238154394299",78,"2026-12"],
+["34143e610363","Hotel Sao Francisco II",8,-3.74522,-61.65484,"529,, R. Raimundo Pinto Brandão, 425","92992296755","","","","2397239726968918",77,"2026-12"],
+["9681319bc611","LERRONH BARBEARIA",3,-3.74524,-61.65435,"Rua São Vicente","92995288813","","","","",77,"2026-07"],
+["8c1b61b6d7e3","Espaço Fran Profissional Hair",3,-3.74316,-61.65836,"Rua Augusto Grijó ( São João)","92995187859","","","","271333133295036",77,"2026-12"],
+["211232b52f79","Salão Art's Bel",3,-3.74687,-61.65916,"Avenida Professor Januário Nazaré","97991656197","","","","193125444576702",72,"2026-12"],
+["fe933fc72b98","Kadosh Odontologia",4,-3.748,-61.66016,"Travessa Capitao Pedro Silva","97996116361","","","","184127845119464",60,"2026-12"],
+["e28c3e9840b9","Mercadinho J P",11,-3.74879,-61.66022,"Av. Oito de Dezembro, 34-164","9733521362","","","","587390741648340",67,"2026-12"],
+["33c3317b54f5","Hotel 5 Irmãos",8,-3.74836,-61.65993,"Avenida Oito de Dezembro, 191","9733521338","","","","563471713806443",67,"2026-12"],
+["09f288595fd3","Salão Sanmea Embelleze",3,-3.74834,-61.66067,"R. Manoel Pinto Brandão","97991582910","http://www.sanmea.com/","","sanmea.pedagoga@gmail.com","1463503400567707",92,"2026-12"],
+["af19de8f393a","CT BRANDÃO",6,-3.74693,-61.65665,"R. Raimundo Pinto Brandão, 656","92993606622","http://links.nextfit.bio/XiptebV","","","1016768638191612",66,"2026-12"]
+]);

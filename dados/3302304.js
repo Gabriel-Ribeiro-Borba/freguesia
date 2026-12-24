@@ -1,0 +1,21 @@
+F.receber(3302304,[
+["373139a6d7a0","Massa & Cia.",0,-21.20863,-42.11947,"Rua da torre 126 Em Laje do Muriaé","22998774788","","","massaecialajedomuriae@gmail.com","376578939500622",90,"2026-12"],
+["abb609f51676","Bazar Renato",10,-21.2059,-42.12239,"R. Garcia Pereira","22992354374","","","","1558517601029592",96,"2026-12"],
+["0a943e294aa0","Distribuidora Cavalos Bar",1,-21.20644,-42.12162,"Praça Pe. Martins","22998531812","","","daniellecurcio18@hotmail.com","490308764512002",83,"2026-12"],
+["d79513862027","Studio de Pilates MAYRA MARCOLONGO",6,-21.20742,-42.12182,"R. Pres. Sodré","22999427972","","","","660075351084032",88,"2026-12"],
+["8254aa4bd06a","Recanto Das Aguias",1,-21.21506,-42.11278,"Rua Marieta Torres Meireles Pessoa, 19","22998848171","","","","112775311414887",86,"2026-12"],
+["f2d90a3e632b","Bar do Arara",1,-21.2206,-42.11234,"Rua Projetada Plator 1 Bairro","22999454658","","","lessandrolima@gmail.com","113454433766085",74,"2026-12"],
+["ba930b88a280","J I Virgilio Pereira de Freitas",15,-21.21219,-42.11594,"Rua Moraes Diniz, Predio Escolar. Centro","22998927070","","","","",77,"2026-03"],
+["8cb00c0e9eda","Creche Escola Professora Madalena da Silva Rocha",15,-21.21177,-42.11602,"Loteamento Boa Vista, S/ Predio. Boa Vista","22998954345","","","","",77,"2026-03"],
+["1fe88199da25","Centro Educacional Inovar",15,-21.21025,-42.11646,"Rua Costa Azevedo, 68","22997212545","","","","",77,"2026-03"],
+["5f6e3805c4ff","Sc Galoni Materiais De ConstruÇAo",10,-21.21028,-42.11709,"R. Ferreira César, 176","22998061491","","","","109342332160327",61,"2026-12"],
+["ea3527f1f599","Bar do Ratão",1,-21.20308,-42.12723,"R. Hélio Modesto de Sá, 258-466","2238290000","","","","231364700341247",97,"2026-12"],
+["f9aec40d43e6","Drogaria Popfarma",12,-21.20705,-42.12183,"R. Maestro Mazine","2238292089","","","","1872208913091704",94,"2026-12"],
+["1e8322d3cbb6","Pró Sport Center",6,-21.20761,-42.12426,"Rua Deputado Luiz Fernando Linhares- Ponte","2238292131","","","ms.fitcenter@gmail.com","107696557341311",82,"2026-12"],
+["9846145dbdab","Gerin'Bar",1,-21.20937,-42.11861,"Rua Gerôncio Ferreira, 94","2238292164","","","","337148163085941",86,"2026-12"],
+["1655355ab6fe","Lanchonete Da Morena",0,-21.20732,-42.12162,"","2238292428","","","","1510385862587905",87,"2026-12"],
+["855074789aa5","Faetec - Laje do Muriaé",14,-21.2094,-42.11855,"Rua Ferreira Cesar","2229000011","","","ceteplajedomuriae0@gmail.com","2131097017009787",64,"2026-12"],
+["4d07a4ad6f79","Loja Duas Irmas",9,-21.20816,-42.12067,"","2231991567","","","","1548098582087752",84,"2026-12"],
+["421f0e86f9b4","Nínive Pijamas",9,-21.15365,-42.20421,"Rua João Joaquim Santos, 288","2238261010","","","niniveconfeccoes@hotmail.com","1676030259347301",63,"2026-12"],
+["9775249de4ac","Pizzaria Tia Nah",0,-21.20713,-42.12173,"R. Geraldino Rosmaninho","2238291199","http://hotmail.com/","","","881621848575717",98,"2026-12"]
+]);

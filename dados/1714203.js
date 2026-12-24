@@ -1,0 +1,23 @@
+F.receber(1714203,[
+["9f5e5832ac74","Do&Na'S Coffee Bar",0,-11.70968,-47.72461,"ao lado da Igreja de Pedra - Praça do Rosário","63992749274","","","doenascoffeebar@gmail.com","648937254979220",92,"2026-12"],
+["d1713f872018","Hotel July",8,-11.70505,-47.72569,"","63992290127","","","hoteljulynatividadeto@hotmail.com","1519854504767488",95,"2026-12"],
+["c255e61990d4","Panificadora Café Central",2,-11.70412,-47.7251,"Avenida 7 de Setembro","63992112059","","","","971489273006882",88,"2026-12"],
+["0955fa2f6567","Super Quintiliano Supermercado",11,-11.70277,-47.7221,"Avenida V1","63992383915","","","","110253798094900",85,"2026-12"],
+["515b36a46963","Lojas Mariá",9,-11.70277,-47.7221,"Qd.25, Lt.13-A Setor Ginasial","63992899255","","","lojasmaria2016@gmail.com","1739451766373824",72,"2026-12"],
+["05099bc9d444","Auto Posto e Conveniência Moura",11,-11.70161,-47.72368,"Av. Justino Camelo Rocha Q03, Lt. 03 e 04","6333721428","","","mouraautoposto@gmail.com","110150748059119",98,"2026-12"],
+["8fd82fe0d5c8","Italo Modas",9,-11.70161,-47.72392,"Av. Justino Camelo Rocha","6333721286","","","","1616927358452737",99,"2026-12"],
+["b095325e79b3","Colégio Agropecuário de Natividade",15,-11.70132,-47.72392,"Avenida Justino C Rocha, S/N","6333721974","","","ue.natividade01@hotmail.com","313936348706696",89,"2026-12"],
+["dcdd584db14b","Super Goncalves",11,-11.69942,-47.72313,"Avenida Justino Camelo Rocha, 575","6333721286","","","","913234212174153",96,"2026-12"],
+["82ab1c0cd7aa","Caldos & Caldos Serra Linda",1,-11.7085,-47.73146,"Rodoviária BR 010 km 202,5-Setor Ginasial","6333721913","","","","488481241191476",92,"2026-12"],
+["5c49f1a6303a","Amor Perfeito - Tia Naninha",2,-11.70277,-47.7221,"Praça da Matriz","6333721470","","","tia-naninha@hotmail.com","159260501300684",76,"2026-12"],
+["5d431b9deee2","Expansão Móveis E Eletro",10,-11.70611,-47.72399,"Av. Filadélfio Nunes","6333721039","","","expansaomoveiseeletro@yahoo.com.br","420420994784396",75,"2026-12"],
+["465be132f3fb","Nat-Combat",17,-11.71461,-47.73196,"AV. TEOTONIO VILELA SETOR SUL","6333721366","","","","466143503721663",84,"2026-12"],
+["70ebea8e954d","Doce Mae",0,-11.70872,-47.72427,"Rua Major Julio Nunes, 30","6333721550","","","","413132545515719",82,"2026-12"],
+["13d91d310e3f","Creche Pre Escola Tia Chiquinha",15,-11.7051,-47.72484,"Avenida Sao José, S/ S. P Parq. de Vaquej. Setor Nova Esperanca","6333721630","","","","",77,"2026-03"],
+["825570baccda","Centro Educacional Decisivo",15,-11.70866,-47.72399,"Rua Major Julio Nunes, 31","6333721316","","","","",77,"2026-03"],
+["26966088fbc4","Pousada dos Sertões",8,-11.70343,-47.72495,"Avenida Justino C Rocha, 100","6333721182","","","","477580162451238",70,"2026-11"],
+["49e26c8b8ad7","Drogaria Aurum Farma",12,-11.70399,-47.72472,"Avenida Justino Camelo Rocha, 4","63992755192","https://bit.ly/atendimentowhats-aurumfarma","","aurumfarma1@gmail.com","108967004247993",86,"2026-12"],
+["840e81b119ea","Veredas Hotel",8,-11.70901,-47.73136,"BR-010, Km 202 - 5","63992936100","http://www.veredashotel.com","","","118760241556230",92,"2026-12"],
+["3833e80d2d81","Amor Perfeito Tia Naninha",0,-11.70986,-47.72324,"Praça da Matriz","6333721470","https://www.amorperfeitotiananinha.com.br","","","",77,"2026-10"],
+["99a8f96c8cb9","Churrascaria & Pousada do César",8,-11.70491,-47.72352,"Avenida Filadelfio Nunes, 19","6333721353","http://pousadaechurrascariadocesar.webnode.com/","","","208252442633214",71,"2026-12"]
+]);

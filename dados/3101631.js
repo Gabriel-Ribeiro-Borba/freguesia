@@ -1,0 +1,23 @@
+F.receber(3101631,[
+["f9dfd36473d7","Galeria Festejar",18,-21.14461,-43.77064,"R. Catarina Bianchetti, 210","32999601081","","","celma31m@gmail.com","953810058087952",98,"2026-12"],
+["7f45aead7c55","Casa do Profissional Material de Construção",10,-21.14816,-43.76576,"R. Godofredo de Oliveira, 98","32991423501","","","casadoprofissionalmg@hotmail.com","243989349090821",97,"2026-12"],
+["3906b07559f0","Centro de Estética Nádila Bortolusci",3,-21.14344,-43.77336,"R. Irineu Bertolin, 50","32984493378","","","","1013410805424073",98,"2026-12"],
+["eedecca65e23","Empreendimentos Barbosa",9,-21.13839,-43.7776,"E. E. Nossa Senhora do Rosário, Rua Angelo Bertolin, 27","32991068521","","","empreendimentosbarbosa2014@hotmail.com","1409817502596074",88,"2026-12"],
+["091dc0c4e9ae","Mecânica Moura",7,-21.14541,-43.76862,"Avenida do Contorno","32991615188","","","","1770342936579259",96,"2026-12"],
+["37a4775e3fd8","PwCell",16,-21.14829,-43.76477,"Rua Barbacena N⁰10","32999931683","","","pwcell10@gmail.com","104687724460307",84,"2026-12"],
+["cf2ff61f6e64","Espaço Doce Encanto Festas",18,-21.14278,-43.77116,"Rua Oswaldo Silvio Bianchetti, 236","32984192359","","","","156766388155474",93,"2026-12"],
+["6d7541ae1a5f","Barbearia embaixador",3,-21.14986,-43.76601,"\"Rua José, Av. Agostinho Bianchetti - bairro do campo\"","32988611231","","","","116945589692947",90,"2026-12"],
+["97dd1bce3507","Casa do Papai Noel em Alfredo Vasconcelos",11,-21.14967,-43.76583,"Avenida Estrada Real, 124","32984201010","","","","211145186006276",85,"2026-12"],
+["e250a7a3a56d","Nayara Araújo Hair e Make up",3,-21.14916,-43.76649,"Avenida Estrada Real, 336","32991402400","","","nayara_av@hotmail.com","989578017720962",69,"2026-12"],
+["770ab3674382","Jardim de Infancia Cinderela",15,-21.12185,-43.62899,"Rua Padre Arlindo Vieira, - -. Distrito de Sao José de Pouso Alegre","32984475096","","","","",77,"2026-03"],
+["891d5939e967","Sabor do Morango",2,-21.14607,-43.77546,"Avenida Agostinho Bianchetti n0, 50","32984749119","","","","475613652456405",74,"2026-12"],
+["d18391f723ff","Arrazus Studio de Estética e Beleza",3,-21.15229,-43.76682,"Avenida Estrada Real, 58","32984227655","","","","1442702736029304",69,"2026-10"],
+["0b40f4540646","Bar do Gonha",1,-21.15175,-43.77753,"Rua João Viol, 860","32984243671","","","","184412855072745",68,"2026-12"],
+["e651e1527d84","Drogatermi",12,-21.14459,-43.7757,"R. Ângelo Bertolin, 19","3233671515","","","drogatermi@yahoo.com.br","232871956862142",97,"2026-12"],
+["9ca06a3b4223","Agro Construções Araújo",10,-21.14568,-43.76395,"Rua Olegario Leão, 20","3233671430","","","agroconstrucoesaraujoltda@yahoo.com.br","203205210189437",95,"2026-12"],
+["a12dd0f03f58","Terra Doce",0,-21.14691,-43.76466,"Rodovia BR-040, S/N","3233671109","","","","1420240894896469",95,"2026-12"],
+["fa4e67e1cee5","Armazém Araújo",11,-21.14549,-43.76417,"R. Olegario Leal, 34","3233671110","","","","224072877950637",93,"2026-12"],
+["b355844d3ba8","Drogaria Biofarma - Rede Inova",12,-21.14882,-43.77697,"Av. Vinte e Sete de Abril, 84","3234540900","","","","1672688232781454",82,"2026-12"],
+["a77db929dad1","Jardim de Infancia Irineu Bianchetti",15,-21.14642,-43.76867,"Praça dos Bandeirantes, 22","3233671348","","","","",77,"2026-10"],
+["bfad690ee3de","Sorveteria e Pastelaria Mundial",2,-21.15232,-43.76553,"BR-040","3233671468","","","","134472946887671",60,"2026-12"]
+]);

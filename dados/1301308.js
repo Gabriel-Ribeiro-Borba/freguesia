@@ -1,0 +1,20 @@
+F.receber(1301308,[
+["06bf050002d8","Drogaria FARMA AMA",12,-3.84167,-62.05787,"R. Manoel Alves","92992126639","","","drogariafarmaama@gmail.com","437562196640279",100,"2026-12"],
+["4ccf3575df9d","Panificadora Pão De Queijo",2,-3.84365,-62.05949,"R. Eduardo Ribeiro","97991929510","","","paodequeijo.codajas@gmail.com","112320224642168",98,"2026-12"],
+["db3ae4db9b80","Academia Edwards Fitness",6,-3.84137,-62.06549,"R. João Pessoa","97991595397","","","cristpollyedw@hotmail.com","592981280734181",97,"2026-12"],
+["92d46466827f","P&D Conveniência",11,-3.84289,-62.0603,"R. Maj. Thury, 22","92991780487","","","","105128751502419",95,"2026-12"],
+["22094df6839c","Loja LetÍCia Variedades",9,-3.84211,-62.06545,"R. 15 de Novembro","92994989651","","","ana_manoel10@hotmail.com","107142224751041",84,"2026-12"],
+["915332c10be6","Atlântic Hotel",8,-3.84197,-62.06056,"R. Tiradentes","97991691218","","","","112313231257297",93,"2026-12"],
+["b8a8657f7ea1","Hotel Dona Marlene",8,-3.84306,-62.06338,"R. Quinze de Novembro","97991570880","","","","417421652066417",93,"2026-12"],
+["844bb3dbe7f7","Hotel Codajás",8,-3.84178,-62.06597,"R. Quinze de Novembro","97991592479","","","","937136966327023",90,"2026-12"],
+["34ac097c377f","Odonto Cunha",4,-3.84203,-62.06558,"","92992884635","","","","206634253509601",98,"2026-12"],
+["7a1eff2fb933","Nézia Farmácia Natural",11,-3.84225,-62.06379,"","92991916493","","","","121684409784779",93,"2026-12"],
+["40451d341344","Buteco Free Night",1,-3.84425,-62.06163,"R. Quinze de Novembro","92991930139","","","","103264034454763",80,"2026-12"],
+["94c3a7e293ac","Creative Grafica e Estamparia",18,-3.84064,-62.06085,"Rua 05 de setembro","97981196911","","","allvesllopes@gmail.com","102582118575340",61,"2026-12"],
+["94fbd6b7ed6d","Comercial Atlântico",11,-3.84214,-62.06067,"R. Tiradentes","97991411034","","","","262396584511556",69,"2026-12"],
+["607d123ab99b","Municipio De Codajas",10,-3.84102,-62.06189,"","1156213446","","","","1250221688340716",85,"2026-12"],
+["64dc47cfc53a","Tiberíades Super Mercearia",11,-3.83885,-62.07086,"R. Quinze de Novembro","97991656626","https://supertiberiades.smartpos.app/","","supertiberiades@gmail.com","112954254622693",95,"2026-12"],
+["d53a747d0e4c","Hotel Dona Maria",8,-3.8414,-62.06575,"R. Sobreiro de Mendonça","92992092162","http://hoteldonamaria1.placeweb.site","","","300152420384238",94,"2026-12"],
+["2f9e2c22b621","Kazan Moda e Variedades",9,-3.84276,-62.06272,"R. João Pessoa","97991534929","http://kazan.offstore.me/","","kazanvar20@gmail.com","107162671415319",74,"2026-12"],
+["f26b23e75411","Hotel Tamires",8,-3.84383,-62.06139,"R. João Pessoa","92984656342","http://hoteltamires1.placeweb.site/","","","1571794999706728",61,"2026-12"]
+]);

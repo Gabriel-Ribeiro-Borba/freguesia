@@ -1,0 +1,22 @@
+F.receber(4306734,[
+["e18d494a1c65","Nana Nenem Moda Infantil",9,-27.50584,-54.36276,"Av. Getúlio Vargas, 1556","55996490915","","","nananenemdmc@gmail.com","257063968359255",99,"2026-12"],
+["d20a79009341","Emporio Campeiro RS",17,-27.50564,-54.36284,"Av. Getúlio Vargas","55999892292","http://linktr.ee/emporiocampeiro","","emporiocampeiro@gmail.com","114387209954618",99,"2026-12"],
+["88dd87059087","Hotel Restaurante Taffarel",8,-27.50956,-54.36282,"Av. Getúlio Vargas, 1166","55997076792","","","hotelrestaurantetaffarel@gmail.com","101262801426183",97,"2026-12"],
+["176ce13ebbdb","Mercearia da Lisi",1,-27.50677,-54.36419,"Rua pedregulho","55996227107","","","lisitcs@hotmail.com","722790157736953",96,"2026-12"],
+["918f77f91860","Farmácia da Chica",12,-27.50686,-54.36308,"Rua Torres Gonçalves, 519","55984292297","","","drogaria.mcardoso@gmail.com","106279197972659",91,"2026-12"],
+["ab3a1423205a","Ristoff & Ristoff Ltda",10,-27.50584,-54.36308,"Rua Getúlio Vargas, 1567","55996690530","","","lojasristoff@gmail.com","170656063304568",88,"2026-12"],
+["9eb97ccb572a","Alex soares barbearia",3,-27.50302,-54.36301,"Av. Getúlio Vargas, 1873","55999543896","","","","109352807525460",98,"2026-12"],
+["d88726b2cd6c","Soarescell",16,-27.50609,-54.36285,"Av. Getúlio Vargas, 1536","55996136490","","","","106115541199663",96,"2026-12"],
+["ccadee9946e7","P&A Modas",9,-27.50553,-54.36305,"Av. Getúlio Vargas, 1615","55991190801","","","","107510420818740",89,"2026-12"],
+["c8040c17b4ab","Barbearia DMC",3,-27.50985,-54.36345,"Av. Getúlio Vargas, 1010","55996815194","https://instagram.com/barbeariadmc","barbeariadmc","fernandatg0909@gmail.com","111107967268714",76,"2026-12"],
+["84237112bbb2","Balneário Centro Novo",1,-27.5084,-54.36288,"Centro Novo","55996296191","","","","113605290043517",75,"2026-12"],
+["d4c417b74495","Bar e Restaurante Guido Rohde",1,-27.50395,-54.36277,"Av. Getúlio Vargas, 1780","55996037470","","","","339356393101738",70,"2026-12"],
+["dcac6cb1ef3a","Ateliê Laura C. Haas",3,-27.50364,-54.36034,"Rua Uruguai, 254","55999335907","","","","1048174275206019",69,"2026-12"],
+["fcd9972931a0","Frozza Odontologia",4,-27.50782,-54.36334,"R. Duque de Caxias, 999","55996287697","","","","412297546248880",61,"2026-12"],
+["e4394ced13d0","Canal Turismo",13,-27.52917,-54.36097,"R. Castelo Branco, 694","5535341370","","","canalturismo@yahoo.com.br","388922351260736",93,"2026-12"],
+["83e1a302d214","Auto Mecânica Mauricio - Boer Auto Peças",7,-27.50475,-54.36668,"Rua Dalto Filho, 1006","5535341048","","","","166716306515664",69,"2026-12"],
+["a88c11fc589c","Móveis Zancanaro",10,-27.50862,-54.36049,"R. José Bonifácio, 1274","5535341298","","","comercial@moveiszancanaro.com.br","604736992722497",83,"2026-12"],
+["9e50eccb28e9","RCM Assistência Técnica",16,-27.50965,-54.36317,"Rua Getúlio Vargas, 1141","55997005823","http://rcmtech.com.br/","","rmilnizki@gmail.com","270464590110542",91,"2026-12"],
+["084935abe683","Gauster Locação e Turismo",13,-27.51444,-54.36169,"Rua do Comércio, 1680","55996598166","http://www.gauster.com.br/","","","1428605664110493",62,"2026-12"],
+["8e8eb7d0984c","Vivafarma Drogaria",12,-27.50238,-54.36281,"Avenida Getúlio Vargas, 1567","5535341385","http://vivafarmadrogarialtda.placeweb.site","","","584210325093473",79,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(2104008,[
+["ced1307c1f85","Britilar Supermercado",11,-4.88256,-44.88171,"Rua getulio vargas, 403","98989151447","","","britilarsupermercado@hotmail.com","101332025035825",100,"2026-12"],
+["ae68dc80810d","Colegio Cantinho do Saber",15,-4.87934,-44.87809,"R. Costa e Silva","99988361355","https://www.instagram.com/canti_nhodosaber/","canti_nhodosaber","colegiocantinhodosaber1@gmail.com","1134123989958523",99,"2026-12"],
+["36713bf6bd2c","Hotel Metalco",8,-4.87546,-44.88183,"R. Genésio Carvalho, 1016","99988292300","","","hotelmetalco1@hotmail.com","398872750259894",94,"2026-12"],
+["8ef8a6e86b7b","Ciomed Esperantinópolis",4,-4.88092,-44.88201,"Rua Getúlio Vargas, 422","99988037876","https://www.instagram.com/ciomed_esp/","ciomed_esp","","109707601356635",99,"2026-12"],
+["c340a8767f0f","JR Adesivos e Fume",18,-4.88003,-44.88123,"R. Genésio Carvalho, 1514","99984326310","","","jradesivosefume@gmail.com","607323199445856",89,"2026-12"],
+["3daeb5a2fc30","Panificadora Nosso Alimento",2,-4.8763,-44.88177,"R. Genésio Carvalho, s/n","99984005563","","","","1590987291175526",99,"2026-12"],
+["d806a9d94711","Drogaria Rosária - Esperantinópolis",12,-4.878,-44.88253,"R. Getúlio Vargas, 430","99988440411","https://www.instagram.com/invites/contact/","invites","","346616422522813",96,"2026-12"],
+["461b2e97bb9d","C & E Variedades",16,-4.8766,-44.88172,"R. Genésio Carvalho, 1128","99988126496","https://wa.me/c/559936451606","","cledem@hotmail.com","203464243098268",79,"2026-12"],
+["1c441394834a","Hotel e Churrascaria O Fernando",8,-4.8665,-44.88341,"Rua Genesio Carvalho","99999019818","","","","454021204651802",88,"2026-12"],
+["c62913845b96","Panificadora EBENÉZER",2,-4.87504,-44.88087,"Rua Oziel Miranda","99988213178","","","","407769776095726",80,"2026-12"],
+["a92230cab06a","Escritório Dr. Yago Vinícius",13,-4.87746,-44.88147,"R. Genésio Carvalho","99981424902","","","","100209348713753",80,"2026-12"],
+["a17df264a6e7","Unha Bella Manicure & Pedicure Raquel e Keane",3,-4.87586,-44.88161,"Rua Anísio Carneiro, 54","99988214507","","","raquelliny.com@gmail.com","406537946445449",68,"2026-12"],
+["e117d41f2bdf","Col Batista Pr Ednivaldo Gomes Leite",15,-4.87671,-44.88401,"Rua 7 de Setembro","99988058036","","","","",77,"2026-03"],
+["223e0c8b3f3b","Academia Fit Center Esperantinópolis",6,-4.87794,-44.88151,"Rua, Três de Agosto","99988314839","","","","400745393670482",77,"2026-12"],
+["c06b09a7929c","Rocha Pizzaria e Hamburgueria",0,-4.87224,-44.88238,"R. Genésio Carvalho, 654","99984353863","https://instagram.com/rochapizzaria_","rochapizzaria_","","101905774525585",73,"2026-12"],
+["cfbded049ae6","Mundo da Lua Loja",9,-4.8763,-44.88253,"Rua Claudio Carneiro, sn, B. Centro. - Praça Galdino Carneiro","99984588327","https://www.instagram.com/mundodalualoja_/","mundodalualoja_","luanaibiapina@hotmail.com","102630049212797",60,"2026-12"],
+["682e23738641","Ótica Vida Esperantinópolis",12,-4.88256,-44.88171,"Rua Getúlio Vargas","99996453386","","","","417074271976331",64,"2026-12"],
+["6b8b5b725dc9","Centro de Saúde Dr. Edvilson Amorim Bruce",4,-4.87564,-44.88182,"","9936451513","","","","972579209493061",93,"2026-12"],
+["fedd6029e92f","Loja Empório",9,-4.87461,-44.88123,"Rua Vitorino Freire","99988241490","http://www.natura.com.br/consultoria/kelyjovita","","kely.lia20@gmail.com","1606407956306042",85,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(3104700,[
+["c5af345eee75","J.A'dvocacia e Consultoria Jurídica",13,-18.04982,-41.11306,"Rua Grão Mogol, 80","33988323136","https://www.instagram.com/joaoantonio_adv/","joaoantonio_adv","joaoantoniobnadv@outlook.com","1961317530749552",98,"2026-12"],
+["78e34677bca5","HFS Advocacia e Consultoria Jurídica",13,-18.03846,-41.10731,"Rua Professor Álvaro Pires, 441 A","33988454294","","","henriqueadv.fernandes@gmail.com","104188677591866",97,"2026-12"],
+["2a36f581679d","Fernanda Leite Studio de Pilates",6,-18.04514,-41.11251,"Av. do Contôrno, 541","33988179023","","","fisioterapeuta_fernandaleite@outlook.com","138640776998186",94,"2026-12"],
+["44b16553e552","Pousada New Life",8,-18.04126,-41.11087,"Rua Governador Álvaro Pires, 305","33988306820","","","talita_nathalia2@hotmail.com","526641944044093",93,"2026-12"],
+["10816d46ca1b","Praçaí",11,-18.04405,-41.11082,"R. Gov. Valadares, 32","33988468421","","","","1855964357952102",97,"2026-12"],
+["f6f81169e801","Hotel Novo Mundo",8,-18.04367,-41.11084,"R. Gov. Valadares, 82","33988802519","","","","573044706094218",96,"2026-12"],
+["e09e4f0f67b1","GBSom",7,-18.04704,-41.11387,"R. Salvador, n40","33988650032","","","","571533919906817",93,"2026-11"],
+["978c5541dec9","Dojo Hamashiach Ataléia",6,-18.05116,-41.11711,"Rua Governador Valadares, Centro, Ataléia. Em cima da loja Zema.","33988296160","","","joserobertocosta1981@hotmail.com","108243528324726",80,"2026-12"],
+["695880c5a3cf","Patrícia Costa Studio Pilates",6,-18.03838,-41.1109,"R. Cunha Melo, 232","33988370493","","","","853925917952042",87,"2026-12"],
+["d40a9b8485b0","Central Lanches Ataléia",0,-18.04326,-41.11108,"R. Gov. Valadares, n° 85","33987057800","https://www.instagram.com/centrallanchesataleia","centrallanchesataleia","","398059530232597",82,"2026-12"],
+["2018863aeea8","Pem Pequeno Polegar",15,-18.19459,-41.24352,"Rua 15 de Novembro, S/N Fidelandia","33999978728","","","","",77,"2026-03"],
+["7bc0d7b355c1","Ateliê Oral",4,-18.04368,-41.11223,"Rua Itambacuri, 178A","3335261088","https://www.instagram.com/atelieoralataleia/","atelieoralataleia","drajersilaineluz@gmail.com","430513523964756",97,"2026-12"],
+["bbd775bed235","Marmilanches",0,-18.04227,-41.11125,"Rua Dom José Maria Pires","3335261219","","","","236832219856246",99,"2026-12"],
+["be95f020620d","Kim Supermercado",11,-18.04778,-41.11107,"MG-412, 194-222","3335261845","","","","114598490323735",92,"2026-12"],
+["dc54a0c9e8c9","Posto de Medicamentos Fidelândia",12,-18.2,-41.25,"Rua João Coelho","3335262022","","","pmed01@hotmail.com","1061022683921347",82,"2026-12"],
+["b6c15efb07ee","Farmácia de Minas de Ataleia",12,-18.03746,-41.10792,"Rua Cunha Melo, S/N","3335261226","","","","",77,"2026-03"],
+["effd9c8abb27","Dell'Orto Comércio",10,-18.03747,-41.11085,"R. Cunha Melo, 312","3335261309","","","","947456551933072",75,"2026-12"],
+["773712849ab5","Sheik Cell Ataleia",16,-18.04283,-41.11094,"R. Gov. Valadares, nº160","33987305248","http://www.sheikcell.com.br/","","sheikcellataleia@gmail.com","103946097622772",91,"2026-12"],
+["813da844715b","Barbearia Cacique",3,-18.03445,-41.10545,"R. Cel. Índio Brasil, Bairro","33988247235","http://www.luzdoorientegeriatria.com.br/","","brinercacique30@gmail.com","486292148237739",86,"2026-12"]
+]);

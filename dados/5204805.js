@@ -1,0 +1,21 @@
+F.receber(5204805,[
+["38cfa5c582f2","Clínica Domaszak",4,-17.63394,-47.78032,"Av. Goiás, quadra 21 - Lote 11","64999418774","","","clinicadomaszak@gmail.com","108083064810611",95,"2026-12"],
+["ece57e3a72a8","Android Cell Assistência Técnica Autorizada",16,-17.63476,-47.77706,"avenida engenheiro Bernardo sayao","64996145477","","","lucianolais2603@gmail.com","249278212344489",90,"2026-12"],
+["26ccb7d9a473","Recanto Flores e Presentes",17,-17.6325,-47.77632,"Av. Álvares, 282","64999844041","","","","450848631754593",99,"2026-12"],
+["671fa002ca91","Açaiteria Sorvetes e Açaí",2,-17.63215,-47.7752,"Avenida Alvares","64999565731","","","","102824472339823",96,"2026-12"],
+["582af6461dc9","Mr Food",1,-17.63272,-47.77676,"Av. Álvares, 246","64996127554","","","","107257140799218",93,"2026-12"],
+["5eeb21627344","Stilo_moda_fashion",9,-17.63533,-47.77841,"Avenida maj Antônio vaz sobrinho, S/N - Q87 l8","64999757919","https://chat.whatsapp.com/HOtkX4Pu2HTHDWf03wLfBj","","","512353622593603",90,"2026-12"],
+["6b127c5a2b94","Chácara Abrantes",18,-17.63897,-47.77459,"Rua Oitão da Escola, S/N, Chacara Abrantes, Maracaiúbas. Ao lado da Es","71996161442","","","","1732725756976685",83,"2026-12"],
+["dce414665fe6","Golden Pipe Tattoo Studio",3,-17.63908,-47.76927,"número 361- bairro Santa Catarina 2- Rua 2 de maio- CEP 75795-000","64999885257","","","","1617374878383667",80,"2026-12"],
+["f92a6f0ed3fd","MC Papelaria",17,-17.63638,-47.77972,"R. Pio Pereira, 124","64996163489","https://www.instagram.com/mc.papelaria_/","mc.papelaria_","mcpapelaria@outlook.com.br","138178196054622",66,"2026-12"],
+["9a4d5e7e201e","Bar Cantinho Nordestino",1,-17.63612,-47.77481,"Rua Augusta, 899","64996062097","","","","659243347806860",66,"2026-12"],
+["0900558fd6fe","Mercadinho Bom Senhor",11,-17.63396,-47.77576,"R. Primavera, 168","64999686063","","","","161073578048937",64,"2026-12"],
+["b2d752450741","Expasso Calçados",9,-17.63448,-47.77949,"75795-000 Avenida Engenheiro Bernardo Sayão, Qd-33 Lt-2 n°","64999799595","","","","572578799426170",63,"2026-12"],
+["e1bdd9803a02","Super Cel Celulares",16,-17.63239,-47.776,"Av. Álvares, N326","6436961536","","","supercelcelularesoficial@gmail.com","1609615855919138",98,"2026-12"],
+["e47fcc2495df","Excell Tecnologia",16,-17.6356,-47.78014,"Av. Eng - Av. Bernardo Sayão, 160","6436961482","","","","288346224990517",94,"2026-12"],
+["0fee28c995b5","Confort Palace Hotel",8,-17.62939,-47.77164,"Avenida Pernambuco NO-625","6436961917","","","","156588651193162",91,"2026-12"],
+["860c5683d6b8","Sanffer Jeans Wear",9,-17.63219,-47.77548,"Avenida Álvares, 402","6436961699","","","sanfferjeanswear@hotmail.com","364345957042774",70,"2026-12"],
+["dfef949e2c7a","Verônica Supermercado",11,-17.63277,-47.77804,"Av. Álvares, 110","6436961223","","","","104192798380940",78,"2026-12"],
+["8b3b54bda128","Restaurante Xara",0,-17.39096,-47.78047,"Rodovia BR-050 Km 214 Sn Bairro Vila Satelite","6436961188","","","","",77,"2025-12"],
+["ffb2fc965984","Hotel das Flores",8,-17.63066,-47.77251,"Av. Álvares, 16","64999283707","http://hoteldasflores.placeweb.site","","","253479651477875",96,"2026-10"]
+]);

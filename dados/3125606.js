@@ -1,0 +1,22 @@
+F.receber(3125606,[
+["2eaccdad901a","Drogaria Nova Era",12,-16.63907,-40.76244,"Av. Brasil","33998641427","","","drogaria-fanor@bol.com.br","2026666370772895",95,"2026-12"],
+["ecce032f517f","Cizani MODAS",9,-16.63957,-40.7598,"Rua Governador Magalhães Pinto, 292","33987105929","","","cizanimodas@gmail.com","111796530187521",93,"2026-12"],
+["3307f7998d2f","Yannis Artigos para Festas",17,-16.64019,-40.75864,"R. José Barbosa da Cruz, 267","33998090786","https://instagram.com/yannisartigosparafesta","yannisartigosparafesta","","584440655358094",98,"2026-12"],
+["9a107b9822e0","Pousada e Restaurante Oliveira",0,-16.63874,-40.76239,"R. Dep. José Mendes Honório, 33","33988751043","","","","224203408114935",97,"2026-12"],
+["22561715760f","Khristyan Motors Garage",7,-16.63978,-40.75824,"R. José Barbosa da Cruz, 326","33998250214","","","","791650250930347",97,"2026-12"],
+["17dac16d25f4","Lanchonete da Mary",0,-16.63592,-40.7598,"Rua Rondônia, 69","33987136759","","","","106234921633279",97,"2026-12"],
+["4dd03b66273a","Salão Cardoso",3,-16.63996,-40.75963,"R. Gov. Magalhães Pinto","33998630614","","","","104896301011868",95,"2026-12"],
+["6239da8044ad","Drogamérica",12,-16.63911,-40.76482,"Av. Brasil, 275","33998338906","","","","134683180549115",88,"2026-12"],
+["2bbafdf6b7cc","Restaurante e Pousada do Tata",0,-16.64275,-40.76355,"R. Roraima, 107","33988949654","","","","217389615704134",87,"2026-12"],
+["7acca2bfad7f","Central Modas Felisburgo Mg",9,-16.63795,-40.75998,"Av. Pres. Médice, 127","33999343100","","","","112474155173026",86,"2026-12"],
+["de9bfc8ca301","Consultorio de Fisioterapia Dra. Maira Elen",4,-16.6413,-40.76123,"Av. Brasil","33987059227","","","","915932425276940",73,"2026-12"],
+["ae97b3374d5a","Comercial Iza",11,-16.64019,-40.76114,"Av. Brasil, 719","3337431167","","","","1402972686418246",96,"2026-12"],
+["583890794e98","Padaria PÃO DelÍCia",2,-16.63942,-40.76435,"","3337431558","","","","100680097949568",89,"2026-12"],
+["f94658cca1f7","Loja de Móveis e Eletro Isnaldo Alves LTDA",10,-16.64149,-40.75898,"Rua Amazonas, 71","3337431175","","","movseia@hotmail.com","622108357949653",66,"2026-12"],
+["ef7efd99192d","Supemercado Do Valle",11,-16.63988,-40.76033,"R. Santos Alves Magalhães, 267","3337431636","","","","145659302954924",71,"2026-12"],
+["7dcdc8f67b9e","Mercearia e Açougue Mendes",11,-16.64023,-40.75753,"R. Bahia, 37","3337431473","","","","192337524720484",60,"2026-12"],
+["44e0dcb36315","Nfilms Acessorios Automotivos",7,-16.63995,-40.75828,"R. Rio de Janeiro, 340","33988762828","https://www.google.com/maps/place/Nfilm%C2%B4s+Acessorios+Automotivos/@-16.6399383,-40.760","","afonso_ron@hotmail.com","101615941375596",96,"2026-12"],
+["f80cb6c3b8e8","Esquina das Delícias",0,-16.64601,-40.75778,"Av. Herculano José de Souza, 49","33988730929","https://esquinadasdelicias.ola.click/products","","","101322692578995",91,"2026-12"],
+["df64eec635a8","Hortifruti souza",11,-16.64074,-40.75895,"R. São Paulo, 310","33984539962","https://g.co/kgs/G5gDVTy","","","107182081881177",86,"2026-11"],
+["27404978380c","Supermercado Souza e Souza",11,-16.63953,-40.75975,"R. Gov. Magalhães Pinto, 285","3337431313","http://supermercadosouzasouza1.placeweb.site/","","","165390640797806",89,"2026-12"]
+]);

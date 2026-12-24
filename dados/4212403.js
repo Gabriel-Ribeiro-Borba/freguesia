@@ -1,0 +1,21 @@
+F.receber(4212403,[
+["55c4e10d431e","Restaurante Bibi",0,-28.43543,-49.18661,"Rodovia SC-440 Km 440 1 Prq das Bandeiras","48999751966","","","","2017581835175550",86,"2026-12"],
+["e1d8746eb5ea","Império confecções",9,-28.43354,-49.21569,"estrada geral são João","48998487921","","","","268920497115504",85,"2026-12"],
+["b0077020374b","riacho pub lanchonete",0,-28.42822,-49.1215,"Estrada geral riacho","48991462583","","","lanchonetecarisma@gmail.com","360264633840771",74,"2026-12"],
+["b3761a1a109b","Nilsa espaço da beleza",3,-28.43603,-49.1847,"ribeirao dareia","48996883142","","","nilsamzniero@outlook.com","107397880844744",64,"2026-12"],
+["a150470625b7","Agropecuária Tchê",11,-28.43562,-49.18589,"AV. São Gabriel Arcanjo","48991821749","","","","1141138569239480",69,"2026-12"],
+["6640c44155f0","Studio Gih Farias",3,-28.43513,-49.18788,"Avenida São Gabriel","48991182339","","","","423754707671163",68,"2026-12"],
+["447573433b7c","Bine Papelaria e Presentes",17,-28.43578,-49.18407,"Av. Arcânjo Gabriel, 588","48991598392","https://instagram.com/binepapelaria","binepapelaria","","101408668761905",61,"2026-12"],
+["8667254252b8","Panifran Padaria e Café",2,-28.43562,-49.18523,"Avenida São Gabriel","4836590152","","","panifranpg@gmail.com","903654706445937",98,"2026-12"],
+["e6fa928597f4","Drogaria e Farmácia Pedras Grandes",12,-28.43508,-49.18822,"Av. Arcânjo Gabriel, 990","4836590181","","","","100729467005074",98,"2026-12"],
+["a264f0a284dd","Kafarma Farmácia",12,-28.43577,-49.18545,"R. Ida Zaneta, 143","4836590716","","","","139596719511105",91,"2026-12"],
+["aed6c40a6faa","Sidinei Grassi",11,-28.43614,-49.18338,"Av. Arcânjo Gabriel, 1","4836590206","https://www.instagram.com/invites/contact/","invites","","984174434969966",86,"2026-11"],
+["9293dcb60c90","Zanini Motos",7,-28.43614,-49.18331,"Av. Arcânjo Gabriel, 1","4836590259","","","","1574451842645043",79,"2026-12"],
+["35be92a8e781","Centro de Educacao Infantil Jesus Menino",15,-28.43589,-49.18635,"Rua Horacio Madeira Moraes, 148 BLOCO 2. ILHOTA","4836590299","","","","",77,"2026-03"],
+["9aa1ac344815","Frigorífico Cechinel",11,-28.57373,-49.24805,"","4834653816","","","","",77,"2026-10"],
+["94b011d740ba","Conceito Informática",16,-28.43539,-49.18699,"Av. Arcânjo Gabriel, 863","4831922035","","","comercial@conceitoinformatica.com","212490661948967",93,"2026-12"],
+["2314efa3b7f5","BEndER Beer",1,-28.43674,-49.18909,"Rua José Bento, 84","48991473606","http://www.bender.beer/","","bender.cervejaria@gmail.com","279201419141197",80,"2026-12"],
+["2ad501ec9c18","Quarezemin Móveis e Eletro",10,-28.43564,-49.18572,"Av. Arcânjo Gabriel, N28","4836590279","http://b.link/WhatsappQUAREZEMIN","","leonardoquaresemin@gmail.com","179066476147163",97,"2026-12"],
+["680958e23216","Terabyte Computers",16,-28.43484,-49.18762,"R. Alferes Sampaio, 64","4836590232","http://www.terabyteinformatica.inf.br/","","vendas@terabyteinformatica.inf.br","458713757560082",85,"2026-12"],
+["decf8189519a","D'talia Agroindústria",11,-28.48564,-49.45537,"Estrada Geral S/N Ribeirão da Areia","4834653820","http://frigorificodtalia.com.br/","","","558944794158080",63,"2026-12"]
+]);

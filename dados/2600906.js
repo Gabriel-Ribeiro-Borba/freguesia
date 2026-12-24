@@ -1,0 +1,23 @@
+F.receber(2600906,[
+["8470c9aa3434","Pontual Gráfica e Papelaria",18,-8.37676,-35.45152,"R. Sen. Davino Pontual, 95","81996431706","","","pontualgraficaepapelaria@gmail.com","286089494853908",99,"2026-12"],
+["1ba2a70bbabd","Ótica Henry Glasses",12,-8.37687,-35.45135,"R. Sen. Davino Pontual, 67A","81987961126","","","oticashenryglasses@gmail.com","408059765725132",93,"2026-12"],
+["f932a4a9393e","Petisco o Casarão",0,-8.37448,-35.45749,"R. das Rosas, 10","81996851307","","","","651976344908021",98,"2026-12"],
+["1f635269229f","Joedsons Barbearia",3,-8.37575,-35.45258,"Rua João Luiz da Costa Gomes","81989067057","https://instagram.com/joedsonsbarbearia","joedsonsbarbearia","","858320334512046",95,"2026-12"],
+["b6e3f2d5a901","Restaurante e Lanchonete Bernardo's",0,-8.37706,-35.45293,"Rua 15 de Novembro SN Jd Terra Baixa","81995313278","","","","927094967309395",90,"2026-12"],
+["0246668ead03","Óptica Compare",12,-8.377,-35.44996,"R. Antônio Gervário de Souza, 426","81999305537","","","","108550159870298",87,"2026-12"],
+["20da5b157910","Wesama BAZAR",9,-8.37727,-35.45111,"Rua Senador Davino Pontual","81998757192","","","","458853730884238",83,"2026-12"],
+["f0fce80bf736","Skina dos Lanches e Petiscaria",0,-8.37361,-35.45665,"Avenida Airton Sena","81998577587","","","","1455577078093505",81,"2026-12"],
+["e67157a450b4","Odonto Chã Grande",4,-8.37632,-35.45172,"av","81973217828","","","","141807706404830",74,"2026-12"],
+["2ad139ec169c","Pizzaria Wictorya",0,-8.37345,-35.45526,"Av. Manoel Teixeira Peixoto, 180-216","81995330479","","","","139224363082505",63,"2026-12"],
+["d17e6e3bc1fc","Churrascaria Na Telha",0,-8.36847,-35.4604,"Pe-071","81996897378","","","","1449924258464000",60,"2026-12"],
+["37b85ca6d1ab","Farmácia Amaraji",12,-8.37741,-35.45114,"R. Sen. Davino Pontual","8135531267","","","","169426860183257",93,"2026-12"],
+["974893ed2985","Loja Riso Confecções",9,-8.37662,-35.45163,"R. Sen. Davino Pontual, 143","8135531124","","","","782549485213002",86,"2026-12"],
+["b965e64dfff8","Tarcísio Confecções",9,-8.37775,-35.45012,"R. dos Pássaros, 102-132","8135531194","","","","596078150549227",81,"2026-10"],
+["92750e82b268","Escola Manoel Paulino Rodrigues",15,-8.37293,-35.45792,"Rua das Flores, 170 Loteamento. João Paulo Ii","8135531213","","","","",77,"2026-03"],
+["580ee2e28b6f","Educandario Sao Francisco de Assis",15,-8.37714,-35.4511,"Rua Bem Me Quer, 20 Escola. João Paulo Ii","8135531436","","","","",77,"2026-03"],
+["1f794dd9969d","Ótica Patriota",12,-8.37422,-35.45875,"Travessa 27 de Março","8141016776","","","oticapatriota@gmail.com","484149418450947",62,"2026-12"],
+["8d1bd04162dc","Academia Maximu's Fitnnes",6,-8.38001,-35.45352,"Rua 13 De Maio","8135357232","","","","706318752735422",64,"2026-12"],
+["c2d606a46181","Pernambuco Auto Peças",7,-8.37574,-35.45546,"Rua das Rosas, 60","8135531310","","","","670922296368146",60,"2026-12"],
+["4d9f1c84eac2","Abreu's Bolos e Tortas Decoradas",2,-8.3771,-35.45011,"R. Antônio Gervário de Souza, 410","81995102943","http://abreusbolosetortasdecoradas.placeweb.site","","","1851181415163218",83,"2026-12"],
+["aef7cb9aa597","Drogaria Andrade",12,-8.37801,-35.45184,"Rua Barão de Frexeiras, 41","8135531734","http://drogariaandrade1.placeweb.site/","","","242096382799406",87,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(1504950,[
+["dd0f10b0a743","Pimacon",10,-2.26938,-46.96519,"06 Rua 13 de Maio Centro","91984437802","","","pimaconpiria@gmail.com","145947262637699",98,"2026-12"],
+["ea9d4644d49e","Rancho Beira Rio",8,-2.26378,-46.96589,"Saida do Piria, Estrada Novo Horizonte","91984692780","","","thaynaferreira727@gmail.com","100784388001220",94,"2026-12"],
+["1c461d21b2ab","Leda Fashion",9,-2.27348,-46.96923,"Av. Adriano Maia, 1088","91985328610","","","","310205969873648",97,"2026-12"],
+["e3adc8b68da3","Loja Aguiar baby",9,-2.26857,-46.96613,"Av. 13 de Maio","91984678992","","","","361879850837083",96,"2026-12"],
+["e53fd3ac38d3","Visual Cursos & Treinamentos",15,-2.26914,-46.96937,"Tv. Chico Mendes, n° 27","91996320088","https://linktr.ee/visualcursosetreinamentos","","","811953635340665",92,"2026-12"],
+["0c47f1405919","Farmácia Pastana",12,-2.2707,-46.96882,"Avenida Marechal Deodoro da Fonseca, SN","91986124256","","","farmaciapastana@gmail.com","372396362626837",81,"2026-12"],
+["0e52e8e9636d","Point dos Caramelos",2,-2.26717,-46.96741,"Travessa Rua Nova, 13","91985140182","","","","104703907712530",89,"2026-12"],
+["b7288d1be7b2","Loja bom Jesus",9,-2.26833,-46.96651,"Av. 13 de Maio","91985336772","","","","250404701965770",87,"2026-12"],
+["2cd1d2c8d45b","Hotel FF",8,-2.27234,-46.96786,"Rua, Av. São Pedro","91984680945","","","","344847025926377",86,"2026-12"],
+["c9c5d7f61337","Panificadora & Lanchonete Isabella",2,-2.26813,-46.96752,"Travessa João Paulo II","91985836916","","","","109581934171001",86,"2026-12"],
+["457416eb3572","Auto Escola Via Única",15,-2.26728,-46.96737,"Av. 13 de Maio, 628","91984847475","","","elsonjosev@gmail.com","1146793962141489",75,"2026-12"],
+["e36577baa656","Hotel Rio Piriá",8,-2.27203,-46.96754,"163, Av. São Pedro, 887","91984667554","","","","618276554893466",83,"2026-12"],
+["49a28e543e8c","EME I Creche Prof Maria do Carmo",15,-2.26581,-46.96853,"Rua 13 de Maio, Sn Centro","91984561043","","","","",77,"2026-03"],
+["c236c8a4a392","Solares Espaço e Eventos",18,-2.26805,-46.96918,"Rua Antônio Pereira","91984390222","","","","1216771145064555",74,"2026-12"],
+["838e78380632","Supermercado R R",11,-2.27969,-46.97409,"Rua São Pedro 1344","91984225386","","","clerioteixeira10@hotmail.com","143397529754388",62,"2026-12"],
+["fab40ec2fb35","Pousada Samaúma",8,-2.2704,-46.96497,"R. Quintino de Oliveira, 145","3533311785","","","","342630349655420",93,"2026-12"],
+["1207fa38b515","EME I Ruth Passarinho",15,-2.36117,-47.06453,"Travessa Oswaldo Silva, Sn Vila Novo Horizonte. Centro","9138172098","","","","",77,"2026-03"],
+["c12ab724608b","A De M Franco Xavier confeções",9,-2.26717,-46.96741,"avenida 13 de Maio","9138171294","","","","1757202494544157",69,"2026-12"],
+["b752da09e1b5","Lanchonete Sinal Vermelho",0,-2.26924,-46.96778,"R. Dom Pedro I","91985440064","http://lanchonetesinalvermelho1.placeweb.site","","","435567799961823",86,"2026-11"],
+["e429a087e27a","L G Auto Elétrica Peças E Serviços",7,-2.2693,-46.9664,"Avenida Vinte e Sete de Dezembro, 27","91989644751","http://LG.COM/","","","1383618825255836",67,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(2412906,[
+["e7958226fa74","Academia Pro-Saude Fitness",6,-5.971,-36.07507,"R. Industrial Joao Camara, 286","84992109999","","","prosaudefitness@hotmail.com","1691814571089830",100,"2026-11"],
+["3d03747b35a7","Somus Escola de Música e Studio",15,-5.97469,-36.07733,"R. Florencio Luciano","84991344168","https://instagram.com/somusescolademusica","somusescolademusica","vitorrafael.st@hotmail.com","1075816215862743",99,"2026-12"],
+["177c1afed734","Studio Criscia cabelos",3,-5.97502,-36.07916,"R. Padre Ramiro Varela","84992152750","","","crisciamaximino4@gmail.com","758833540817068",95,"2026-12"],
+["08ab7d7e673e","Mercadinho e Panificadora Potengi",11,-5.97268,-36.07367,"R. Felix Medeiros, 157","84991478994","","","","103598554802321",99,"2026-12"],
+["95adb46918f1","Pastelaria e Pizzaria Cunhaú",0,-5.97222,-36.07242,"R. Barao do Rio Branco","84994290155","","","","1499885203579377",94,"2026-12"],
+["e5b639624dc6","Unifarma São Tomé",12,-5.97263,-36.07476,"","84991240083","","","drogsaotome@hotmail.com","114889042043933",91,"2026-12"],
+["6926787e5da3","Restaurante o Beradeiro",0,-5.97359,-36.07103,"r 59400 000, R. Primeiro de Janeiro, 100","84994016814","","","","528652150480512",88,"2026-12"],
+["cbaa4f55c426","Centro Automotivo 2 Irmãos",7,-5.97251,-36.0727,"R. Praça Vicente Medeiros, 18","84991302961","","","","370552283467724",85,"2026-12"],
+["0fb9933852e9","Ótica Visão&cia",12,-5.97255,-36.07391,"R:Félix Medeiros, 168","84994061925","https://www.facebook.com/","","","111010275134394",77,"2026-12"],
+["fd9c565e7f6b","Espetinho Do Cervejeiro",1,-5.97311,-36.07194,"Rua Boa Vista","84991218843","","","marcele.ac@gmail.com","288363634915294",62,"2026-12"],
+["a0ea0604ae07","Mackson Contabilidade",13,-5.97237,-36.07557,"R. Barao do Rio Branco, 369","84991253174","","","","105790090987960",67,"2026-12"],
+["f8e22ae4a5d1","Quixaba Snooker",1,-5.97253,-36.07673,"59400-000, 245, NA RUA LATERAL DO CSU, CENTRO","84988936237","","","","104703768876753",62,"2026-12"],
+["ff5fbf43b6f9","JJ Bebidas e Conveniência",1,-5.97222,-36.07206,"Praça Vicente Medeiros, 50","84994044706","","","","281754799019296",62,"2026-12"],
+["ff958b48b1fd","Jader auto peças",7,-5.97263,-36.07437,"R. Felix Medeiros, 233","84991115575","","","","535118936894452",61,"2026-12"],
+["271e324b573c","Alo Capas.com Acessorios e Telefonia",16,-5.97254,-36.07311,"R. Felix Medeiros, 78","8432582635","","","","863771473690046",90,"2026-12"],
+["8c65afc2804f","Bom Preço Materiais de Construção",10,-5.9751,-36.07359,"Praça Antônio Assunção, 150","8432582661","","","","101687495376840",89,"2026-12"],
+["b4b5b0691a6a","Francis Variedades",10,-5.97063,-36.07454,"Rua Félix Medeiros, 262","8432582302","","","","1562988660581132",88,"2026-12"],
+["e5085a104f9b","Centro de Assistencia Farmaceutico de Sao Tome",12,-5.973,-36.075,"Rua Augusto Severo, 203","8432582544","","","","",77,"2026-03"]
+]);

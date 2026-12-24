@@ -1,0 +1,20 @@
+F.receber(3131406,[
+["64c56c08ca28","Supermercado Marilar",11,-18.6922,-49.9416,"r: omar diniz, 250","34999794708","","","","1465208723724737",99,"2026-12"],
+["5ae46527b734","Ponto do Açaí e Sorveteria",2,-18.69326,-49.94208,"Av. Rondon Pachêco, 567-457","34996736780","","","","1459312144132801",80,"2026-12"],
+["5591bfabb8d4","Bar & Lanchonete São Miguel",1,-18.69181,-49.943,"Rua Benedito Valdemar Silva, 330","34999966021","","","focky2002@gmail.com","109384141731099",65,"2026-12"],
+["d3dacce64cf1","Delivery Lanches",2,-18.6914,-49.94318,"Av. Abílio Martins Andrade, 344-456","34998111396","","","","139073836660911",71,"2026-12"],
+["2a1bcaafb930","Torre Lanches",0,-18.69217,-49.94263,"","34999989019","","","luizfelipe.lfm80@gmail.com","1611543479111569",68,"2026-12"],
+["a78bf9e5df3c","Drogaria Lider Center",12,-18.6928,-49.94234,"Rua Benedito Valdemar Silva, 305","3432521389","","","drogarialidercenter@gmail.com","111333363978356",88,"2026-12"],
+["63e59d2e69e6","Cerâmica Lares",10,-18.6913,-49.94601,"Av. Visc. do Rio Branco, 566","3432521080","","","","2232063717034204",97,"2026-12"],
+["4d5994a478be","Romilda Novidades",9,-18.69321,-49.94797,"Av. Abílio Martins Andrade","3432521259","","","","956006774480559",88,"2026-12"],
+["560793c404dc","Farmácia de Minas de Ipiacu",12,-18.4131,-49.56351,"Avenida Abilio Martins de Andrade, 483","3432520117","","","","",77,"2026-03"],
+["fa7f1b66643b","Creche Mun Doliria Ribeiro Araujo",15,-18.69402,-49.94371,"Avenida Rondon Pacheco, 407","3432521567","","","","",77,"2026-03"],
+["714c9c5252bf","Em Alice Martins Barcelos",15,-18.69405,-49.94369,"Avenida Rondon Pacheco, 407","3432520112","","","","",77,"2026-03"],
+["3c65911a5bbd","Drogaria Líder de Ipiacu",12,-18.69333,-49.94411,"Avenida MILTON CAMPOS, 505","3432521355","","","","143706412852687",75,"2026-10"],
+["91a629045623","Cida Center Modas",9,-18.69413,-49.94856,"R. Mal. H. A. C Branco","3432521481","","","","551153668388815",70,"2026-12"],
+["eff266fa2c36","Cantina TendTudo",8,-18.69339,-49.94163,"Avenida Rondon Pacheco, 163","3443211234","","","","140216909936299",67,"2026-10"],
+["b97cd87d3097","Super Mercadão",11,-18.69324,-49.94204,"Av. Rondon Pachêco","3432521173","","","","1812178735721186",62,"2026-12"],
+["2ed2cacaf130","Superbox Guerreiro",11,-18.69451,-49.94857,"Av. Milton Campos, 850","34996636331","https://olistshops.com/guerreiro","","superboxguerreiro@hotmail.com","146948142169136",92,"2026-12"],
+["f61c3c73df63","Marcenaria Diro",18,-18.69403,-49.94412,"AV: RONDON PACHECO, 562","34999618064","https://marcenariadiro.wixsite.com/diro","","marcenariadiro@gmail.com","188225751928859",74,"2026-12"],
+["e5ec0fac9171","AP Contabilidade",13,-18.69323,-49.94199,"Avenida Rondon Pacheco, 188","3432521355","http://www.apcontabilidade.com.br/","","ap@apcontabilidade.com.br","100395425032926",89,"2026-12"]
+]);

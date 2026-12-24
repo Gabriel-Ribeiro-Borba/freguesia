@@ -1,0 +1,22 @@
+F.receber(3523701,[
+["cb9a7e68254f","Talita Sorvetes",2,-20.63898,-47.21712,"R. Cel. Antônio Jacinto","16993930178","","","talitacastro333@gmail.com","2205283332868402",97,"2026-12"],
+["f92b9fa5a289","Empório Seven",11,-20.64117,-47.22033,"AVENIDA, R. Cel. Messías Rosa, 4852","16991257573","","","financeiro.emporioseven@gmail.com","2705802882770382",96,"2026-12"],
+["6dd59d4d2824","Espaço Marianne Ferreira",3,-20.6453,-47.22243,"R. João José Águila Gomes, 5054","16994656592","https://instagram.com/marianneferreira.pmu","marianneferreira.pmu","espacomarianneferreira22@gmail.com","258931358183446",95,"2026-12"],
+["543fa1270fd9","L&F Car Wash",7,-20.63951,-47.21646,"Rua Coronel Antônio de Freitas, 4817","16993283773","","","leandro.xavier.cruz@gmail.com","104005304350185",93,"2026-12"],
+["f17ccb34d776","Drogaria Economize Itirapuã",12,-20.64144,-47.21919,"R. Dozito Malvar Ribas, 4797","16992633919","","","","191027138215731",99,"2026-12"],
+["60825cf0919b","Auto Escola União Itirapuã",15,-20.64059,-47.21965,"Av.Cândido Rosa 5111","16991332923","","","cfcuniaoitirapua@hotmail.com","100543952095678",88,"2026-12"],
+["e7f118648f87","Belorenzo STORE",9,-20.64079,-47.2201,"R. Cel. Messías Rosa, 4808","16991448227","","","belorenzostore@gmail.com","428425250363120",87,"2026-12"],
+["d9a87ba00907","IF Informatica",16,-20.63682,-47.21724,"R. Bálsamo, 5072","16991233147","","","if_contato11@hotmail.com","409110255627478",74,"2026-12"],
+["f1654c155e26","Padaria Fornel",2,-20.64385,-47.22002,"Rua do Comercio, 4839","16992857378","","","","102915058529572",80,"2026-12"],
+["1fa71ca2b39a","Stúdio Laiane Funchal",3,-20.63645,-47.22232,"Rua Dozito Malvar Ribas 5248","16992449209","","","","2009282175986377",76,"2026-12"],
+["956a3614b94d","PODEROSA",9,-20.6426,-47.2233,"R. São Sebastião","16992110228","","","","1620315044903805",70,"2026-12"],
+["e0c33ea487ab","Açougue do Renato",11,-20.64141,-47.21937,"Avenida Cândido Rosa","16997410478","","","","176806552792946",64,"2026-12"],
+["cbb0f1c329b9","Amora Modas Itirapuã",9,-20.64401,-47.22018,"Rua do Comércio, 5185","16993471420","","","","111792046860774",63,"2026-12"],
+["87a43316ef5d","Our Chef Júnior Pereira",0,-20.64308,-47.2205,"","16996184526","","","","2159497144274620",63,"2026-12"],
+["307aca21fe79","Laticínios Divina Nata",11,-20.63592,-47.21506,"R. Radames de Martinho, 4051","16992445265","","","danata@laticiniodanata.com.br","102994871159287",61,"2026-12"],
+["690c84d667c0","Novo Supermercado",11,-20.63833,-47.21691,"R. Cel. Estevão Marcolino, 4979","1631466722","","","novosupermercadoiti@outlook.com","526995487156564",86,"2026-12"],
+["a8df106f2cb9","Kasarão Materiais para Construção",10,-20.6418,-47.22068,"R. Cel. Messías Rosa, 4851","1631461114","","","dviniciusdtank5s@gmail.com","105052817609497",64,"2026-11"],
+["9f4c6ed8cac4","Panificadora Itirapua",2,-20.64079,-47.21974,"Rua Amaro Alves da Silva, 5037","1631461364","","","","1708671382741156",63,"2026-12"],
+["d564e9f54775","Calçados Eleganci",9,-20.63944,-47.21903,"R. Cel. Messías Rosa, 799-879","1631461138","https://calcadoseleganci.lojavirtualnuvem.com.br/","","calcadoseleganci.adm@gmail.com","107262904251266",71,"2026-12"],
+["906fb4433fee","Atos Oficina Mecânica",7,-20.64386,-47.22172,"R. Washington Luíz, 5046","1631461219","http://atosoficina.blogspot.com/","","atosoficina@hotmail.com","578917268801566",69,"2026-12"]
+]);

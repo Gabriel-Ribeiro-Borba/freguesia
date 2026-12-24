@@ -1,0 +1,22 @@
+F.receber(4321857,[
+["7185c997b034","Audio Teck Acessórios Automotivos",7,-27.61319,-52.84564,"Av. das Palmeiras, 1393 - Sala 03","54999779662","","","audioteckltda@gmail.com","807155482766058",98,"2026-12"],
+["a6cff73487d0","Viveiro Florestal Mundo Verde",17,-27.61039,-52.85176,"Avenida das Palmeiras, 614","54996420022","https://linktr.ee/viveiroflorestal","","clebergiovani25@gmail.com","1168566403238178",95,"2026-12"],
+["7d465e38b1ea","Sempre Bela Moda Intima",9,-27.61565,-52.84198,"Avenida das Palmeiras, 1531","54996217158","","","semprebelam@gmail.com","217761178633565",90,"2026-10"],
+["91ec6db0d250","Padaria Bergmann",2,-27.62085,-52.83997,"R. Castro Alves, 224","54996879527","","","","428551863976026",100,"2026-12"],
+["c4eb68a69209","Farmácia Super Popular Três Palmeiras",12,-27.61535,-52.84227,"Avenida das Palmeiras, 984","54999186256","","","","538413937072474",98,"2026-10"],
+["3945dc9917a3","Chikinho Espetinhos",1,-27.61684,-52.84025,"Avenida das palmeiras","54996233068","","","","781006342030917",97,"2026-12"],
+["14d2337990bd","Fruteira QualiFrutas",11,-27.6165,-52.84275,"Rua Treze de Maio 857","54999060567","","","anguetti@gmail.com","705338213004867",87,"2026-12"],
+["e170a6d3ee4d","Silvio tattoo",3,-27.61094,-52.85034,"Av. das Palmeiras","51995356756","","","","970672689749113",94,"2026-12"],
+["3fb0d2c54237","VALER Arquitetura e Engenharia",13,-27.61501,-52.84281,"Av. das Palmeiras, 1036 - S.1","54996334495","","","ni_valdovaler@hotmail.com","402421823683918",84,"2026-12"],
+["e9f2e9d04bf4","Fruteira Pezzini",11,-27.61703,-52.84008,"R. Etelvino Prestes, 35","54996259049","","","","221585487714693",94,"2026-12"],
+["d900ca5ff8e8","Loja Mundo Infantil - Três Palmeiras",9,-27.61432,-52.8452,"Rua Osvaldo Cruz","54997125856","","","","1625335431129088",93,"2026-12"],
+["3fdc21a00e63","Equilibrio Corporal",6,-27.61153,-52.84906,"","54996091191","","","","299424060411275",97,"2026-12"],
+["008713a83210","Lancheria Central TP",1,-27.61035,-52.85097,"Avenida das Palmeiras, 704","54999766041","","","","448607241903975",87,"2026-12"],
+["7ffeca67a223","Aline Silveira Micropigmentação",3,-27.61693,-52.84081,"Av. das Palmeiras, 1902","51999210366","","","alinesilveiramicro@hotmail.com","101086676407349",76,"2026-12"],
+["979a4dca4b29","Cimentrês - Fábrica de Tubos e Artefatos de Cimento",10,-27.60788,-52.85267,"RS 324 Km 85 Distrito Industrial","54984052032","","","cimentres@outlook.com","102098191506461",74,"2026-12"],
+["4a9473d95543","Lancheria e Pizzaria Central",0,-27.61743,-52.84053,"","54999083799","","","","1626365460943424",79,"2026-12"],
+["20845e64e94f","Pousada Paradouro 324",8,-27.60887,-52.85294,"Rodovia 324, 20","54992895215","","","","229011276962849",68,"2026-12"],
+["a792fda62213","Farmácia Três Palmeiras",12,-27.61691,-52.84278,"R. Alberto Pasqualine","5433671183","","","farmaciat.p@hotmail.com","618140381727698",93,"2026-12"],
+["363433a0525d","Supermercado Bernadelli",11,-27.6101,-52.85205,"Avenida das Palmeiras, 562","5433671032","","","","580608121962749",96,"2026-12"],
+["1a084d436b6a","Imobil Bilhares",10,-27.61916,-52.84233,"RS-324","54996453637","https://www.imobilbilhares.com.br/","","imobilbilharesempresa@gmail.com","469539386432334",98,"2026-12"]
+]);

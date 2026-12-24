@@ -1,0 +1,20 @@
+F.receber(2411403,[
+["99f569a0b72e","Panificadora Pai & Filho",2,-5.95777,-36.65358,"RN-203, 254","84996917576","","","toinhocunha@hotmail.com","116867565145171",97,"2026-12"],
+["e90b4a78402d","Espetinho da Xexeu",1,-5.95869,-36.65744,"Rua Miguel Xexeu De Macedo","84999500892","","","","1406038506107476",96,"2026-12"],
+["5aadd0a5e376","Bar da Pedra - Churrascaria Sant'ana",0,-5.95768,-36.65472,"Rua Joel Damasceno","84999437378","","","thasyaassuncao@gmail.com","295764423903518",82,"2026-12"],
+["9c02d55a650d","Loja Ivanaldo Cosméticos",9,-5.95647,-36.6585,"Bairro Santa Rosa","84996251714","","","","310326519169165",91,"2026-10"],
+["950b7f4675f3","Mercadinho J.A",11,-5.95754,-36.65562,"Av. Prof. Antônio Corsino de Macedo","84996529793","","","","108428058063205",90,"2026-12"],
+["b080eb1c8c15","SporttCell",16,-5.95916,-36.655,"Praça Do Comércio\\n","84999655547","","","sporttcell@hotmail.com","1068126066564998",78,"2026-10"],
+["1b5d702527d8","Pousada Potiguar",8,-5.95361,-36.65258,"RN-041, 5","84998498880","","","","1651270178532389",86,"2026-12"],
+["13cd15e7f419","Espetinho Do Naldinho",1,-5.95807,-36.65429,"RN-041, 6","84996200296","","","","2039520919706516",85,"2026-12"],
+["aad9a00e2930","Acao Fit",6,-5.95774,-36.65425,"","84999578372","","","academiaacao09@gmail.com","717689654930497",85,"2026-12"],
+["0ee1cc38d754","Kaliane cabelos",3,-5.95817,-36.66104,"Rua Aristófanes Fernandes e Silva","84996310521","","","","1518666758440123",80,"2026-12"],
+["b0db17e2e71d","Escola Kairos",15,-5.94787,-36.64989,"Rua Luiz Alexandre da Silva, 1040 Casa. Santa Luzia","84999214944","","","","",77,"2026-03"],
+["3f4410b82bca","Joyce Keterin Studio de Beleza",3,-5.95569,-36.65335,"Rua Manoel A. de Carvalho, 36","84999672700","","","key-th20@hotmail.com","1662104117354192",65,"2026-12"],
+["e4e2b702bb65","Cia Calçados e Acessórios",9,-5.95795,-36.65486,"R. Manoel Américo de Carvalho","84999241561","","","","506539133035411",69,"2026-12"],
+["02bb78b0261e","Pousada Empório",8,-5.95786,-36.65579,"Corcino de Macedo - Avenida professor Antônio, 169 Manoel Thomé, 161","84991291008","","","","1654841488176350",64,"2026-12"],
+["d720d96bffae","Edineide Confecções e Perfumaria",9,-5.95413,-36.6525,"Rua Vinte e Sete de Outubro, 246","84996968789","","","","1490760191178008",62,"2026-12"],
+["de5154579137","Drogaria Louise",12,-5.95896,-36.65506,"Rua Aristófanes Fernandes da Silva, R. João Ferreira da Silva, 3","8434342416","","","drogarialouise@hotmail.com","647357385292943",98,"2026-12"],
+["60c4df6e405d","Gustavo Auto Peças",7,-5.95211,-36.65192,"RN-203, 521","8434342344","","","","542020399158260",76,"2026-12"],
+["790bfb9a08ea","supermercadomedeiros_",11,-5.95241,-36.64978,"","8434342199","","","","109340743894466",62,"2026-12"]
+]);

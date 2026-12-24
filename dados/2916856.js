@@ -1,0 +1,20 @@
+F.receber(2916856,[
+["4e89884684c9","ItaCell",16,-12.70761,-39.69718,"R. Josemar da Silva","75983585255","","","itacellitatim@gmail.com","1496969490522967",96,"2026-12"],
+["ecce43d0f296","Encantos Mensagens e Presentes",17,-12.70989,-39.69791,"Av. Teotônio Vilela","75981400251","","","frandrade@r7.com","413764165477502",96,"2026-12"],
+["84cb9c0c948c","Célia do Acarajé",1,-12.71591,-39.69733,"Av. São José, 611","75981170864","","","","393579071154861",96,"2026-12"],
+["509149b91059","Patrick Confecções",9,-12.70962,-39.6976,"Av. Teotônio Vilela, 169","75983594393","","","","1315816915111537",92,"2026-12"],
+["387926895763","Império Gold Beer House",1,-12.70528,-39.70076,"Avenida José Vieira Gomes, s/n, Posto Jorginho, Centro","75983101929","","","","106161970889860",87,"2026-12"],
+["6a57f63dd6b3","Recanto Gelado Sorveteria",2,-12.7115,-39.69668,"R. São Mateus, 44","75981999570","","","","2277039939239143",86,"2026-12"],
+["f6d03a505dcc","Via Shoes",9,-12.70649,-39.69938,"R. Castro Alves, 71","75998582590","","","","591744954547441",85,"2026-12"],
+["4a89b9fbc2a5","Casa do Caldo Restaurante",1,-12.70472,-39.69842,"AV.Francisco Reboças, 255-Rua Nova","75981360619","","","","2110475499176993",84,"2026-12"],
+["b737f874ebf2","A ngela de Pernambuco",1,-12.6955,-39.70146,"Vila São GERALDO PRÓXIMO AO POSTO UIRAPURU","75981505247","","","","102728021688539",80,"2026-12"],
+["094cef47ca9a","Escola Instituto Educ de Itatim Ltda",15,-12.70469,-39.69926,"Rua Vereador Sinval Nogueira Santos, 162 Iedi. Centro","75983146820","","","","",77,"2026-03"],
+["5f0cb4a22f0a","MF FUMÊ – Película Automotiva",7,-12.62501,-39.6823,"Posto São Roque, BR-116, Departamento","75982736066","","","","",77,"2026-10"],
+["3d86814512d7","FARMÁCIA C",12,-12.70631,-39.69758,"","75983051327","","","","1839460906328061",82,"2026-12"],
+["5df499f9f337","Lapizza",0,-12.70625,-39.69625,"","75982219917","","","","793591514001550",80,"2026-12"],
+["9c6dd77c030d","Frigorífico e Mercado Paraguaçu",11,-12.70658,-39.69827,"Praça José Vieira Gomes","7533252101","","","","345473776002412",84,"2026-12"],
+["3977c46fd48d","Pousada Itatim",8,-12.70742,-39.69841,"","7534522170","","","","471785719684883",87,"2026-12"],
+["2c95d94e94b9","Instituto Educacional Bem-me-Quer",15,-12.7158,-39.69765,"Travessao Sao José, 99 Predio. Centro","7534522173","","","","",77,"2026-03"],
+["2d753298311e","Sorveteria Sodelicy",2,-12.70566,-39.69649,"Praça da Liberdade, S /N","75981622322","https://m.youtube.com/channel/UCv3snV05dVg3HNgAqIjYVJQ","","sorveteriasodelicyoficial@gmail.com","483930634995955",98,"2026-12"],
+["b4fbc7fd87f9","Loja Srta. Carvalho",9,-12.71003,-39.69901,"Avenida Teotonio Villela, 243","75983280252","http://www.srtacarvalho.com.br/","","srtacarvalhoofc@gmail.com","1797659697047141",84,"2026-12"]
+]);

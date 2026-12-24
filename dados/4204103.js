@@ -1,0 +1,20 @@
+F.receber(4204103,[
+["84c8057ce87f","Vencato Odontologia",4,-27.16018,-52.88388,"Rua Selvino Burtet 291","49999336262","","","vencatoodonto@gmail.com","1673928182918376",97,"2026-12"],
+["d0430b9f0446","AH Odontologia",4,-27.16077,-52.87943,"R. Ângelo Rolim de Moura, 37","49999450705","","","","102027204505461",98,"2026-12"],
+["e71b09f6352d","Consultório Odontológico Angela Segatto",4,-27.15474,-52.88344,"Estr. Linha Loureiro, 47","49999227549","","","","100385485793096",92,"2026-12"],
+["5d6e06a4d7fb","Metalurgica Amaral",10,-27.15799,-52.87976,"R. Índio Condá, 226","49999754072","","","","1175374922489309",83,"2026-12"],
+["003345b017a5","Discreto Móveis Ltda",10,-27.16131,-52.8773,"R. Pres. Getúlio Vargas, 785","49999860851","","","discretomoveis@hotmail.com","208380809698379",72,"2026-12"],
+["0b59df7d9189","Farmácia Sao Geronimo",12,-27.161,-52.879,"Rua Angelo Rolin de Moura, 91","49999547729","","","","",77,"2026-03"],
+["d7d5b144c34f","Salão Adri & Sandro",3,-27.16104,-52.87817,"Rua Angelo Rolim de Moura, 107","49999081550","","","","1544198588994180",77,"2026-12"],
+["d2a3d448508e","Maguila agropecuária",11,-27.16161,-52.88054,"Av presidente getúlio vargas","49999350241","","","schiavinianderson@gmail.com","100146788495668",62,"2026-12"],
+["7fce4dbf824c","Ana Taisa Marcante - Fisioterapia Especializada",4,-27.1605,-52.87956,"R. do Comércio, 358","49999959860","","","","135273880292712",68,"2026-12"],
+["5ba9869184d7","Polpa Açaí",2,-27.16098,-52.87974,"R. do Comércio","49998229562","","","","107671782086610",60,"2026-12"],
+["d60bbf87b35e","Tec Centro",16,-27.15887,-52.88009,"R. Alm. Barroso","49999948685","","","adm@teccentro.com.br","102130375838820",94,"2026-12"],
+["f7c798f69f45","Ótica Smaniotto",12,-27.15894,-52.88066,"R. Alm. Barroso","4933260247","","","otica-smaniotto@hotmail.com","297560943627648",94,"2026-12"],
+["140354f2cd18","Panificadora Kamila",2,-27.16079,-52.87985,"R. do Comércio, 321","4933204064","","","","2276825069224894",93,"2026-12"],
+["33ffe3085e7f","\"Monica's - Valorizando a sua beleza\"",3,-27.16009,-52.8801,"rua cristiano perosa","4933260096","","","","190839800971974",90,"2026-12"],
+["a86ab8869d57","Farmácia Santa Gloria",12,-27.16081,-52.87856,"R. Ângelo Rolim de Moura, 119","4933260372","","","","294370614051973",85,"2026-12"],
+["d7daf132c101","Flavel Confecções e Calçados",9,-27.16088,-52.87941,"R. Ângelo Rolim de Moura","4933260075","","","","2149523841830923",78,"2026-12"],
+["682255bf3a40","Cei Mun Crianca Feliz",15,-27.16834,-52.87888,"Rua Manoel Fidencio do Amaral, 596 Centro. Antena","4933260004","","","","",77,"2026-03"],
+["e4130fc8c4a4","Jardim de Infancia Chapeuzinho Vermelho",15,-27.15817,-52.88178,"Rua Indio Conda, 29 Centro. Centro","4933260644","","","","",77,"2026-03"]
+]);

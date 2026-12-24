@@ -1,0 +1,23 @@
+F.receber(3540408,[
+["0d725de66b75","Pinheiro Odontologia",4,-19.94225,-50.53726,"Av. Antônio Augusto Ribeiro Filho, Fl, 1374","17997414327","","","phpinheiro@hotmail.com","338957653263053",99,"2026-12"],
+["3ab158c4bf40","GG Odontologia",4,-19.943,-50.53746,"R. Vitório, 1365","17997326339","https://www.instagram.com/dra.giovanagalbiatti","dra.giovanagalbiatti","gicagalbiatti@hotmail.com","399180233457355",99,"2026-12"],
+["aa28a45da5a9","A A S Pousada",8,-19.94247,-50.53557,"R. Araraquara, 1433","17997138490","","","andreassisamaral@hotmail.com","565800213531677",95,"2026-12"],
+["b5025570b8ae","Protege Vistoria Automotiva Populina",7,-19.94423,-50.53955,"R. São Paulo, 1150","17997077819","","","","184778311929975",99,"2026-12"],
+["101899bf04ed","Vip Fitness Academia",6,-19.942,-50.53632,"Av. Antônio Augusto Ribeiro Filho","17997245677","","","","412222299242320",98,"2026-12"],
+["9dc02beba8d5","Rv Lanches",0,-19.94342,-50.53828,"R. Brasil, 1334","17997635219","","","","295360497546685",97,"2026-12"],
+["5e53c09d1e13","Xtreme Estética Automotiva",18,-19.93865,-50.53895,"R. Tiradentes, 1232","17996190151","","","xtremeesteticaautomotiva@hotmail.com","338990756795882",85,"2026-12"],
+["4c4ae0d8a959","Horti Mais",11,-19.94222,-50.53629,"Av. Antônio Augusto Ribeiro Filho, 1468","17997363448","","","","566472960166434",93,"2026-12"],
+["45749a46b197","Recanto Novos Ares",8,-19.94364,-50.53839,"Rodovia: Doutor Léo Luchesse","17996675250","","","marcia_cristina004@hotmail.com","100773057937809",82,"2026-12"],
+["bca709a8f15b","MS Supermercado",11,-19.9432,-50.536,"R. Treze de Maio, 1508","17997179046","","","ms.supermercadopopulina@gmail.com","101717605514156",82,"2026-12"],
+["ba707dbd25ad","Restaurante Delícia e Cia",0,-19.94265,-50.53556,"R. Araraquara, 1433","17997883206","","","","121574485910285",90,"2026-12"],
+["48193f69d7aa","Sorveteria Toda Hora",2,-19.94212,-50.5375,"R. Vitório, 1459","17997056909","","","","414444122620786",83,"2026-12"],
+["7d873c8f63a6","Geraldinho espetos",1,-19.94229,-50.54111,"Rua Araraquara","17997355627","","","","112771500299170",82,"2026-12"],
+["d2de9767a0b3","Baby Estetica Animal",5,-19.94266,-50.53746,"Rua Vitoria 1115","17996096642","","","","102878387935206",81,"2026-12"],
+["e576c65d3b79","Cemei Maria Josefa Robles Martinez Balestero",15,-19.94326,-50.53083,"Sao Paulo, 2015","17991553259","","","","",77,"2026-03"],
+["ac8a261323d9","Bar Do Kidão E Merceária",1,-19.94364,-50.53838,"rua 13 de maio 1449\\n","17996466357","","","","115040360039641",70,"2026-12"],
+["7f349751f4b3","Pizza da Dirce",0,-19.94222,-50.53563,"Rua Araraquara, 1395","17996823206","","","","109101403829252",67,"2026-12"],
+["22567c24ebee","Rei Modas Celulares",16,-19.94197,-50.5356,"Avenida Antônio Augusto Ribeiro Filho, 1669","17997746647","","","","1406939292876416",66,"2026-12"],
+["4f995b6fd577","Academia Atléthica",6,-19.945,-50.5357,"Av. Augusto Ribeiro Filho","17997299390","","","","1482371638685067",64,"2026-12"],
+["fd1c4ccd9572","Sorveteria do Claudião",9,-19.94304,-50.53776,"Rua 13 de Maio, 1263","1736391355","","","","210442925997088",93,"2026-12"],
+["f035569405c1","Odonto VIP - Clínica Odontológica",4,-19.94436,-50.53966,"Rua São Paulo, 1140","1736391502","","","","1509674732640580",79,"2026-12"]
+]);

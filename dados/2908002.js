@@ -1,0 +1,21 @@
+F.receber(2908002,[
+["52868cae4b03","Donna Flor Coaraci",9,-14.64027,-39.55125,"R. Rui Barbosa, 27 A","73982535338","https://linktr.ee/donnaflor.coaraci","","donnaflorcoaraci@gmail.com","1428753384078820",95,"2026-12"],
+["f54d3878701b","Pousada Leal",8,-14.64061,-39.5476,"Rua Zezinho Quaresma","73991422600","https://www.instagram.com/pousadalealcoaraci/","pousadalealcoaraci","pousadalealcoaraci@gmail.com","423574004170144",91,"2026-12"],
+["10446042f60e","Borracharia coaraci",7,-14.63942,-39.55199,"Avenida Juracy Magalhães, 164","73981080395","","","juninho.play1000@hotmail.com","677238148977666",83,"2026-12"],
+["aa05f94b22af","Chumbu's Bar",0,-14.63976,-39.55235,"R. Juvêncio Pery Lima, 255","73982289403","","","","220385611455823",87,"2026-12"],
+["2b4341457524","Hamburgueria MasterBurguer",0,-14.639,-39.54974,"R. das Angélica, 984","73991674185","","","pradoburgerartesanal@gmail.com","108261018254260",76,"2026-12"],
+["6221a75de154","Asa Branca Móveis",10,-14.64185,-39.55132,"Rua Rui Barbosa, 65","73981051472","http://wa.me/message/RXLVPTKCD5FDF1","","asabrancamoveis@hotmail.com","365285173341726",72,"2026-12"],
+["e0b4001e75c9","Vitoria 1",16,-14.63975,-39.55083,"R. J. J. Seabra, 19A","73991030505","","","","102482764899224",81,"2026-12"],
+["042e2fc0b3e6","GPI Som e Acessórios",7,-14.63671,-39.55101,"Av. Itapitanga, 162","73991340025","","","gpi_raridade@hotmail.com","112269590142359",69,"2026-12"],
+["4c1b1e7b7ae6","Supermercado Terra Do Sol",11,-14.63633,-39.55269,"R. Um de Maio Ou Simpliciano José dos Santos","73982113817","","","","632530754060367",79,"2026-12"],
+["2230254e92a0","Bell lanches",0,-14.63994,-39.5533,"Travessa Jairo Góes, 1","73991698862","","","","104016395737498",77,"2026-12"],
+["25f2ff66832d","Borges Multimarcas",9,-14.63277,-39.55684,"Av. São Pedro Ou Pedro Procópio, 994","73991775764","","","","1983544205229701",67,"2026-12"],
+["cd6f1299d4c5","Armazém Buteco",1,-14.63663,-39.55497,"","73991109852","","","","100471806048351",61,"2026-12"],
+["994e651b300d","Art Final Grafica Rapida e Confeccoes",18,-14.64002,-39.55419,"Av. Juracy Magalhães, 255","7332411173","","","artfinalgrafica@gmail.com","211841329168986",98,"2026-12"],
+["1f42ba5718a3","Pousada Alternativa Coaraci",8,-14.64167,-39.54681,"Av. Juracy Magalhães, 171","7332412895","","","","872764439468842",92,"2026-12"],
+["404fa018fca1","Óticas Águia",12,-14.63896,-39.55083,"R. Fernando M. Góes, 03","7332411475","","","oticaaguia2008@hotmail.com","227066584169755",82,"2026-12"],
+["ab497f239bb4","Academia Moura Fitness",6,-14.64106,-39.5534,"Tv. Jaíro Góes, 30","73991553934","https://mourafitnnestrainer.meuappfit.com/","","huggormouracruz@hotmail.com","110090952950293",97,"2026-12"],
+["d1d055989a35","MPSmodabelaevariedadesdomomento",9,-14.63179,-39.55575,"Avenida Itapitanga, 993","73998069267","https://galeriapaixao.com/","","contato@galeriapaixao.com","101736131358232",83,"2026-12"],
+["c5a0acdb95c3","Espaço Ávila - Salão de Beleza",3,-14.63976,-39.54678,"Rua Elvira Dantas, N° 06","73981272503","https://bit.ly/espacoavila","","espacoavilaof@gmail.com","103015905193159",76,"2026-12"],
+["88d3456f5f25","Auto Escola Coaraci",15,-14.63663,-39.55497,"","7332412780","http://www.autoescolacoaraci.com.br/","","cfconix@hotmail.com","692084214194770",81,"2026-12"]
+]);

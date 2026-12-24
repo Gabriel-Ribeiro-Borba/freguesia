@@ -1,0 +1,21 @@
+F.receber(3545506,[
+["d10f53c0f480","Bar e Lanchonete Buteco Raiz",1,-22.45479,-51.76718,"Av. Pref. João Borges Frias, 1663-C","18981003981","","","adrielsantana@hotmail.com","351644469039200",93,"2026-12"],
+["bd2e8cee8854","Micael Make Hair",3,-22.45598,-51.76011,"Rua Coronel Antônio Jacinto, 612","18997021911","","","","113838107019191",97,"2026-12"],
+["de2db1c644d0","Chaveiro Sales",18,-22.45339,-51.76205,"R. Emílio Trevizan, 1340","18997059001","","","","1212261592216647",92,"2026-12"],
+["b4b2633b118a","RL Materiais para construção",10,-22.45842,-51.76079,"Avenida Prefeito João Borges Frias, 685","18996088872","","","rlmateriaisrl@gmail.com","112832731722561",78,"2026-12"],
+["dc0360864943","Stop Modas Barbearia",3,-22.45482,-51.76668,"Av. Pref. João Borges Frias","18996456851","","","","1353110814767300",85,"2026-12"],
+["66d34070493b","Dunite Kids",9,-22.45651,-51.76399,"Av. Pref. João Borges Frias","18991546706","","","","119733117753507",84,"2026-12"],
+["22f2806124fc","Sandova’s Bar",1,-22.45885,-51.75829,"Avenida Prefeito João Borges Frias, Sandovalina - SP, 19250-000, Brasi","18997473102","","","","103916015493366",84,"2026-12"],
+["08a25f24f914","Menossi Barbearia",3,-22.45727,-51.7627,"Av. Pref. João Borges Frias, 1149","18996628354","","","","105289758147138",82,"2026-12"],
+["851a02f48488","Km auto pecas e acessorios",7,-22.45904,-51.75809,"Av. Pref. João Borges Frias, 671","18997265982","","","","111866258409872",80,"2026-12"],
+["c851e8a5d27a","Medeiros Burguer",0,-22.45696,-51.76261,"Avenida Prefeito João Borges Frias, 1156","18991253759","https://instagram.com/medeirosburguer","medeirosburguer","marisampp1122@gmail.com","116304004843963",62,"2026-12"],
+["35bfde4e8aca","Mariely Modas & Acessórios",9,-22.45412,-51.76108,"Rua Emílio Trevizan, 1201","18997119091","","","","860416177397381",71,"2026-12"],
+["5588a2964272","Tafner Odontologia",4,-22.45729,-51.76262,"Av. Pref. João Borges Frias, 1145","18997260884","","","","111087744812693",63,"2026-12"],
+["f824a3b452f3","Atual Store - Sandovalina SP",9,-22.45702,-51.76252,"Avenida Prefeito João Borges Frias 1140","18998150802","","","","1561836540725923",61,"2026-12"],
+["0121fd1d2cff","Hotel Nova opção",8,-22.45482,-51.76656,"Av. Pref. João Borges Frias, 1611","1832771245","","","novaopcaohotel@gmail.com","1567236246860575",97,"2026-12"],
+["d0e2b10f6520","Panificadora e Petiscaria Central",2,-22.45609,-51.76271,"Avenida Prefeito João Borges Frias, 1301","1832771149","","","","1859579314156455",86,"2026-12"],
+["30a9bbc9b084","Di Campos Móveis e Eletros",10,-22.45658,-51.76371,"Avenida Prefeito João Borges Frias, 1420","1832771216","","","bruna.cabral@hotmail.com","1213827991970755",73,"2026-12"],
+["cbf6889174e2","Emei Maria José da Silva Dona Fiinha",15,-22.45782,-51.75727,"Avenida Prefeito João Borges Frias, 200 Avenida Vila Nova","1832771177","","","","",77,"2026-03"],
+["35e23e558261","Restaurante Auto Posto Chicão",0,-22.45879,-51.75829,"","1832771277","","","","553491698506699",80,"2026-12"],
+["8c43b72d45e7","Better Tec",16,-22.45722,-51.76232,"Av. Pref. João Borges Frias, 1132","18981395562","http://www.bettertec.com.br/","","tecbetter@gmail.com","110079978194587",87,"2026-12"]
+]);

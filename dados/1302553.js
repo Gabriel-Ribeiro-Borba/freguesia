@@ -1,0 +1,23 @@
+F.receber(1302553,[
+["d67214b027ee","Drogaria Madal",12,-3.43582,-60.45774,"Av. Ernando Paiva de Oliveira","92991929313","","","drogariamadal3@gmail.com","152195682139128",99,"2026-12"],
+["5c0736065600","Academia Forma Fit",6,-3.42989,-60.45889,"R. João Diniz","92991867868","","","formafitmanaquiri@gmail.com","139077282630677",98,"2026-12"],
+["31bddbcfdaf0","Casa Marcia",11,-3.42985,-60.45892,"R. João Diniz, 201","92984804657","","","casamarcia@outlook.com","1557312857695469",96,"2026-12"],
+["acbd21101717","Loja Sal e Luz",16,-3.42827,-60.46032,"R. Manoel David","92994204514","","","lojasaleluz2018@gmail.com","384352478622114",92,"2026-12"],
+["36acb45c207a","Supermercado R&M",11,-3.43445,-60.45547,"69435-000","92994224821","","","","174392175749293",97,"2026-12"],
+["0ba8d5f38436","Escola Pestalozziana Osmarina Furtuoso de Vasconcelos",15,-3.42898,-60.46046,"","92988397007","","","osmarinafurtuoso@gmail.com","215928874947128",96,"2026-12"],
+["56532537c4f6","Herculano Achão de Castro",15,-3.43233,-60.45885,"R. Camilo Leite, 27-231","92984397052","","","emherculanoacastro12@gmail.com","100744586369133",85,"2026-12"],
+["889b0c84d446","Reis Cosméticos",9,-3.43117,-60.45939,"R. João Diniz, 596","92984280666","","","","1907015239528417",93,"2026-12"],
+["f26da228ee73","Ferragens Pantera",10,-3.4299,-60.45988,"R. Antônio Neves, 142","92995224456","","","","106007348119968",90,"2026-12"],
+["35ba3548b017","Hotel Malaquias",8,-3.42931,-60.4578,"R. Manoel David, 118","92985076391","","","","457097081090244",89,"2026-12"],
+["6385d0c83c4e","Monique Confecções e Calçados",9,-3.4324,-60.45969,"�Localizada: ao Lado da Escola Herculano �Rua: Camilo Lelis s/n �Bairr","92984476110","","","landia123gomes@gmail.com","1133677560099227",75,"2026-12"],
+["46ac21047084","Loja Malaquias 3:10 Variedades",11,-3.42931,-60.45782,"R. Manoel David, 117","92988054192","","","likamoura15@gmail.com","107396418205371",73,"2026-12"],
+["979bca1a7715","Mercadinho J&L",11,-3.43553,-60.45797,"Av. Ernando Paiva de Oliveira, 247-193","92985023992","","","","102444061718821",81,"2026-12"],
+["384dec06ec09","Barbearia do Nany",3,-3.43383,-60.45937,"Rua Francisco Loureiro","92991702739","","","nanybarber01@gmail.com","101687191778057",70,"2026-12"],
+["c504116cae19","Restaurante Tucumã",0,-3.43142,-60.45891,"Rua: Francisco Jacob, N° 11","92992299549","","","","122327541588392",74,"2026-12"],
+["348cc162a33c","Drogarias Gomes",12,-3.42975,-60.45884,"R. João Diniz, 300","92991608372","","","","113390097241163",69,"2026-12"],
+["d95710cdb2ed","Óticas Passos",12,-3.42881,-60.45956,"","92986183562","","","jadsonpassosmartins@gmail.com","101229365689883",68,"2026-12"],
+["f22363899e1e","Gráfica Oliveira",18,-3.43499,-60.45631,"R. 1, 285","92991282051","","","","158951917934155",60,"2026-12"],
+["c25335d5b8f0","Salao&Esmalteria Espaço Vip",3,-3.42881,-60.45956,"Rua Manoel Davi - Centro","92995289411","","","","927136184056056",60,"2026-12"],
+["111a61988d22","Oticas Arruda",12,-3.43114,-60.45933,"R. João Diniz, 596-750","92991095704","","","","120515681979258",60,"2026-12"],
+["53d550115a19","Loja Carla Confecções",9,-3.42994,-60.46006,"R. Silvino Raimundo da Silva, 374","9233631586","","","","1427682117452729",65,"2026-12"]
+]);

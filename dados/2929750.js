@@ -1,0 +1,20 @@
+F.receber(2929750,[
+["20d8b9e42627","kiosque do budega",1,-12.78001,-38.77044,"R. do Pôrto, 1","71982801390","","","quiosquedobudega@gmail.com","343088909632008",99,"2026-12"],
+["36dc5bbf328e","Anne's Pousadas",8,-12.77919,-38.77291,"R. Direita","71984522669","","","","405431753136913",98,"2026-12"],
+["68f8153ad587","Pousada de Cabuçu",8,-12.78193,-38.77147,"Av. Luís Viana Filho, sn","71982747596","","","","270391889759551",96,"2026-12"],
+["ecdb8afb4762","Pousada Bahia de Yemanjá",8,-12.78418,-38.77259,"Av. Luís Viana Filho, n°12","71986785832","https://instagram.com/bahia_de_yemanja","bahia_de_yemanja","","2008061162739020",96,"2026-12"],
+["e733904248ec","Pousada Restaurante Kanto do Sol",0,-12.77237,-38.76662,"","75999727739","","","kandosol@gmail.com","170762269762325",92,"2026-12"],
+["513e206174d1","ISTEC Inovação e Serviços Técnicos",15,-12.74038,-38.76698,"R. Santa Teresinha, 40 - 1º andar","71999089418","","","cursoistec@gmail.com","100360569577340",80,"2026-12"],
+["5475930b6d6b","Loteamento Pedras Altas Beach",14,-12.78912,-38.77303,"Av. Luís Viana Filho","75992936111","","","pedrasaltasbeach@gmail.com","109128887683918",64,"2026-12"],
+["bee035f80ab5","Kiosk Point do Verão",1,-12.7389,-38.76738,"Praia Recreio de Cabuçu","71982029966","","","betinha.riibeiro25@gmail.com","616191861855152",63,"2026-12"],
+["bb7285b48d26","Cris Papelaria e Variedades",17,-12.74081,-38.76655,"R. da Malhada, 29","75981948499","https://www.instagram.com/crispapelaria0/","crispapelaria0","","1130759663761736",70,"2026-12"],
+["ee751a862c9b","Cabana do evan",0,-12.77262,-38.76546,"megadastergame@gmail.com Praia do sol","75998327134","","","","484877148382798",69,"2026-12"],
+["89721959e5a9","Kiosk Eliza ngela Lanches",0,-12.77259,-38.76573,"Av. Tronco","71983492724","","","","103241241118566",61,"2026-12"],
+["e338cd6e103e","UAU Pizzaria e Sorveteria",0,-12.77968,-38.7705,"R. do Pôrto, 02","75998482755","","","","353371699185136",61,"2026-12"],
+["2131c5b14206","Kiosk Tubarão",0,-12.77933,-38.77029,"R. do Pôrto, 18","7136991421","","","","185257731848857",92,"2026-12"],
+["3a0d027f7272","Salbara Supermercados",11,-12.73854,-38.76877,"Rua Francisco B Reis, 69","7536961586","","","","1680586622203205",89,"2026-12"],
+["fd79704a387b","Projeto Escola Crianca Esperanca",15,-12.74027,-38.76442,"Rua do Sossego, Sn Centro","7136961891","","","","",77,"2026-03"],
+["aafb845afb65","Pousada Lua de Pedra",8,-12.82113,-38.79157,"R. Beira Mar, 47","71997303846","http://pousadaluadepedra.com.br/","","jamesvitoria@hotmail.com","120641018300689",100,"2026-12"],
+["c11746e456bd","Pousada Luar de Monte Cristo",8,-12.82801,-38.80574,"Loteamento Praias de Monte Cristo, 18, R. Da Bica Bom Jesus","71999442823","http://www.pousadaluardemontecristo.com.BR/","","","107708874089430",93,"2026-12"],
+["65429bd2553e","Boutique da Camila Coelho",9,-12.73823,-38.76818,"Rua 4 de agosto","71992634939","https://boutiquecamilacoelho2.lojavirtualnuvem.com.br/","","equipedamaravilhosa@gmail.com","256276990895028",65,"2026-12"]
+]);

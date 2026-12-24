@@ -1,0 +1,23 @@
+F.receber(3134301,[
+["6395c5967041","Agromartins",5,-21.3202,-44.86845,"Avenida Cônego José Fernandes Siqueira,31","35984288090","","","agromartinspec@gmail.com","711380005695860",98,"2026-12"],
+["489fff660f74","Ideas Floricultura",17,-21.28541,-44.76028,"R. Antônio de Souza, 165","35997417863","http://instagram.com/ideasfloricultura","ideasfloricultura","ideasfloricultura@hotmail.com","2132143830183194",96,"2026-12"],
+["fa0c23d0a40d","Delícias do Leite",2,-21.31727,-44.87187,"Delícias do Leite, Rua Orlando Vaz, 56","35984417010","","","deliciasdoleiteitumirim@gmail.com","1177162282384805",93,"2026-12"],
+["eec52777ee30","Restaurante casarão São José",0,-21.31742,-44.87131,"R. São José","17991643566","","","ramon.c.nogueira@hotmail.com","1837522866291916",92,"2026-12"],
+["473f798675b3","Body Moving Academia",6,-21.31936,-44.86946,"Av. Melo Viana, 64 b","35984781566","https://www.instagram.com/bodymovingacademia/","bodymovingacademia","","400500940396967",97,"2026-12"],
+["7a2a45bd82ef","Marcão Barbearia",3,-21.31829,-44.86682,"Rua Pedro Miguel, 16","35999072491","","","","1881436258777598",95,"2026-12"],
+["5f439d5b6062","TEDY SHOP",5,-21.31753,-44.87151,"R. São José, 41","35984381322","","","natacha.felipe10@hotmail.com","113846113589010",85,"2026-12"],
+["599d6c55b78e","Dr. Luís Fernando de Andrade",13,-21.28264,-44.75936,"R. Ver. Sebastião Zeferino, 315","35984021848","","","luisfernandodeandrade@hotmail.com","183267264871758",81,"2026-12"],
+["adcff56a4dc0","Tamy cardozzo Beauty",3,-21.31655,-44.87273,"R. Nastral Nassur","35999024582","","","tcardozzo20@gmail.com","615016878369349",77,"2026-12"],
+["d2016d0233a5","Bar do Dani",1,-21.31857,-44.87051,"R. Zakhia, 60","35984049460","","","","316338172215762",85,"2026-12"],
+["a6f69d944fb2","By Caio Shoes",9,-21.31829,-44.87043,"Praça Chicre Zakhia, 10","35998645230","https://www.instagram.com/bycaiostore","bycaiostore","","220663895296255",82,"2026-12"],
+["6fd27cce43e8","Luthieria Resende",17,-21.31954,-44.86948,"Rua Projetada Um, 5","35997597289","","","flavianoresendemachado@gmail.com","102636315683814",69,"2026-12"],
+["a5ac76a074fb","Flor de Lis Cosméticos",9,-21.28265,-44.75937,"R. Ver. Sebastião Zeferino, 315","35999734809","","","latharecaroline@yahoo.com.br","417569225457101",68,"2026-12"],
+["3bf90c785552","Pizzaria Carvalho",0,-21.32369,-44.86619,"R. Antônio Machado, 238","35984011180","","","","315211495884554",66,"2026-12"],
+["d6df5e65222b","Vem KÁ Lanches",0,-21.32169,-44.86832,"R. Pres. Bernardes, 123","35984044108","","","","335910053803729",64,"2026-12"],
+["1b4087a09f71","PROEX Engenharia",13,-21.31983,-44.8691,"Av. Melo Viana, Sala 10B","35998264926","https://www.instagram.com/proex_engenharia/","proex_engenharia","","102216738608430",60,"2026-12"],
+["f80683b72f84","Pousada Leopoldo",8,-21.31734,-44.87172,"Rua São José, 36","35984343835","","","reservas@pousadaleopoldo.com","1049029008521220",96,"2026-12"],
+["872517a6cd0e","Em Gotinha do Amanha",15,-21.23513,-44.83565,"Avenida Dom Inocencio, 77 Rosario do Rio Grande","3538231118","","","","",77,"2026-03"],
+["2ba24f15261d","Itumirim Farmácia de Todos",12,-21.31575,-44.87063,"Rua Waldevino Andrade Silva, 125","3538231188","","","","",77,"2026-03"],
+["49dff2aa3b1b","Pousada Esquinão",8,-21.31731,-44.87107,"Av. Dom Inocêncio, 368-388","35984032203","http://www.pousadaesquinao.com/","","","429464347121068",92,"2026-12"],
+["5d699c9010c1","Gtec Informática",16,-21.31925,-44.87056,"Rua Cap. Geraldo 86","35984181631","http://www.gtecinfor.webnode.com/","","","",85,"2020-03"]
+]);

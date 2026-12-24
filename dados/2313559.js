@@ -1,0 +1,22 @@
+F.receber(2313559,[
+["3e5c8375d295","C.M Arte & Design",17,-3.59865,-39.43547,"R. Raimundo salviate","85987677530","","","cm951327@gmail.com","1715922822026001",82,"2026-12"],
+["f0ed5ce33755","Maximo Entretenimentos",18,-3.59759,-39.43512,"R. José de Sáles, 37","85987324847","","","","607336126144275",91,"2026-12"],
+["75d7ae8293e5","Clarismundo Calçados",9,-3.59784,-39.43468,"R. Maria Glória da Conceição, 29B","85992083480","","","","182290425483707",90,"2026-12"],
+["f481c55f07e0","Chaves Clinic Odontologia",4,-3.59915,-39.43652,"R. Pedro Leitão, 290A","85992170074","https://linktr.ee/drlucaschavess","","","498720643334574",85,"2026-12"],
+["8dc2b25dc285","Gabriel Cell",16,-3.60032,-39.43546,"R. dos Carneiros, 550","85991744830","https://instagram.com/gabriielcell","gabriielcell","cybermix47@gmail.com","108457114811460",73,"2026-12"],
+["c55944913071","Exclusiva D Luxo",9,-3.59985,-39.43583,"R. Raimundo Salwati, 272","85991760973","https://instagram.com/ExclusivaDLuxo/","ExclusivaDLuxo","","103615732513115",82,"2026-12"],
+["596e0470e368","Clínica Dra. Julienne Patricio",4,-3.59921,-39.43555,"R. Raimundo Feitosa, Salwati, 235","85992649098","","","","126946690494095",82,"2026-12"],
+["9be8fb09c370","Farmacias Leve Mais",12,-3.59902,-39.43528,"R. Monsenhor Sólon, 179","85994030893","https://www.instagram.com/farmaciajoserodrigues_tururu/","farmaciajoserodrigues_tururu","","503852663372842",79,"2026-12"],
+["9979ecccb16c","Tesouros da Casa de Deus II Creche",15,-3.46526,-39.4221,"Rua Joana Barbosa dos Santos, Sn Zona Rural","85988281013","","","","",77,"2026-03"],
+["7633b00043bc","Tesouros da Casa de Deus I Creche",15,-3.60358,-39.43671,"Avenida João Patricio, Sn Alto da Paz","85991087137","","","","",77,"2026-03"],
+["9a675360d495","Arnaldo Centro de Educacao Infantil Tio",15,-3.60031,-39.43073,"Rua Jatoba I, Sn Alto dos Camelos","85992528459","","","","",77,"2026-03"],
+["853d6d877ad0","Joelma Vieira Conceito de Beleza",3,-3.59881,-39.43494,"R. Maria Glória da Conceição, 115","85991882718","https://instagram.com/joelma_vieir","joelma_vieir","","812865298800947",73,"2026-12"],
+["ce0bd0074a11","Elegance Fitness Academia",6,-3.6002,-39.43581,"Av. Joana Pires, 517, Centro","85992228049","","","","193981741442034",72,"2026-12"],
+["5f8da0cb1ed1","Restaurante e Pizzaria O Rei Da Panelada",0,-3.59957,-39.43542,"Raimunda Sauviate","85991114221","","","","144978919424123",70,"2026-12"],
+["6445accc6e92","Brooklyn Barbearia 1998",3,-3.59769,-39.4348,"Rua Maria Gloria da Conceição, 376","85986279795","","","","210850152982657",67,"2026-12"],
+["5ce5c145c109","Ponto do remédio Cemoaba",12,-3.59702,-39.44118,"Rua Joaquim Barbosa Filho n° 1214","85992903001","https://www.instagram.com/pontodoremedio_cemoaba/","pontodoremedio_cemoaba","","105914801462898",65,"2026-11"],
+["3a422883a6d4","Supermercado Sebastiana Patrício",11,-3.59966,-39.4351,"R. Francisco Sáles, 232","8533581081","","","","1856264128036392",96,"2026-12"],
+["cf3afb4e58ad","Jk Cosméticos",9,-3.59854,-39.43527,"Rua Raimundo Salwati, 141","8533581296","","","","304626562978119",83,"2026-12"],
+["f70159de1938","Mundau Móveis",10,-3.59958,-39.43557,"R. Francisco Sáles, 152","8836312229","","","","2078887519061333",81,"2026-12"],
+["547f056ff914","Salão Tudo com Beleza",3,-3.60213,-39.43628,"R. Monsenhor Sólon, 116","85992108200","http://bit.ly/CursoBarberJonhs","","","437913412919401",88,"2026-12"]
+]);

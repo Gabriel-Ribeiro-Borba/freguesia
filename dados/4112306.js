@@ -1,0 +1,20 @@
+F.receber(4112306,[
+["7a411e1fc82c","Academia viva fitness Japira",6,-23.809,-50.14069,"R. Cel. Joaquim Pedro Oliveira, 28","43991820208","","","eleanajapira@hotmail.com","1661199140836347",99,"2026-12"],
+["2ec2c29c2211","GaiaFarma",12,-23.81079,-50.13842,"Av. Prefeito Moacir Costa, nº 321","43991447737","","","anafarmaphl@gmail.com","1306239139453576",98,"2026-12"],
+["d8eb16cf1fca","Odontologia Dr. Maikson De Oliveira Nogueira",4,-23.81122,-50.13818,"Av. Pref. Moacir Costa, 269","43991492130","","","odontologiadrmaikson@gmail.com","360681437447354",96,"2026-12"],
+["a32f419cc902","Clínica Corpore - Thaiane Carla Estética",3,-23.81225,-50.14088,"Av. Alexandre Leite dos Santos, 280","43991022937","","","thaianecarlaestetica@hotmail.com","750565775095351",92,"2026-12"],
+["10de646d5d4b","Duas Rodas Mecânica e Preparações",7,-23.81508,-50.14138,"R. Osório Augusto de Oliveira","43991798123","https://www.instagram.com/duas_rodas_motos_preparacoes/","duas_rodas_motos_preparacoes","","485775381918643",99,"2026-12"],
+["9e29b18e2159","Estação Japira",0,-23.81234,-50.13861,"R. Rui Barbosa, 372","43991690631","","","","1005601339641537",99,"2026-12"],
+["dc87d76efd7b","Instituto Massc",6,-23.81431,-50.14198,"R. Osório Augusto de Oliveira, 220","43991269250","http://api.whatsapp.com/send","","","1031761147017986",99,"2026-12"],
+["1934340e30ca","Sorveteria Mel na Boca",2,-23.80774,-50.13474,"R. Ver. Donato Luiz","43991350986","","","","1454544214848323",93,"2026-12"],
+["a7f240db4a2a","Mania Di Sorvete",2,-23.80889,-50.13708,"Av. Pref. Moacir Costa - centro","43991534511","","","","344318949646803",89,"2026-12"],
+["2c55c3b4408b","Andrea Oliveira beauty",3,-23.81052,-50.13914,"Av. Pref. Moacir Costa","43991523213","","","","102073041964914",75,"2026-12"],
+["8fdeaaf70482","Mercado e Açougue Roninho",11,-23.8098,-50.13944,"R. Cel. Joaquim Pedro Oliveira, 54","4335551361","","","mercadoroninho@hotmail.com","1969955866580682",89,"2026-12"],
+["d6583aba5eaa","Emporio Restaurante e Lanchonete",0,-23.80931,-50.1396,"Avenida Parana, 59","4335551107","https://instagram.com/emporiojapira","emporiojapira","","558132774313905",94,"2026-12"],
+["c854fe31dc7f","Dona Nenzinha CME I",15,-23.80665,-50.13402,"Rua Marginal - Prt, 272","4335551401","","","","",77,"2026-03"],
+["d0dbe3581ae3","Joao Professor e Ei Ef Mod Ed Esp",15,-23.81019,-50.13823,"Rua João Neves de Oliveira, 160","4335551464","","","","",77,"2026-03"],
+["cd836248fbd1","Mercado Chega Mais",11,-23.81017,-50.13922,"Avenida Prefeito Moacir Costa, 59","4335551500","","","","137439473519247",65,"2026-12"],
+["c7d324fb9d9a","Salão de beleza e estética Belíssima",3,-23.81469,-50.14264,"Rua avenida Alexandre leite dos Santos","4335551080","","","","1813295792282666",62,"2026-12"],
+["46db6bc3400a","Renascer Funerária",18,-23.8115,-50.13765,"Avenida Prefeito Moacir Costa, 320","4335551306","","","ed@gruporenascerfuneraria.com.br","1281361588559946",97,"2026-12"],
+["3b7453c5b661","Panificadora e Confeitaria Vovó Lenira",2,-23.81178,-50.14025,"Av. Alexandre Leite dos Santos, 199","43991532823","http://hotmail.com/","","padariavovolenira@outlook.com","410509809051218",98,"2026-12"]
+]);

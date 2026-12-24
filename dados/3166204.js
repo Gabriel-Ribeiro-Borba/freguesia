@@ -1,0 +1,20 @@
+F.receber(3166204,[
+["0caebac4ca29","Angélica Odontologia",4,-21.02917,-43.5807,"R. Prof. R Pinheiro, 114","32999785454","","","mariaangelicamatheus@gmail.com","1612192252178511",98,"2026-12"],
+["568e962b1b35","Clínica Integrada Dra. Amanda Arruda",4,-21.02784,-43.58293,"R. Padre Egydio Reis, 45","32999401707","","","clinicaintegradaamandaarruda@gmail.com","100517812761078",98,"2026-12"],
+["df3ec189562f","Casanossa Sorvetes Artesanais",2,-21.02861,-43.58259,"Praça dos Andradas, 30","32984429800","","","santanaleonardo911@gmail.com","173740829416230",98,"2026-12"],
+["4ead7a5536d4","Farmácia do Thomires",12,-21.02831,-43.58269,"Av. XII de Dezembro","32998073003","","","","1350993464946708",99,"2026-12"],
+["ee053e2dc808","Consulto'rio Nutricional Ange'lica Carvalho",4,-21.02975,-43.58112,"Rua Padre Argemiro de Carvaho, 49","32984464791","","","","101520631244925",98,"2026-12"],
+["0d3e035b3fe7","Lanchonete do Waguinho - Lanches bocão",2,-21.02976,-43.57768,"Praça São Sebastião","32984260754","","","","1584994385127792",88,"2026-12"],
+["5d839e68114f","Fabrício Alberti - Pilates & Fisioterapia",6,-21.03011,-43.58269,"R. João Alvim do Campo, 119","32999443344","","","pilatesfabricioalberti@gmail.com","1513231445614085",69,"2026-12"],
+["880365e1140e","Barkinho Restaurante & Hamburgueria",0,-21.02907,-43.58315,"Rua Cor. José Elói Benedito Araújo, 60","32984545113","","","belotafuri@gmail.com","459245000875581",65,"2026-12"],
+["fe885a9570d9","Dequinha Motos",7,-21.02657,-43.58046,"R. Alcídes Mateus","32984189961","","","","317429052046443",75,"2026-12"],
+["ef6d8621b63e","Studio Eliopaty",18,-21.02925,-43.58151,"R. Prof. R Pinheiro, 28","32984752535","","","","190957101635561",70,"2026-12"],
+["a10301aad593","Salão Gisele Cabeleireira",3,-21.03201,-43.58251,"Avenida Doze de Dezembro, 192","32984510118","","","","120276025271749",65,"2026-12"],
+["51798fa0fa58","Drogaria Senhora dos Remédios",12,-21.02871,-43.58218,"Praça dos Andradas, 35","3233431149","http://instagram.com/maedosremedios","maedosremedios","drogariasenhoradosremedios@hotmail.com","246323872393663",97,"2026-12"],
+["7b14faeb4e95","Supermercado e Acougue Casa Silveira",11,-21.0287,-43.5821,"Pc NS dos Remédios, 79","3233431144","","","","225611827462245",98,"2026-12"],
+["49c0a211887a","Cachaca Floresta",11,-21.03085,-43.58075,"Sit. Floresta S/N","3233431175","","","","198435717466973",71,"2026-12"],
+["0376d5631c6c","Armazem Z",10,-21.02923,-43.57996,"Praça São Sebastião, 182 - Loja","32984779456","http://www.armazemz.com.br/","","armazemzloja@gmail.com","2266110737021121",98,"2026-12"],
+["c234b6356727","Cantinho do Bicho",5,-21.02821,-43.58186,"Rua Padre José Rocha, 50","32984554732","https://whats.link/alinirocha","","alinerocha.ars7@gmail.com","2105245266366671",98,"2026-12"],
+["328d269b3001","Hotel Santa Luzia Senhora dos Remedios",8,-21.03016,-43.58052,"CASA MOREIRA MATERIAIS DE CONSTRUCAO - Av: XII DE DEZEMBRO,106 ANEXO A","32998058652","http://hotelsantaluzia3.placeweb.site/","","","1399237236959239",93,"2026-12"],
+["e63071d998f5","Café Canta Galo",2,-21.0284,-43.58271,"Sítio Canta Galo, Zona Rural.","21981584584","http://www.cafecantagalo.com/","","cafecantagaloltda@gmail.com","820883791316555",68,"2026-12"]
+]);

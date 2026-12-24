@@ -1,0 +1,22 @@
+F.receber(4127882,[
+["aa92f0c77f2b","Lanchonete e Sorveteria Da Cidinha",2,-24.97301,-49.08548,"Av. Lucídio Florêncio Ribeiro, 949","41996565822","https://wa.me/c/554196565822","","lanchonetedacidinha5822@gmail.com","430181630774863",96,"2026-12"],
+["7e3637894d60","Garagem Centro Automotivo",7,-24.97759,-49.08362,"Av. Lucídio Florêncio Ribeiro","42998563285","","","","2026297420735409",96,"2026-12"],
+["3a4c420116ca","Odontologia Tunas do Paraná",4,-24.97466,-49.08656,"Rua Eros Ruppel Abdalla, 215","41991181101","","","","200676000796064",94,"2026-12"],
+["e584f7185595","Dr. Rafael Yoshiaki",4,-24.97419,-49.08631,"Rua Eros Ruppel Abdalla, 397","41999531627","","","","103664947781417",91,"2026-12"],
+["5265d81e9680","Restaurante São Lucas",0,-24.97581,-49.08723,"R. Eros Rupel Abdala, 340","41988005315","","","","1658905831038727",86,"2026-12"],
+["b77ed95560f2","Elite Cars Adesivos",7,-24.96933,-49.08755,"R. Ver. José F Straube","41988918445","","","edson_sts@live.com","149883655763898",68,"2026-12"],
+["3ee05d29a538","Tunascenter Autopeças e Mangueiras Hidráulicas",7,-24.97452,-49.08621,"EROS RUPPEL ABDALLA 174, R. Eros Rupel Abdala, 174","41987356846","","","","2178067302443889",78,"2026-12"],
+["12cefd8bdfdc","Espaco Gula",11,-24.97307,-49.08527,"R. João dos Santos Costa","41974017615","","","","108520358397052",64,"2026-11"],
+["5481de87f8f9","Quero Mais Presentes.",11,-24.97633,-49.09212,"Rua lucidio Florêncio Ribeiro n°950","41987577506","","","","108075794986377",62,"2026-12"],
+["f847ac72bdcc","Rog Moto PeÇAs E Oficina",7,-24.97054,-49.0859,"Av. Lucídio Florêncio Ribeiro","4136591992","","","rogmotos@hotmail.com","108090121721846",99,"2026-12"],
+["3d5ad7121f9e","Sunny's Papelaria",16,-24.97284,-49.08547,"Av. Lucídio Florêncio Ribeiro, 933","4136591798","","","sunnyspapelaria@gmail.com","299491833565755",98,"2026-12"],
+["4d71b124370a","Nino Auto Peças",7,-24.9777,-49.08555,"Rua João Ribeiro, R. Eurides Taborda","4136591830","","","ninoapecas@gmail.com","2015638071859987",98,"2026-12"],
+["cb3059804afd","Straub Materiais de Construção",10,-24.9745,-49.08639,"R. Eros Rupel Abdala, 279","4136591374","","","straubmateriais@gmail.com","626417857428728",98,"2026-12"],
+["cc1e808cac55","AgroValle - A Casa do Produtor",5,-24.97568,-49.08459,"Avenida Lucídio F. Ribeiro, 1281","4136591904","","","agrovalleagropecuaria@gmail.com","249658469170287",74,"2026-12"],
+["16bed23aaf9a","Maria Joana Prestes CME I",15,-24.97387,-49.08608,"Rua Eros Ruppel Abdalla, 120","4136591884","","","","",77,"2026-03"],
+["3f3d9a5b096a","Osvaldo Arns e Ei Ef Mod Ed Esp",15,-24.97453,-49.08511,"Rua X de Novembro, 100","4136591528","","","","",77,"2026-03"],
+["7833b9242736","Araci Santos Cordeiro Ctro Mul - Educ Inf",15,-24.97967,-48.9294,"Rua Trota Telles, Sn Marques de Abrantes","4136595043","","","","",77,"2026-03"],
+["fba77f08cdb2","UNIAO Eletro",10,-24.97486,-49.08645,"EROS RUPPEL ABDALA","4136591996","","","","1989686521329918",68,"2026-12"],
+["bae41d3b9eee","Restaurante Boa Esperança",0,-24.9722,-49.08567,"Av. Lucídio Florêncio Ribeiro, 17","4136591323","","","","410492982794311",66,"2026-12"],
+["9a73756b9f6d","Tunas Tur",13,-24.97223,-49.08556,"TUNAS","41995965000","http://gmail.com/","","","1029587833723334",75,"2026-12"]
+]);

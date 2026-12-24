@@ -1,0 +1,23 @@
+F.receber(2104107,[
+["50c63d4fbb18","Baresi Motos Retifica",7,-6.96276,-46.17252,"R. Edmar Nogueira","99981889087","","","baresimotosretifica2016@gmail.com","105516135398390",90,"2026-12"],
+["2065fad337d9","Lam_medical",4,-6.96278,-46.16965,"Rua 04 de Maio 114","99981020318","","","","141264593200238",99,"2026-12"],
+["81edd3e4be43","DMZ Informática",16,-6.96558,-46.175,"Av. Jose Sarney","99981767340","","","dmz.35311113@gmail.com","345503412208013",87,"2026-12"],
+["e7a85870ecc0","Vilma lingerie",9,-6.96549,-46.17895,"Praça Israel Nogueira","99985459696","https://api.whatsapp.com/send","","","104857144587261",87,"2026-12"],
+["7d7ae38a5bc0","Auto Center Confiança",7,-6.96036,-46.17785,"R. Severino Nogueira, 40","99984108876","","","","100975669101216",86,"2026-12"],
+["00ac04375f46","Ph Consultório Odontológico",4,-6.96086,-46.18008,"R. do Comercio","99981304479","","","","332694599932580",85,"2026-12"],
+["b0b0f66d2e86","Clínica João Dentista",4,-6.96534,-46.17765,"Clínica João Dentista- Odontologia Integrada - Avenida Bonifácio Pinto","99985158973","","","","101923701883973",83,"2026-12"],
+["96afaf29a6c3","Melt Acai e Hamburgueria",0,-6.96507,-46.17056,"R. Dezessete Abril, 9","99981569061","http://www.instagram.com/melt.acaiehamburgueria","melt.acaiehamburgueria","","111210863694394",81,"2026-12"],
+["379871ea742d","Mix Fernandes",11,-6.96582,-46.18331,"R. Cinco","99982666471","","","","193517201003391",79,"2026-12"],
+["626b81a61358","Dourado Auto Peças e Lanternagem",7,-6.96391,-46.17086,"Av. José Sarney","99982133409","","","","596085783781162",76,"2026-12"],
+["d82219f2c569","Clinica Gr",4,-6.96155,-46.179,"R. do Comercio","99985107403","https://instagram.com/grclinica","grclinica","","156630230861777",73,"2026-12"],
+["53914760d23a","Oficina do Paraíba",7,-6.96491,-46.16567,"R. Quinze de Dezembro","99981168875","","","","234934106699819",72,"2026-12"],
+["a4bab079ffea","GEFOC construções",18,-6.96552,-46.16761,"R. Primeiro de Outubro, 06","99981711465","","","gfoliveiraconstrucao@gmail.com","240137246135686",62,"2026-12"],
+["13b65688a0b1","Relojoaria PINGO De OURO",9,-6.9633,-46.17859,"Rua do Comércio","99982617627","","","","1522101184730456",72,"2026-12"],
+["03dc1f5b67ab","Suellen lar e construção",11,-6.9632,-46.1683,"Rua 15 de Março","99982251761","","","","102054487935913",69,"2026-12"],
+["47b9592886da","Hotel e Restaurante Bom Gosto",8,-6.96563,-46.16898,"Área Avançada - Praça 17 de Abril","99982492070","","","","1562322970532379",63,"2026-12"],
+["e38efe91e02b","Ji Sao José",15,-6.9631,-46.16622,"Avenida 03, S/N Area Avancada","9935311363","","","","",77,"2026-03"],
+["e535b9cb6d11","Pequena Universidade Vovo Ana",15,-6.9593,-46.1796,"Rua Aristeu Nogueira, 15","9935311074","","","","",77,"2026-03"],
+["56d70622bb1d","Hotel Piaiu",8,-6.96512,-46.16903,"Praça Israel Nogueira, 74","9935311128","","","","803744899755580",66,"2026-12"],
+["456cec4c0900","Açude Bar",1,-6.96495,-46.1651,"R. Quinze de Agosto","99981657766","http://acudebar1.placeweb.site","","","131969093670168",87,"2026-12"],
+["d7ede796897a","Claci Modas",9,-6.95912,-46.1811,"R. Rui Barbosa, 134","99981362583","http://clacimodas1.placeweb.site/","","","380472622032528",72,"2026-12"]
+]);

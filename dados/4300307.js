@@ -1,0 +1,22 @@
+F.receber(4300307,[
+["da6b43a1229f","Tratos e Mimos",5,-27.65516,-54.76696,"R. Pres. Vargas","55999630393","","","giovana.sweber@hotmail.com","115726106481357",98,"2026-12"],
+["f374963bf05a","Sorveteria e Bazar Alecrim",2,-27.657,-54.7674,"Avenida Dom Pedro II, 21","51980344257","","","sorveteriapontocertoalecrim@gmail.com","104280685408028",97,"2026-12"],
+["18230493c731","Barbearia Jhon Robert",3,-27.65759,-54.76474,"Avenida Carlos Alberto Schaedler, 607","55999247599","","","joao.rober@hotmail.com","104839157798138",97,"2026-12"],
+["b8c72ed2e6e2","Salão Águia Dourada",3,-27.66264,-54.77293,"Rua Prefeito João Orlando, Av. Carlos Alberto Schaedler, 1397","55996916397","","","","799336236905240",97,"2026-12"],
+["471c6587737a","Mercado haubert",2,-27.6577,-54.76442,"Centro ao lado posto de gasolina - Av. Carlos Alberto Schaedler","55999201759","","","sulparalecrim@gmail.com","262617477224178",87,"2026-12"],
+["982e8fc2f2c7","Restaurante e Pizzaria Alecrim",0,-27.65371,-54.76693,"Rua Jacob hermes","55999088236","","","","1332700420207001",95,"2026-12"],
+["d1f3b2452f34","Churrascaria Follmann",0,-27.65264,-54.76789,"R. Augusto Bordin, 48","55984346138","","","","176225919224765",94,"2026-12"],
+["c707437920f9","Loja Lia Muller",9,-27.65635,-54.76868,"Rua Liberato S. V. da Cunha","55996706189","https://api.whatsapp.com/send","","confeccoesalecrim@gmail.com","302506389924098",84,"2026-12"],
+["bba29127dfb7","Studio Poli",3,-27.65461,-54.76695,"Av. Carlos Alberto Schaedler, 172","55984273778","https://chat.whatsapp.com/Fx602e2KeUNCRGMWkhNG2d","","","109245774925119",93,"2026-12"],
+["3621aee68b6d","Loka Mania",9,-27.65652,-54.76763,"AV. D. PEDRO II","55999562400","","","","206984436629911",77,"2026-12"],
+["2b53521fcbb5","Ledur Kuhn Advogados",13,-27.65765,-54.76714,"Avenida Carlos Alberto Schaedler, 541","55999245621","","","ledurkuhnadv@gmail.com","165221070012966",61,"2026-12"],
+["bfb37e5f817d","Mini Mercado Celmer",11,-27.66388,-54.77342,"Rua José Lugoch","55999430183","","","","103995926121152",70,"2026-12"],
+["c0c7f2f50c5e","Lancheria e Petiscaria Sabor de Família",0,-27.65206,-54.77119,"Rua João Spulier, 152","55997252973","","","","102716098991333",70,"2026-12"],
+["a078fc6ab88e","JAHNS Auto Center",7,-27.65645,-54.76385,"","55999238369","","","autocenterjahns@gmail.com","102230705406951",69,"2026-12"],
+["69e989a82b6c","Supermercado Weber",11,-27.65504,-54.76689,"Av. Carlos Alberto Schaedler, 232","5535461235","","","","110842347347788",96,"2026-12"],
+["9cbc8520f74e","Cachorrao do Criolo",0,-27.6512,-54.77041,"Rua Augusto Bordin, 277","5535461023","","","","272601313114442",88,"2026-12"],
+["5ceda2c76ab1","Loja Lunardi",9,-27.65692,-54.76698,"R. Rui Barbosa, 74","5535461140","","","","197456637348323",86,"2026-12"],
+["a399bb305e61","Relojoaria Dresch",9,-27.65816,-54.76479,"Avenida Carlos Alberto Schaedler, 515","5535461370","","","","652097611598080",86,"2026-12"],
+["3c85e30b33c9","Padaria Doce Lar",2,-27.65741,-54.7657,"Rua Marques do Herval, 270","5535461223","","","","829210373879518",64,"2026-12"],
+["704b31f9d77b","Gigabyte Alecrim",16,-27.65759,-54.76471,"Avenida Carlos Alberto Schaedler, 607","5535461056","http://gigabyte.inf.br/","","contato@gigabyte.inf.br","1675668096002885",99,"2026-12"]
+]);

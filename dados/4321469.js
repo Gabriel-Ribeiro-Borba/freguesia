@@ -1,0 +1,21 @@
+F.receber(4321469,[
+["6db599902cb5","Farmácia Tio Hugo",12,-28.57799,-52.59746,"BR-386, 214","54996193901","","","farmatiohugo@hotmail.com","586863611334821",100,"2026-12"],
+["33b6e3739e40","GSVET Agropecuária e Veterinária",5,-28.57812,-52.60253,"RS-223, km 01","54999654324","","","gsveterinaria@outlook.com","471839162891247",98,"2026-12"],
+["03d8da7fc0cd","Casarão dos Móveis",10,-28.57781,-52.60023,"Rua Florianópolis, 659","54999689477","","","casaraofx@hotmail.com","462423943871054",98,"2026-12"],
+["7824c8c0e077","Auto Elétrica Do Brigadiano",7,-28.57899,-52.59889,"BR-386, km 214","54996304633","","","eletrica.brigadiano@yahoo.com.br","138009473570252",97,"2026-12"],
+["9efa3ace7f13","Fran Macali Dias Studio de Beleza",3,-28.57291,-52.59517,"Rua Belo Horizonte 850 , Bairro Nossa Senhora Aparecida","54996031115","","","franci.s.m@hotmail.com","384463491717950",96,"2026-12"],
+["662543b3ee8d","Auto Eletrica do Zezinho",7,-28.58196,-52.60101,"Unnamed Road","54996091067","","","joseleitepecas@hotmail.com","180982355830094",93,"2026-12"],
+["cb939f6e901e","Salão de Beleza da Dani",3,-28.55172,-52.58583,"Rua Paraná, edifício Comercial 205","54996118938","","","danischener@gmail.com","252023205320051",90,"2026-12"],
+["7fc2375adfb4","Tenda Mertz",11,-28.62611,-52.61294,"BR 386 - Km 221","54991901137","","","tendamertz@hotmail.com","194641511153167",89,"2026-12"],
+["a6f828796a4b","Restaurante Tio Hugo",0,-28.57824,-52.59789,"BR-386, s/n","54999093820","","","","449019018619941",97,"2026-12"],
+["a652bb0cf27a","BoraLá Pub",1,-28.57502,-52.59406,"Rua Parana","54996862675","","","camilalodi0203@gmail.com","105223291039253",82,"2026-12"],
+["54a7b7aae1c3","Place Rider's",18,-28.57739,-52.59788,"R. 13 de maio","55999831863","","","nelson_goncalves04@yahoo.com.br","104461624694443",71,"2026-12"],
+["d3f059c9bb6e","Casa Lar & Construção",10,-28.56319,-52.58799,"Rua Parana","54996878928","","","casalareconstrucao@hotmail.com","104691034640007",64,"2026-12"],
+["0aa9256ddfc5","Autotruck Restauradora de Veiculos",7,-28.57576,-52.59389,"auto eletrica e maquinas pesadas hm - Rua belo horizonte 965 Ao lado","54996962107","","","","328181727611624",66,"2026-12"],
+["4d5d881a42b2","Farmacias Associadas Biofarma",12,-28.57937,-52.59795,"BR-386, 213","5433389088","","","farmaciabiofarma_@hotmail.com","1030356920322790",95,"2026-12"],
+["94789bc48f23","Restaurante Rota do Sul",0,-28.57857,-52.59673,"Rod. Gov. Leonel de Moura Brizola, 43","5433389206","","","","504886196255415",100,"2026-12"],
+["7ec8bac6f6d9","Barragem e Usina de Ernestina",13,-28.55609,-52.54653,"","5432825000","","","","322887698111987",64,"2026-12"],
+["993b6cf13b5d","Regional Soluções Imobiliárias - Tio Hugo",14,-28.57688,-52.59383,"Rua Santa Catarina, 33","54996876171","http://rsiregionalimobiliaria.com.br/","","o.gayger@yahoo.com.br","101394729329595",60,"2026-12"],
+["1b905d2d4c0f","Mercado Mano",11,-28.57688,-52.59557,"R. Paraná, 1731","5433389035","http://www.superpasso.com.br/","","","553592581343190",97,"2026-12"],
+["0b4a037fbc5c","Hotel Sou do Sul Ltda",8,-28.58103,-52.59978,"Rua Mato Grosso, 28","5433389217","http://hotelsoudosul.placeweb.site","","","304742839648306",74,"2026-11"]
+]);

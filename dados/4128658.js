@@ -1,0 +1,22 @@
+F.receber(4128658,[
+["fbf858136ddc","Vs estética automotiva",7,-25.38347,-52.19874,"85390-000","42998019731","","","vinistdl@gmail.com","103908794644011",95,"2026-12"],
+["d822e06fe9ae","Farmácia São Bernardo",12,-25.38108,-52.20243,"R. Borges de Medeiros, 427","42991130943","https://www.instagram.com/presentes_cantinhos","presentes_cantinhos","","783196785095789",99,"2026-12"],
+["efe8048df1d6","Braganholo Supermercado",11,-25.3819,-52.20521,"Av. XV de Novembro","42999230040","","","","108394397197115",99,"2026-12"],
+["7b288948fd5e","Bukovski produtos do campo",0,-25.37827,-52.20497,"marginal br, 277","42991138101","","","","109385951989640",97,"2026-12"],
+["49bb7d8053fd","Impulse Gym",6,-25.38109,-52.20482,"R. Duque de Caxias, 366","42999799904","","","","129809636889190",96,"2026-12"],
+["0ec682615820","Restaurante Cantagalo",0,-25.3778,-52.2033,"BR-277, 252","42999386409","https://www.instagram.com/restaurantecantagalopr/profilecard/","restaurantecantagalopr","","336890256677445",94,"2026-12"],
+["5dc91009fd92","Beti Pizzaria",0,-25.38631,-52.2102,"rua Julio Bugia","42991179903","","","chefbeti3227@gmail.com","102267651998210",83,"2026-11"],
+["678387b5a29d","ContVir Mano Contabilidade",13,-25.38225,-52.20209,"Rua Augusto Mierjam, 266","42991124904","","","contvir_mano@outlook.com","111551897864458",78,"2026-12"],
+["e2a5b5add4b5","Tiano Store",17,-25.38279,-52.20438,"Rua Duque de Caxias","42999020217","","","","557088071317440",81,"2026-12"],
+["888ca07e349e","Lojinha da Val",10,-25.37866,-52.20154,"","42999043119","","","","476173462725131",82,"2026-12"],
+["40557d6f4829","SkyCell Assistência técnica",16,-25.38203,-52.20461,"R. Duque de Caxias, 454","42999655583","","","","101023618453177",70,"2026-12"],
+["45c39d1b4d5b","NATURAIS &Bio",11,-25.38173,-52.20464,"Rua Augusto Mierjan","42998735806","","","","105657162215441",65,"2026-12"],
+["3c6a4c55a4af","Virmoveis",10,-25.37952,-52.20333,"R. José Bonifácio, 645","42991119292","","","","102353298618771",62,"2026-12"],
+["8f40de9b2f48","Supermercado Antoniazzi",11,-25.3812,-52.19793,"Avenida 15 de Novembro, 196","4236181121","","","mercadoantoniazzi1@gmail.com","1004190376377820",99,"2026-12"],
+["021677d69d70","Supermercado Ponto X",11,-25.37923,-52.2024,"R. Augusto Mierjam, 261","4236181403","","","supermercadopontox@yahoo.com.br","105379487860672",95,"2026-12"],
+["105fabb3fff1","Cz auto peças",7,-25.37879,-52.20304,"","4236181010","","","czautopecas@hotmail.com","548855695222281",99,"2026-12"],
+["9da8a8c90af7","Loja Bella & Bonita",9,-25.38052,-52.20295,"","4236181334","","","lojabelaebonita@hotmail.com","154707328021663",98,"2026-12"],
+["edd91ca5194a","MAOB Virmond Comercial",7,-25.37986,-52.20247,"Rua Augusto Mierjam, 368","42999837100","https://www.bateriaspioneiro.com.br","","","",77,"2026-07"],
+["259dd87f0794","Virmondense Restaurante e Hotel",8,-25.37882,-52.2024,"Marginal BR, 277","4236181021","http://Instagram.com/virmondenserestaurantehotel","","hotelrestaurantevirmondense@gmail.com","133642396501576",96,"2026-12"],
+["ba2c85d6e930","Tati Confecções",9,-25.38267,-52.20586,"R. Gen. Osório, 243-351","4236181282","http://taticonfeccoes.placeweb.site/","","","550046065164048",78,"2026-12"]
+]);

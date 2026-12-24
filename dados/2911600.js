@@ -1,0 +1,22 @@
+F.receber(2911600,[
+["46297d087d51","Studio Deize Rayssa",17,-12.60299,-39.04075,"Rua Carlos Nascimento","75981534303","","","deizerayssa@hotmail.com","323715897711002",97,"2026-12"],
+["045fbc1732cd","Loja Raio de Sol",9,-12.6022,-39.03782,"da - da - Rua João Altino, R. Aurélio Fonseca, 345","75981100551","","","emiliagsds@hotmail.com","1106787112705626",96,"2026-12"],
+["7440ac7a3ede","Salão da Vany Cabeleireira",3,-12.60224,-39.04356,"R. Dois de Julho","75981332017","","","","522607561581766",93,"2026-12"],
+["42907eb21d2e","Studio Karoline Rocha",3,-12.60047,-39.04423,"Rua Deputado Wilson Falcço, 283","75982195062","https://chat.whatsapp.com/5LPyV9mpdZV8aq99hXAPWQ","","anacaroline10-love@hotmail.com","207783713171754",82,"2026-12"],
+["84d802360431","Point Saúde",6,-12.59923,-39.04143,"Rua César Martins, 147","75982879197","","","pointsaude@outlook.com.br","107664170710055",80,"2026-12"],
+["b14d814e43c3","Churrascaria Águia",0,-12.61088,-39.08266,"Br 101, km 215","75982526566","","","","193053257554119",88,"2026-12"],
+["4b394a9e2a09","Barbearia Gilbertos",3,-12.60186,-39.04913,"Unnamed Road","75982491435","","","","1040744142671335",87,"2026-12"],
+["4ffd8710522f","JS Supermercado",11,-12.60177,-39.0513,"Rua Domingos Pereira, 501","75999310033","","","","118627017879856",85,"2026-12"],
+["85e1ed15c97e","Escola Terezinha Jesus de Santana",15,-12.58713,-39.09594,"Encruzo, S/N Predio Escolar. Zona Rural","75981090410","","","","",77,"2026-03"],
+["2a8e47851855","Estofados Cerqueira",10,-12.5974,-39.04426,"Rua coronel oliveira Cerqueira","75983425509","https://www.instagram.com/estofadoscerqueira/","estofadoscerqueira","r3cerqueira@gmail.com","100482148492748",61,"2026-12"],
+["2bdc435daec7","Pousada Pedra do Cavalo",8,-12.59835,-39.04435,"Rua Iemanja, 120","71988675617","","","","441119465905901",70,"2026-12"],
+["730b2bc173e0","Panificadora Sampaio",2,-12.60124,-39.04132,"praça Castro Alves","7536382498","","","panificadorasampaio8@gmail.com","1897823447107035",98,"2026-12"],
+["97b78454379b","Farmácia Bom Jesus da Lapa",12,-12.60124,-39.04132,"Praça Castro Alves, S/N - Centro, 44340-000","7536382392","","","","115502013184734",97,"2026-12"],
+["f188dcad0f6e","O Baratão lugar de comprar barato",11,-12.59387,-39.04245,"RUA JOSE MARTINS","7536383015","","","atendimentofaryd@gmail.com","743796612651236",75,"2026-12"],
+["fc0f9c49a637","Escola Helenita Gomes da Silva",15,-12.57887,-39.13209,"Quixabeira, Sn Predio. Zona Rural","7536382213","","","","",77,"2026-03"],
+["b2fb695d1bf4","Casa de Móveis Joseane",10,-12.60136,-39.04161,"R. José Martins, 23","7536382335","","","","1260394107318799",69,"2026-12"],
+["dd0804ef5f3a","Pousada e Restaurante Sítio Sebastian",8,-12.60245,-39.0125,"Localizada ás margens da BR 101,Km 212,Centro Governador Mangabeira","7536382529","","","","257061671313332",68,"2026-12"],
+["50a3d2122bbf","Capivary restaurante e lanchonete",0,-12.60253,-39.05173,"Rod. Governador Mário Covas, Governador Mangabeira-BA","7536382215","","","","1504674409823644",64,"2026-12"],
+["d8e246ac0a2c","Recanto do Motta",8,-12.6014,-39.04066,"Rua Manoel Cerqueira de Amorim, S/N","7536382243","","","","157767724699888",61,"2026-12"],
+["0786d82a14f0","Sorveteria Sabor Baiano",2,-12.60355,-39.04572,"R. do Cocão, 2-102","75982788965","https://app.menudino.com/sorveteriasaborbaiano","","","1879923382286397",99,"2026-12"]
+]);

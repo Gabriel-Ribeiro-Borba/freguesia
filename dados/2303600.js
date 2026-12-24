@@ -1,0 +1,22 @@
+F.receber(2303600,[
+["029cca3e7bb6","Catarina Funerais",18,-6.13384,-39.87763,"R. Odolino Pedrosa, 125","88988467726","","","catarinafunerais2016@gmail.com","754102651443172",100,"2026-12"],
+["afcc2eb5d801","Churrascaria e Pizzaria Ideal",0,-6.13388,-39.87613,"R. José Rodrigues Pereira Neto, 116","88988695754","","","pitovitor@hotmail.com","260591777324962",97,"2026-12"],
+["8f6abc1f2b96","JS3 Tech",16,-6.13451,-39.87888,"R. Antônio Leitão de Mendonça, 541","88988037677","","","contatojs3@gmail.com","604804436261686",97,"2026-12"],
+["562a77a39b54","Pizzaria Do Sertao",0,-6.13467,-39.87735,"R. São José, 255-325","88988720896","https://wa.me/5588988753684","","pizzariadosertao83@gmail.com","1384794621383365",94,"2026-12"],
+["10bca7eac8a1","Cimol Catarina",10,-6.13533,-39.87916,"Av. Antonio Leitão","88988070944","","","ciceroaaraujo@hotmail.com","178260402298956",93,"2026-12"],
+["b6e642739303","Lotus Burger",0,-6.13495,-39.8805,"R. Vereador José Martins Feitosa, 373","88988810847","","","","672202022968193",96,"2026-12"],
+["f38a5d65c32d","Point Do Açai Catarina",0,-6.13434,-39.87864,"R. José Rodrigues Pereira Neto","88988430800","","","","1897992757177708",94,"2026-12"],
+["ba9d9743f4ca","Consultório de Enfermagem Estética Cidevalda Mota",9,-6.13313,-39.87935,"Av. José Alves de Castro, 410","85996335098","","","","100106758177913",89,"2026-12"],
+["2a2f5c423da2","Otica Tauaense & Variedades",12,-6.13431,-39.87665,"R. joaquim Rodrigues","88988075207","","","","245777938943024",87,"2026-12"],
+["d6d04b7241d1","Cred Limpeza",10,-6.1341,-39.87909,"Rua Joaquim Rodrigues, 126","88996480177","","","","112153897588512",77,"2026-12"],
+["46b170e2fc77","Panificadora nova catarina",2,-6.13298,-39.87867,"","88988147343","","","","566859933444015",63,"2026-12"],
+["be8436ebda63","Óptica Imagem",4,-6.13362,-39.87811,"R. Odolino Pedrosa, 65","8835561132","","","","243645049654289",97,"2026-12"],
+["f1582a8dab0f","Super Catarina",11,-6.13437,-39.87736,"R. João Ferreira dos Santos","8835561527","","","lcdfarias@hotmail.com","100681972069410",86,"2026-12"],
+["fc920248732b","Catarina Grill",0,-6.13438,-39.88042,"Rua José Pedrosa de Miranda","8835561629","","","","105529322944067",90,"2026-12"],
+["3ffb671a6bc0","Rayanne Boutique",9,-6.13448,-39.87831,"R. José Rodrigues Pereira Neto, 112","8835561170","","","","848517411876796",87,"2026-12"],
+["5e0e37ec23ca","Antônio Francisco Bezerra Eef",15,-6.26969,-39.92829,"Distrito de Sao Goncalo","8835561167","","","","",77,"2026-03"],
+["33bb63b4ab16","Churrascaria Ideal",0,-6.13431,-39.87835,"Auto Posto Bezerra","8835561641","","","","",77,"2025-08"],
+["5c15a48adcb2","Churrascaria e Pousada Antonio Iran",0,-6.13428,-39.88056,"R. José Pedrosa Miranda, 92","88988290022","http://menudino.com/churrascariaantonioiran","","","1835308533457249",99,"2026-12"],
+["ac4a6e8f8529","MOVELETRO - Catarina",9,-6.13443,-39.87785,"R. José Rodrigues Pereira Neto","88996942222","http://moveletro8.placeweb.site","","","997061343661027",96,"2026-12"],
+["84881f5b31a9","Mercantil do Betinho",11,-6.13443,-39.87832,"Rua José Rua Pereira Neto, 102","8835561187","http://mercantildobetinho.placeweb.site","","","214338955659041",96,"2026-12"]
+]);

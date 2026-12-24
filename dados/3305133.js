@@ -1,0 +1,21 @@
+F.receber(3305133,[
+["9f0b0ff5bf8a","Clínica Côrtes",4,-21.35862,-41.9364,"Rua Orestes Siqueira","22998983141","","","clinicacortesuba@gmail.com","1376089032677567",100,"2026-12"],
+["f9f907c452bd","Panificadora Periard",2,-21.35757,-41.93792,"R. L, 184-222","22992497503","https://www.instagram.com/periardpanificadora","periardpanificadora","robsonrubelton@hotmail.com","1454870634819776",98,"2026-12"],
+["cdddf9f7202f","Clínica Odontológica Drª Priscilla Ferreira",4,-21.35852,-41.94262,"Auto Escola Confianca, Rua João Antunes, 151","22998011915","","","dra.priscillaconsultorio@gmail.com","187914801745818",90,"2026-12"],
+["50d43154c16a","Studio Stylehair",3,-21.35849,-41.94156,"R. Treze de Maio","22992938419","","","netinho1408@gmail.com","108398058787911",86,"2026-12"],
+["c5263d78fb91","Bazar Souza Supermercado",11,-21.35899,-41.93989,"Av. David Vieira Ney, 40","22988236213","","","","1043777229057346",92,"2026-12"],
+["899a1d8dee39","Kapri vestuário",9,-21.35727,-41.93784,"Avenida David Vieira Ney, 272","22998031843","https://api.whatsapp.com/send","","","110610197320260",86,"2026-12"],
+["7f198e133b13","Angela Artesanatos",17,-21.35353,-41.93845,"R. João Antunes, 50","22988213159","","","acruss6@gmail.com","1674582449314366",73,"2026-12"],
+["88e418b664d5","Consultorio Odontologico Dr. Romulo Estephaneli",4,-21.35958,-41.94315,"Av. David Vieira Ney, 444 - Sl 2","22997046706","","","","105792161957105",72,"2026-12"],
+["b8851c6f8423","Valeria Calçados",9,-21.35889,-41.9418,"Av. David Vieira Ney","22998930405","","","","1750708941873654",68,"2026-11"],
+["e832c01300f7","Supermercado Ubaense",11,-21.3603,-41.93938,"Av. João Ornaldo Rodrigues, 90","2238661289","","","mercado.ubaense@gmail.com","171802179538504",99,"2026-12"],
+["50f57a45cf1b","Cantina's LANCHONETE",0,-21.35951,-41.94296,"Av. David Vieira Ney, 422","2238661041","","","","1225851154207529",94,"2026-12"],
+["f1c66ac6b0a4","L F EletroInfo",16,-21.36171,-41.93899,"Av. João Ornaldo Rodrigues","2238661037","","","lfeletroinfo@gmail.com","104476628696282",80,"2026-12"],
+["568f6580de05","Ubaense Material de Construção",10,-21.35982,-41.94344,"Av. David Vieira Ney, 491","2238661006","","","","400587220541174",83,"2026-12"],
+["4fc6868bb410","Escola Especial Encantus",15,-21.36098,-41.94492,"Rua Roque Rosa Vieira, 14","2238661150","","","","",77,"2026-03"],
+["97b721612fa3","Mecânica e Auto Peças Verdan",7,-21.36186,-41.9389,"Av. João Ornaldo Rodrigues","2238661223","","","","334764790383895",75,"2026-12"],
+["07cb1c4c50de","Rural Shop - Ubá",5,-21.36551,-41.93505,"Av. João Ornaldo Rodrigues, 118, Centro","2238661652","","","","945797018795032",66,"2026-12"],
+["fcf3f271668f","Gaia Empório Natural",11,-21.36012,-41.93938,"Av. João Ornaldo Rodrigues, 72","22999695380","https://linkme.bio/gaiaemporionatural","","hebeafernandes@gmail.com","104741658520649",93,"2026-12"],
+["74b2a0106eaa","SC Contabilidade",13,-21.3649,-41.93727,"Av. João Ornaldo Rodrigues, 701","22998185441","http://www.sccontabilidadeuba.com.br/","","sccontabilidadeuba@gmail.com","102209099052510",78,"2026-12"],
+["b61ef87b104f","Juninho Valeriote",13,-21.35852,-41.94423,"Rua Sete de Setembro, 18","22997286850","http://www.valerioteadvogados.com.br/","","valerioteadvogados@gmail.com","1672250616412864",60,"2026-11"]
+]);

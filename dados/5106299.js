@@ -1,0 +1,22 @@
+F.receber(5106299,[
+["da490cb856e0","Ágape Odontologia",4,-9.66312,-56.47527,"Avenida Comercial n°155 Norte","66999114984","https://www.instagram.com/agapeodontologia_/","agapeodontologia_","agapeodontologia10@hotmail.com","1767571480166970",99,"2026-12"],
+["4505b7c8d58b","Veterinária Paranaíta",5,-9.67158,-56.47295,"Av. Mauro Zanette, n° 435","66992425986","https://instagram.com/veterinariaparanaita","veterinariaparanaita","carvalholeiteveterinaria@gmail.com","142976348896553",97,"2026-12"],
+["2c6179433268","Hemilin Modas",9,-9.66531,-56.47365,"Av - R. Orlando Petrofeza","66999011802","https://www.instagram.com/hemilinmodas/","hemilinmodas","josicamargo81@gmail.com","115146369320032",96,"2026-12"],
+["f25cc33fa30d","Autoescola Lex",15,-9.67158,-56.47295,"Rua Gerson Sidney Eger, 36, centro","66999657299","","","","112411848105185",98,"2026-12"],
+["b1aba8432678","Majestic Salão e Estética",3,-9.66754,-56.47405,"Av, R. Orlando Petrofeza, 1064","65999376487","","","","107352187659958",94,"2026-12"],
+["3e8b1f360585","Lótus Perfumaria e Presentes",17,-9.66646,-56.47349,"Rua Gerson Eger, N 48","66996484698","https://instagram.com/lotus_perfumariaepresentes","lotus_perfumariaepresentes","lotuspep.marketing@gmail.com","123607960845135",82,"2026-12"],
+["d8d98876f638","Petros Hotel",8,-9.66633,-56.47417,"RUA 204, N 10","66996437893","","","","185178792302766",82,"2026-12"],
+["b38992d3c355","Mercearia São Cristóvão",11,-9.6826,-56.47002,"","66984013995","","","felipelimafonseca63@gmail.com","102932451395927",74,"2026-12"],
+["66ceadfdd355","Douglascar",7,-9.66702,-56.47738,"R. Álvaro Volpe","66984238716","","","","888715484798155",73,"2026-12"],
+["ac201f8daaaa","Garapeira Bom Sabor",0,-9.6654,-56.47347,"R. Orlando Petrofeza","66996987696","","","","208780793364916",67,"2026-12"],
+["0525587442e4","Mecanica do Carlos",7,-9.66124,-56.47273,"Rua 116, 65","66984207212","","","","109163730834916",63,"2026-12"],
+["75443d5ea832","Salão Inês Produções",3,-9.66697,-56.47658,"R. Álvaro Volpe, 195","66984081285","","","","105758757703227",61,"2026-12"],
+["5c21bd773b7f","Caleche Paranaíta",9,-9.66529,-56.47375,"Rua Orlando Petrofesa, 138","6635631909","","","","147724362309014",98,"2026-12"],
+["cb901023684d","Drogaria Universal - Compre Bem",12,-9.66596,-56.47338,"R. Orlando Petrofeza, Petrozefa, 280","6635631379","","","","726511754152217",94,"2026-12"],
+["46cd10937652","Pizzaria Charolês",0,-9.66804,-56.47366,"Via Dois, 1803","6635631158","","","","285727901562621",90,"2026-12"],
+["b615842b1f20","MT Construções",10,-9.66424,-56.47358,"R. Orlando Petrofeza, 34","6635631317","","","","210302876366697",80,"2026-12"],
+["0c527a81c85a","Escritório Lex",13,-9.66593,-56.47523,"Rua Alceu Rossi, 409, Centro","6635631509","","","atendimento@lexparanaita.com.br","1580677002201767",63,"2026-10"],
+["4d3771a7e1b4","Restaurante e Pizzaria Boa Prosa",0,-9.66645,-56.47188,"Av. Ludovíco da Riva, 35","66999241944","http://2370e80f-fae8-464a-afc9-0137e01a01bc.qrpedir.com/","","rpboaprosa@gmail.com","1847384738836987",99,"2026-12"],
+["947b41f0e92b","Moraes Almeida Advocacia",13,-9.66646,-56.4735,"Rua Pedro Zekovski, n° 05","65993029965","https://www.linkedin.com/in/fernando-de-moraes-almeida-353693134/","","moraesalmeidaadvocacia2020@gmail.com","111897200524567",89,"2026-12"],
+["a94e35bbde24","Majestic Palace Hotel",8,-9.66751,-56.47418,"Avenida Orlando Petrofeza, 64","6635631602","http://majesticpalacehotel.placeweb.site","","","1259741990721555",99,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(3509809,[
+["7d0e6c6249ed","Cris Ópticas",12,-22.6025,-50.00333,"R. Elisio Aurélio Bertoncini, 300","14981565753","","","crisopticasejoias@gmail.com","288419787899417",99,"2026-12"],
+["460daba6d605","Padaria do Gordo",2,-22.60309,-49.9989,"Av. José Theodoro de Souza, 675","14997847745","","","","889996194410930",99,"2026-12"],
+["c5774601df3e","Silva Supermercados",11,-22.60502,-49.99567,"Avenida José Theodoro de Souza, 599","14996962708","","","","314349156137941",99,"2026-12"],
+["61fd958665af","Bagalu",2,-22.60336,-49.99842,"Av. José Theodoro de Souza","14997061316","","","","429914587418045",98,"2026-12"],
+["e219c9248d30","Espaço TopNog",3,-22.60294,-49.99939,"Av. José Theodoro de Souza","14998667433","","","topnog@hotmail.com","109914920453125",88,"2026-12"],
+["c54f5b207013","Pesqueiro Mirão De Campos Novos Paulista",0,-22.60214,-50.00239,"Sitio três coqueiros","14997451322","","","","228561574345722",96,"2026-12"],
+["a9345b61bcc6","Barbearia Alabama",3,-22.60374,-49.99844,"Av. José Theodoro de Souza","14997285874","https://instagram.com/barbearia_alabama","barbearia_alabama","","475943739849431",94,"2026-12"],
+["806ad3b73535","Elisa Ribeiro Odontologia",4,-22.60416,-49.99858,"Rua Rui Barbosa, 467","14996643429","","","","707652812744172",94,"2026-10"],
+["88a1e091e6be","Sorveteria Kapillé",2,-22.61301,-49.99739,"Rua Lídio Pereira Souto","14997782787","","","irmaoszuim@hotmail.com","1609542832394803",84,"2026-12"],
+["8a8fc2276567","CliniHair",3,-22.60494,-49.99542,"Avenida José Theodoro de Souza, 1149","14998309748","","","","478524749201213",93,"2026-12"],
+["8fcb0d50cb42","Espaco Fit Corpo e Saude",6,-22.60343,-49.99878,"Av. José Theodoro de Souza, n° 754","14997710584","","","","107719762376177",90,"2026-12"],
+["8f6b0a5c3b86","Espaço Cristina Hair",3,-22.60122,-50.00291,"Av. José Theodoro de Souza, 236","14997021240","","","","266421977310618",77,"2026-12"],
+["12deb0db87a0","Garagem Auto-Mecanica",7,-22.60192,-49.9983,"R:13 de Maio Nº","14996255075","","","","2070760323238333",68,"2026-12"],
+["2338c80a275e","Rotisseria São José",0,-22.60148,-50.00492,"Rua Três de Maio, 393","14998800909","","","","129127440093787",62,"2026-12"],
+["6712d8c6b38b","Casa de Carnes Quinta do Macao",11,-22.60364,-49.9982,"Av. José Theodoro de Souza, 764","1434761192","","","","2291000107894980",97,"2026-12"],
+["08c0af96fba0","Hotel e Restaurante Estância",8,-22.60224,-50.00232,"Rua Arthur Spinelli, 337","1434767171","","","","422330267937699",90,"2026-12"],
+["71ea68a0c851","Emerson Fernando Dalevedove Emei",15,-22.60555,-49.99675,"Rua Artur Spineli, 1068 Jardim Miguel Raimundo","1434761329","","","","",77,"2026-03"],
+["4ee5ae66bec0","Charme cabeleireiros",3,-22.6018,-50.00118,"Avenida José Theodoro de Souza, 475","1434761152","","","","1692066391047596",60,"2026-12"],
+["80faabcc4ef6","Audit Azevedo Contabilidade & Terceirização Financeira",13,-22.60407,-49.99716,"Av. José Theodoro de Souza, 967","14998112323","http://www.azevedocontabil.net/","","carloseduardo.contabilidade@hotmail.com","651230891669621",87,"2026-12"],
+["8a4fbb63cae2","Franco de Amorim Advocacia",13,-22.60233,-50.00067,"Av. José Theodoro de Souza, 564","14998601211","https://francodeamorim.vercel.app/","","jricardofamorim@gmail.com","106619207598069",80,"2026-12"],
+["2f027150b023","Supermercado Plinio",11,-22.60272,-49.99945,"Avenida José Theodoro de Souza, 599","1434761138","http://supermercadocamposnovos1.placeweb.site/","","","104938526571166",62,"2026-11"]
+]);

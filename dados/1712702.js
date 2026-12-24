@@ -1,0 +1,23 @@
+F.receber(1712702,[
+["94192d9bc30b","Pousada União Tavares",8,-10.54649,-46.41985,"Av. Maranhão, 865","63999912619","","","vilneide.tavares@hotmail.com","1550865055218942",94,"2026-12"],
+["bf3a186f5299","Pousada Dunas do Jalapão",8,-10.54591,-46.4164,"Av. Piauí, quadra 34 - lote 05b","63999864948","https://www.instagram.com/pousadadunasdojalapao/","pousadadunasdojalapao","","464473883997398",97,"2026-12"],
+["6a4de8f11ff6","Pousada Areias Do Jalapão",8,-10.54543,-46.41775,"R. Sete, lote 13","63991055152","","","","760304457503375",97,"2026-12"],
+["e5068ad87494","Park do Sol Jalapão",13,-10.54564,-46.4198,"Av. Piauí, 31 - Lt. 12 Qd","63992509667","","","parkdosol.ecotur@gmail.com","424553951218607",76,"2026-12"],
+["93852b2101ea","Bahamas Coffee",2,-10.54594,-46.41666,"Rua Oito, 145-267","63999436775","","","","1730596540325516",81,"2026-12"],
+["2f11ed594916","Restaurante Rosa do Jalapão",0,-10.54633,-46.41937,"Av. Maranhão, R. L Sete, 7 - Qd 20","63992566168","","","","581887758826675",80,"2026-12"],
+["a79d76170a9d","Pousada e Restaurante Mumbuca",8,-10.54653,-46.4174,"Comunidade Mumbuca","63999586897","","","","294316414674350",77,"2026-12"],
+["adfdb3f7771b","Mama-Cadela Restaurante",0,-10.54707,-46.41078,"Avenida Maranhão, 10","32991244322","https://instagram.com/mamacadelarestaurante","mamacadelarestaurante","","102202402719865",76,"2026-12"],
+["fcc474046605","Pousada Voadores Jalapão",8,-10.5463,-46.41695,"Rua Izaulina Rodrigues","63992746308","","","reserva.pousadaraizesdojalapao@gmail.com","109201634139555",64,"2026-12"],
+["4889a36dbc68","Pousada Bela Vista - MATEIROS - Capital do Jalapão",8,-10.54306,-46.42,"Rua Antonio Antenor, S/N Qd. 11 Lt. 23","63992367131","https://www.instagram.com/pousadabelavista.geo","pousadabelavista.geo","","106786220815856",70,"2026-12"],
+["f90dedc9626f","Lanch Sorv Pizzaria Carioca",0,-10.54494,-46.41851,"Rua 20","6335341098","","","","",77,"2026-01"],
+["7c3df2a8ed97","Pousada Santa Helena Jalapao",8,-10.54546,-46.42326,"Av. Maranhão","63999711058","http://www.pousadasantahelenajalapao.com.br/","","pousadasantahelena@uol.com.br","240138046473589",100,"2026-12"],
+["6ec2ae8040b3","Pousada Beira da Mata - Mateiros ,Jalapão - Tocantins",8,-10.54653,-46.4174,"chacara bom sossego","63999664421","http://www.jalapao100limites.com.br/","","pousadabeiradamata@gmail.com","326960874129514",95,"2026-12"],
+["441ba954f353","Recanto das Dunas Jalapão",1,-10.60066,-46.66873,"800m do acesso as dunas - TO-255","19996683010","http://www.goitaca.com.br/","","contato@adoteocerrado.com.br","106952674764831",95,"2026-12"],
+["daf97454216a","Pousada Buritis do Jalapão",8,-10.54335,-46.42218,"Chácara Buritis - Zona Rural","63999825653","http://www.hotelmateiros.com","","","108179481778833",91,"2026-12"],
+["6017a551b399","Pousada Aconchego do Jalapão",8,-10.5478,-46.41904,"R. Seis, s/n - lote 14 e 15, Qd 16","63999838988","https://pousadaaconchegodojalapao.com.br/","","","654780731049198",77,"2026-12"],
+["b88c14446ca6","Canela de Ema - Ecoturismo e Hospedagem",8,-10.54514,-46.41658,"Rua 8 - Quadra 23 - Lote 7/Centro","63999188388","https://www.youtube.com/@Caneladeemajalapao","","caneladeema.ecoturismo@gmail.com","325831967915641",66,"2026-12"],
+["1f39390d253a","Carioca Ecotur Jalapão",13,-10.54687,-46.41744,"Rua Seis A, 11","63999504148","https://www.cariocaecoturjalapao.com.br/","","cariocaecoturjalapao@gmail.com","879848542098776",65,"2026-12"],
+["83a56bd95bf8","Cerrado Dourado Expedições",13,-10.54839,-46.41708,"Av. Bahia, lt 05","63984630403","http://www.cerradodourado.com.br/","","","173269523065685",69,"2026-12"],
+["2e971bf4c2a4","Pousada Panela de Ferro",8,-10.54659,-46.42238,"Av. Tocantins, Quadra 7, Lt 14","6335341038","http://www.paneladeferro-jalapao.com.br/index.htm","","contato@paneladeferro.tur.br","",77,"2026-10"],
+["02f97f1d0fad","Pousada Vereda Tropical",8,-10.54755,-46.41805,"Rua Vinte e Tres City Center","6335341071","http://pousadaveredatropical.site.com.br/","","","2337987833148686",67,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2414803,[
+["0ff449697714","Ótica Saúde no Olhar",12,-6.0443,-35.43024,"R. Francisco Gomes, 47","84987202025","","","oticasaudenoolhar.comercial@gmail.com","102031352329387",92,"2026-12"],
+["88880928fe93","Açaí do Patricio Jr",0,-6.04879,-35.43005,"Av. João XXIII, 288","84988194117","","","","357994574339981",98,"2026-11"],
+["70ccc08f6fcf","Lukaju",11,-6.04445,-35.42642,"Av Monsenhor Paiva, 60","84981701393","https://wa.me/message/2GWIJ3655DBQG1","","lukajurn@gmail.com","101374981711728",85,"2026-12"],
+["b127ca56ee9b","Aninha.pet",5,-6.04429,-35.42786,"Avenida Monsenhor Paiva 219","84987975646","","","anaveracruz.rn@hotmail.com","103379278883847",85,"2026-12"],
+["ce87a28aa960","FF Moto Peças",7,-6.04446,-35.43254,"Rua dos Eucaliptos, 216","84987054509","","","","174309629599521",92,"2026-12"],
+["b2eae51202bd","Ricardo cell e Acessórios",16,-6.04882,-35.43145,"R. Luiz Lopes, 335","84987761689","","","","175597856393608",89,"2026-12"],
+["bc3e2ff803d2","Pousada Vera Cruz",8,-6.05064,-35.42566,"Rua Nova Jerusálem- RN-160, 7, 59184-000","84988942221","","","","572515929869015",87,"2026-12"],
+["48acdfbe8469","Corda Bamba Burgue e Pizzaria",0,-6.04578,-35.43042,"R. Francisco Gomes, 15","84981029833","","","","108797171263033",85,"2026-11"],
+["6b8a992e3826","Espaço DAS Águias PAIVA",18,-6.04378,-35.43213,"RUA MIGUEL BERNADINO DE LIMA 246","11960240772","","","","172362336457262",79,"2026-12"],
+["d41fccfc000a","Belle et douce",9,-6.04557,-35.43214,"Rua Severino Bernardo Filho, 597","84981268668","","","oliveiraarielee@icloud.com","2244378952477338",67,"2026-12"],
+["425728292ca1","Economia Varejão",11,-6.04534,-35.43037,"","84981850596","","","economiavarejao@yahoo.com.br","110826150598189",74,"2026-12"],
+["fe893ce0b130","Bar Do Palmeiras",1,-6.0444,-35.42739,"Av. Mosenhor Paiva, 151","84987678504","","","","1021112514615825",73,"2026-12"],
+["fdf73e9215fc","Academia Star Fit",6,-6.05999,-35.42816,"","84987455912","","","","107174548433425",83,"2026-12"],
+["351b9ce55ccd","Heriberto Computação",16,-6.04643,-35.43073,"R. Luiz Lopes, 54","84987774454","","","","1974769962783004",62,"2026-12"],
+["3e7e388c1a87","Mini box são Francisco",11,-6.04802,-35.43264,"Rua Severino Bernardo filho,427","8432750338","","","miniboxsaofrancisco10@gmail.com","318741995148788",96,"2026-12"],
+["7f1618e3ba7e","Racas e Racoes",5,-6.0442,-35.4286,"Av. Mosenhor Paiva, 287","8432750184","","","racaseracoesveracruz@gmail.com","103602171792803",84,"2026-12"],
+["f39ca1345fac","Farmácia Basica de Vera Cruz",12,-6.04445,-35.42746,"Avenida Monsenhor Paiva, 455","8432750420","","","","",77,"2026-03"],
+["412e9b45b3e0","Centro Educacional Sao José",15,-6.04716,-35.4318,"Rua Francisco Aves Pereira, Sn","8432750121","","","","",77,"2026-03"],
+["3dd9d782e024","Cmei Jardim Escola Gurizinho Feliz",15,-6.05383,-35.43315,"Rua Fortaleza","8432750151","","","","",77,"2026-03"],
+["feab99e8706b","DROGARIAS Paulino",12,-6.04574,-35.43028,"","8432750484","","","","157309611078891",79,"2026-12"]
+]);

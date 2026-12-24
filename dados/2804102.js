@@ -1,0 +1,21 @@
+F.receber(2804102,[
+["c3a6af338ce1","CABL",15,-10.57998,-37.34322,"Travessa Antônio de Oliveira Mendonça","79999842012","https://www.instagram.com/cabloficial/","cabloficial","cabl2012showdeciencias@hotmail.com","101877905218586",89,"2026-12"],
+["b96c575f6c13","Churrascaria e Pizzaria JF",0,-10.58016,-37.34269,"Av. Euclides Paes Mendonça, 336","79999742416","","","","156060007933961",99,"2026-12"],
+["3dd29918a177","DM Multimarcas",9,-10.57934,-37.34203,"Av. Manuel Barreto, 21","79999030884","","","","2047205132239515",98,"2026-12"],
+["1baa14cc2596","Gn Moto Peças",7,-10.57857,-37.33539,"Av. João Neres de Andrade, 307a","79998756737","","","","149804271876074",97,"2026-12"],
+["57ee6757eaeb","Plotter Graphics",18,-10.5782,-37.34651,"Rua João Barreto de, R. João Barreto Souza, 156","79999330325","https://www.instagram.com/plottergraphics/","plottergraphics","","316657341801389",94,"2026-12"],
+["24706796b1a8","Instituto Eko fly Profissional",3,-10.57782,-37.34104,"R. E","79998743508","","","","144048056230952",92,"2026-12"],
+["62534c5541ef","Academia Nível A",6,-10.57842,-37.34223,"R. Belizário Góis, 31","79998498529","","","","1205524512841421",90,"2026-12"],
+["07feedda7317","Esquadria e Vidraçaria Sena LTDA",10,-10.57292,-37.35928,"Avenida João Evangelista da Costa","79999926451","","","","1617614051791569",82,"2026-12"],
+["54842d5a034d","Esc R Prof Mª Merivanda da R Peixoto",15,-10.63215,-37.36248,"Rua Derisvaldo José dos Santos / Povoado Candeias, Zona Rural","79998656017","","","","",77,"2026-03"],
+["eb794457265a","bella_moda109",9,-10.63133,-37.36407,"Candeias","79981468315","","","adeilzareis2016@gmail.com","101904554902141",61,"2026-12"],
+["da22f8f764c5","Brilhu's Car Lava Jato",7,-10.57942,-37.34249,"Rua: José Rodrigues de Menezes","79996485370","","","","387111601392668",71,"2026-12"],
+["66837f16b284","Melissa Modas",9,-10.57656,-37.33995,"Tv. Paulo Barreto de Menezes, N° 200","79998433506","","","","113244260400978",65,"2026-12"],
+["a33c0e05d53e","Jj Comercio De Peças E Acessorios",7,-10.57725,-37.34875,"Avenida João Evangelista da Costa, 481","79998219935","","","","233046640498737",63,"2026-12"],
+["ee13dba755a8","Funerária Moitense",18,-10.57927,-37.34104,"Av. Manuel Barreto, 94","79999899089","","","","109195474719792",62,"2026-12"],
+["6fb7838ec266","Salette Centro de Beleza",3,-10.58007,-37.34136,"R. São Vicente, 144","7934531413","","","salettecentrodebeleza@hotmail.com","165196380351475",96,"2026-12"],
+["4c641838295f","Perfil Fashion",9,-10.57997,-37.34145,"R. São Vicente, 135","7934531185","","","","321040078068727",79,"2026-12"],
+["f0c1e5a48e2d","MoobTech Solutions",16,-10.57862,-37.34076,"R. Nossa Sra. das Dores, 120","79996358447","https://youtube.com/@moobtechsolutions","","moobtechsolutions@gmail.com","556775411136608",95,"2026-12"],
+["c17289b859d8","Churrascaria Piabas",0,-10.585,-37.35027,"Sitio Piabas","79999096051","http://churrascariadozelito.placeweb.site","","","278050415739455",95,"2026-12"],
+["12e06e3abab1","Salgados Da Nininha",0,-10.57979,-37.34445,"Em frente ao colégio - Rua José Barbosa Oliveira, Rod. Djenal Taváres","79998271203","http://salgadosdanininha.blogspot.com.br/","","","126208780854645",82,"2026-12"]
+]);

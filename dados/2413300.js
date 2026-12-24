@@ -1,0 +1,20 @@
+F.receber(2413300,[
+["01288f89e546","Café Serrano",2,-6.41613,-35.70456,"R. Dr. Luiz Amancio Ramalho, 123","84987423481","","","felipemorais.ssb@hotmail.com","1438414679712922",98,"2026-12"],
+["ac20b2cb143c","Jardim da Serra",8,-6.37929,-35.84356,"Rua Alameda Bambu, 31, Vila Rural Holandesa","84991387265","","","resjardimdaserra@gmail.com","101957508683043",93,"2026-12"],
+["72f505975457","Natália Magna Cabelo e Cia",3,-6.41726,-35.70496,"R. Julia Laurentino, 13","84988685411","","","natalia_magna@hotmail.com","1126264674063549",93,"2026-12"],
+["9ff74aec628b","ventosdaserrarn",8,-6.41369,-35.6997,"Rua Serra dos Ipês, 72","84996581596","https://instagram.com/ventosdaserrarn","ventosdaserrarn","ventosdaserrarn@gmail.com","117068007939581",91,"2026-12"],
+["1efa6989adfa","Essencial For Men",9,-6.41753,-35.70419,"R. Afonso Belmont, 26","84982001521","","","essencialssb@hotmail.com","112339727959091",89,"2026-12"],
+["47857c3195fb","Pousada Filho Da Serra",8,-6.41646,-35.70068,"Av. Pref. Bento do Carmo de Oliveira, n° 643","84981378818","","","pousadafilhodaserra@gmail.com","113477021587858",81,"2026-12"],
+["d913b1bf661d","Pao Da Serra",2,-6.41733,-35.70391,"","84988019322","","","","172403559874634",97,"2026-12"],
+["55fbf7151a7a","Rancho Trevo",0,-6.41752,-35.70426,"","84981895363","","","vanessasgurgel@gmail.com","119449863218653",86,"2026-12"],
+["7f68bdabb17b","Lava a Jato Nossa Senhora Aparecida",18,-6.42143,-35.7107,"Av Pref Crisanto Jordão de Morais","84988308764","","","","172109450164957",81,"2026-12"],
+["11ddc4416bcc","Daya Confecções",9,-6.4197,-35.70546,"R. Afonso Belmont, 348","84987013900","","","","1926328267593619",69,"2026-12"],
+["3ac5f1945c2d","Pousada Monte das Serras",8,-6.41753,-35.70424,"","84988101530","","","","100839688718761",77,"2026-12"],
+["5a6b7bb847a7","São Bento Hortifruti e Mercadinho",11,-6.41734,-35.70487,"","84981520424","https://instagram.com/saobentohf","saobentohf","","108945868770624",70,"2026-12"],
+["459980e9132c","Mercadinho Central Da Economia",11,-6.41688,-35.70358,"Av. Fausto Mariano das Neves","8432890155","","","","2204150593009527",94,"2026-12"],
+["a94dacc1d93a","Nollita",9,-6.41835,-35.70481,"Rua 31 de Março","8432890145","","","","1017268795022040",87,"2026-12"],
+["e8d23c5c1cc8","Mercadinho Feitosa",11,-6.41784,-35.70489,"Rua Afonso Belmont","8432890133","","","","",77,"2026-10"],
+["1aad17c575d7","Lucas Calçados",9,-6.41723,-35.70378,"Av. Fausto Mariano das Neves, 179","84988858819","http://Instagram.com/lucascalcados","","custodiolucas18@gmail.com","145115838994526",99,"2026-12"],
+["996e318d2aff","Pousada Mato Grosso",8,-6.41583,-35.70199,"Avenida Bento do Carmo de Oliveira","8432890032","http://hotelpousadamatogrosso-rn.blogspot.com.br/","","","1939017463081806",86,"2026-12"],
+["52dc5be2c544","Daya Moda Infantil",9,-6.41834,-35.70517,"Rua Severino Belmont, 348","8432890050","http://www.lojadaya.com.br/","","jerlane@dayabrasil.com.br","110472370880547",62,"2026-11"]
+]);

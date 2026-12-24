@@ -1,0 +1,20 @@
+F.receber(4213005,[
+["e38283780778","Renove-se J3",3,-27.0459,-51.22861,"Avenida Marechal Costa e Silva, 150","49991593562","","","josi2406_jo@hotmail.com","1907357309564885",95,"2026-12"],
+["3ed541b6bf32","Laberi Presentes e Utilidades",17,-27.04546,-51.22161,"Av. Marechal Castelo Branco - Centro","49991867150","","","dani.formaio@hotmail.com","991735901023150",90,"2026-12"],
+["8506a69b30ae","Studio Nani",3,-27.04842,-51.23747,"R. Frederico Denarde, 155","49991613938","","","","330275457127438",99,"2026-12"],
+["bfca78464c43","Barraca da Jura",0,-27.05444,-51.19672,"Rodovia SC 135, km 135","49991799352","","","barracadajura@gmail.com","1605471852857371",89,"2026-12"],
+["ec1547b6eba6","Fernandes Barber Shop",3,-27.04503,-51.23182,"Avenida Marechal Costa e Silva, 150","49991709822","","","josineifernandes72@gmail.com","102928257736937",79,"2026-12"],
+["69acdaa90d4e","Pizza D'llas",0,-27.04721,-51.22946,"R. Padre Trudo Plessers, 46","49991511757","","","","100907212938752",84,"2026-12"],
+["eb57fd60acc4","Restaurante Bom Gosto - Pinheiro Preto",0,-27.07619,-51.16832,"Rodovia SC 135, Km 132","49999780931","","","","103542521799609",73,"2026-12"],
+["603ff68edf00","Comércio Zanella",11,-27.04675,-51.23466,"R. Antônio Costenaro Filho, 100","49991033703","","","financeiro@comerciozanella.com.br","647959572015012",94,"2026-12"],
+["1439f1db2ef5","Hochiove",7,-27.04595,-51.23394,"Unnamed Road","4935621080","","","mecanicahochiove@gmail.com","259939124144710",98,"2026-12"],
+["63511f33ff86","Silvana Trevisol",13,-27.04479,-51.22916,"acesso a rampa lateral, R. Ver. Florentino Neis, n° 227 - Sala, 2° and","4930908151","","","silvanatrevisol.adv@hotmail.com","2085344314913116",92,"2026-12"],
+["2a7e4e08fc69","Comercial Laís",10,-27.04594,-51.22827,"Av. Mal. Castelo Branco, 556","4935621390","","","","1553983091493093",91,"2026-12"],
+["6d45b4c352e2","Frigorífico Ana Rosa",11,-27.04497,-51.23058,"Rua Mal Artur Costa Silva, 383","4935621077","","","","808607102577304",87,"2026-12"],
+["334239452541","Mecânica do Chico",7,-27.04535,-51.22557,"Avenida Marechal Castelo Branco, 282","4935621435","","","","2034578173519710",70,"2026-12"],
+["5173ba31b036","Vinícola Longa Vida",11,-27.04668,-51.22943,"Linha Santo Isidoro Interior","4935621058","","","longavida@formatto.com.br","1608291989464408",87,"2026-12"],
+["291ae714c1cb","Panificadora Tia Lorena",2,-27.05417,-51.23037,"Av. Mal. Castelo Branco, 1642","4935621074","http://www.tialorena.com.br/","","tialorena@tialorena.com.br","1468901113327620",98,"2026-12"],
+["de4cd4a9a899","Panificadora Tia Lorena",11,-27.04536,-51.22562,"Avenida Marechal Castelo Branco, 1642","4935621074","http://www.tialorena.com.br","","","",77,"2026-10"],
+["e817751fdf60","Flora Frutas",11,-27.0441,-51.22882,"Rua Marechal Arthur Costa e Silva, 585","4935621219","http://www.florafrutas.com.br/","","","350442805013419",68,"2026-12"],
+["03a2fbdcf401","LPJ Móveis",10,-27.05668,-51.22565,"Avenida Marechal Castelo Branco","4935621393","https://www.estofama.com.br/","","","656014617889368",60,"2026-12"]
+]);

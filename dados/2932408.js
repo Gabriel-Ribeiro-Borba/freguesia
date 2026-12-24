@@ -1,0 +1,20 @@
+F.receber(2932408,[
+["d011557e60d1","Instituto Carvalho",4,-11.33719,-42.13309,"Av. Duque de Caxias, 57","74988314708","https://www.instagram.com/uibai/","uibai","maifisioterapia@gmail.com","742231672539616",99,"2026-12"],
+["aed6de8af583","Loja Carol Vest",9,-11.33752,-42.1329,"Av. Duque de Caxias, 14-28","74988276498","","","nunesmachadocarol@gmail.com","1123502967848432",97,"2026-12"],
+["a866b575173c","Supermercado Estação",11,-11.3363,-42.13368,"Av. Duque de Caxias, 6587","74988383837","https://www.instagram.com/comercial_fome_zero/","comercial_fome_zero","","111069501723659",96,"2026-12"],
+["5578e1565bed","Bar gela guela uibai",1,-11.33401,-42.13521,"R. Geraldo Irineu, 85-141","74988356017","","","","1231985113522730",94,"2026-12"],
+["6ba0bb2e3def","Ranchão - Poço de Uibaí",1,-11.33401,-42.13615,"Poço de Uibaí​​ - Rua do Colégio 06.","11974287272","","","ranchaopocodeuibai@gmail.com","304990333666415",81,"2026-11"],
+["bc8814765b5c","Jhan Pizzaria",0,-11.33482,-42.13094,"Av. Pres. Dutra, 532","74981097002","","","","100764885900454",90,"2026-12"],
+["038a5cba3e29","Ponto do Beiju",0,-11.33733,-42.13496,"Rua Oriente, 78","74988224441","","","","309704425878143",90,"2026-12"],
+["22c4b7c2e596","Hotel e Restaurante Canabrava",8,-11.33526,-42.13486,"Praça João da Rocha Machado, 270","74988025034","","","","543307172731903",90,"2026-12"],
+["e79f01fca456","Machado Lima & Carvalho Advogados Associados",13,-11.33754,-42.13432,"Rua São José, 41","74988076759","","","","357201171508759",86,"2026-12"],
+["d02d8d05b203","AC Engenharia",13,-11.33358,-42.12799,"R. João Pereira, 30-62","74988232455","","","uesleyantunes@gmail.com","327732110937245",73,"2026-12"],
+["c08c394a1157","Móveis Irmãos Rosa",10,-11.33637,-42.13563,"Rua São José, 89","74988469387","","","","",77,"2026-07"],
+["8ff71231daac","GRAF KAM Comunicação Visual",18,-11.33615,-42.13393,"Av. Duque de Caxias","74988097887","","","kam_comvisual@outlook.com","894471897268459",66,"2026-12"],
+["c964b4a4c8a3","CanaBreja",11,-11.33799,-42.13548,"R. Esperança","74988125069","","","","101118902449085",75,"2026-12"],
+["67dd2015c42f","Padaria Pão de Véio",2,-11.33588,-42.13569,"R. São José, 88-114","7436491971","","","","1932803063607912",95,"2026-12"],
+["d518e05507a4","Creche Minervina Ferreira",15,-11.33415,-42.13253,"Rua Dom Pedro I","7436491150","","","","",77,"2026-03"],
+["7d4480ccfc50","Escola Infantil e Fundamental Arco Iris de Uibai Ltda",15,-11.33434,-42.1348,"Avenida Duque de Caxias, 437 Casa. Centro","7436491072","","","","",77,"2026-03"],
+["78e94ccbc143","Vavá Mini Quitanda",11,-11.33519,-42.13168,"Av. Pres. Dutra, 280-304","7436491038","","","","276891626035988",70,"2026-11"],
+["b09be32408fe","Academia Uibaí Fitness",6,-11.33738,-42.13403,"R. Nova, 75-129","74988623824","http://academiauibaifitness1.placeweb.site","","","886791378056063",85,"2026-12"]
+]);

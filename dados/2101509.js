@@ -1,0 +1,20 @@
+F.receber(2101509,[
+["18b71042b7c0","Clínica Saúde Odonto",4,-6.75578,-43.02428,"Rua seroa da Mota","89994100434","","","saudeodontob@hotmail.com","102117089454881",96,"2026-12"],
+["d8ed6f19b02c","Pizzaria e Restaurante Diagonal",0,-6.75888,-43.02917,"R. Luis Resende Lima, 815-753","89999124149","","","","510649355756474",96,"2026-12"],
+["e0d61139d4fe","Pancada Joias",9,-6.75408,-43.02745,"BR 230, Número 623","89994710398","","","","105068699022087",92,"2026-10"],
+["241351dbcb3d","WS Men's Barbearia",3,-6.75489,-43.03209,"Rua Do Sol N° 930, Bairro Nossa Senhora da Conceição","89999441172","","","","2058380101083744",83,"2026-12"],
+["2aeebf330114","Ji Escolinha da Monica",15,-6.75769,-43.0196,"Avenida Nacor da Costa Ribeiro, 350 Eleuterio Rezende","99984666557","","","","",77,"2026-03"],
+["6ca27172d81a","Bendito Açaí-Barão de Grajaú",0,-6.76068,-43.02612,"Praça Santo Antônio, 600A","89994214729","","","","2116959705250913",65,"2026-12"],
+["e4dcccfde7d5","NR Bebidas",1,-6.75379,-43.01412,"R. José Martins Rezende, 129","89994274165","","","","101619521980146",63,"2026-12"],
+["5f805d3dec37","Chácara Bem-Quer",14,-6.7109,-42.96859,"","89994272775","","","chacarabemquer@gmail.com","105380965481593",61,"2026-11"],
+["814da4c243a4","Casa das Quentinhas",0,-6.76081,-43.02446,"R. Magalhaes de Almeida, C421","89994695076","","","","156387611650360",61,"2026-12"],
+["5c81902d2432","Fran Bar e Restaurante",1,-6.75489,-43.03209,"RUA DO SOL","89999890223","","","","353997148361172",60,"2026-12"],
+["ff5d480c301c","Pousada e Restaurante Siqueira",0,-6.75271,-43.02726,"R. dos Funcionarios","8935231975","","","jesonitasiqueira@hotmail.com","117298063466600",96,"2026-12"],
+["59a3a0abbe75","Supermercado Estevão",11,-6.75201,-43.0248,"R. Paulo Ramos, 1093","8935231271","https://wa.me/559984050560","","supermercadoestevao@hotmail.com","102849361130296",87,"2026-12"],
+["fe37699a7e38","Colégio Paraíso",15,-6.75507,-43.02871,"R. do Sol, 550","8935231444","","","","855859507870211",95,"2026-12"],
+["78232ab11fa2","Comercial HORA 10",11,-6.75428,-43.02561,"Rodovia BR 230","8935231303","","","","1841564599494679",79,"2026-11"],
+["481bc8b509d0","Col Paraiso",15,-6.75501,-43.02983,"Rua do Sol, 550 Nossa Senhora da Conceicao","9935231444","","","","",77,"2026-10"],
+["795e9315bd14","Enny Confecções",9,-6.75236,-43.02289,"Rua Vereador - R. Raimundo Sofia, 270","8935231469","","","","153496825271702",65,"2026-12"],
+["059df284f712","Util Contabilidade",13,-6.75864,-43.02401,"R. Raimundo Clemente Lima, 641","99984938114","http://utilcontabilidade.com.br/","","utilcontabilidadema@gmail.com","101871168801372",95,"2026-12"],
+["6e2b5aeeb691","Autocenter São José",7,-6.70538,-43.19339,"BR 230, n 2555","99985019702","https://bit.ly/WhatsAppAutocenterSJ","","autocsj.mkt@gmail.com","252817041237667",66,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(3533254,[
+["8706ab2d6b3d","Ai QChic Moda Feminina",9,-20.99376,-48.91836,"R. Maj. João Batista Novaes, 670 - C","17988220127","","","aiqchic@outlook.com","718703881500883",97,"2026-12"],
+["91c97f4f8512","Choperia e Conveniência Moraes",1,-20.99299,-48.91914,"Praça Lourenço Gil Martins, 86","17997189662","","","merceariamoraes10@gmail.com","111195841954916",94,"2026-12"],
+["a27b086d07d4","Sempre Bella Multimarcas",9,-20.99558,-48.91882,"R. Francisco Ferreira Pinto, 361 - Sala 01","17991804735","","","joicedarme@yahoo.com.br","1591635374410597",91,"2026-12"],
+["59068e77285b","Luciana Pizzaria",0,-20.99595,-48.92068,"R. Guilherme Borges, 542","17992082740","","","","299114666931971",99,"2026-12"],
+["aa91b6323479","Real da Praça",11,-20.99377,-48.91925,"Rua José Cantareiro Serrano, 660","17992663000","","","","270427317220886",98,"2026-12"],
+["375c36cc73b7","Drogaria La Vitta Novais",12,-20.99331,-48.91823,"PRACA LOURENCO GIL MARTINS, 59","17992286735","","","","100370838262477",95,"2026-12"],
+["525403963143","Drogaria Terra Nova",12,-20.9945,-48.92008,"R. Antônio Sanches, 570","17991796075","","","","245842168921911",95,"2026-12"],
+["4078b29403f4","Mercearia Mini preço",11,-20.99452,-48.91875,"Rua João Cantareiro Serrano, 590","17988134499","","","vanessacarla054@gmail.com","109222940641913",84,"2026-12"],
+["0194759080af","Raffa's Pizzas",0,-20.99465,-48.91959,"R. Antônio Sanches, 525","17988439768","","","","104885094635619",92,"2026-12"],
+["ebc3ae79e3db","Antares Fashion",9,-20.99704,-48.92049,"","17991474012","https://instagram.com/antaresfashion2016","antaresfashion2016","","269121943473449",94,"2026-12"],
+["303d28441577","Stillus Academia",6,-20.9973,-48.91961,"R. João Cantareiro Serrano, 367","17991884562","https://www.instagram.com/","","lourivaldosouza2012@hotmail.com","132439989838635",72,"2026-12"],
+["db7d5672abac","Jardel Barber Shop",3,-20.99376,-48.91828,"","17991399773","","","","373732839917506",88,"2026-12"],
+["f356c4b41f97","Pastelaria, Pizzaria e Restaurante do Alex",0,-20.99627,-48.91819,"Rua Major João Batista Novaes, 675","17991304802","","","","315612382214487",74,"2026-12"],
+["b212bfae1f78","Espaço da Taty",3,-20.9955,-48.91921,"Rua Eduardo Bueno Brandão, 770","17997616695","","","","202213560231436",67,"2026-12"],
+["3a5c9be289ac","Panificadora Vital",2,-20.99692,-48.92019,"R. Eduardo Bueno Brandão, 1001","17988176335","","","","107653815417846",66,"2026-12"],
+["220255d677c4","BelaBeleza Novais",3,-20.99508,-48.91881,"Rua Francisco Ferreira Pinto, 336","17991192710","","","","1482623275317752",66,"2026-12"],
+["35a95181738e","C.S.E Materiais para Construção",10,-20.99633,-48.92027,"R. Eduardo Bueno Brandão, 638","1735611161","","","cse-construcao@bol.com.br","255880261516651",99,"2026-12"],
+["bf8d9c45d746","Supermercado Zupirolli",11,-20.99447,-48.91833,"R. Maj. João Batista Novaes, 723","1735611391","","","","182617115729697",93,"2026-12"],
+["7b722e5ab588","Vitorio Rizzo Emei",15,-20.99512,-48.9213,"Rua Francisco Ferreira Pinto, 692 Rua Centro","1735611234","","","","",77,"2026-03"],
+["a59839693abf","Du Marin Sorvetes",2,-20.99652,-48.91864,"R. Paulo Sandrim, 268","17991601421","http://www.novais.sp.gov.br/","","","683068265096929",98,"2026-12"],
+["b7ec5e32e61d","Supermercado Acapulco Mais- Unidade Novais",11,-20.99495,-48.92033,"R. Eduardo Bueno Brandão, 790","1735611252","http://supermercadoacapulco1.placeweb.site/","","marcelo.acapulco@hotmail.com","248944665286573",99,"2026-12"]
+]);

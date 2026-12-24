@@ -1,0 +1,22 @@
+F.receber(5221007,[
+["a6d030571056","Casa Da Ração RKJ",11,-16.05532,-49.60395,"R. Sete de Setembro, 491","62991666152","","","","610301376114471",97,"2026-12"],
+["6311a66b7198","Sereny Moda Íntima",9,-16.05416,-49.60415,"Rua Sete de Setembro 360","62993050936","","","","",97,"2025-08"],
+["a339697bdddd","Pax Moreira e Silva",18,-16.05474,-49.60299,"R. Primeiro de Maio","62995276146","","","","107787193915806",95,"2026-12"],
+["8dc49d315199","Hotel Brandão",8,-16.04964,-49.61093,"","62993132210","","","hotelbrandao.taquaral@hotmail.com","1320281287982585",95,"2026-12"],
+["826cacb91528","Gata Brasil moda intima",9,-16.05404,-49.608,"R. Faustino Lino de Araújo","62992069346","https://www.instagram.com/gatabrasil_lingerie/","gatabrasil_lingerie","","110940896046194",92,"2026-12"],
+["aef0b48b798b","Mab Moda Íntima",9,-16.05384,-49.60656,"Rua Faustino Lino de Araújo, C/Av. Geraldo Gontijo, Snº, Qd. 34 - Lt.","62992204036","","","vendasmab@hotmail.com","273029189482111",80,"2026-12"],
+["907daadce462","Reis Supermercado",11,-16.05466,-49.60157,"Rua 15 de novembro Quadra F Lote 04","62983205646","","","luizcesar4494@gmail.com","1899229596999681",68,"2026-12"],
+["1b1672b09afd","EstÚDio Lene Hair",3,-16.05572,-49.60221,"R. Joaquim Neto do Prado","62991115589","","","lenerodrigues88@hotmail.com","374215339359986",64,"2026-12"],
+["20657758d2d7","Pharma Center",12,-16.05387,-49.6082,"Rua 7 de setembro N: 375 Centro","62992720908","","","pharmacenter2016@outlook.com","1859879924268846",64,"2026-12"],
+["0a45bf822e06","leticianaildesigner23",3,-16.05861,-49.60506,"Rua C, 2","62994573358","","","leticiagomes0857@gmail.com","111752248244521",64,"2026-12"],
+["7416a8bf8131","Softercell",16,-16.05365,-49.60303,"RUA FAUSTINO LINO ARAUJO, R. da Praça 3 Poderes, Q32 - L,Ai4 -C","62994620386","","","","1864020000498062",63,"2026-12"],
+["f9625c09ae44","Espaço de Eventos JM",18,-16.0532,-49.60913,"Rua Francisco Brasil Vilas Boas, Qd. 08 - Lt 06","62994172507","","","","133241369873007",61,"2026-12"],
+["160cb92cb1d1","Julia Prado Lingerie",9,-16.05376,-49.6038,"R. Faustino Lino de Araújo","6233841135","https://instagram.com/juliaprado.oficial","juliaprado.oficial","","113006538124329",90,"2026-12"],
+["ac09c73a5667","Aquarella Moda Íntima",9,-16.05377,-49.60394,"R. Faustino Lino de Araújo","62995657211","http://www.aquarellamodaintima.com/","","aquarellami@gmail.com","753454901337355",96,"2026-12"],
+["f9ce75b88935","Laurha",9,-16.05415,-49.60757,"Rua valter pereira","62991423825","http://laurhabraloja.com.br/","","dlidermodaintimaoficial@hotmail.com","1120094578036308",90,"2026-12"],
+["70a83b39a7d1","Kaizen Suplementos",12,-16.05374,-49.60482,"Rua Faustino Lino de Araújo","62991836893","https://www.kaizensuplementosoficial.com.br/","","kaizensuplememtacao@gmail.com","749427601586743",82,"2026-12"],
+["b6e35226d601","Apios cosméticos",9,-16.05452,-49.6053,"R. Quinze de Novembro, 607 - Nº","62994037221","http://www.apioscosmeticos.com.br/","","","278357896138977",89,"2026-12"],
+["acf051797a33","Rose Pink Lingerie",9,-16.05401,-49.60713,"Rua Faustino Lino de Araújo, Quadra 07, Lote 08, s/n Residencial Brand","62991514556","http://www.rosapinklingerie.com.br/","","lingerierosapink@gmail.com","624067457710054",68,"2026-12"],
+["4af3b4f81586","Multipla Lingerie",9,-16.05369,-49.60409,"Rua Faustino Lino de Araújo, 366","62993668902","http://lingeriemultipla.com.br/","","vscomercioderoupas@gmail.com","104394602492394",66,"2026-12"],
+["ae2d1432da30","Devillas Lingerie",9,-16.0536,-49.60464,"Rua Faustino Lino de Araújo, 529","6233841738","http://devillaslingerie.placeweb.site","","devillas.lingerie@gmail.com","282898841810343",95,"2026-12"]
+]);

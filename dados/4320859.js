@@ -1,0 +1,20 @@
+F.receber(4320859,[
+["986b9e0d9981","Mercado Tchê",11,-29.68582,-51.72012,"R. Vinte e Oito de Dezembro","51997133905","","","francyely93@hotmail.com","115313826577720",97,"2026-12"],
+["57142c6d2444","Orquidário Zoio",17,-29.69007,-51.72488,"87HH+XQ Tabaí, Rio Grande do Sul\\n","51996990031","","","orquidariozoio@hotmail.com","101664312000680",96,"2026-12"],
+["dd08c99bb17f","Farmácia Tabaí",12,-29.68666,-51.72017,"Rua Vinte e Oito de Dezembro, 129","51995609536","","","","1254099884739123",99,"2026-12"],
+["07ab5d4c8d71","Barbearia Barba de Elite",3,-29.69002,-51.72625,"rua 28 de dezembro","51999856276","","","","1910066262353741",98,"2026-12"],
+["5790cda765e4","Barbearia Flow Barber",3,-29.69072,-51.71849,"a Canaã matérias de construção - Rodovia Rst 287 , próximo","51995820923","","","","308586686747246",96,"2026-12"],
+["1ae224fdff02","Canaã Materias De Construção",10,-29.6905,-51.71973,"R. Vinte e Oito de Dezembro, 667-733","51984692402","https://www.instagram.com/canaamateriaisdeconstrucao_","canaamateriaisdeconstrucao_","","230381297609500",91,"2026-12"],
+["a932ae5e530e","Humanize Odontologia e Saúde Integradas",4,-29.68751,-51.71994,"R. Vinte e Oito de Dezembro, 435 - sala 102","51997391907","","","","388709020999708",89,"2026-12"],
+["9e89ff13a413","Otica Karla",12,-29.68596,-51.71981,"R. Vinte e Oito de Dezembro, 143","51998574462","","","","193257440704477",77,"2026-12"],
+["5c8e1e66c785","Esc Mun de Ens Fund Rangel Brandao",15,-29.69002,-51.72009,"Rua 28 de Dezembro, 61","51995873365","","","","",77,"2026-03"],
+["a009125f5a39","Centro de Eventos Caldemont",18,-29.68897,-51.72125,"da Silva Bairro Centro - Rua. Ana Francisca, n 73","51998955403","","","salaodeeventoscaldemont@gmail.com","365164083349856",64,"2026-12"],
+["faed4d85c05f","Motel La Luna",8,-29.69002,-51.72625,"Rodovia RST 287, KM 32","51984349755","","","","1945108509067227",72,"2026-12"],
+["591e9d7ae5e7","Restaurante e Lancheria Tempero de Casa",0,-29.68604,-51.71977,"R. Vinte e Oito de Dezembro","51995311564","","","","956674507796618",71,"2026-12"],
+["786b6bd61173","Geni Agnes Congelados",2,-29.68966,-51.71274,"BR-386, KM 385","51981238286","","","genicongelados.escritorio@gmail.com","115536641499779",60,"2026-12"],
+["6d627f8d93ed","Mercadão Tabai",11,-29.69049,-51.72176,"BR-287, km 29","51999210721","","","","112434478120694",67,"2026-12"],
+["a00567550de2","Lojas Raubental",9,-29.68591,-51.7201,"","51984625134","","","lojahaubenthal@yahoo.com.br","741285723306680",66,"2026-12"],
+["a3f9e23126ec","De Casa Móveis e Eletros",10,-29.68482,-51.72026,"R. João Oduarto Claus, 129","51996550041","","","decasa.financeiro@tknet.com.br","1740154592920726",78,"2026-12"],
+["cd57a8083edb","ClimaSAT Assistência Técnica",18,-29.69094,-51.72189,"R. Adão Ferreira","51999280021","http://www.climasatrs.com/","","atedimentoclimasat@outook.com","470076046532778",94,"2026-12"],
+["1c7609128a62","Loja Pâmix",9,-29.68443,-51.71999,"R. Vinte e Oito de Dezembro","51997242780","https://pamixstore.lojavirtualnuvem.com.br/","","","609981466134517",98,"2026-12"]
+]);

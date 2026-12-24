@@ -1,0 +1,22 @@
+F.receber(2931301,[
+["79b2695efe09","Loja ALRAC Móveis",10,-11.84639,-40.79113,"Av. Castro Alves, 67","74988523251","https://chat.whatsapp.com/J4xv6cbOJZd2cTGD8IY5vx","","alracmoveis10@gmail.com","228754170871420",98,"2026-12"],
+["b5730a532dec","Davi Rodrigues Barber Shop",3,-11.84798,-40.79179,"R. Mariano Alves, 156","74988123469","https://www.instagram.com/davi_rodrigues_barber_shop/","davi_rodrigues_barber_shop","pb.davirodrigues@yahoo.com.br","1888493808140184",97,"2026-12"],
+["f7c77b00621d","Odonto Vitória",4,-11.84329,-40.79404,"Av. Castro Alves, 527","74988091282","https://www.instagram.com/odontovitoriaoficial","odontovitoriaoficial","odontovitoria2015@hotmail.com","891981824250069",95,"2026-12"],
+["692ceeccf99c","Lava Jato do Riquinho",18,-11.84528,-40.78617,"R. do Largo, S/N","74981408443","","","","245834648615166",96,"2026-12"],
+["f5cc60d94bfb","Juli Freire Cabelo e Estética",3,-11.8483,-40.78999,"R. Olavo Bilac","74981116578","","","juli_freire2007@hotmail.com","263864897073885",83,"2026-12"],
+["0f22106d9824","Empório Natural Feliz",11,-11.84789,-40.79073,"","74981226283","","","emporionatural_ba@yahoo.com","624703594355675",90,"2026-12"],
+["838935bf90c8","Restaurante e Lanchonete Serve Bem",0,-11.84797,-40.79191,"R. Simplício Oliveira","74988310428","","","","1173175629384851",88,"2026-12"],
+["64a3b401c3fb","Xavier Gym",6,-11.85303,-40.78818,"Praça Ayrton","74981207077","","","","309953445818358",83,"2026-12"],
+["e575df751133","Bar tabajara",1,-11.84595,-40.79858,"R. Itaipú, 54","74988413615","","","","551676641588477",82,"2026-12"],
+["982c302078fe","Salão Destack",3,-11.84592,-40.79485,"Rua Dr. Constantino Silva","74988575284","","","queiroz.neide@hotmail.com","142397185908383",70,"2026-12"],
+["b9761f091edd","Mercadinho J.J.S",11,-11.84476,-40.79783,"R. Antônio Carlos Magalhães, 235","74981444733","","","","299272880525193",78,"2026-12"],
+["58647d887730","Escolinha Arco Iris",15,-11.85254,-40.78957,"Praça Arnaldo Batista Ribeiro, 126","74988358937","","","","",77,"2026-03"],
+["594313dab35c","MS Cosméticos",3,-11.84501,-40.80207,"Rua Corá, 31","77999764357","","","monicabbrasileira@gmail.com","411328992262823",65,"2026-12"],
+["57a97b873330","Mercadinho C e D",11,-11.84533,-40.79382,"R. Café Filho","74988040782","","","","618918584922767",75,"2026-12"],
+["62bc0ae72a3d","Lava Jato Zumirão",18,-11.85115,-40.79066,"Av. Cafeeira, 15","74988236470","","","","316198551823897",74,"2026-12"],
+["d12bf8ae95cb","Sandra Moda Feminina",9,-11.85102,-40.79076,"Av. Cafeeira, 19","77999591671","","","","311679526131772",63,"2026-12"],
+["2394539c5952","CAMPO VERDE Produtos Agropecuários",5,-11.84829,-40.7915,"Tv Mariano Alves , S/N","74981373929","","","","805352532834027",61,"2026-12"],
+["a44d226ca0d4","Creche Mae Malvina",15,-11.89293,-40.88266,"Praça Dermival Ribeiro Marques, S/N Predio. Volta Grande","7436352177","","","","",77,"2026-03"],
+["1581778f8130","Visao Hotel",8,-11.84802,-40.79202,"Travessa Mariano Alves de Souza","7436352682","","","","859656677514018",66,"2026-12"],
+["d78e40d02684","Farmacia Diva",12,-11.84732,-40.79051,"R. O. Mangabeira, 110-168","7436352441","https://redeboafarma.com.br/","","","304983866309982",97,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(4124004,[
+["2d9a61ad38bb","Açaí do Neto",2,-23.75722,-49.62903,"R. Paraná, 154","43991345514","https://www.instagram.com/acaimaniaitaporanga","acaimaniaitaporanga","acaimaniaitaporanga@gmail.com","106148579169311",98,"2026-12"],
+["97b38f7d7fa6","Kolaky",2,-23.75526,-49.63015,"Rua Paraná, 402","43991465271","","","kolaky.food@gmail.com","266557039884530",86,"2026-12"],
+["d27310399e16","Cabana Lounge & Bar",1,-23.75613,-49.62902,"Praça Frei Mathias de Gênova","43996640948","","","","105557794294573",95,"2026-12"],
+["93942986f766","Barbearia Dom Pedron",3,-23.75831,-49.63168,"R. Ademir Espósito","43998348455","","","","110528293808027",95,"2026-12"],
+["17c42c09bb1c","+ Odontologia & Bem-Estar",4,-23.75566,-49.62936,"R. Valdomira da Silva Isac, 461","43991377611","","","","102987075472418",93,"2026-12"],
+["86372f43b552","Jé barbearia",3,-23.75191,-49.63002,"R. Padre José Carlos, 516","43991851978","","","","110127958488617",93,"2026-10"],
+["1d1193a0c518","Natália Melo Studio de Beleza",3,-23.75485,-49.6267,"Rua João Peixoto da Silveira, 63","43991400785","","","nathymelo92@icloud.com","1165500773307196",82,"2026-12"],
+["42c4e630030d","Panificadora Lua Bella",2,-23.7561,-49.62974,"","43991448349","","","","710610745665269",97,"2026-12"],
+["403fbaceba16","Figueiredo Auto Peças",7,-23.75658,-49.62973,"","43996106367","https://www.instagram.com/figueiredoautopecas2021","figueiredoautopecas2021","figueiredoautopecas2021@gmail.com","105775901898414",78,"2026-12"],
+["125ebbb2d809","Auto Elétrica Maranata",7,-23.75414,-49.63049,"Rua Paraná, 529","43991220858","","","","2006934752866546",72,"2026-12"],
+["4707f68f7bc9","Leticia Rocha Nails Designer",3,-23.75563,-49.62963,"Rua dona Valdomira da Silva Izac 352","43998212103","","","","252199572200450",64,"2026-12"],
+["eb6111a21016","LM Materiais de Construção",10,-23.75592,-49.62854,"R. Pref. José de Oliveira, 192","4335261578","","","victorpupys@gmail.com","111029153849079",99,"2026-12"],
+["21a83444645a","Mercado Ferraz",11,-23.75582,-49.62723,"","4335261242","","","","270358523061491",98,"2026-12"],
+["135ac775b7f9","Milton C de S Filho e Ei Ef Mod Ed Esp",15,-23.75405,-49.62857,"Rua José Vitalino Koproski, 219","4335261526","","","","",77,"2026-03"],
+["410eba1b8466","Valdomira Isac CME I Dona",15,-23.76548,-49.63176,"Avenida Padre Antônio Otero Soares, 868","4335261576","","","","",77,"2026-03"],
+["f91159c4dc43","Neide: Salão de Beleza",3,-23.76154,-49.63148,"Rua Antônio Emitério Isac","4335261585","","","","105151308972206",76,"2026-12"],
+["5dcfcca8826c","Capal Coop Agroind",0,-23.75609,-49.6269,"Av. Padre Antonio Otero Soares 745","4335121019","","","","837195696463141",73,"2026-12"],
+["4962d6337d4a","Luiza Moveis",10,-23.75609,-49.6269,"Rua Paraná, 283","4335261263","","","","135171640488914",61,"2026-12"]
+]);

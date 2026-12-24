@@ -1,0 +1,21 @@
+F.receber(3169802,[
+["680d422df146","Piazza Itália Pizzaria",0,-21.88156,-45.79371,"R. José Martins Sobrinho, 467","35992100148","https://www.instagram.com/piazzaitaliavga/","piazzaitaliavga","willi.varcalo@gmail.com","103517984984975",99,"2026-12"],
+["cf205bda33ec","Carvalho Materiais para Construção",10,-21.87873,-45.79116,"R. José Martins Sobrinho, 38","35998280393","","","alexsandronep@hotmail.com","749121098629151",96,"2026-12"],
+["f076f722c10c","Modas Ipanema",9,-21.88131,-45.7936,"R. José Martins Sobrinho, 359","35997351526","","","","2105645352909209",99,"2026-12"],
+["b9bcef87bc42","Panificadora Turvolândia",2,-21.87789,-45.78839,"R. Idelfonso Ventura de Carvalho","35999550686","","","","571195209677698",99,"2026-12"],
+["62065fb0e41d","Toka Do Lanche",0,-21.87831,-45.78382,"R. José Martins da Silva, 377","35997613238","","","","100822284889709",79,"2026-12"],
+["b7019284e040","Hortifruti Silva",11,-21.87828,-45.79076,"Praça Possidônio Gonçalves, 135","35999926194","","","","341133949903642",78,"2026-12"],
+["371a57593717","Auto Mecânica Magrão",7,-21.87919,-45.79156,"R. José Martins Sobrinho, 99","35997584263","","","","334884656721482",76,"2026-12"],
+["86287f4463d6","Farmácia Dia e Noite",12,-21.87622,-45.78779,"Praça Dom Otávio, 156","35997290389","","","","1680285072220735",75,"2026-12"],
+["45f130ea660d","Freitas Engenharia",18,-21.8787,-45.7911,"R. José Martins Sobrinho, 38","35997526597","","","engcivil.freitas@outlook.com","1176733305839593",61,"2026-12"],
+["3cb44cc112fe","Studio R : Prescrição e orientação de atividades físicas.",6,-21.87622,-45.78779,"Praça Dom Otávio, 218","35999547408","","","","542580719171457",67,"2026-12"],
+["0f60d6592501","Despachante de Veículos",14,-21.87826,-45.79061,"Praça Possidônio Gonçalves, 74","35998826595","","","","107619042115404",61,"2026-12"],
+["22764df7cba6","Supermercado Ventura",11,-21.8763,-45.78761,"Praça Dom Otávio, 170","3532421138","","","casaventura50@gmail.com","1024107114276221",96,"2026-12"],
+["2f2d4ce7ad9e","Bar do Beijo",1,-21.87486,-45.7878,"Praça Dom Otávio, 206","3532421105","","","beijo_fiel@hotmail.com","369277353098924",88,"2026-12"],
+["59953d5498df","Farmácia de Minas Turvolandia",12,-21.87804,-45.79159,"Rua Fernando Teodoro Martins, 85","3532421390","","","","",77,"2026-03"],
+["954ddb3bb378","Pet shop entre patas e pelos",5,-21.87582,-45.78576,"Rua Coronel Quincas Martins, 172b","3532421126","","","","1766584866915283",74,"2026-12"],
+["84f197023c3f","CASM - Cooperativa Agrícola Sul de Minas",11,-21.94293,-45.78932,"CASM","35997352038","https://youtu.be/DJnncw1Sz_A","","casminas@uol.com.br","1141328245995128",94,"2026-12"],
+["7876b4d65078","Yuma Pizzaria",0,-21.87934,-45.79326,"R. Osvaldo Braga Domingues, 102","35998134115","http://yumapizzaria.menudino.com/","","yumapizzaria@hotmail.com","349644518236223",79,"2026-12"],
+["ba07957ca70c","Bar e Lanchonete do Batman",1,-21.87594,-45.78658,"Avenida Rufino Arouca, 10","35998688818","http://www.jp2carrossel.com.br/","","","287838045128201",87,"2026-12"],
+["2aaacf7b1b87","Dra. Camila F M Borges",4,-21.87557,-45.78807,"Praça Dom Otávio, 90","35999792248","https://wa.link/e70wqz","","","229185796935037",65,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(4314456,[
+["80d1131f8181","Hotel e Restaurante Pinhal",8,-27.51278,-53.21671,"avenida salgado filho","55996239224","","","hotelerestaurantepinhal@gmail.com","1586804514954126",95,"2026-12"],
+["48f8bf804b67","Sorveteria Tajosiar",2,-27.50896,-53.21389,"Avenida Salgado","55996573028","","","tatimonnet@yahoo.com.br","1656106214420929",93,"2026-12"],
+["66319ed7e19c","JC Engenharia",13,-27.50988,-53.21479,"R. Salgado Filho, 1216","55999450797","https://www.instagram.com/engenharia.jc/","engenharia.jc","jocaciocasal@outlook.com.br","200693730739143",93,"2026-12"],
+["4fa3463049ca","Café e doceria doce aromas",2,-27.51028,-53.21509,"R. Salgado Filho","55996465079","","","roselainesilvasimoes@gmail.com","447336448688263",92,"2026-12"],
+["12e4380b40b1","Barbearia Shop Lenhador",3,-27.51223,-53.21686,"R. Salgado Filho, 1551","55999483926","","","","103120077807675",93,"2026-12"],
+["3d072abdf775","Bar mercado Milani",1,-27.51437,-53.21183,"","55997072532","","","barmercadomilanimilani@gmail.com","669833113468207",93,"2026-12"],
+["5d8731116cb8","Snack House 86",0,-27.5141,-53.21334,"Rua Sete de Setembro, 86","55999736669","https://www.facebook.com/profile.php","","snack.house86@gmail.com","782494008539333",81,"2026-10"],
+["d28ce74f3d4b","Restobar Casarin",0,-27.51012,-53.21731,"Av. Treze de Maio","55997269429","","","restobarcasarin@gmail.com","104976829140206",77,"2026-12"],
+["3063976333e6","Otimiza Materiais de Construcao",10,-27.50951,-53.21481,"R. Salgado Filho, 850","55999311999","","","admotimiza@hotmail.com","221479345038644",75,"2026-12"],
+["9e2d4b40dc51","Donassollo & Dal' Castel",13,-27.51163,-53.21457,"Av. Treze de Maio, 1541","55999760686","","","adv.castel@gmail.com","255758267868729",69,"2026-12"],
+["d8ee0f5360b5","DUO Odontologia e Saúde",4,-27.51526,-53.21861,"DUO Odontologia e Saúde - R. Salgado Filho, 1936","54996710949","","","","114406251557405",78,"2026-12"],
+["e951791da6d3","Paulo Bernicker",10,-27.50912,-53.21455,"Avenida, R. Salgado Filho","55996147088","","","pbernicker@gmail.com","103015498226949",66,"2026-12"],
+["0d76c9d96f08","Espaço Cinéli",3,-27.51149,-53.21621,"R. Salgado Filho","41995447792","https://www.instagram.com/espacocineliestetica/","espacocineliestetica","","1259183160605042",71,"2026-12"],
+["c2a5ab621a17","Hotel Aparecida",8,-27.52054,-53.20367,"Rua Três de Maio, 1850","55984280392","","","","125827523940891",64,"2026-12"],
+["206ed70b675e","Lijs",10,-27.51143,-53.21497,"Av. Treze de Maio, 1541","5537541101","","","comercial_lijs@hotmail.com","359733080872262",99,"2026-12"],
+["1fcf4624f41a","Ramão Projetos e Engenharia",13,-27.51448,-53.2165,"R. Brasil","5537541122","","","engenharia_ramao@outlook.com","367123393496022",84,"2026-12"],
+["768178475ce6","Mercado Pinhalense",11,-27.51084,-53.21429,"Rua Brasil, 1232","5537541056","","","","115757969982895",79,"2026-12"],
+["d82456d9652b","Padaria Pinhalense",2,-27.51224,-53.21666,"R. Salgado Filho, 1270","5537541095","","","","688309391310956",70,"2026-11"],
+["b4d4f4c6bc8c","Supermercado Beltramin Beltramin",11,-27.51124,-53.21733,"Borges de Medeiros","55996499261","http://Www.redefort.com.br/","","","1272560289434123",94,"2026-12"],
+["f6c328bf7528","Difusor Contabilidade",13,-27.50194,-53.22034,"Rua dos Andradas, 1420","55996448652","https://www.difusorcontabilidade.com.br/","","difusor@difusorcontabilidade.com.br","485911224608145",82,"2026-11"],
+["3c32ecd51717","Prósul Tecnologia",16,-27.51074,-53.21572,"R. Salgado Filho, 1351","5537541048","http://www.prosultecnologia.com.br/","","contato@prosultecnologia.com.br","385486168268261",81,"2026-12"]
+]);

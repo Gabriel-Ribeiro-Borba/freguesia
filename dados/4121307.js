@@ -1,0 +1,23 @@
+F.receber(4121307,[
+["108e3aabc136","Shirley Calçados",9,-23.06994,-50.91253,"R. Paraná, 383","43991425206","","","shirleycalcados@hotmail.com","914351931970124",99,"2026-12"],
+["4791012aa9bd","Richter Clínica Veterinária",5,-23.06868,-50.91408,"R. Amazonas, 137","43991702990","https://www.instagram.com/richterveterinaria/","richterveterinaria","richtermedicinaveterinaria@gmail.com","103555704834400",99,"2026-12"],
+["b1c71be83e57","Oficina Do Niltinho",7,-23.07394,-50.91649,"R. São Paulo, 12","43991490281","","","nilton.furlan@hotmail.com","1662773303972826",96,"2026-12"],
+["7bcfaeec1d54","Casa das Tintas Rancho Alegre",10,-23.07012,-50.9139,"Av. Brasil, 51","43998381024","","","ronaldo.casadastintas@hotmail.com","104656728403763",95,"2026-12"],
+["cc3a794bdaf0","Pet Shop jP",5,-23.06929,-50.91586,"R. Paraná, 45","43991324291","","","","846709898712405",99,"2026-12"],
+["d1dc1adcddb2","Academia Fit Life Club",6,-23.07327,-50.91475,"R. Mato Grosso, 182","43991181642","","","","935906986446575",98,"2026-12"],
+["636ef623a5c3","Borracharia Bortolotti",7,-23.07261,-50.91277,"R. Piauí, 432","43999113782","","","","1822114418039281",95,"2026-12"],
+["803fb41a7946","Garage Açaí Sorvetes",2,-23.0696,-50.91378,"Av. Brasil, 103","43991586542","","","","354410211581114",93,"2026-12"],
+["35b926a54ad1","Mercearia do nelsão",1,-23.07779,-50.91504,"Ruas das - R. das Palmeiras, 51","43991317488","","","","103765968080558",87,"2026-12"],
+["ae581387e858","FonsecaR - Vitrificação e Estética Automotiva",7,-23.07704,-50.91579,"","43999636070","","","","169717253222026",87,"2026-10"],
+["edbe5c4c5939","Aj moto peças",7,-23.0694,-50.91524,"R. Paraná, 97","43999306597","","","","104485648194180",66,"2026-12"],
+["197d9e47a7d8","Chácara Das 12 Pedras",18,-23.06802,-50.91539,"Chácara das 12 Pedras","43999638119","","","","569733993132551",64,"2026-12"],
+["9fb6fad3301b","Tellys Confeccoes",9,-23.07042,-50.91447,"R. Minas Gerais, 205","4335401344","","","tellyscofeccoes@hotmail.com","122907488379082",90,"2026-12"],
+["b392a80290f5","Morbram Materiais de Construção",10,-23.06761,-50.91831,"Rua São Paulo, 162","4335401220","","","ac.brambilla@hotmail.com","627969553972072",86,"2026-12"],
+["c6df425ac215","Farmácia Marceline",12,-23.06959,-50.91435,"R. Paraná, 199","4335401196","","","","523060767876638",95,"2026-12"],
+["0ad878052fdc","Lanchonete do Mima",0,-23.06931,-50.91204,"Rua Amazonas, 249","4335401447","","","","298950740563941",87,"2026-10"],
+["0338684c5a10","Auto Posto Rancho Alegre",11,-23.07166,-50.91618,"Rod. João Ribeiro Júnior, 1984-2080","4335401288","","","","529768753855614",79,"2026-12"],
+["ceeeaf1c5592","Maria Emilia B R Cunha CME I",15,-23.06639,-50.91679,"Rua Alagoas, 80","4335401311","","","","",77,"2026-03"],
+["91751ef64f84","Escoban Contabilidade",13,-23.07058,-50.91421,"R. Minas Gerais, 230","4335401342","","","","942601469195855",64,"2026-12"],
+["d09eacd9c775","Consultorio Odontologico Dra Camila Bachim dos Santos",4,-23.07313,-50.9158,"Avenida Brasil, 169","4335401760","","","","103513995581008",61,"2026-12"],
+["038a3d3dca65","Lanchonete do Tiao",0,-23.06916,-50.91257,"R. Amazonas, 310","4335401353","http://lanchonetedotio2.placeweb.site/","","","106771304374329",64,"2026-12"]
+]);

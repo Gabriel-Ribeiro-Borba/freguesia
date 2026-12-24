@@ -1,0 +1,22 @@
+F.receber(3507704,[
+["81096ee076b8","Tata Presentes",16,-21.50184,-50.31596,"R. Luís Ramos da Silva, 245","18996985619","","","otavio_x9@hotmail.com","106108158390713",99,"2026-12"],
+["15c923c2e971","Multi Optica",12,-21.50236,-50.31752,"Av. Barão do Rio Branco, 670","18996708607","","","","762151787263369",98,"2026-12"],
+["5ad41cf688ab","Closet Urbano",9,-21.50147,-50.31676,"Av. Barão do Rio Branco, n°539","18997211793","https://www.instagram.com/closet_urbano/","closet_urbano","","2086192771704035",94,"2026-12"],
+["227d9a1ffd4d","Maikon du corte",3,-21.50194,-50.32367,"Rua Inácio Severino Figueiredo, 90","18997710949","","","maikoneduardo08@gmail.com","442494296286700",74,"2026-12"],
+["3037365f1bb5","Nbr Cell Tech",16,-21.5037,-50.31806,"Av. Barão do Rio Branco, 809","18996327647","","","nbrcelltech@gmail.com","1083674444836510",72,"2026-12"],
+["6487510851db","Jackystore",9,-21.49975,-50.3188,"Rua João Ramos da Silva, 53","18997345727","","","jackelinematos49@gmail.com","384867412055305",71,"2026-12"],
+["d19e9caf94a5","Black Store - Moda Masculina e Feminina",9,-21.50524,-50.32155,"Av. Barão do Rio Branco, 1112","18991904762","","","","",77,"2026-11"],
+["9eeec178e5b6","Look Rações e Acessórios",5,-21.507,-50.32477,"Avenida Barão do Rio Branco, 1523","18997799010","","","","",77,"2026-07"],
+["dfde0e7b2929","Clínica Vita Corpus",4,-21.49823,-50.31489,"Av. Barão do Rio Branco, 136","18996781513","","","","2074017822889659",73,"2026-12"],
+["17be756c6a48","Espaço Sandra Neto",3,-21.50684,-50.32814,"Rua C","18997595690","","","","280798222750256",64,"2026-12"],
+["d278d03ed882","Dra Naila R. Meneghetti - Estética e Depilação",3,-21.50436,-50.31962,"Av. Barão do Rio Branco, 827","18998014864","","","","346274282223190",62,"2026-12"],
+["7dec8d142a9a","Império do Real",0,-21.5038,-50.32792,"Rua Romualdo Volpon","18997942439","","","","105571854639388",61,"2026-12"],
+["d934a22447dc","Braúna Autoescola",15,-21.4996,-50.31681,"R. Dr. Honório Machado, 420","1836921184","","","bruno_reina10@hotmail.com","280992028578567",81,"2026-12"],
+["a9db274629d9","Maria Goreti Emeb",15,-21.50341,-50.32276,"Rua do Lazer, 153A Avenida Centro","1836921405","","","","",77,"2026-03"],
+["281c122b2c11","AgroPet Planalto",5,-21.5053,-50.32458,"R. Pedro Valenta","1836921602","","","","237601389921459",75,"2026-12"],
+["8dd94e8b5450","Centro De Beleza Vanessa Ribeiro",3,-21.50177,-50.31792,"Rua Enedir Carvalho, 420","1836921543","","","","110753532766434",71,"2026-12"],
+["39dc0c211671","Micro Expert - Informática e Papelaria",16,-21.50137,-50.31683,"Avenida Barão do Rio Branco, 540","1836921575","","","contato@microexpert.com.br","119125375405884",90,"2026-12"],
+["bf6a3c60ac13","Avenida Calçados",9,-21.50385,-50.31825,"Av. Barão do Rio Branco, 827","18996804943","https://goo.gl/maps/gRpWeBsue9Q2","","","572989742732737",97,"2026-12"],
+["28c593cc8245","Salão de beleza Equipe Rute hair",3,-21.50289,-50.32405,"Amélia marasca borsanello 279, R. Inácio Severino Figueiredo, 10 - Cas","18997544760","http://Equipe-rute-hair.webnode.com/","","equiperutehair@hotmail.com","1177273278962793",63,"2026-12"],
+["f541ced52479","Hotel Pousada Brauna",8,-21.50167,-50.31663,"Avenida Barao do Rio Branco, 22","1836921378","http://hotelpousadabrauna1.placeweb.site","","","126062597569834",73,"2026-12"]
+]);

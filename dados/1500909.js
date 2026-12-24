@@ -1,0 +1,20 @@
+F.receber(1500909,[
+["688e6fa7fbf6","Consultório Odontológico Dra. Jacqueline Assis",4,-1.02616,-46.63858,"R. Domingos Cardoso, 477","91996041644","http://linktr.ee/dra.jacquelineassis/","","jacquelinepaixao@live.com","1038237283011000",99,"2026-12"],
+["3c56b5d087dc","Bar e Pizzaria Cipó Urbano",0,-1.02376,-46.63682,"Travessa Manoel Avelino Alves, 28","91985449290","https://wa.me/559185449290","","cipourbano.ac@gmail.com","1414536035453849",97,"2026-12"],
+["42603defeb05","Pousada Ares",8,-1.02029,-46.63735,"Av. José Lauro da Costa, 216","91988841146","","","pousadaares@yahoo.com","1489681701056892",97,"2026-12"],
+["ed432e0d4953","Solar da Beira",0,-1.0232,-46.63547,"Av. Trinta e Um de Maio, 575-653","91985898590","","","solardabeiraurumajo@gmail.com","477956135603451",96,"2026-12"],
+["5eba74dce276","Studio Hiêsa Ferreira",3,-1.02438,-46.63941,"Tv. Prof. Casemiro Silva","91999939124","","","hiesamix@gmail.com","576636529428700",89,"2026-12"],
+["81cf19d27ebb","Rosa Farma",12,-1.02382,-46.63781,"Travessa Manoel Avelino Alves, 247","91988199740","","","rosafarmaac@gmail.com","108418431395214",88,"2026-12"],
+["0b88af6264cc","Lojão Popular Center",9,-1.02362,-46.63734,"Tv. Prof. Casemiro Silva, 84","91986184578","","","lojaopopularcenter@gmail.com","681434201933024",84,"2026-12"],
+["eef1086bf023","Bella Cosméticos e Acessórios",9,-1.02457,-46.6367,"Tv. Prof. Casemiro Silva","91987688539","https://wa.me/c/559187688539","","bellacosmeticos.2024@gmail.com","166953896498928",76,"2026-12"],
+["43b0e134dab5","Drogaria Erifarma",12,-1.02463,-46.63616,"Av. João Batista Monteiro","91987638685","","","","1268949436453507",78,"2026-12"],
+["94f8a412d968","EME I Professora Cecilia Brito Lobao",15,-1.02739,-46.6408,"Rua Domingos Nivaldo de Lima, 214 Espirito Santo","91984783869","","","","",77,"2026-03"],
+["fee574c745a1","Fruteira Rodrigues",11,-1.0246,-46.63656,"Tv. Prof. Casemiro Silva, 65","91984820872","","","britoelson137@gmail.com","184297558098046",66,"2026-12"],
+["f1af9d2e7c6e","AÇAÍ do Negão",18,-1.02784,-46.63911,"R. Domingos Cardoso","91988523082","","","","2137086453080491",67,"2026-12"],
+["560c8f74ddf7","Ícaro Variedades em Sublimação",18,-1.02236,-46.63662,"R. Atanásio Cardoso, 360","91999670262","","","","927969823937913",61,"2026-12"],
+["9610f66653a3","Terraço da Orla- Bar e Pizzaria",0,-1.02389,-46.63619,"Tv: Manoel Avelino Alves com João Batista Monteiro","91988858395","","","","855603187815565",61,"2026-12"],
+["39d5b6152d95","Eletro Belém Magazine",9,-1.0208,-46.64105,"Avenida João Batista Monteiro","9134821206","","","","",77,"2026-10"],
+["28b141a6e8ac","Ótica Dennys",12,-1.02549,-46.63787,"Av. Magalhães Barata, 166","91988510378","https://bit.ly/Otica_Dennys_AC","","","109061288741379",92,"2026-12"],
+["ab45b77681ea","Bem Faminto",0,-1.02344,-46.64168,"Tv. Manoel Avelino Alves, 232","91985339994","https://pedir.delivery/bemfaminto","","","106214294103582",89,"2026-12"],
+["c534d5eeb85b","Hotel Urumajo",8,-1.02505,-46.65182,"Avenida Eupídio Barreto","9134821322","https://bit.ly/Contato_Urumajo","","hotelurumajo@hotmail.com","385303228313530",99,"2026-12"]
+]);

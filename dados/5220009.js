@@ -1,0 +1,22 @@
+F.receber(5220009,[
+["649308f43eb7","Power Açaí",11,-14.70842,-47.52558,"Avenida Teotônio Fernandes Graças, 11","61992341088","","","poweracaielanchonete@gmail.com","1793838044208843",93,"2026-12"],
+["349c18eaba74","Eletro Power",10,-14.69936,-47.52348,"Av. Teotonio F Graças Qd16A Lt7/8 Centro","62998592358","","","","996895883661630",98,"2026-12"],
+["09dc8c454f69","Distribuidora Ferreira",11,-14.70103,-47.52082,"De Sousa Vieira - R. Gercino S Viêira","62994587780","https://www.instagram.com/distribuidora01ferreira","distribuidora01ferreira","distribuidoraferreira228@gmail.com","757084530823037",84,"2026-12"],
+["d3a248c4bd23","Sorveteria e Lanchonete Tomasi",2,-14.71364,-47.52426,"Av. São João, 1570-1702","62996652403","","","","1293001524085206",93,"2026-12"],
+["71791fff16b6","Sorveteria Ice Mel",2,-14.70921,-47.52541,"BR-010","61996743488","","","","1630937423620852",92,"2026-12"],
+["22d0b67f66a9","Vinni açaí",2,-14.7115,-47.51925,"R. Treze, quadra 54 - lote 12","62998615269","","","","2204647209565658",89,"2026-12"],
+["f26caf20b83a","D'luna Cafeteria",2,-14.69929,-47.51979,"Avenida São João, 22","62999161169","https://www.instagram.com/dlunagourmet/","dlunagourmet","dlunabrigadeiros@gmail.com","361958153669058",74,"2026-12"],
+["a7caa559e3af","Girassol Restaurante e Lanchonete",11,-14.70616,-47.51495,"Rua Rui Barbosa, 137","62996894680","","","","",77,"2026-07"],
+["26a24af624dd","Ellos",9,-14.70606,-47.52577,"Rua Teotônio Fernandes Graça, Qd-b - Lt-08","62996435689","","","","",77,"2026-10"],
+["c9d752491003","Rede Drogaria Silva",12,-14.70776,-47.51918,"Avenida Frederico Fernandes Rabelo, 550","62999087098","https://www.instagram.com/rededrogariasilva/","rededrogariasilva","","108792080494899",74,"2026-12"],
+["bd46d60bf79b","drogaria.portaldachapada",12,-14.71207,-47.5222,"","62999287215","","","portaldrogaria@gmail.com","114239403549034",73,"2026-12"],
+["dc6e1a04ef18","Casa Dimorena",8,-14.71207,-47.5222,"Rua das Grotas","61996705790","https://www.instagram.com/casadimorena/","casadimorena","dimorenanachapada@gmail.com","100900789192241",62,"2026-12"],
+["e7933365b2ed","Shallon Cabeleireiros",3,-14.7086,-47.5214,"Rua Vinte e Dois, 4a","62999618031","","","","599395403471397",68,"2026-12"],
+["7073285e8f1b","Dieter Road Materiais Para Construção",10,-14.70103,-47.52421,"R. Três, 13","6234381144","","","dieter.rd@gmail.com","790232694460417",96,"2026-10"],
+["d03759ec6256","Farmácia Fernandes",12,-14.48122,-47.28778,"Avenida Frederico Fernandes Rabelo, 494","6234381555","","","","1409141152639638",96,"2026-12"],
+["885fea343668","Colegio Visao",15,-14.70973,-47.52839,"Rua 28, Quadra 12, Lotes 09 A 12, Vila Beatriz","6234381749","","","","",77,"2026-03"],
+["1bab64be0ee5","ELLOS Confecções e Calçados",9,-14.70718,-47.52452,"Avenida Teotônio Fernandes Graças, 11","6234381528","","","ellos_sja@hotmail.com","361662827319587",64,"2026-12"],
+["454cfa15203a","Pousada Victoria",8,-14.71346,-47.5257,"GO-118, 904","62996646337","http://pousadavictoria.placeweb.site","","","100968629232300",89,"2026-12"],
+["77aa12aa2091","Atos Hotel",8,-14.69852,-47.52274,"Avenida Teotônio F Graças","6234595342","https://bit.ly/falecomAtosHotel","","atoshotelsjb@gmail.com","704000156120560",96,"2026-12"],
+["4f91be5f03dd","Chapéu de Sol Restaurante",0,-14.6967,-47.52245,"Rodovia GO-118, No, 206","6234381521","http://www.chapeudesolrestaurante.com.br/","","contato@chapeudesolrestaurante.com.br","295888907092356",94,"2026-12"]
+]);

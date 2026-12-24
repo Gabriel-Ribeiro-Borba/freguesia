@@ -1,0 +1,20 @@
+F.receber(2204501,[
+["29ec62b2413c","Papelaria e Livraria Nova Jerusalém",17,-6.78754,-43.57124,"Rua Domiciano Lima Nunes, Nº. 5201 - CENTRO / Ao lado da Dra Lupércia","89999291643","","","papelaria.novajerusalem@gmail.com","109765167252548",92,"2026-12"],
+["0bbcf54eba46","HBFitness Academia",6,-6.78347,-43.57164,"PI-218","86999413614","http://www.instagram.com/hbfitnessacademia/","hbfitnessacademia","","122961395049681",99,"2026-12"],
+["5aeb41b06926","Roseano Sorvetes",2,-6.79277,-43.57058,"Em frente ao Estadio","89999262221","http://instagram.com/sorveteriaroseano","sorveteriaroseano","","175980495884575",98,"2026-12"],
+["f8175b41673f","Supermercado Super Mário",11,-6.78769,-43.5705,"R. do Parque da Vaquejada, 086","89999053828","https://www.instagram.com/supermercadosupermario","supermercadosupermario","","1095051953883584",98,"2026-12"],
+["d30ea142643a","Hotel Porto Seguro",8,-6.78759,-43.56797,"Quadra 13 casa 14 centro, R. Pres. Getulio Vargas","89999731644","","","","207451006712684",96,"2026-12"],
+["be27d61c805a","Pizzaria Pontual",0,-6.79754,-43.57106,"Av. Manoel Ribeiro da Fonseca","89999007566","","","","394956550663451",94,"2026-12"],
+["f140c700447e","Loja Jusmóveis",10,-6.79584,-43.57028,"Avenida Manoel Ribeiro da Fonseca","89999412109","https://www.instagram.com/jusmoveis/","jusmoveis","jusmoveis@gmail.com","296478867881661",72,"2026-12"],
+["c7ebd80c2906","Tapiocaria Real",0,-6.79924,-43.57127,"Av. Manoel Ribeiro da Fonseca","89981207526","","","rejanerenantrajano231217@gmail.com","241636956788040",68,"2026-12"],
+["e06a0c3572d4","Pousada Restaurante Cote D Azuir",0,-6.78911,-43.57109,"Avenida Manoel Rua da Fonseca, SN","89999264318","","","","",77,"2026-10"],
+["3343ef1ff88a","Casa Material De Construção",10,-6.78754,-43.57124,"Rua Domiciano Lima Nunes","89999028855","","","cmcguadalupe@hotmail.com","2098785307069248",66,"2026-12"],
+["68973f1dc0b0","Urquiza Advocacia",13,-6.77817,-43.57592,"Praça César Cals, s/n","89994044046","https://api.whatsapp.com/send","","","334495043398219",63,"2026-12"],
+["5a934a722676","Posto de Saude Dr. Leonidas Arrais Mousinho",4,-6.78925,-43.57262,"Rua Modesta, S/N","8935521247","","","","1159983127446043",91,"2026-12"],
+["1305e0db485e","Inst Educacional de Ensino Basico",15,-6.78738,-43.56462,"Rua Furtuoso José Quadra 15, 20","8935521129","","","","",77,"2026-03"],
+["8dde3d2675a7","Cote de azuir",0,-6.78543,-43.57142,"AVENIDA MANOEL RIBEIRO DA FONSECA","8935521897","","","","737088789657617",66,"2026-12"],
+["7e2527d18398","Graycy Hotel",8,-6.79195,-43.57018,"","8935521576","","","","536394693162365",65,"2026-12"],
+["e352b68507de","Sala do Empreendedor de Guadalupe PI",18,-6.78594,-43.56929,"R. Horacio Ribeiro, Sala do Empreendedor","89981353827","https://entr.ai/saladoempreendedorguadalupepi","","saladoempreendedor.gdp@hotmail.com","100210369708601",94,"2026-12"],
+["c58e671b90c1","Networks Solutions",16,-6.78716,-43.57131,"Av. Manoel Ribeiro da Fonseca","8935521341","http://www.visualnetworks.com.br","","","",77,"2026-10"],
+["775b49e04fc5","LUMA Drogaria",12,-6.8015,-43.57238,"AV.MANOEL RIBEIRO DA FONSECA, S/N","8935527816","http://www.lumadrogaria.com/","","","542155332538150",74,"2026-12"]
+]);

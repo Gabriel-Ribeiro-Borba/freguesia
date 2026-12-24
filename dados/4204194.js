@@ -1,0 +1,20 @@
+F.receber(4204194,[
+["b9f05a033752","Loja Arlene Brunetto",9,-27.58292,-49.54296,"Rua Bernardo Henriqur Hillesheim, SN","47997929774","","","arlenedorner@yahoo.com.br","180199488845620",99,"2026-12"],
+["56bc284b010d","Oficina Sebastião da cruz",18,-27.5902,-49.55011,"R. Cecília Korb Scheidt","47997306738","https://www.instagram.com/oficinasebastiaodacruz/","oficinasebastiaodacruz","oficinadacruz@gmail.com","108670235335911",95,"2026-12"],
+["2c08c80ec02d","Restaurante e pizzaria sypriani",0,-27.58254,-49.54306,"Avenida Vinte e Nove de Novembro","47996252014","","","","103521921608430",100,"2026-12"],
+["a3b2c704937a","Padaria KM",2,-27.58388,-49.54384,"Av. Vinte e Nove de Novembro, 950","47999731021","","","","1727652607546492",96,"2026-12"],
+["383ec7f8b07d","Panificadora e Restaurante Doce Encanto",2,-27.58619,-49.54707,"Centro","47996462658","","","","1429220814022015",95,"2026-10"],
+["1cf842d81725","Mercado Hasckel",11,-27.58738,-49.54755,"Avenida 29 de Novembro, 1832","48991414339","https://api.whatsapp.com/send","","mercadohasckel@gmail.com","379438325249856",78,"2026-12"],
+["20e38e1a6f4b","MS Empório",10,-27.5881,-49.54821,"Av. Vinte e nove de novembro","47997445054","","","msemporiocontato@gmail.com","150028194863963",74,"2026-12"],
+["00b09276c7e9","Stein Material de Construção",10,-27.58183,-49.54219,"Av. Vinte e Nove de Novembro, N° 627","47999281747","","","","1096420240545509",82,"2026-12"],
+["2f3f16733a61","Bar do Rafinha",1,-27.58252,-49.54329,"","47997473608","","","","1673916342722993",92,"2026-12"],
+["00b69bae58cc","Imperium Móveis",10,-27.58618,-49.54675,"Av. Vinte e Nove de Novembro","47999083341","","","imperiummoveissc@gmail.com","107992061095165",67,"2026-12"],
+["b230eb29ca92","Auto Mecânica Lageadense",7,-27.58343,-49.54259,"R. Bernardo Henrique Hilleshein, 104","47988154242","","","","441195149638136",66,"2026-12"],
+["402745a98024","Taynan Presentes",17,-27.58423,-49.5443,"Av. Vinte e Nove de Novembro, 994","47999359107","","","taynajeremias@unidavi.edu.br","1595820647143249",71,"2026-12"],
+["f487ba9c01ac","MS Agroconstrução",10,-27.58772,-49.54772,"Av. 29 de Novembro,centro","4735370030","","","","1572801026291521",93,"2026-12"],
+["c15abe1ab7d3","Loja e Salão Belíssima",9,-27.58534,-49.54529,"Avenida Vinte e Nove de Novembro, 1141","4735370110","","","","296651344077403",85,"2026-12"],
+["6730fe547f98","Agropecuária Longen",10,-27.58301,-49.54274,"Av. Vinte e Cinco de Novembro, 65","4731800450","","","","1468091843234609",79,"2026-12"],
+["d73e0e3e31ca","Schereda Lanches",1,-27.58427,-49.54442,"Avenida 29 de Novembro","4735370181","","","","593270527470613",73,"2026-12"],
+["1386d520a461","Mini Mercado Inácio",11,-27.58297,-49.54272,"R. Geremias Pedro de Medeiros, n:49","47999563142","https://minimercadoinacios.wixsite.com/meusite","","","1548228455490006",100,"2026-12"],
+["21792050763b","Dr. Fabiano Brunetto",4,-27.59059,-49.55232,"Bernardo Henrique Hillesheim","47999041207","https://drfabianobrunetto.meudoutor.com/","","fabiano.brunetto@yahoo.com.br","142842689246360",87,"2026-11"]
+]);

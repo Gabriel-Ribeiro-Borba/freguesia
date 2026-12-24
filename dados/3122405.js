@@ -1,0 +1,23 @@
+F.receber(3122405,[
+["9b87bb6d3c89","Barbearia Do Pingo",3,-21.51095,-46.19789,"Praça Governador Valadares","35998900336","","","valdinei023@gmail.com","181705152612063",92,"2026-12"],
+["f87313dc15d4","E & F Lanchonete e Confeitaria",0,-21.51066,-46.19963,"Praça Governador Valadares, 266","35997057646","","","feraraujo19911996@gmail.com","113284867121048",89,"2026-12"],
+["2ae7e301c96e","Nossinho Motos Peças",7,-21.50863,-46.19615,"R. Goiás, 507","35999160572","","","","100463862838165",99,"2026-12"],
+["4240b0a3ecb1","Espaço A Hair",3,-21.51186,-46.19311,"Rua Santa Catarina, 172","35998044595","","","","1814276278628370",98,"2026-12"],
+["958b6a73fff2","Centro de Beleza Maryzê",3,-21.50779,-46.19456,"Rua Bahia, 162","35999154974","","","maryzedn@gmail.com","336741459753557",87,"2026-11"],
+["a2ee2f2de5e6","Barbearia do Kokin",3,-21.50974,-46.1931,"R. Piauí, 521","35998201582","https://api.whatsapp.com/send","","","104095108452167",96,"2026-12"],
+["f5763d8b4e5b","Eletricar Reparação Automotiva",7,-21.50566,-46.19587,"R. Paraíba, 685","35997697648","","","jumarolario@hotmail.com","238893946302832",83,"2026-12"],
+["8ebbcbb451df","La'vitta",3,-21.51013,-46.1986,"Rua Amazonas, 276","35999275624","","","laryssagoretti@hotmail.com","601609149921533",83,"2026-12"],
+["99da8726adf8","Flor de Lis Store DN",9,-21.51045,-46.1986,"Rua Rio Grande do Sul, 69","35998607297","","","flordelis.store2022@gmail.com","106263108923383",81,"2026-12"],
+["32437755939c","X Japan Ono",18,-21.51394,-46.19241,"Praça Ceará, 146","35998513539","","","xjo1966@gmail.com","615506205218073",78,"2026-12"],
+["dd7f4f9d2563","Pizzaria Big Pizza",0,-21.51139,-46.19756,"Rua Piauí, 257","35998237777","","","","1395916214016698",84,"2026-12"],
+["7498c22aec6f","Maromba Nation Alfenas",6,-21.50824,-46.19503,"Rua Guaporé, 91","35999712972","","","","",77,"2026-10"],
+["368e6c10ead7","Doce Sabor - Panificadora e Lanchonete",2,-21.51049,-46.19918,"Praça Governador Valadares, 241","35999149052","","","panificadoradocesabor2019@outlook.com","104419707673877",66,"2026-12"],
+["13e0577433e1","Semeagro Country Store",9,-21.51111,-46.19996,"R. Espírito Santo, 29a","35998091968","","","","435887980137874",75,"2026-12"],
+["f169901b6563","Serralheria Cassemiro",18,-21.50751,-46.19178,"R. Antônio Furtado, n' 52","35999569060","","","","120568954732704",72,"2026-12"],
+["b949e29584a5","Pizzaria Beijo",0,-21.51265,-46.19322,"R. Santa Catarina","35998776175","https://instagram.com/pizzaria_beijo","pizzaria_beijo","","521251511575273",68,"2026-12"],
+["87c437d111ea","Loja da Lúcia",9,-21.51094,-46.19795,"PRAÇA GOVERNADOR VALADARES, 98","3532861242","","","","1607616156131358",87,"2026-12"],
+["90cb576e80ba","Apae Esc Sr Helio de Lima",15,-21.50976,-46.2035,"Estrada Divisa Nova/Cabo Verde, Km 5 ---. Sao Judas Tadeu","3532861641","","","","",77,"2026-03"],
+["c35fb1d95c6c","Clínica Dr. Flaviano Martins",4,-21.51132,-46.19575,"R. Bahia, 216","35998325062","http://flaviano.brasclick.com.br/","","","833165663516214",100,"2026-12"],
+["ba0a5600ccbe","Dra. Sabrina dos Reis Nicolau",4,-21.51225,-46.19408,"Praça Governador Valadares, 291","35997495036","http://www.drasabrinanicolau.com.br/","","drasabrinanicolau@gmail.com","100487475804784",86,"2026-12"],
+["9ed9ed464f82","All Disk and Groceries Serginho",11,-21.51089,-46.19944,"R. Sergipe, 269","35998574647","http://disktudomerceariadoserginho.placeweb.site","","","935020256613085",81,"2026-12"]
+]);

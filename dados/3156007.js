@@ -1,0 +1,23 @@
+F.receber(3156007,[
+["e7703d036cfe","JL Imobiliária",14,-18.29321,-43.00728,"Rua Ciro Gonçalves de Brito, 60","33987615824","","","imobiliariajl06@gmail.com","923886471125127",96,"2026-12"],
+["ea4a407b8d97","RV Odonto",4,-18.29189,-43.00827,"Tv. Lafaiete Mota, 33","33988420170","https://www.instagram.com/rvodontomg/","rvodontomg","","831093930359432",99,"2026-12"],
+["d698c5f4ba43","Academia Corpo & Movimento",6,-18.29337,-43.00732,"Rua Professor Joaquim da Cunha, 17 B","33988484323","","","","458316590955599",97,"2026-12"],
+["a2f158982ffc","Quero Quero Burguer",0,-18.29336,-43.00758,"Praça Nossa Sra. da Pena, 05","33988946061","","","","385988118568345",93,"2026-12"],
+["31bd745df7a1","Bar & Restaurante Benjamim",1,-18.29245,-43.00793,"Rua Santos Costa","33988299371","","","ana.araujo17@hotmail.com","707956742952204",81,"2026-12"],
+["f7f4fd6d8ba5","Ótica Espaço Saúde",12,-18.29372,-43.01158,"Travessa Francisco de Matos, 33","33998248272","","","oticaespacosaude@gmail.com","513791981825273",76,"2026-12"],
+["63bce5cf6e68","Versátil Kids",9,-18.29348,-43.00947,"R. Honório Lopes, 30","38988145752","","","","104967052563109",82,"2026-12"],
+["fddbe5e7ad86","Esc Inf Estrelinha do Saber",15,-18.29447,-43.01022,"Rua João Antônio Carvalhais, 240","33988077200","","","","",77,"2026-03"],
+["b6c78a5e7e68","Baratão Casa Lopes",10,-18.29239,-43.00783,"R. Santos Costa, 70","3334361352","","","obarataorv@outlook.com","107841171500715",97,"2026-12"],
+["991b66a35b3a","Dra. Zaira Costa",4,-18.29205,-43.00771,"Travessa Francisco de Matos, 33","3334361924","","","drazairacosta@gmail.com","1659967300944885",97,"2026-12"],
+["597ba505e0fc","Drogaria Nossa Senhora de Lourdes",12,-18.2974,-43.0162,"Av. Aurélio Rodrigues Magalhães","3334361211","","","drogaria50@gmail.com","1440804512893771",96,"2026-12"],
+["caed2890d9e7","Supermercado São Thiago",11,-18.29258,-43.00848,"Rodovia Para O Bairro Magalhães, 74","3334361226","","","","1812742819020457",95,"2026-12"],
+["0fe44cca27b2","Atila Moto Pecas",7,-18.29238,-43.00996,"R. Gilardi Câmara, 66-174","3334361147","","","","1625266760836596",91,"2026-12"],
+["720f8a6686e5","Mecänica Multimarcas Dino Moto Peças",7,-18.29307,-43.00877,"Rua Antonio Esteves da Mota","3334361742","","","","760008400816734",90,"2026-12"],
+["9730be44d685","Mercado 4 Irmãos",11,-18.29888,-43.0127,"R. Ana Senhorinha dos Santos, 372-754","3334361247","","","","972344759488408",86,"2026-12"],
+["ec3fb4fbb5b4","Casa Veterinaria e Pet Shop 4 Patas",5,-18.29224,-43.00778,"R. Santos Costa, 82","3334361767","","","","1019050661547549",84,"2026-12"],
+["9956a5be4c40","Auto Elétrica Bijicão",7,-18.29215,-43.00892,"R. Lafaiete, 28","3334361262","","","bijicao@gmail.com","119431207821137",73,"2026-12"],
+["cf57ea23b827","Pem Pingo de Ouro",15,-18.11452,-43.11363,"Urbana, S/N Predio. Pedra Menina","3334361906","","","","",77,"2026-03"],
+["b99b1cc0f327","Super River Supermercado",11,-18.29724,-43.0104,"R. Ana Senhorinha dos Santos, 149","33988506582","https://bit.ly/gruposuperriver","","hojejp@yahoo.com.br","243260969188996",99,"2026-12"],
+["a2d12961ac59","Supermercado Via Real",11,-18.29219,-43.0076,"R. Santos Costa, 91-141","3334361297","http://www.redeviareal.com.br/","","edneiavasc@gmail.com","905121672929927",99,"2026-12"],
+["5863dc105b33","Foto Milton e Papelaria",18,-18.29307,-43.00974,"R. Bernardino Carvalhais, 76","3334361286","https://linkfly.to/fotomiltonpapelaria","","fotomiltonrv@yahoo.com.br","234007726754906",98,"2026-12"]
+]);

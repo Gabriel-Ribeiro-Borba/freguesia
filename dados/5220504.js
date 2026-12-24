@@ -1,0 +1,23 @@
+F.receber(5220504,[
+["2d18377a4d8c","Filgueiras fitness",6,-18.30719,-51.95885,"Avenida Augusto 67 Quadra 72, lote 07 Esq c/ Rua Geraldo, R. Gérson Ch","64992087939","","","filgueirasfitness@gmail.com","194411250740652",98,"2026-12"],
+["70446d0893e2","Amorpet",5,-18.30324,-51.95682,"R. Filadélfia, s/n - Qd. 99 Lt.04","64996007644","","","amorpetvet@gmail.com","1080833188630899",97,"2026-12"],
+["615940a8466f","Love Hair Marcela Cabelos",3,-18.31261,-51.95981,"Rua José Marciano Q91 L 02 A","64993241817","","","","100863061445823",95,"2026-12"],
+["1be3ca42924f","Capricho Mais Serranópolis",9,-18.30786,-51.95652,"R. Filadélfia, Quadra 106 - Lote 7A","64984459214","","","caprichomais174@gmail.com","102149196133047",82,"2026-12"],
+["26861faa2a9a","Mayara Valentin Modas",9,-18.30349,-51.95796,"Avenida Geraldo Pinheiro de Azevedo, 63","64996414387","","","","1014162688668085",92,"2026-12"],
+["2298dcf0d312","Mais Importados",16,-18.30695,-51.95777,"Av. Geraldo Pinheiro de Azevedo, qd 105 - lt 01b","64999361372","","","geicerdouglas_19@outlook.com","857515804313755",79,"2026-12"],
+["7f5c4d6e9d00","Serrano Hotel",8,-18.30599,-51.95957,"Av. Elisiário, Qd. 75 - Lt. 16","64996061998","","","","102993091760078",87,"2026-12"],
+["fd91dbbcc4e9","Neusa Cabeleireira & Acessórios",3,-18.30625,-51.95574,"Av. Cel. José Inocêncio de Lima, Quadra 111 - Lote 06B","64999589770","","","","1630611900509329",87,"2026-12"],
+["c1aadf61013e","Ops Hotel",8,-18.29865,-51.94733,"R. José Maxímiano Péres qd51 lot10","64996050530","","","","101807438607148",82,"2026-12"],
+["46c99242e960","Supermercado Servlar",11,-18.3063,-51.95644,"Av. Cel. José Inocêncio de Lima, Qd 111 - Lt 01","64999311545","","","","100590041959952",79,"2026-10"],
+["377c895f0083","Pax Funerária Cristo Reis",18,-18.30495,-51.95562,"Av. Maurício Ribeiro Campos, 56","64999682821","","","paxfunerariacrj@hotmail.com","108557994331306",67,"2026-12"],
+["9aa7a1081b3c","Auto mecânica Ron Car",7,-18.30457,-51.95724,"Rua espiridião. Quadra 101, lote 6","64996715831","","","","1605844049701736",76,"2026-12"],
+["21047d5d01e0","ATC Supermercado",11,-18.30762,-51.96169,"Av. Ramiro Teixeira, s/nº - QD: 01 LT: 09","6436681214","","","igorvinicio450@gmail.com","143796642750798",93,"2026-12"],
+["45d872543e7a","Cabanas Palace Hotel",8,-18.30767,-51.96203,"Avenida Maj João J Lima, 17","6436681135","","","","245608729123478",91,"2026-12"],
+["9763290d1400","Sorveteria e Pizzaria Estupendo",0,-18.30632,-51.95755,"Av. Cel. José Inocêncio de Lima, 54","6436681564","","","","1769667519760339",89,"2026-12"],
+["c46cdbf9fd89","Moto Brasil e Tornearia",7,-18.30373,-51.95736,"R. Márciano, Qd. 99 - Lt. 10","6436681023","","","","101414212167218",86,"2026-12"],
+["29f54edbd6a1","Mercearia Guará",11,-18.31108,-51.95466,"R. João Péres","6436681099","","","jussenia_inateixeira@hotmail.com","107614615538112",71,"2026-12"],
+["6fe58751d2dc","Bar e Restaurante Panelao",0,-18.30486,-51.96278,"Rua José Maximiano Peres, SN Boca do Rio","6436681527","","","","",77,"2026-06"],
+["ff9ca6afc1a6","Móveis ATC",10,-18.30821,-51.9618,"R. Benjamin Mateus de Lima, 75820-000","6436681333","","","","1455825571356376",60,"2026-12"],
+["ef076f0056a2","Libra's Corretora de Seguros",13,-18.30704,-51.9564,"Av Filadélfio Setor Rodoviário Qr 111 Lt 07 N º30","64999978142","http://www.libracorretora.com.br/","","vendas02@libracorretora.com.br","943078369219895",87,"2026-10"],
+["7c4c7e503852","Solar das Serras Hotel",8,-18.3071,-51.95651,"Rua Gerson Chaves Neto Q 72, S/N","6436681762","http://hotelsolardasserrashotel.placeweb.site","","","1227701110573696",94,"2026-12"]
+]);

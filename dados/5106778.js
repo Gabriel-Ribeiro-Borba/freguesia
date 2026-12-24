@@ -1,0 +1,20 @@
+F.receber(5106778,[
+["fb6efa2c4b61","Allana Ótica",12,-10.87942,-51.63479,"R. Tocantins, 764","66984528511","","","allanaoticas@hotmail.com","2090259804388368",98,"2026-12"],
+["e9e47d6edea9","Bella Donna Estetica",3,-10.87644,-51.64139,"Av. Perimetral","66984425681","","","vandineyferreira@gmail.com","100533578092495",96,"2026-12"],
+["4df2a97c9a79","Passarella modas",9,-10.88018,-51.63632,"Av. Betumarco","66984399988","","","passarella_moda@hotmail.com","625489434130583",91,"2026-12"],
+["7b9e17eef1ee","A popular drogaria",12,-10.88036,-51.63595,"Av. Betumarco","66984582690","","","","610962658943661",99,"2026-12"],
+["ec61211cbc8b","Distribuidora de Ferros Confresa",10,-10.88167,-51.63938,"Avenida Brasil, SN, Saída para Porto Alegre do norte, Setor Sul","66984305295","","","distribuidoradeferroconfresa@hotmail.com","325206007675900",80,"2026-12"],
+["f2daf8c3507e","Distribuidora de Bebidas e Tabacaria Mil Grau",11,-10.87513,-51.63378,"Av. Betumarco","66984306190","","","","559400297873244",85,"2026-12"],
+["7227cab40c35","Zaras Hotel",8,-10.87977,-51.63618,"Av. Betumarco, 986","66992068263","","","","444239622702656",77,"2026-12"],
+["b6164273b31d","Churrascaria Tropical",0,-10.88162,-51.63431,"Avenida Fernando Corrêa da Costa, 555","98985286542","","","","133664433989850",72,"2026-10"],
+["b75298ed5ca4","Drogaria Letícia",12,-10.87554,-51.63289,"Rua Juscelino Kubitschek, 142","6635691213","","","","1201536216531611",98,"2026-12"],
+["b37729a21c0b","Peixaria Beira Rio",0,-10.87314,-51.6324,"BR-158","6635691021","","","","367229606967382",97,"2026-12"],
+["102cb0cbf92f","Araguaia Supermercado",11,-10.88502,-51.63883,"Av. Betumarco, 1800-1876","6635691351","","","","1682589042008632",96,"2026-12"],
+["e99c33b57cf5","Loja 100 Comentários Fashion",9,-10.8786,-51.63522,"Av. Betumarco, 681-819","6635691424","","","","1548508018510227",92,"2026-12"],
+["fe9f5bbc6f93","Goiás Materiais de Construção",10,-10.88368,-51.63762,"Av. Betumarco, 2009","6635691892","","","","296215554221998",84,"2026-12"],
+["86f24cc5aa73","Construmax Home Center",10,-10.87716,-51.63488,"Av. Betumarco, 546","6635691819","","","","890698277805072",81,"2026-12"],
+["d6d1a1cc9628","Escritório Regional de Saúde de Porto Alegre do Norte",4,-10.88469,-51.63742,"R. Bela Vista, 222","6635691222","","","","521127714725784",79,"2026-12"],
+["b0d9bf0e3c72","Comercial Leão",11,-10.87609,-51.63548,"R. Píres de Campos","6635691778","","","","479282698943785",64,"2026-12"],
+["b39060ec7148","Rede Center",9,-10.88328,-51.63796,"","6635641156","","","","1675470389158766",66,"2026-12"],
+["c3def870b094","Hotel Regional",8,-10.8746,-51.6324,"R. Mato Grosso, 506","66984592036","http://hotelregional1.placeweb.site","","","437153546339472",83,"2026-12"]
+]);

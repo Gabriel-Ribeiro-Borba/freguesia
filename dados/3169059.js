@@ -1,0 +1,23 @@
+F.receber(3169059,[
+["93ed69164f59","Pousada do Zé Dito",8,-22.37045,-46.0985,"Av. Joaquim Bento da Silva","35998312530","","","luanamararosa@yahoo.com.br","1649267672004618",99,"2026-12"],
+["34937d1db28d","Joaninha Auto Peças e Acessórios",7,-22.37103,-46.09742,"Praca Ivo Tomaz Cantuaria","35998558181","","","comercialjoaninha@gmail.com","100618048105065",99,"2026-12"],
+["72ce60f53e3d","Drcell Smart",16,-22.37025,-46.09784,"Rua Virgínio Batista Pereira, 33","35997498020","https://www.instagram.com/_drcell_smart/","_drcell_smart","dyegorodrigues@outlook.com","114185480378803",97,"2026-12"],
+["4aee5fe90f19","Paineira Agropecuária",5,-22.3712,-46.09816,"Av. Joaquim Bento da Silva, 63","35997507885","","","paineiraagroloja@gmail.com","251513678046823",91,"2026-10"],
+["f89d24132c48","Point do Açaí e Esfiha",2,-22.37041,-46.09831,"R. Manoel Vicente Pereira, 97","35999855179","","","","456446577878797",99,"2026-12"],
+["9a3c34e2a99e","Pousada São Geraldo/Tocos do Moji",8,-22.37082,-46.09756,"Av. Joaquim Bento da Silva, 23","35999433153","","","","305718812837362",98,"2026-12"],
+["5620d1dea272","Sorveteria Tocos Tropical",2,-22.37297,-46.09577,"R. José Tomás Cantuária, 360","35999162008","","","","1445234892421486",96,"2026-12"],
+["58e2c4ba95ca","Barbearia Mr. Gui",3,-22.37099,-46.09897,"R. José Tomás Cantuária, 118b","35998094837","","","","107848084320369",94,"2026-12"],
+["b3279acdcd0a","Pousada da Tonha",8,-22.37295,-46.09481,"Rua Simião Vicente Pereira, 76","35999582081","","","","234343277079363",93,"2026-12"],
+["cdad3583e522","Hostel da Dita",8,-22.37074,-46.09811,"Av. Joaquim Bento da Silva, 77","35999840918","","","dinhorosatocos@gmail.com","111448580625118",79,"2026-12"],
+["980494258a48","Zé Fit Academia",6,-22.37637,-46.09677,"AV: Sebastião Bento da silva","35998903643","","","zefitacademia@gmail.com","359214144246624",77,"2026-12"],
+["6989d1ed499a","Papa-leguas Estetica Automotiva",18,-22.3704,-46.09475,"R. Antônio Mariano da Silva","35999612676","","","","2487974274552116",80,"2026-12"],
+["29ec0588da5d","Lanchonete Porteira do Céu",0,-22.33182,-46.12844,"","35997196059","","","","102147859090174",85,"2026-12"],
+["221e73365303","Adriana Costa Advocacia",13,-22.37375,-46.09523,"R. José Tomás Cantuária, 427","35999760705","","","adv.adrianacosta@gmail.com","103942591070271",63,"2026-12"],
+["5cdfb39d2ddc","Contabilidade Itapuan",13,-22.37063,-46.09981,"Avenida José Vicente da Rosa, 200","35999188205","","","","117833844592946",73,"2026-12"],
+["9156ea657958","Bar & Restaurante do Cléo",1,-22.36393,-46.1105,"Avenida Joaquim Bento da Silva","35998341436","","","","1420943291526888",68,"2026-12"],
+["a07269e3dee9","Padaria Lanchonete e Pizzaria Recanto das Águas",2,-22.37069,-46.09874,"Avenida Joaquim Bento da Silva","35998055194","","","","1870931962958201",62,"2026-12"],
+["8ec19490ca28","Cartório de Tocos do Moji",18,-22.37122,-46.09811,"Av. Joaquim Bento da Silva, 41","3534456247","","","","302881750202073",87,"2026-12"],
+["cde7084432f4","Pastelaria Zé Bastião",0,-22.37078,-46.0981,"Av. Joaquim Bento da Silva, 77","35999840918","http://pastelariazebastiao.placeweb.site","","","610754468976520",97,"2026-12"],
+["6b9c62b36020","Enicomputer",16,-22.37057,-46.09864,"Avenida Joaquim Bento da Silva, 160","35999897290","http://www.enicomputer.com.br/","","enicomputer@gmail.com","581427018673282",65,"2026-12"],
+["e9349e6d1b9f","Supermercado Rio Minas",11,-22.37158,-46.09753,"Praça Ivo Tomaz CantuÃ¡ria, 11","3534456279","http://supermercadoriominas.placeweb.site","","rodriguespereirasergio@yahoo.com.br","937163286383066",78,"2026-12"]
+]);

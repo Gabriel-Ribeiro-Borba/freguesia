@@ -1,0 +1,23 @@
+F.receber(3132305,[
+["3e1b154c16a8","Academia Lm Center fitness",6,-17.40169,-41.67117,"Av. Beira Rio, número 18","33988987957","","","academialmcenter@hotmail.com","110667202001475",94,"2026-12"],
+["c77b11eda468","Duarte & Silva Advocacia",13,-17.40006,-41.66934,"Av. Beira Rio","33991005315","","","duarteadvogados1@outlook.com","102155388413251",92,"2026-12"],
+["e2244be1d07b","Pastelaria D Guste",0,-17.40197,-41.66906,"R. Artur Bernardes, 25","33988779486","","","pastelariadguste@gmail.com","1258080514212919",90,"2026-12"],
+["9203edfeeea6","Espaço Nobre Calçados",9,-17.40149,-41.66963,"R. Cel. Pedro Mendes, 43","33998667571","","","","385991145320530",93,"2026-12"],
+["6a107abcc530","Raquel Tanure Advocacia",13,-17.40238,-41.67042,"Praça Frei Venceslau, 09","33988180147","","","raquel.tanure@hotmail.com","854410781078330",82,"2026-12"],
+["fdbfd950a4d8","Chapa Mista CM",2,-17.40125,-41.67715,"Ramos De Oliveira","33998550992","","","","102243372024072",85,"2026-12"],
+["42762598af0d","Em Etelvina Teixeira Nery",15,-17.3953,-41.66329,"Avenida Beira Rio, S/N Centro","33987113940","","","","",77,"2026-03"],
+["7c81f411917d","Pet shop Bom p/cachorro",5,-17.39978,-41.6689,"Av Rio preto / centro","33988253231","","","","604894039872136",72,"2026-12"],
+["d6034010e371","CJ Estética Automotiva",3,-17.39856,-41.66526,"R. das Acácias, 141","33999919046","","","cjesteticaautomotivaitaipe@gmail.com","245242768677725",61,"2026-12"],
+["a5942809a7ee","Sorveteria Timoneiro Itaipé",2,-17.40197,-41.6696,"R. Artur Bernardes, 37","33999266865","","","","234680053873187",67,"2026-11"],
+["b3ff2061ec99","Recanto do tio ze",1,-17.35564,-41.69189,"corrego boa sorte","33988773328","","","","1148018921932828",67,"2026-12"],
+["3a936e9d695a","Marcella Calçados",9,-17.40096,-41.66934,"R. Cel. Pedro Mendes, 26","3335321302","http://www.instagram.com/@marcellaboutique_","","","194203251411244",100,"2026-12"],
+["c193e268cdb7","Pedra do Vale Negócios e Empreendimentos Imobiliários",14,-17.40191,-41.66995,"Tv. Pompéia, 7","3335321058","","","","1909840392563726",98,"2026-12"],
+["a375c40b4a9b","Pousada e Restaurante Neves",8,-17.4021,-41.67064,"R. Artur Bernardes, 44-50","3335321162","","","","761378354003506",91,"2026-12"],
+["4d3f80f70ae9","Supermercado Xereta",11,-17.40203,-41.66906,"R. Artur Bernardes, 31","3335321168","","","","2338292599822700",90,"2026-12"],
+["6c615b6d58b4","C Educ Inf Irmao Sol Irma Lua",15,-17.40428,-41.67204,"Rua Sao Francisco de Assis, 149","3335321147","","","","",77,"2026-03"],
+["ff5e357179fe","Supermercado Pais & Filhos",11,-17.40129,-41.66936,"","3335321124","","","","222919437856211",86,"2026-12"],
+["933aae4fa7ed","Agrovita",5,-17.40179,-41.66842,"Rua Arthur Bernardes, 14","3335321513","","","agrovitamg@hotmail.com","601421930029109",63,"2026-12"],
+["2388afc88671","Gabriel Batista Advocacia",13,-17.3994,-41.66977,"R. Profa. Francisca Matos, 81","33988522227","https://advgabrielbatista.jusbrasil.com.br/","","advgabrielbatista@gmail.com","109571450424804",93,"2026-12"],
+["d7209f40247f","Vitória Designer",10,-17.40036,-41.66667,"R. AZALEIA, 97","33998689500","https://marcenariavitoria0.wixsite.com/vitoria-designer/","","vitoriadesignar@gmail.com","107249524310301",63,"2026-12"],
+["9e02a23fc080","Sirley cabelereiro & confecções",3,-17.4167,-41.6833,"Rua Professora Íris Martins, 85","31985494949","http://www.sirleycabelereiro.com.br/","","","838740832869925",61,"2026-10"]
+]);

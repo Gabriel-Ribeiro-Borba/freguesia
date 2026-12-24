@@ -1,0 +1,20 @@
+F.receber(3100104,[
+["b132ab2f68fb","Academia 2H Fitness",6,-18.48915,-47.39909,"Av. Santos, 455","34991139607","","","academia2hfitnes@gmail.com","427964427594061",99,"2026-12"],
+["be679df3a99e","Pastelaria Quero Mais",0,-18.4896,-47.40519,"R. Dr. Calil Porto, 180","34988555651","","","","408193819313867",88,"2026-12"],
+["792b0d1d997c","BM Vidros",10,-18.47405,-47.40486,"Av. Dona Baldoina, 1090","34988536559","","","","1548090288756465",86,"2026-12"],
+["20f43fb22a4f","Hamburgueria do Xandão",0,-18.48899,-47.39962,"Av. Santos","34988095685","","","hamburgueriadoxandao@outlook.com","370120243429475",76,"2026-11"],
+["7afc360e95dd","Eletrônica Dourados",16,-18.4898,-47.40506,"R. João Pinheiro, 64","34988352436","","","","254902544919550",84,"2026-12"],
+["943d8f9b5e1b","Leda cosmeticos",9,-18.48378,-47.40383,"Av. Benedito Teodoro da Silva, 669","34988259194","","","","1614041982202219",76,"2026-12"],
+["75a7d8e23403","Farmácia Miligrama",12,-18.48167,-47.40445,"R. Tiradentes","3438471291","","","miligrama-aba@hotmail.com","323954761091595",99,"2026-12"],
+["6e32d2ba64d0","Dra Janete Odontologia",4,-18.4857,-47.40231,"Rua Ezequiel Amaral, 10","3438471751","","","","121653098178140",98,"2026-12"],
+["e0b290d8afdd","Fan Fest - Espaço para Festas e Eventos",18,-18.47885,-47.40494,"Avenida D. Baldoína, 325","3438471113","","","neireeducacao@yahoo.com","1428202067444437",87,"2026-12"],
+["62f1c811e447","Casa Borges.",2,-18.48872,-47.40454,"R. Dr. Calil Porto, 66","3438471301","","","","1038096466249832",97,"2026-12"],
+["2c79781c4a05","Supermercado e Sacolão Martins",11,-18.48884,-47.40547,"Avenida Benedito Teodoro da Silva, 177","3438471269","","","","101789592059793",95,"2026-12"],
+["3eaae4f146c0","Soares Agropecuária",5,-18.48115,-47.40444,"Av. Dona Baldoina, 73","3438471349","","","","1461610487442883",83,"2026-11"],
+["4ac0a22f3285","C Educ Inf Mun D Esmeralda Marra",15,-18.48994,-47.40029,"Rua José Esteves Borges, 241","3438471246","","","","",77,"2026-03"],
+["1c5bb6cb4c81","Apae Esc Crescer",15,-18.47157,-47.40545,"Avenida Dona Baldoina, 1315 Alto Abadiense","3438471194","","","","",77,"2026-03"],
+["7648e733e65e","Zema - Abadia dos Dourados",10,-18.48659,-47.40349,"Praça Manoel Esteves dos Santos, 50","3438471611","","","zemaabadiadosdourados@gmail.com","321904447666454",61,"2026-12"],
+["309bb597355b","Tikitita Modas",9,-18.48793,-47.40382,"","3438471276","","","","173129499538936",62,"2026-12"],
+["711d119e7fa0","Yellow Point School",15,-18.48861,-47.40468,"Rua Padre Dala Riva, 30","34988493066","http://pipinglesmontecarmelo.blogspot.com.br/","","","361466067373814",99,"2026-12"],
+["274327325816","Supermercado Antinarbe",11,-18.48529,-47.40407,"Av. Benedito Teodoro da Silva, 500","3438471370","http://supermercadoantinarbe1.placeweb.site/","","","184594995594020",81,"2026-12"]
+]);

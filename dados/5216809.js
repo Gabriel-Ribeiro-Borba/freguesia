@@ -1,0 +1,22 @@
+F.receber(5216809,[
+["a34898cf8baf","RF Negócios Imobiliários",14,-16.09766,-49.33596,"R. Manoel Olerack Chagas Leite","62985776135","","","rfilhonegocios@hotmail.com","508891249216118",92,"2026-12"],
+["10927ebb86c0","Ótica Neves",12,-16.10426,-49.33445,"Rua Lisberto José Baeto, número 95","62984695127","https://instagram.com/oticaneves","oticaneves","","374846073235708",95,"2026-12"],
+["ddb0a6262aa5","Adonai vidros",10,-16.1069,-49.3338,"Av. Firmino Viêira","62981469879","","","fabioantoniocarlosdacosta@gmail.com","103854021808053",85,"2026-12"],
+["3dd7f39a5185","Prager & Cardoso Advogados",13,-16.10317,-49.33508,"R. José Alfaiate de Lima, 270 - sala 02","62984765912","https://instagram.com/pragercardosoadv","pragercardosoadv","gfcardosoadv@gmail.com","258560834714189",84,"2026-12"],
+["825da6aeb9c7","Autoescola Dourado",15,-16.09703,-49.33652,"R. Vicente da Cunha Morães","62984063387","","","","390659784121878",93,"2026-12"],
+["e1fd54245668","Nice Burger",0,-16.09809,-49.33602,"R. Benedito Meireles, 232","62993319258","","","","696108547449895",91,"2026-12"],
+["33c85570a848","Dubai Motel",8,-16.17007,-49.33163,"GO 080","62984942090","","","","983207881741021",90,"2026-12"],
+["149c980c543b","Marcelly Malta Estetica Avancada",3,-16.09859,-49.33607,"R. Sebastião Batista Gomes, 266","62982058925","","","celly.fisio@hotmail.com","1416644155303622",78,"2026-12"],
+["4daea9a6f90f","Flor do Açaí",2,-16.10758,-49.33401,"R. Maria Maia da Silva","62995337985","http://instagram.com/doacaiflor","doacaiflor","flor.do.acai.goias@gmail.com","104780917861113",77,"2026-12"],
+["5178b9eb6216","Marcos Bastos Advogados",13,-16.10644,-49.33483,"R. Quatorze, Q. 12 - L. 04","62984524051","","","marcosbastosadvogados@gmail.com","105616501753290",76,"2026-12"],
+["d5a464c58f6e","Petrofarma",12,-16.09974,-49.34042,"Rua Adalto Borges Carlos","62985680010","","","adair.junior@msn.com","277907499049518",72,"2026-12"],
+["2405346c498c","Churrascaria e Lanchonete Galleto's",0,-16.10431,-49.33417,"R. 7, 2","62991422445","","","","235350543289828",75,"2026-12"],
+["a153d0eedf33","Ponto Com Assessoria Contábil",13,-16.10194,-49.33539,"Av - R. José Alfaiate de Lima, 280","62995423507","","","","657454084698369",71,"2026-12"],
+["0f663eaa4aa1","Lohanny 's Hair",3,-16.1063,-49.33601,"Avenida Thenyson Jubé de Oliveira","62991452485","","","","1262160883805230",68,"2026-12"],
+["227c77878001","Droga Malta",12,-16.10097,-49.33548,"R. José Alfaiate de Lima, 21","62986313773","","","","106573307561827",67,"2026-12"],
+["4f0e8390b580","Empório Suellen Lima",11,-16.10104,-49.33585,"","62992889033","","","emporiosuellenlima@yahoo.com","104785668246570",65,"2026-12"],
+["d340ee62d05f","A Eletromóveis",10,-16.09889,-49.33652,"R. Joaquim Pedro dos Santos, 294","6233346165","","","aeletromoveis@yahoo.com","1715084775459461",85,"2026-12"],
+["548f5cfe7303","Pizza Z - Petrolina de Goiás",0,-16.10705,-49.33491,"GO 080 KM 67","6233346660","","","marcopolicarpo@bol.com.br","390816547636124",84,"2026-12"],
+["36ecc4445dd4","Maia Fisio e Pilates",4,-16.09908,-49.33426,"R. Teodolino Pedro dos Santos","62985663554","http://www.equipilates.com.br/","","","393252924183388",93,"2026-12"],
+["6fc584804618","Bandeira Odontologia",4,-16.10003,-49.33608,"R. Joaquim Pedro dos Santos, 417","6233346320","http://www.bandeiraodontologia.com.br/","","contato@bandeiraodontologia.com.br","1587193964635079",93,"2026-12"]
+]);

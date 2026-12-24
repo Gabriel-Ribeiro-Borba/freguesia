@@ -1,0 +1,21 @@
+F.receber(2605152,[
+["46fa1cdfe7d9","Loja Calçados Empório Elegância",9,-8.44948,-40.76619,"R. Amâncio Araújo, 267","87988615379","","","daniela.rodrigues_adm@yahoo.com.br","1591532511133082",98,"2026-12"],
+["f85269f8a121","Rosa de Saron Odontologia",4,-8.44702,-40.766,"Rua: José Ferreira Batista, 66 B","87981278756","https://www.instagram.com/rosadesaron.odonto/","rosadesaron.odonto","rosadesaronodontologia@gmail.com","108502189005982",97,"2026-12"],
+["50971e8116ea","Mercadinho Samuel",11,-8.44763,-40.76581,"R. Francisco Henrique de Assis, 71","87996323593","","","mercadinhosamuel@outlook.com.br","845921042181583",94,"2026-12"],
+["061630535e9e","Churrascaria Nordestina",0,-8.44896,-40.76534,"R. José Clementino Rodrigues Coelho","87996550410","","","monica.smacedo@hotmail.com","928197603933903",94,"2026-12"],
+["a6ef457d5c78","Loja Sertaneja",9,-8.44972,-40.76664,"Rua Eugênio Francisco Macêdo, 178","87999820011","","","rodolfoerodrigoltda@gmail.com","1192465960847667",94,"2026-12"],
+["09c1280eda8c","Gcell assistência técnica",16,-8.44918,-40.76686,"R. Zeferino Nunes de Barros, 41","87981429281","","","gbarbosareges@gmail.com","122612195322404",89,"2026-12"],
+["c127d3acca7e","Centro Educacional Despertar - Escola Particular",15,-8.44718,-40.7683,"Rua Antônio Salustiano 90","87999399460","","","","",99,"2025-09"],
+["8609b56c58b9","Super Mendes",11,-8.44375,-40.7676,"","87999575959","https://www.instagram.com/supermercadomendes_/","supermercadomendes_","supermendes29@gmail.com","101613004865434",96,"2026-12"],
+["f3297df9161a","Cactus Burguer",0,-8.44712,-40.76666,"R. Francisco Henrique de Assis","87981283228","https://api.whatsapp.com/send","","jalexssfernandes@hotmail.com","102253751528115",84,"2026-12"],
+["dd4fda8c530c","Neofit Academia",6,-8.44623,-40.76789,"R. José Ferreira Batista, 154","87981343962","","","","108329268055719",85,"2026-12"],
+["ba63e6eb81f9","Bode Assado do Renato",0,-8.44948,-40.76621,"R. Amâncio Araújo, 231","87996560727","","","","902052189950104",81,"2026-12"],
+["5b9b5c8d8f1e","Creche Albuino Bezerra Soares",15,-8.43593,-40.76387,"Rua B, 35 Josias Elpidio Rodrigues","87981267392","","","","",77,"2026-03"],
+["000862d0a88b","Óticas Perfil",12,-8.44724,-40.76549,"R. Amâncio Araújo","87996583187","","","","210790302698341",73,"2026-12"],
+["88ce2ef8a65b","Hotel Sertão do Vale",8,-8.44391,-40.76661,"Avenida Maria Reis","8738651548","","","","165469470249799",94,"2026-12"],
+["e8c50c1b4d11","Bombonière Cavalcanti",2,-8.43744,-40.76693,"Rua Zeferino Nunes, 71","8738651518","","","","1693826364162509",89,"2026-12"],
+["e6980be3c41a","Pousada lucas",8,-8.44752,-40.76447,"R. José Ferreira Batista, 10","3532371327","","","","625169320839204",88,"2026-12"],
+["7601be1a06e0","Lunni Pizzaria",0,-8.44221,-40.76673,"Barra de Noronha","8738651650","","","","445660102186761",85,"2026-12"],
+["5df7a98aeb52","Bomboniere e Papelaria Cavalcanti",17,-8.44917,-40.76692,"","8738651518","","","","136156203810186",88,"2026-12"],
+["3b6e9fef2746","Dontomed",4,-8.4486,-40.76682,"Rua Severo Marques Rodrigues, 146","8738651524","http://www.dontomed.com.br/","","","479213578781672",83,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(5108808,[
+["01c64d22e637","Janeco Materiais de Construção",10,-10.3125,-55.40595,"Avenida Dos Migrantes - s/n Qd 16 lt 7","66984600471","","","janeco.guaranta@gmail.com","110026801302202",99,"2026-12"],
+["802d3f06d83c","Joicy Couto Centro de Beleza",3,-10.30674,-55.40448,"R. das Laranjeiras","66984675041","","","joicy_ca@hotmail.com","352402071757667",93,"2026-12"],
+["0beddd3e35bb","Funeraria Machado",18,-10.30455,-55.39873,"Avenida dos Migrantes, n1363, Centro, Nova Guarita MT","66984396506","","","fabianabarbosa1915@hotmail.com","1357993814260806",91,"2026-12"],
+["1c7bbd8b79de","Oralclin Odontologia Integrada",4,-10.30814,-55.40304,"Av. dos Migrantes","66984103069","","","","271739036617834",97,"2026-12"],
+["3f41a61e0fff","Casa do Mate MT",9,-10.31091,-55.40411,"Av. dos Migrantes, 945","66996803669","","","","100772285818356",92,"2026-12"],
+["d78593fe2ec9","Novacell Celulares",16,-10.31275,-55.40635,"Av. dos Migrantes","66996192239","","","","1489747117945848",91,"2026-12"],
+["ae479d10a201","Tropical Pizzaria E Choperia",0,-10.30455,-55.39873,"Av dos migrantes","66984396252","","","","550038242175440",80,"2026-12"],
+["a1358a5cb97f","Agroforte Agropecuária e Caça e Pesca",5,-10.31314,-55.40738,"Avenidas dos Migrantes 523","66984325016","","","agroforte-2009@hotmail.com","104754681238301",69,"2026-12"],
+["13bd12df04a6","Sagaz Academia",6,-10.31501,-55.40478,"Rua das samambaias - centro\\n\\n","66984339928","","","","363407153796861",75,"2026-12"],
+["8bb7ff9807c1","Tapetes Bella Fera",18,-10.3123,-55.40674,"Avenida dos Emigrantes, 799","66984331201","","","tapetesbellafera@hotmail.com","458131484299323",65,"2026-12"],
+["0b574a6c19f8","Márcio Moveis Planejados",10,-10.31245,-55.40669,"Rua dos Palmitos","66996340928","","","taniatonetti@hotmail.com","158489017827776",63,"2026-12"],
+["b6c03cc797ad","Gauchão Espetos",2,-10.30847,-55.40337,"Avenida dos migrantes","66984455874","","","","320221194750133",68,"2026-12"],
+["87b0d0737bd2","Hotel Guarita",8,-10.31084,-55.40529,"Av. dos Migrantes, 995","66984096487","https://www.instagram.com/hotelguaritamt/","hotelguaritamt","","108774891530747",60,"2026-12"],
+["09584cb249ab","Hotel Acacias",8,-10.3173,-55.41074,"Rod. Mt 208, Km 50","6635741260","","","","175192173170941",89,"2026-11"],
+["b31c949d6225","Panificadora Doce Mania",2,-10.317,-55.41045,"Avenida Norberto Schwantes, 511","6635741141","","","","184718568713923",89,"2026-12"],
+["823aee92bdd8","Coopernova",11,-10.31431,-55.4066,"Avenida Migrantes","6635741244","","","","454652021400542",86,"2026-12"],
+["27b911797e89","Lanchonete Ouro Verde",2,-10.31652,-55.4099,"Av. dos Migrantes, 1645-1739","6635741295","","","","869253169889546",85,"2026-10"],
+["7f65cf274b79","Teles Pires Construção e Acabamento",10,-10.31418,-55.4077,"Avenida dos migrantes, 400, Avenida dos emigrantes, 368","6635741100","","","contato@telespiresconstrucao.com.br","101705344606825",94,"2026-12"],
+["3520c2161bfc","Inova Contabilidade Ltda",13,-10.31285,-55.4069,"AVENIDA DOS MIGRANTES, 568","6635741394","http://www.inovacontabilidademt.com.br/","","inovacontabilidademt@gmail.com","839524536167031",76,"2026-10"]
+]);

@@ -1,0 +1,20 @@
+F.receber(3516804,[
+["8ace9a25f225","Casa Milaré",11,-20.79775,-50.18649,"Rua Jorge - R. José de Oliveira Marquês, 681","17996066566","","","casamilare@hotmail.com","2037791096432258",99,"2026-12"],
+["abe445d76a84","Clozet PK",9,-20.79935,-50.18771,"Rua Jorge de Oliveira Marques","17997199318","","","closetpk2020@hotmail.com","101748644956106",96,"2026-12"],
+["e54aec7ce1fe","Depósito Castilho - Materiais Para Construção",10,-20.80099,-50.18916,"R. Jorge de Oliveira, 235","17996833444","","","camanaconstrucoes@hotmail.com","563563430389329",92,"2026-12"],
+["513459c81d01","Marcinhos Barbearia",3,-20.79609,-50.19304,"Av:Sezinio Raimundo de Brito, N 1150","17997141405","","","","2046090818938241",97,"2026-12"],
+["bf163880fc77","Loja Da Chica",9,-20.79941,-50.18736,"Rua Dom Pedro II, 468","17996088839","https://api.whatsapp.com/send","","le.livieri@gmail.com","104883614454679",86,"2026-12"],
+["515f03f8521e","Espaço Beleza Maisa Brito",3,-20.79812,-50.18785,"João Pereira Dias","17997638100","","","","509259619228639",86,"2026-12"],
+["35b9c92af621","Bar Do Nego Gastão Vidigal",1,-20.79547,-50.19162,"R. Joaquim P García, 60","17997614909","","","","306463179829608",79,"2026-12"],
+["72357e8e82ff","Ki Massa Pizzaria",0,-20.79507,-50.19468,"Av. Sezinio Raimundo de Brito, 1237","17996331566","https://www.instagram.com/kimassa_gv","kimassa_gv","","102838139210610",76,"2026-12"],
+["e2c8598e633b","Gabriela Carvalho",13,-20.79683,-50.187,"R. José de Oliveira Marquês, nº: 759","17997193160","","","gabrielacarv.fernandes@gmail.com","419220215080647",66,"2026-12"],
+["f69e5f5c5aeb","Sorveteria Frutydellys",2,-20.79927,-50.18774,"R. Jorge de Oliveira, 476","17996724679","","","","147693330788113",75,"2026-12"],
+["d1b6ecd3662e","Rose semi jóias",9,-20.79988,-50.19202,"Rua Quinze de Novembro, 165","17988418007","","","isaarocha7_gv@hotmail.com","109503140686430",61,"2026-10"],
+["4f6fbdff96d7","O Mundo Kids",9,-20.79818,-50.18685,"Jorge - R. José de Oliveira Marquês, 513","17981779173","https://www.instagram.com/o.mundokids/","o.mundokids","","107744181974216",68,"2026-10"],
+["af7997438990","Binho Som",7,-20.79805,-50.19245,"R. João Alves Barreto, 25","17996242600","","","","278582515625705",61,"2026-12"],
+["ce154bed545d","Bar do Carrapixo",1,-20.79763,-50.19487,"R. Agenor P Marquesi","17997447396","","","","100368661538448",61,"2026-12"],
+["20c43e5ca811","Loja livieri esteves",9,-20.79884,-50.18765,"rua dom pedro II","1738481244","","","le.livieri@gmail.com","656660931090331",91,"2026-12"],
+["9953102e494a","Nossa Senhora Aparecida Emei",15,-20.80021,-50.18897,"Rua Antônio Milare, 466 Rua Centro","1738481146","","","","",77,"2026-03"],
+["641b19bf7b29","Silvalar Eletromóveis LTDA.",10,-20.79829,-50.18669,"Rua Dom Pedro II","1738481148","","","silvalar_eletromoveis@hotmail.com","449444121736514",66,"2026-11"],
+["16e197723e2a","Amario Cassimiro da Silva Hotel e Restaurante",8,-20.79899,-50.18738,"Rua Jorge Oliveira Marques, 512","1738481123","","","","296072577493639",72,"2026-12"]
+]);

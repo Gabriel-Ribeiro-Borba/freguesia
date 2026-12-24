@@ -1,0 +1,20 @@
+F.receber(3121407,[
+["75f8b870ba61","Espaço Mardiêh",18,-20.66029,-44.33231,"Rua Cel. Joaquim Rezende, 21","31993366869","","","mardieh@hotmail.com","1523101244423356",97,"2026-12"],
+["804d786f44ed","Grau Gastro Beer",1,-20.65746,-44.33965,"Rua Intendente Agenor Goulart, 40","31982331604","","","","111274701382354",98,"2026-12"],
+["0a22c495e4b3","Tidicell",16,-20.66046,-44.33171,"R. Cel Joaquim Resende, 32","31995328100","","","","560350571065786",92,"2026-10"],
+["794361fbea5a","Ivana Calçados e Acessórios",9,-20.65969,-44.33588,"Rua Teófilo Andrade, 121","31982542747","https://www.instagram.com/ivanacalcadoseacessorios/","ivanacalcadoseacessorios","","104349009246308",87,"2026-12"],
+["10213b4c4830","D'Guste Coxinha",0,-20.66044,-44.33255,"Rua Teófilo Andrade, 138","31999579893","","","coxinhadguste@gmail.com","368589633980577",75,"2026-12"],
+["9aec6433f2f6","Pousada da Branca",8,-20.65707,-44.34092,"Rua Passa Tempo, 210","31983142008","https://www.instagram.com/pousadabrancadesterro/","pousadabrancadesterro","","102757345473986",81,"2026-12"],
+["355500dcbd28","Loja das Variedades",10,-20.66029,-44.32973,"Rua José Augusto, 179","31988957650","","","","280483358956613",75,"2026-12"],
+["a2f53891d53b","Salão Ideal - Laede",3,-20.66151,-44.33254,"Rua Pio José Fernandes, 131","15983666122","","","laedeamalia@hotmail.com","330461503694176",64,"2026-12"],
+["9a28d704c905","O Nosso Supermercado",11,-20.65912,-44.27615,"Rua Antônio Augusto de Andrade, 80","31985433846","https://www.instagram.com/o_nosso_supermercado/","o_nosso_supermercado","onossosupermercado@gmail.com","105620134988080",62,"2026-12"],
+["e9ab4e250631","Elaine Lima Studio Pilates",6,-20.66057,-44.33231,"Rua Teófilo Andrade, 330","31984462192","","","","218021748703582",67,"2026-12"],
+["0cef17cc91c5","Pousada Rancho Fundo Espanhol & Preta",8,-20.65792,-44.33775,"Rua Antônio da Costa Resende, 41","3137363042","","","","317030698454589",94,"2026-12"],
+["6a800371f16c","Supermercado Santos RJS Ltda",11,-20.66081,-44.32987,"R. Cel Joaquim Resende, 240","3137361203","https://www.instagram.com/supermercadosantos1203/","supermercadosantos1203","armazemsantos1@hotmail.com","106919751067301",81,"2026-12"],
+["048e66fc6d5a","Apae Esc Educ Espec Pingo de Ouro",15,-20.66231,-44.33437,"Rua João Azi, 110","3137361500","","","","",77,"2026-03"],
+["452135301783","Drogaria Farma Rios",12,-20.66,-44.332,"Teofilo Andrade, 122","3137361267","","","","",77,"2026-03"],
+["98afc534f52d","TeckSound",18,-20.66559,-44.33256,"R. Sagrado Coração de Jesus, 348","31984951625","https://www.tecksound.com.br/","","contato@tecksound.com.br","108048751008430",87,"2026-12"],
+["bf4d0bc605c9","Pousada Vovó Edith",8,-20.66105,-44.32987,"caixa postal 28 zona rural","31998082335","http://WWW.POUSADAVOVOEDITH.COM.BR/","","","193874330729754",75,"2026-12"],
+["baf3978ba31b","Clínica Reinaldo Soares",4,-20.65967,-44.33783,"Rua Teófilo Andrade, 241","3137361322","http://www.clinicareinaldosoares.com.br/","","","107018288664516",98,"2026-12"],
+["da49158fd680","Supermercado Safra",11,-20.66021,-44.33424,"Rua Teófilo Andrade, 7","3137361535","http://www.supermercadosafra.com.br/","","","103771135501557",94,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(2904050,[
+["05bd9731712e","Armazém Chapada",11,-11.97346,-41.26315,"Av. Utinga","75998572325","","","armazem_chapada@outlook.com","315131705638336",95,"2026-12"],
+["a2dfbac14b55","Batista Materiais para Construção",10,-11.96875,-41.26675,"Tv. Ulisses Guimarães","71999142141","","","","170686013611086",96,"2026-12"],
+["1255ab5b032e","mercadinhoM1",11,-11.96774,-41.26526,"AREA RURAL DE BONITO","75998368100","","","","105190811461042",93,"2026-12"],
+["11bdd2134ada","Matheus Marciel Fisioterapia e Osteopatia",4,-11.96875,-41.26692,"R. das Arvores","75999164639","","","","104622845452070",91,"2026-12"],
+["0cdceb11cebc","Borracharia do Betão",7,-11.96831,-41.26515,"R. Milton Araújo","75999384126","","","","522833681060548",90,"2026-12"],
+["7db2bf5e8ed0","Macro Fitness Academia",6,-11.97297,-41.26359,"Avenida Utinga","75999035420","","","","1188569151265959",83,"2026-12"],
+["ecfc42345824","Outlet Tok Mágico",9,-11.96776,-41.26498,"Praça Benedito Mina","75998754539","","","binhaelela@hotmail.com","353081218449544",67,"2026-12"],
+["9afa6c9dcb15","Loja Algo Mais",9,-11.96651,-41.2651,"praça Benedito Mina","75999534809","","","","175917905928694",77,"2026-12"],
+["4415399e3534","Recompel Peças e Acessórios",7,-11.97049,-41.2627,"Avenida Paulo Villa N°05","75998836510","","","recompelpecas@gmail.com","133506199854107",65,"2026-12"],
+["1a3e9193b88d","Gráfica Bonito",18,-11.97007,-41.26692,"Praça Benedito Mina, 597","75997067847","","","","107526861557555",74,"2026-12"],
+["f8f064ccdb31","Big Lanches Bar e restaurante",1,-11.96942,-41.26768,"Praça Benedito Mina, 220-222","75998130967","","","","142724095912215",69,"2026-12"],
+["dedb100d3012","Marcio Douglas Studio",18,-11.97001,-41.26702,"Praça Benedito Mina","7533432514","","","impressaodigitalbonito@hotmail.com","108014702658844",94,"2026-12"],
+["cd10cea5d0ff","Óticas Farol Bonito MS",12,-11.96776,-41.26498,"Rua Pilad Rebua, 1732","6732551505","","","","367082013160652",90,"2026-12"],
+["fda8d170919c","Gráfica & Papelaria Bonito",18,-11.96647,-41.26441,"Praça Benedito Mina","7533432105","","","graficaepapelariabonito@yahoo.com.br","1708410636039175",76,"2026-12"],
+["544665379567","Centro de Educacao Infantil de Catuaba",15,-11.855,-41.30632,"Rua Pedro Soares do Nascimento, S/N Distrito de Catuaba","7530391373","","","","",77,"2026-03"],
+["1266f386b6b8","Instituto Educacional Carmen Mattos",15,-11.96143,-41.26744,"Avenida Utinga, 390 Predio Escolar. Centro","7533432037","","","","",77,"2026-10"],
+["c61356baae1c","Centro de Educacao Infantil de Bonito",15,-11.97218,-41.2629,"Avenida Paulo Villa, S/N Predio Escolar. Centro","7533432161","","","","",77,"2026-03"],
+["a6643e51ddd7","Ulca Auto Service",7,-11.97034,-41.26258,"Av. Paulo R. B. Villa 26 Centro","75999092695","http://ulcainjecaoeletronica.com.br/","","ulcainjecaoeletronica@hotmail.com","1475515852661218",94,"2026-12"],
+["e7f477c8327c","Maurício Montino Macaúbas",13,-11.96691,-41.26797,"R. Mario Barbosa Novaes, 12","75998154687","https://mauriciomontinomacaubas.blogspot.com.br/","","mauriciomontinomacaubas@gmail.com","650118381702733",93,"2026-12"],
+["0f1f20774fd8","Requinte petiscaria e pizzaria",0,-11.96909,-41.26825,"Praça Benedito Mina, 667","75999498557","https://requinte-petiscaria-pizzaria.ola.click/products","","requintepetiscariaepizzaria@gmail.com","1044291388761739",91,"2026-12"],
+["ed290d4885be","Auto Center JR",7,-11.96776,-41.26498,"Avenida Luiz Eduardo","75998323423","http://ploterfilms.blogspot.com/","","fabao_g3@hotmail.com","2045796122325610",84,"2026-12"]
+]);

@@ -1,0 +1,23 @@
+F.receber(3107604,[
+["d11d1e5f530f","Vetfarm",5,-21.01557,-46.52216,"Rua Coronel Antônio Domingos Ribeiro, 167","35998295990","","","clinicavetfarm@gmail.com","996995173730544",97,"2026-12"],
+["bff50a470b04","Plant Bem Agropecuária",10,-21.01834,-46.52023,"Avenida Goiânia, 36","35997212797","","","plantbembjp@outlook.com","1445112015618697",90,"2026-12"],
+["bafb8367747c","Espaço La Belli",3,-21.01737,-46.52133,"Rua Herculano de Lima, 114","35999631138","","","walkiriamaia.wm@gmail.com","480869131942719",87,"2026-12"],
+["931f8c64361d","Estação Burger Food",0,-21.0166,-46.52285,"","35999174726","","","florentinoifsulminas@hotmail.com","102766111107001",95,"2026-12"],
+["a5080d73f046","Consultorio Odontologico Dra. Juliana Bachiao",4,-21.0169,-46.52015,"R. Pôrto Alegre, 10","35999127065","","","julianabachiao@hotmail.com","100187724708879",78,"2026-12"],
+["ffa59f3fe0c0","Auto Eletrica N. S. Aparecida",7,-21.0184,-46.52476,"Rua Cuiabá, 36","35999342716","","","eltonluzetti@gmail.com","323287888387636",78,"2026-12"],
+["32a3db9fb444","Consultório Dra.Laira Lima",4,-21.0177,-46.5187,"R. Antônio Alves Ferreira, 330","13997392620","","","","665776059953907",82,"2026-12"],
+["c6998f3431e9","R33 Academia",6,-21.01621,-46.52259,"rua prefeito joão silva, s/n","35999111247","","","ronantmorais@gmail.com","344973862187309",70,"2026-12"],
+["0ce581537e6b","Consultorio Odontologico Dra. Sabrina Cardoso",4,-21.0163,-46.52343,"Praça Dom Inácio, 406-A Centro","35999939543","","","sabrina.rcardoso@hotmail.com","102374701855723",62,"2026-12"],
+["4069f39b3f18","Espaço Aryane Caryne",3,-21.01832,-46.52056,"Rua Nicanor Mendonça, 199","35998472516","","","","504427993262381",67,"2026-12"],
+["acd450e3659f","Advocacia Elias Ribeiro",13,-21.01679,-46.52005,"R. Belo Horizonte, 6","35997091543","","","","103315431865288",65,"2026-12"],
+["5a81aac7add4","Lava rápido Auto Nível",7,-21.01954,-46.52352,"Rua Dona Tuniquinha, 930","35997240895","","","","2048497975382145",61,"2026-12"],
+["c7a38e76d5f8","Goiano's Bar e Lanchonete",1,-21.01832,-46.52056,"Monjolinho- sentido Bom Jesus Da Penha","35998873330","","","","555797808250837",61,"2026-12"],
+["9af4e4fdf467","Eletromecânica Maia",7,-21.01687,-46.52214,"Rua Prefeito João Silva, 124","3535631236","","","mecanicamaia@yahoo.com.br","179308778936680",74,"2026-12"],
+["0665f7908d77","Terra Brasilis Construtora e Comércio Ltda.",10,-21.01834,-46.52051,"Casa da Construção, Avenida Goiânia, 569","3534480466","","","tbrasilis@yahoo.com.br","935006356568501",70,"2026-12"],
+["f66bf5e099f6","Açougue e Mercearia Bom Jesus",11,-21.01865,-46.52121,"R. Pôrto Alegre","3535631437","","","","276733829625167",78,"2026-12"],
+["2e0d6ec5ee8b","Farmácia de Minas Bom Jesus da Penha",12,-21.01636,-46.52345,"Rua Acre, 80","3535631075","","","","",77,"2026-03"],
+["5da8dd6cccd3","Loja Vanderlei",9,-21.01552,-46.52098,"R. Cel Antônio Domingos Ribeiro, 200","3535631298","https://www.instagram.com/lojavanderlei/","lojavanderlei","","159865931083925",67,"2026-12"],
+["c858495f26ed","Comercial Negrão",11,-21.0157,-46.52124,"Rua Cel Antônio Domingos Ribeiro, 355","3535631225","","","","294712164282916",62,"2026-12"],
+["2d14a22878e5","Consultório Odontológico Dra. Letícia Souza",4,-21.01993,-46.51764,"Av. Goiânia, 569B - Sl 03","35998840078","https://contate.me/consultorioodontolgico-draleticiasouza","","dra.leticiamsouza@gmail.com","107438762312350",98,"2026-12"],
+["d7caf258a9c6","Rex Cafés do Brasil",2,-21.01453,-46.51985,"R. Belo Horizonte, 254","35999011247","http://www.caferex.com.br/","","rexcafe@outlook.com","106491801250841",98,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(5108956,[
+["f1188daf34b3","Raffa's Barbearia",3,-9.97731,-57.46775,"Av. Mato Grosso, 21","66984008717","","","railsoncosta1@outlook.com","175122559771400",97,"2026-12"],
+["96607dd61c69","Basilar Tintas",10,-9.9771,-57.46839,"Av. José Joaquim Vieira, 61","66984138903","http://wa.me/5566984138903","","basilar.nmv@gmail.com.br","110008874972535",95,"2026-12"],
+["76b157ab4856","Cimatel Materiais de Construção",10,-9.97778,-57.46761,"Av. Mato Grosso","66984522704","","","","101080505424957",97,"2026-12"],
+["e3a76a5c41c0","Pesque Pague Bom Sossego",0,-9.97392,-57.46875,"Rua Paulo Watanuki, 8","66984642388","https://www.instagram.com/pesque_pague_bom_sossego/","pesque_pague_bom_sossego","pesqueepague_bomsossego26@hotmail.com","107334049094804",87,"2026-12"],
+["d0a241bd2a3e","Tá na Mão Patrão-Serviços de Jardinagem e serviços gerais",1,-9.97774,-57.46769,"Rua Caminho do Sol","66984206431","","","fabianaconvenienciacimatel@hotmail.com","103129204437496",86,"2026-12"],
+["4ea70d8e1576","Prensar Mangueiras Hidráulicas e Parafusos",10,-9.97469,-57.46868,"Avenida Mato Grosso, 12","66984218964","","","prensarmangueiraseparafusos@outlook.com","110641834602114",83,"2026-12"],
+["341ff24ea1cb","Fit Boing Academia",6,-9.97625,-57.47203,"Avenida Genésio Alves Fonseca, 48","66981062710","","","","903392426199505",85,"2026-12"],
+["24cbb79349c3","Sorveteria do Orlando",2,-9.97758,-57.46799,"Av. Mato Grosso, n° 28","66981112467","","","","461721567512908",71,"2026-12"],
+["5c5a1f94fb1e","Restaurante Estradeiro",0,-9.97428,-57.45138,"Rodovia MT-208, S/N","66984252732","","","","235567776303863",61,"2026-12"],
+["a4bd4d14767f","Liderança Supermercados",11,-9.97532,-57.46804,"Nova Monte Verde, Mato Grosso, 36","6635971152","","","","107270900943253",85,"2026-12"],
+["14e7c1167ea8","Restaurante e Churrascaria Estradeiro Ltda",0,-9.9735,-57.45412,"MT-208","6635971039","","","","265746524064160",70,"2026-12"],
+["d4c8aeb86bd7","Clínica Odontológica Marília",4,-9.98501,-57.46618,"Avenida Mato Grosso, S/N","6635971293","","","","1717211295220719",60,"2026-12"],
+["70223da7e000","Mecânica e Posto de Mola Daniel",7,-9.97346,-57.47372,"Rua Paulo Watanuki, 11","66981296496","http://youtube.com/@danielsantosmar","","daniel_nmv@hotmail.com","340903539110721",94,"2026-12"],
+["defe9649b338","Pousada Röhsler",8,-9.97933,-57.46582,"Rua Virgo,230","35999566702","http://www.rohsler.com.br/","","pousadarohslermv@gmail.com","108681010901502",92,"2026-10"],
+["9c6cb3abaff0","Vania Camargo - Hair & Style",3,-9.97687,-57.46738,"Avenida Caceres","66984354312","http://www.vaniacamargo.com.br/","","","1082239828493705",65,"2026-12"],
+["47343404256e","Restaurante e Churrascaria Piovesan",0,-9.97356,-57.46549,"Rodovia MT-208 Km 160 31-A Setor Industrial","6635971730","http://restaurantepiovesan1.placeweb.site","","","1682554545316402",94,"2026-12"],
+["0077045a7342","minerim motos",7,-9.97625,-57.47209,"Avenida Genésio Alves Fonseca, 46","6635971763","https://minerimmotos.wixsite.com/website/loja","","mineirinhogilmar@hotmail.com","512174885535915",69,"2026-12"],
+["48d314595380","Palace Hotel Villa Bella",8,-9.97443,-57.46616,"","6635971119","http://villabellapalacehotel1.placeweb.site","","","312304252256198",74,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(4106456,[
+["a7d9738d332f","Godines Lanches",0,-26.22585,-52.03186,"Avenida Araucária","46984215803","","","x.game_lanches@hotmail.com","625776611142709",96,"2026-12"],
+["563d3290f173","Francana Auto Center",7,-26.22501,-52.02889,"Rua josé salvador","46984111105","","","francanatratorpecas@hotmail.com","750496078381703",93,"2026-12"],
+["bb312aa4e237","L & M Duarte",2,-26.22664,-52.02835,"Rua Manoel Augusto de Souza Farias, 2336","46984129336","https://wa.me/message/76QVCH2NC7YQC1","","duarte_alafin@hotmail.com","1385092175108082",93,"2026-12"],
+["454041d66b3d","Panificadora Sonho Real",2,-26.22773,-52.03148,"Av. Araucária, 129-289","46984196096","","","","2176059659178637",97,"2026-12"],
+["1d1977c642c9","Tainara Barbieri Odontologia",4,-26.22585,-52.03075,"R. Afonso de Almeida Rocha, 2096","46984084028","https://linktr.ee/tainarabarbieriodonto","","","108730508767531",96,"2026-12"],
+["65df96afec9e","Restaurante e Lanchonete Big Lanches",0,-26.22497,-52.02888,"rua José Salvador","46999820430","","","","482153275307418",80,"2026-12"],
+["02ad63173807","Pastelaria Pastelândia",0,-26.23669,-52.0275,"av araucária","46984145141","","","","1464876653584099",79,"2026-12"],
+["a15d640191ee","Agro Pizza - Coronel D.Soares",0,-26.22766,-52.03147,"Coronel Domingos Soares, PR, Brasil","46999166290","","","sidyanerocha16@gmail.com","103197101313723",65,"2026-12"],
+["7912ef358fc5","KND Confecções",9,-26.22776,-52.03543,"Rua Manoel de Agostinho Souza Farias","46984114878","","","","1112888585405436",74,"2026-12"],
+["c671da4480ef","Flora Verde",10,-26.23162,-52.03263,"Avenida Augusto Lucidoro Ferreira","46999815561","","","floraverdeplantasornamentais@gmail.com","115898351096556",63,"2026-12"],
+["09b485740a2d","Machado Gastrobar",1,-26.22869,-52.02988,"R. Ver. José Maria Belles Da Silveira, 2572","46988244723","","","","190526644135622",69,"2026-12"],
+["aaeeee66fdf3","Academia Ritmo e Saude",6,-26.22848,-52.03027,"","46984138730","https://instagram.com/ritmoesaude_academia","ritmoesaude_academia","rogerio.rogerio.correa@gmail.com","1559458480834283",61,"2026-12"],
+["da99cc6e3fd0","São Jorge Lanches",0,-26.22501,-52.02889,"","46999185454","","","","559677974521938",61,"2026-12"],
+["8459c02c8309","Consultório Odontológico Dr. Leonardo Alberto Bringhentti",4,-26.22266,-52.03073,"Rua José Maria Belles da Silveira , 3302","4632541224","","","bringhenttiodontologia@hotmail.com","345417852733786",98,"2026-10"],
+["8dba30749e51","Restaurante E Churrascaria Todescatto",0,-26.22329,-52.03089,"Avenida Araucária, S/N","4632541124","","","","405674826271419",93,"2026-11"],
+["329680868bc1","Luchese Consultório Odontológico",4,-26.22531,-52.03016,"Rua Vereador José Maria Belles Silveira","4632541321","","","","1581458491865660",91,"2026-12"],
+["74b8de8927f6","Pequeno Polegar CME I",15,-26.26293,-51.90831,"Serraria Zugmann","4632549004","","","","",77,"2026-03"],
+["33435cb15a61","Conselho Tutelar de Cel. Domingos Soares-PR",13,-26.23254,-52.02856,"Rua José Belle da Silveira","4632541235","","","conselhotutelarcds@hotmail.com","100649625411820",64,"2026-12"]
+]);

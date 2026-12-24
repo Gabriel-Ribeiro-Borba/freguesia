@@ -1,0 +1,20 @@
+F.receber(3122702,[
+["5abe49ccdad9","bran.quinhamodas",11,-20.15953,-42.96665,"Praça Presidente Vargas, 42","31983235027","","","brancac901@gmail.com","117184531374858",97,"2026-12"],
+["000d62c4ce3f","LÚ Presentes e Papelaria",17,-20.1609,-42.96589,"Rua Alfeu Nunes Cordeiro","31998449054","","","lupresentesepapelaria@gmail.com","367297756705469",90,"2026-12"],
+["e3e349e92a66","Edis Bar & Grill",1,-20.16376,-42.9679,"R. Carlos Nunes Cordeiro, 96","31997412686","","","","1988056511471517",99,"2026-12"],
+["8657aef8a41b","Agrobeer Dom Silvério",11,-20.16249,-42.96231,"Rua Nossa Senhora da Saúde, 444","31990873281","","","agrobeerdomsilverio@gmail.com","267604466437358",88,"2026-12"],
+["59f346ab2ddc","Instituto de Beleza Bruna Magalhães",3,-20.16318,-42.96671,"R. José Reis Cotta, 108","31984039699","","","","364387523743789",95,"2026-12"],
+["dd583914b08a","Resenha bar'Ds",1,-20.16039,-42.96595,"Rua do Rosário, 214","31982853082","https://www.instagram.com/invites/contact/","invites","resenha815@gmail.com","100576326363801",68,"2026-12"],
+["753294cc9e44","Sorveteria E Lanchonete Ismare",2,-20.16291,-42.96614,"R. da Usina, 33","31983179150","","","","112432260432739",75,"2026-12"],
+["9be3dde7bd20","Bar Do Rones",2,-20.17263,-42.97074,"R. Honório J da Silva","31983023705","","","","114344793751946",63,"2026-12"],
+["cd356e833ddc","Bar Do Camilo",1,-20.16273,-42.96533,"","31983487865","","","","102282892472082",70,"2026-12"],
+["71b7e2114e26","Hotel Bar e Restaurante Casa Blanca",0,-20.16257,-42.96331,"Rua Ns da Saudade, 406","3138571396","","","jussaralima.ju@hotmail.com","797934410232986",97,"2026-12"],
+["c4a48dca19ed","CFC Jurandir Dom Silvério",15,-20.16566,-42.96812,"Rua Santos Tossige, 26","3138571919","","","arianecfcjurandir@hotmail.com","1007970209404956",93,"2026-12"],
+["c6449cec871c","Conectcell Dom Silvério",16,-20.16314,-42.96624,"Nossa Senhora da Saúde, 12","3137560067","","","conectcelldomsilverio@gmail.com","551706775009175",91,"2026-12"],
+["7cd66f378798","Supermercado Saudense",11,-20.1597,-42.96221,"Rua Joaquim R. Ferreira","3138571372","","","","1544714072218842",93,"2026-12"],
+["cc2096d44d09","C Mun Educ Inf Lapis de Cor",15,-20.16004,-42.97017,"Rua José Nunes Cordeiro, 279 Parque de Exposicoes. Centro","3138571227","","","","",77,"2026-03"],
+["2f50d90c957b","Ferramentas São Romão",10,-20.15913,-42.97192,"Rua Manoel Carvalho Mol, 71","3138571108","","","saoromao@saoromao.com.br","164882640276512",76,"2026-12"],
+["9e5eae2a23c5","Bothânico Cosméticos",9,-20.16232,-42.96298,"R. Nossa Sra. da Saúde, 348","3138571579","http://www.bothanicocosmeticos.com.br/","","falecom@bothanicohair.com.br","164855020275640",85,"2026-12"],
+["8033e4884434","Hotel Nossa Senhora da Saúde",8,-20.1622,-42.96296,"Rua NS da Saúde, 375","3138571211","http://hotelnossasenhoradasaude1.placeweb.site","","","1737274306518499",85,"2026-12"],
+["7befbc800d3f","Apiários Casagrande",11,-20.17858,-42.97084,"Sítio Casagrande","3138571499","http://www.apiarioscasagrande.com.br/","","vendas@apiarioscasagrande.com.br","466823363734082",70,"2026-12"]
+]);

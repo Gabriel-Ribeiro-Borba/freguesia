@@ -1,0 +1,22 @@
+F.receber(3165578,[
+["c728fc6fb38d","Academia pública ao ar livre",6,-22.58602,-46.18113,"R. Fermínio Elías, s/n","35997240461","","","academia_v@yahoo.com","279495502465669",98,"2026-12"],
+["07d388e2c2e0","Show Car Centro Automotivo",7,-22.58483,-46.17453,"","35999578384","","","danielautopecas.sa@gmail.com","582361758519114",96,"2026-12"],
+["d1db3eaf4ed5","Agropecuária Alto da Serra Senador Amaral",5,-22.58627,-46.17521,"R. João Silvério, 116","35999667522","","","","476234646090489",91,"2026-12"],
+["596a583e5237","Studio de Pilates Viva Forma",6,-22.58656,-46.1768,"Rua José F. Moreira, 29","35999923643","","","","822569011233000",87,"2026-12"],
+["5b47ef79b0ac","Pequeno Luxo",9,-22.58603,-46.17716,"R. Fermínio Elías","35999295265","","","pequenoluxomodas@gmail.com","1144904858872415",76,"2026-12"],
+["9deefc62536f","Clínica Médica Vitalle",4,-22.58655,-46.17645,"R. Ver. João Borges, 35","35997367159","","","","692204267318515",77,"2026-12"],
+["533aaff6e2d5","Deluxe Store S.A",9,-22.58734,-46.17636,"R. João Silvério, 41","35999494650","","","dayelise2010@yahoo.com.br","315794298975377",65,"2026-12"],
+["9e891a507a7a","Loja da Vilma",17,-22.58674,-46.17661,"Rua Vereador Joao Borges, 35","35998034412","","","","1354493277937537",74,"2026-12"],
+["b483e72d5556","Educativa Senador",15,-22.58652,-46.17653,"R. Ver. João Borges, 35","35999040452","","","","1938563796418717",73,"2026-12"],
+["af47d7f99033","Centro Automotivo Senador Amaral",7,-22.58709,-46.17606,"Rod. José Nilton de Almeida, Km 3,5","11975275808","https://www.instagram.com/centroautomotivo_senadoramaral/","centroautomotivo_senadoramaral","","115283941485245",72,"2026-12"],
+["b393fb26560a","Espaço Lu Ferraz",3,-22.58549,-46.17437,"Senador Amaral, MG, Brasil","11996912015","","","luferraz1974@gmail.com","104422265037337",61,"2026-12"],
+["02f96eba9776","Padaria Rezende",2,-22.58549,-46.17437,"Rua Itagira Brasil, 108, Senador Amaral - MG, 37615-000, Brasil","35997215576","","","","402869800051347",67,"2026-12"],
+["e5058f76cb67","Pontes Beer",1,-22.53433,-46.23853,"","35997244527","","","","100735455395574",67,"2026-12"],
+["28be172f6ee6","Coffee Break Senador Amaral",2,-22.58684,-46.17577,"Rua João Silvério, 36","3534371126","","","coffeebreaksenadoramaral@hotmail.com","291011997653110",90,"2026-12"],
+["3cd7f216e4b2","Drogaria Vida Bella",12,-22.58686,-46.17641,"Praça Zeca Borges","3534371207","http://www.instagram.com/drogariavidabella2","drogariavidabella2","","113719951354795",81,"2026-12"],
+["a0b4be4a8d4e","Planalto Flores",17,-22.59502,-46.18109,"","3534371135","","","","190498917716266",64,"2026-12"],
+["d20d79f800cb","Cantina Pizza Bar",0,-22.58773,-46.17645,"Rua José Mestre, 6","35999343552","http://cantinapizzabar.weebly.com/index.html","","cantinapb@hotmail.com","128662567275218",99,"2026-12"],
+["f5ecb2b67633","Pousada e Pesqueiro do Caneca",6,-22.58549,-46.17416,"Bairro Três Saltos","35998334450","http://pesqueirodocaneca.weebly.com/","","pesqueirodocaneca@gmail.com","1396211240633678",97,"2026-12"],
+["d4fde5fd638b","Frutas e Legumes Ponto Certo",11,-22.58766,-46.17965,"Rua Juca Borges, 197","35999252318","http://www.hotmail.com/","","pontocerto24@hotmail.com","1538342933092836",87,"2026-12"],
+["20b2115b8d6c","Unica Flores",17,-22.58622,-46.1833,"Rod. Munhoz > Sen. Amaral km 26","35999713987","http://www.unicaflores.com/","","","127064381277273",96,"2026-12"]
+]);

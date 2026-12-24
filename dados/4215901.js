@@ -1,0 +1,21 @@
+F.receber(4215901,[
+["1fdaf29a4bba","Carvalho oficina mecânica",7,-27.89276,-48.93364,"R. 16 de Junho, 184","48996272812","","","igorcarvalho64@gmail.com","169391270417369",98,"2026-12"],
+["587a0d3773c0","Essen Haus",0,-27.89965,-48.92959,"Av. Vinte e Nove de Dezembro, 655","48998602006","","","cirley.hawer@yahoo.com.br","522364571268755",95,"2026-11"],
+["5fc2264b5200","Restaurante & Lanchonete da Lilika",0,-27.90174,-48.92995,"Av. Vinte e Nove de Dezembro, 373","48998001261","","","","109028167311015",98,"2026-12"],
+["af7b76d9a843","Bar e Restaurante Recanto das Pedras",0,-28.00713,-48.88683,"Rio do Poncho","48998607925","","","","1423378337910503",95,"2026-12"],
+["c3c8c0587ca0","Cabana Vale Das Nascentes",8,-27.97476,-48.93195,"Estrada Geral Santo Antônio","48996308849","","","","100915512747854",92,"2026-12"],
+["29bb05437ca8","Beira Rio Bar",1,-28.01288,-48.9044,"estrada geral (Rio do poncho centro )","48998218299","","","","1924706034257911",90,"2026-12"],
+["70f5112b1ac9","Dra. Débora Hawerroth - Consultório Odontológico",4,-27.89826,-48.92902,"Avenida Vinte e Nove de Dezembro, 830","48998305556","","","dbrahawerroth@hotmail.com","262498257622023",68,"2026-12"],
+["5e258aa74ba6","Sítio Rancho do Macuco",8,-28.00528,-48.86789,"Estrada Geral do Rio do Poncho","48996600110","","","","",77,"2025-03"],
+["7df380db3e55","Il Lago Verde",0,-27.90173,-48.93,"Estrada geral","48996823892","","","","151763484678050",63,"2026-12"],
+["d789fcba4085","Pão de Milho Hawerroth",2,-27.90319,-48.92899,"R. Francisco Haweroth, 108","48996875358","","","","279314599242839",63,"2026-12"],
+["08bd12576b67","Panificadora e Cafeteria Dutra",2,-27.89781,-48.92901,"Av. 29 de Dezembro","4832520821","https://instagram.com/panificadoradutra","panificadoradutra","panificadoradutra@hotmail.com","525014684553091",99,"2026-12"],
+["5bdbc75136bd","Panificadora Vó Zita",2,-27.89602,-48.92939,"Av. Vinte e Nove de Dezembro, 1076-1120","4832520025","","","veto.cebola@gmail.com","337473513313823",96,"2026-12"],
+["7d0ce20f3233","Madeireira Gregório",10,-27.89915,-48.92751,"Rua Desportistas, 229","4832520101","","","","281326692321670",97,"2026-12"],
+["1277432e2e6b","Isa Salão & Acessórios",3,-27.89587,-48.9295,"Avenida 29 de Dezembro","4832520300","","","","223814641691417",90,"2026-12"],
+["1ad75030e2e5","Gyselly Modas",9,-27.90296,-48.93005,"Av. Vinte e Nove de Dezembro","4832520219","","","","187139834999383",86,"2026-12"],
+["2588ad6c2d92","Central de Abastecimento Farmaceutico Sb",12,-27.90011,-48.9292,"Rua Clemente Lehmkuhl, 42","4832520064","","","","",77,"2026-03"],
+["85c5e288e3a0","Famat Materiais de Construão Moveis e Eletro",10,-27.90351,-48.93035,"Av 29 de Dezembro","4832520131","","","","1400179933557749",75,"2026-12"],
+["21f41574f5e7","Mercado Buss",11,-27.89611,-48.92955,"Av. Vinte e Nove de Dezembro, 1069","4832520058","","","","187597418295998",65,"2026-12"],
+["b3a9a3eba8d3","Pousada Alto Do Capivari",8,-27.89661,-48.93058,"Canto do Sell, Alto Capivari. São Bonifácio, SC.","48996789668","http://pousadaaltodocapivari.com.br/","","pousadaaltodocapivari@gmail.com","1878735309075838",90,"2026-12"]
+]);

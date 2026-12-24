@@ -1,0 +1,21 @@
+F.receber(3502309,[
+["723d45c7cf18","Ótica Criativa",12,-22.78926,-48.12813,"Av. Juscelino Kubschek, 322","19999955609","","","oticacriativa2020@hotmail.com","109859917203221",94,"2026-12"],
+["cba759d3207a","Restaurante Chico da Costela",0,-22.7857,-48.12657,"Av. Paulo Conceição Cunha, 400","14997020755","","","","109483347087082",99,"2026-12"],
+["d25d1dd6cf67","Lava Rápido Do Marquinho",7,-22.78778,-48.13001,"Rua Maria Izabel Gonçalves, 324","14998030378","","","","1706575092979382",91,"2026-12"],
+["98ba0cb9c6ac","Alimp Produtos de Limpeza e Utilidades Domésticas",10,-22.78875,-48.13234,"R. Conceição Emílio de Oliveira, 22","14998360131","","","","164790827512433",83,"2026-12"],
+["76ae3f4dfbc1","ADEGA DVS",11,-22.78948,-48.13065,"Rua Joaquim Antônio Franco","14997009446","","","davi.saantosz157@gmail.com","102642598515816",71,"2026-11"],
+["f4b4d4ee6d2d","Mercado e Padaria São Sebastião",2,-22.79504,-48.1292,"R. Antonio Mariano Rumim, 117","14996384642","","","","1567419463477675",79,"2026-12"],
+["102a24fe9153","Restaurante da Silvana",0,-22.79027,-48.12613,"R. Valentim do Amaral, 301","14996237841","","","","1414124675534749",78,"2026-12"],
+["ce4e5d4c9f0d","Pepi Materiais De Construção",10,-22.93897,-48.16397,"R. José Zacarias, 107","14998219890","","","","1785713921459634",78,"2026-12"],
+["00b7cccfca91","Vidraçaria Nossa Senhora das Graças",10,-22.79307,-48.12978,"Alameda dos Cravos, 35","14998662757","","","muramarconato23@gmail.com","1703486119869679",65,"2026-12"],
+["915bc1ff7007","GS Bikes",7,-22.78894,-48.13401,"R. Vice Pref. Guilherme Terni, 484","14996747100","","","alessandrolcampos@hotmail.com","103667985250976",60,"2026-12"],
+["78d87b038ee2","Rei da Construção Materiais Para Construção",10,-22.78807,-48.12799,"Avenida Juscelino Kubitschek De Oliveira, 205","1438841550","","","reydaconstrucao@gmail.com","900870873256682",96,"2026-12"],
+["66b64bf9a411","Supermercado Santa Barbara",11,-22.78862,-48.13556,"R. Maria Isabel Gonçalves, 411","1438841227","","","","644827126133099",99,"2026-12"],
+["c68b81e98653","JSM Informática e Cia",16,-22.78971,-48.12674,"R. Prudente de Moraes","1438841107","","","jsmlananhembi@hotmail.com","240946349276150",86,"2026-12"],
+["648000aa7c42","Shopping Rural",5,-22.78857,-48.13533,"Rua Maria Izabel Gonçalves, 26","1438841579","","","calcidoni02@gmail.com","1662323020706649",77,"2026-12"],
+["361de7bc2e4b","Emei Alaide Antônio de Paula",15,-22.79336,-48.12953,"Rua Dom Silvio Maria Dario, 126 Jardim Nova Anhembi an 112hembi","1438841237","","","","",77,"2026-03"],
+["a9788b80326b","Picapau Amarelo Emei",15,-22.78893,-48.13751,"Rua José Jailton dos Santos, 160 Morada do Sol an 046hembi","1438841172","","","","",77,"2026-03"],
+["5e2ab76e1275","Torres Pizzaria",0,-22.78639,-48.13042,"Rua Olinda Franco Marcelino, 118","1438841151","","","","451876188252340",71,"2026-11"],
+["e9b795158308","DHL Eletrônicos",16,-22.7891,-48.1282,"Rua Juscelino K. de Oliveira, 332","14997788900","https://dhleletronicos.com/","","hodinesia@gmail.com","100272615981751",89,"2026-12"],
+["f2335f285f47","Recanto das Garças Anhembi",8,-22.78053,-48.13626,"","19998884001","http://www.airbnb.com/h/sitiorecantodasgarcas","","recantodasgarcasanhembi@gmail.com","147292098476564",71,"2026-12"]
+]);

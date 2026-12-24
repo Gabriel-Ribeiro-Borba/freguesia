@@ -1,0 +1,21 @@
+F.receber(2305332,[
+["50af543e02a1","Clínica Dra Wytalla Maia",4,-4.97627,-38.63778,"Rua José Paulo Rabelo, 1673","88992981095","","","wytalla@hotmail.com","545322238996073",99,"2026-12"],
+["fc16bd573fb1","Pet Shop Cachorro Feliz",5,-4.97006,-38.63728,"R. Francisco Alfredo do Nascimento, 1896","88994081715","","","gestoribicuintinga2011@hotmail.com","524109061106490",97,"2026-12"],
+["ab0ed4c7e1d8","Barbearia Ventura",3,-4.97405,-38.63758,"R. José Felipe, 1116","88993164344","","","edfisicadiegoventura@gmail.com","317440968729631",95,"2026-12"],
+["cf3f32996d7b","Consultório Dr. Thiago Aguiar",4,-4.97476,-38.63792,"R. José Damasceno, 1726","88992503225","","","thiagobezerr4@gmail.com","100544131755908",90,"2026-12"],
+["c19646162352","Casa da miudeza",3,-4.97499,-38.63758,"Rua José Rodrigues, 52","88992801015","","","wellingtondequeiroz@gmail.com","2108130249409237",86,"2026-12"],
+["07bf189e78b5","Açaí Dona Eunice",2,-4.97405,-38.63725,"R. Cap. Manoel Antônio, 2318","88992303830","http://instagram.com/acai_donaeunice/","acai_donaeunice","","110247080701778",90,"2026-12"],
+["48164ba50281","Cleuda Maia - Espaço de Beleza",3,-4.97483,-38.63587,"Rua José Damasceno, 1490","85997471740","","","","1360441950646147",85,"2026-12"],
+["4b5eea7f86b0","Auto Peças Santana",7,-4.9754,-38.63646,"Rua João Duarte, 2222","88993697973","","","atpecassantana@gmail.com","111976725278450",74,"2026-12"],
+["944b25048489","Escolinha Arca de Noe",15,-4.96261,-38.52694,"Rua José Gomes dos Santos, 495 Canindezinho","88993378809","","","","",77,"2026-03"],
+["299fb02c917e","Instituto de Educacao Infantil Areia Branca",15,-4.96318,-38.63834,"Fazenda Cajueiro, S/N Populares","88993094426","","","","",77,"2026-03"],
+["306cb57a83fe","Pequeno Aprendiz Educandario",15,-4.97891,-38.63891,"Rua José Enaldo Maia, 341","88992629663","","","","",77,"2026-03"],
+["0a853396b1e7","Salão Charme e Beleza",3,-4.9647,-38.6362,"Rua José Enaldo","88992840010","","","","385360605131832",75,"2026-12"],
+["6fd7ff7c1cf4","Construkar ltda",10,-4.97549,-38.63731,"R. Cap. Manoel Antônio, 2420","88994560910","","","tcaconstrucoes@hotmail.com","103828165489557",62,"2026-12"],
+["831c0423ea40","Consultorio Dr. Madson Fernandes",4,-4.97469,-38.63728,"Rua Capitão Manoel Antônio, 2496","88993340138","","","","469027030132052",72,"2026-12"],
+["128aedfe51f1","Rota do Ac ai' - Ibicuitinga",0,-4.97327,-38.63729,"R. Cap. Manoel Antônio","88994958490","","","","1366975703391551",71,"2026-12"],
+["01386d9b3d76","Iby Motos",7,-4.97604,-38.63797,"Rua Samuel Ferreira Nobre, 2347","88994612847","","","","120660759774994",67,"2026-12"],
+["9caf490530d8","Barber Ismaell 1683",3,-4.97474,-38.63651,"Rua José Damasceno, 1683","88994782704","","","","342847793036509",65,"2026-12"],
+["3fb7dafd415c","Lena Confeccoes e Variacoes",9,-4.97304,-38.63713,"R. Cap. Manoel Antônio, 2231","88992824003","","","","105714187596589",63,"2026-12"],
+["def321bcdb68","Recanto Das Mangueiras",8,-4.97953,-38.63901,"R. Edval Maia","8834251143","","","","447528922029500",95,"2026-12"]
+]);

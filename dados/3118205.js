@@ -1,0 +1,22 @@
+F.receber(3118205,[
+["fa0effe8a9b3","Informática Líder",16,-19.93695,-47.54531,"Rua Zequinha de Araújo n 20A","34988615347","https://linktr.ee/info_lider","","fredericocanassavalente@gmail.com","542174282495392",94,"2026-12"],
+["a984b110978c","Infotec Conquista",16,-19.93896,-47.54499,"Rua Coronel Maia, 48","34997137371","","","","229075947195923",94,"2026-12"],
+["1c489d0e3c28","Panificadora e Sorveteria Bisinoto",2,-19.93931,-47.54553,"Av. Tônico Martins, 138","34984456582","","","","363282397139284",93,"2026-12"],
+["bd4c830e490b","Toda Bella Store",9,-19.93924,-47.54385,"R. Dr. Furiat, 288","34988223233","","","todabellastoreoficial@gmail.com","2530268537199079",82,"2026-12"],
+["dd1da684ed19","Anjos de Patas Clinica Veterinaria",5,-19.93544,-47.54517,"Rua Major Euribiades Franca, 131","34988292407","","","clinicanjosdepatas@gmail.com","1441467392836222",80,"2026-12"],
+["949a70ab2ff5","Pizzaria e Lanchonete do Galego",0,-19.93501,-47.54539,"R. Cap. Domingos Viléla, 101","34988522684","","","","630128157144630",86,"2026-12"],
+["89f35d7939a8","Mayara Faria Bizinoto Advocacia e Consultoria Jurídica",13,-19.93612,-47.54211,"Av. Pres. Antônio Carlos, 81","34988390350","","","","100515905089711",73,"2026-12"],
+["7e3d34cbf261","Dra. Vanessa Zago Bisinoto",4,-19.93766,-47.54354,"Rua Coronel Maia, 40","34997263732","","","dravanessa@gmail.com","946187502437249",61,"2026-12"],
+["d1693ab818fd","Fina Roma Maison",9,-19.93255,-47.54326,"Rua Miguel Borges, 98","34988959123","","","","187858868454313",67,"2026-12"],
+["b3506e51b853","Condominio Aguas da Ribalta",14,-19.93896,-47.5438,"Kd Estrada Delta-conquista Km S/N S N Km 1","34999963008","","","","152046898761354",65,"2026-12"],
+["767c0f64ddaf","Villa Calçados",9,-19.93044,-47.54312,"Rua Miguel Borges, 115","34999285750","","","","115642583898426",65,"2026-12"],
+["55d87614e1a7","Panificadora Sabor de Conquista",2,-19.93496,-47.54559,"Rua Domingos Vilela, 114","3433531162","","","panificadorasaborconquista@gmail.com","1498491490417043",96,"2026-12"],
+["8352c41d0538","Odontocon",4,-19.94066,-47.5437,"Av. José Mendonça, 1190","3433531819","","","odonto.con@outlook.com","335710133525900",90,"2026-10"],
+["caa613760319","Mila Presentes",9,-19.93829,-47.53955,"Rua: Dr Furiti, 02","3433531292","","","milapresentesefestas@gmail.com","476804065832422",76,"2026-12"],
+["aea049404761","Pem Sao Domingos",15,-19.93347,-47.54257,"Avenida José Mendonca, 1262 Jardim Jatoba","3433531523","","","","",77,"2026-03"],
+["4349f7bfb6df","Rede Farmácia de Minas Unidade Conquista",12,-19.93448,-47.54304,"Rua Francisco Barra, 209","3433532135","","","","",77,"2026-03"],
+["219b869d269e","Pousada Novo Alvorecer",8,-19.86716,-47.55072,"Estr. de Sta. Maria","3433531574","","","","393876960985080",75,"2026-12"],
+["9965763e97fe","Hosanah Presentes",17,-19.93905,-47.54515,"Rua Dr Furiati, 110","3433531371","","","","1032559926876770",73,"2026-12"],
+["18a8ec5da725","Auto Escola Pilotto",15,-19.93506,-47.5455,"R. Cap. Domingos Viléla, 64","3433532001","","","","102131742009929",61,"2026-12"],
+["b26e665df966","Degraus Restaurante",0,-19.93704,-47.54454,"Rua Coronel Tancredo Alves, 111","34988389125","http://www.degrausrestaurante.com.br/","","angeladavironcolato@gmail.com","807750772662169",88,"2026-12"]
+]);

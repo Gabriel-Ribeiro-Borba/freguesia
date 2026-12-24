@@ -1,0 +1,22 @@
+F.receber(2708303,[
+["4f63d25f6149","Farmácia El Shaday",12,-9.01025,-36.05841,"Praça Clarício Valença, 20","82994028200","","","anayaravichione@hotmail.com","102796688401469",97,"2026-12"],
+["0c08f43e485e","Restaurante e Bal.Boa Viagem",0,-9.00931,-36.06087,"Rua Boa Vista, 84","82988789351","","","supcarioca@gmail.com","411662729231861",90,"2026-12"],
+["dd33c457b296","art fit academia",6,-9.01078,-36.05804,"Praça Clarício Valença","82991090990","","","","747567121964995",96,"2026-12"],
+["59193efdd4de","Bel Espaço de beleza",3,-9.00736,-36.05655,"Rua Dr. Oscar Gordilho","82991342112","","","","1381438335499777",94,"2026-12"],
+["267e60b586df","COSF Consultório Odontológico",4,-9.00576,-36.05465,"Av. Valdemar Pontes, 572","82999169534","","","","1525786417552450",91,"2026-12"],
+["5c3387a93ed8","Espetinho Lajense",1,-9.00724,-36.05642,"Rua Dr. Oscar Gordilho","82993426815","","","","110700547465389",91,"2026-12"],
+["d38e8b66f01c","Sucos e Frutas BR",0,-8.97673,-36.02652,"BR 104 KM 19","82991744065","","","liudo05@hotmail.com","111116956007195",81,"2026-12"],
+["085eb9ab6f39","Estilo Case",16,-9.01044,-36.05816,"Praça Clarício Valença, N:02","82991142966","","","","170910873586896",90,"2026-12"],
+["f687bbe4ae3a","Lanchonete e Confeitaria Bom Sabor",2,-9.01096,-36.05581,"Av. Valdemar Pontes N°6","82991701688","","","matheusnelio58@gmail.com","858236707583131",80,"2026-12"],
+["171854e7de5b","Studio de Pilates Sthefany Galvão",6,-9.01035,-36.05855,"R, R. Coronel Carlos Lyra, 15","82991353005","","","","1879910625602046",85,"2026-12"],
+["c386743282d7","Restaurante e Pizzaria Saborely",0,-9.01168,-36.05919,"Unnamed Road","82993464329","","","","639306126138294",84,"2026-12"],
+["ce9dd742888a","Augusto Farma",12,-9.00702,-36.05627,"Rua Dr. Oscar Gordilho, 172","82993557095","","","","112439513626780",82,"2026-12"],
+["9861b94c570c","Fidelis Barber",3,-9.0077,-36.05508,"Tv. Joséfa Daniel","82996556130","","","rapjovem@gmail.com","157842228265295",66,"2026-12"],
+["1c65e4d8e049","Bambas Shake",2,-9.01011,-36.05819,"","82991462171","","","","1638992739675840",77,"2026-12"],
+["bbfb8d4db3eb","Restaurante Amarula",0,-9.00174,-36.05359,"Acesso a BR-104 Sao José da Laje, 18","8232851212","","","","124221698057358",86,"2026-12"],
+["81090f830909","ClinDente",4,-9.00915,-36.05756,"Rua Doutor Oscar Gordilho","8232851966","","","","525682311097408",79,"2026-12"],
+["cdbe8ce80462","Ótica palácio",12,-9.0065,-36.05599,"R. São Paulo, 21","8232851944","","","","441646919235586",78,"2026-12"],
+["076030c31b67","Escola de Ensino Fundamental Emilia Ferreiro",15,-9.01278,-36.06108,"Praça José Gomes Filho, 68 Casa. Centro","8232851620","","","","",77,"2026-03"],
+["f02d3b0db6ad","LeClinic Laboratório e Especialidades Médicas Lajes",4,-9.00935,-36.05908,"Rua Getúlio Vargas, 114","82991773304","https://www.lecliniccb.com.br/","","","108888600547115",98,"2026-12"],
+["684fd64aed5b","Jose Paulo Advogado",13,-9.00754,-36.05683,"Rua Dr. Oscar Gordilho, 360","82991457488","https://sites.google.com/view/josepauloadvogado/in%C3%ADcio","","","101198015031421",74,"2026-12"]
+]);

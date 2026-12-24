@@ -1,0 +1,20 @@
+F.receber(3167400,[
+["6969e44455a0","Academia MultForma",6,-22.03007,-45.83525,"Av. Dr. José Magalhães Carneiro, 91","35999246491","https://www.instagram.com/academiamultforma/","academiamultforma","gabriel.carvalho93@yahoo.com.br","146836332126081",97,"2026-12"],
+["35b5cf49a704","Bar e Restaurante Peixoto",0,-22.02847,-45.83083,"Pça. Martimiano Ribeiro do Couto, 141","35999477534","","","","105591225691386",98,"2026-12"],
+["c150deb4c0bf","Clinica de Estética Ana Dias",3,-22.02801,-45.84019,"Praça Agostinho R. Gouveia, 7, Morro","35999204448","","","","800577823456896",97,"2026-12"],
+["354c19ff0131","Civestty Modas",9,-22.02779,-45.84065,"R. Manoel Ferreira Vilhena, 217","35997613792","","","","839435042580392",83,"2026-10"],
+["d3660c9f7bbf","Mobiliadora Sant'Ana - Loja da Etiene Neri",10,-22.02739,-45.841,"R. Manoel Ferreira Vilhena, 282","35998173711","","","","153354361968091",79,"2026-12"],
+["240d5f281afc","Gouveia Store",9,-22.02765,-45.83274,"R. Vitor Coutinho, 493 - Loja 01","35997430447","","","","3228058937219587",77,"2026-12"],
+["e321564422c5","Floor do sol",9,-22.03065,-45.83438,"Av Dr José Magalhães Carneiro","35998218360","","","","2328506027201395",76,"2026-11"],
+["6cd0eddda9ed","Poly Andrade I Comunicação",9,-22.03065,-45.83438,"Av Dr José Magalhães Carneiro","35998467681","","","","2328506027201395",74,"2026-12"],
+["b3a13e17641f","Jr Moda Intima e acessórios",9,-22.02861,-45.83354,"Rua Benjamim Constant","35999527982","","","joaninha_do@hotmail.com","1490647757847840",63,"2026-12"],
+["92e8b7dfa370","XodóPet - Pet Shop",5,-22.02998,-45.83559,"Rua Eduardo Beraldo","35999558474","","","","1191186664275194",72,"2026-12"],
+["5e399b5eae01","Lanchonete e Restaurante Santana",0,-22.0292,-45.8367,"Avenida Doutor José Magalhaes Carneiro, 22","35999662361","","","","105500982007946",62,"2026-12"],
+["5f3c992a2c2f","Brageo",18,-22.02811,-45.8356,"R. Prof. José Dilmo de Abreu, 98","35998299310","","","brageo@brageo.com.br","1040002556091047",65,"2026-12"],
+["76a984b35637","Comercial Sapucaí",10,-22.02662,-45.83406,"Rua Gustavo Corrêa Beraldo Filho","35999730783","https://g.page/r/CZ4aNpzwK5k6EAg/review","","comercialsapucai@gmail.com","101708115677954",98,"2026-12"],
+["c3b8383db179","Hotel Luciana",8,-22.03016,-45.83487,"R. José de sales Dutra, 16","35997179867","http://hotelluciana.placeweb.site","","saraeluciana47@icloud.com","448928728558140",97,"2026-12"],
+["d66fbf2582a8","Dra. Cristiane Ribeiro Ferreira",4,-22.02864,-45.83514,"R. Antonio D'Vila Bitencurt, 89","35999848075","https://goo.gl/maps/VDx8CtsP11uAr6Zx6","","dracristianeribeiro27@gmail.com","365902714180364",94,"2026-12"],
+["1d285c88c089","Condomínio Dito Beraldo",14,-22.02877,-45.83745,"Avenida Joaquim Mendes Magalhães, 41","35998532715","http://www.condominioditoberaldo.com.br/","","vendas@condominioditoberaldo.com.br","2147153168916208",91,"2026-12"],
+["20b16946438f","Pousada Pizza e Cia",8,-22.02764,-45.83266,"R. Vitor Coutinho, 493","35999821451","http://pousadapizzaecia.placeweb.site/","","","1024341264342528",97,"2026-12"],
+["ee6e4da5c33b","Supermercados Central",11,-22.02957,-45.83677,"Pca Sant’Ana, 12","3534511112","http://supermercadocentral74.placeweb.site","","","200332613683614",91,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(1501907,[
+["d095741f7c22","Salao Ivo Cabeleireiro",3,-1.52156,-48.04481,"Av. Lauro Sodré, 2307","91987246056","https://chat.whatsapp.com/3vKIP888Kz5BHtfynWc0sS","","cabelereiroivo@gmail.com","568910643547986",95,"2026-12"],
+["1e5adea55a6b","NA MARRA Barbearia",3,-1.51392,-48.03783,"R. Princesa Isabel","91985221254","","","santidademd@hotmail.com","918542624996257",95,"2026-12"],
+["d880835b99ad","Academia Af Fitness",6,-1.51763,-48.04542,"Av. Lauro Sodré, N° 1837","91985024372","https://www.instagram.com/affitnessacademia_/","affitnessacademia_","","100413178180187",99,"2026-12"],
+["2380de2b102d","Farmácia BEIRA MAR",12,-1.51792,-48.04721,"Av. Beira Mar","91985871014","","","silenesampaio@gmail.com","106091091141756",87,"2026-12"],
+["1fe0140d4081","Dolores Restaurante",0,-1.51468,-48.04599,"Av. Princesa Isabel","91988887402","","","","552729598199130",97,"2026-10"],
+["7bfa53bc0a33","Mix Soluções e Tecnologia",16,-1.51436,-48.04316,"R. Princesa Isabel","91999656826","","","djafonsomix@hotmail.com","105198870843318",83,"2026-12"],
+["8f07b9ea88d4","M J Mercantil Jaciane",11,-1.5196,-48.04306,"Av. Antonio Rocha","91988548870","","","","112322183933000",90,"2026-12"],
+["ceff3d6aa25f","Hotel Miriti",8,-1.52037,-48.04698,"Av. Beira Mar, 688","91987094992","","","","1250412534815211",89,"2026-12"],
+["9c8630e4af9b","Junior Fotos",16,-1.51524,-48.04493,"R. Dom Pedro II, 214","91999073425","","","","644702092387210",82,"2026-12"],
+["ad5f2c57fd55","Otica marlene",12,-1.52164,-48.04499,"Avenida Barão do Rio Branco","91988295175","","","","199570037166630",81,"2026-12"],
+["9163d7f36eb6","Comercial Noronha",10,-1.51644,-48.04581,"Av. Barão do Rio Branco, 341","91996070768","","","","280492615439123",69,"2026-12"],
+["3d9ed45f638c","Espaço Lady & Lord",3,-1.51695,-48.04702,"Avenida Beira Mar","91999863570","","","","1746601788947918",68,"2026-12"],
+["04150350a78d","EL GELO",1,-1.5215,-48.04409,"","91991320042","","","","",77,"2026-04"],
+["92217d25e927","ConstruFacil Materiais de Construção.",10,-1.51979,-48.04101,"AV TENENTE PINOM","91988639041","","","","106557869217831",67,"2026-12"],
+["6552f8bd26d8","Requinte Cosmeticos",3,-1.51968,-48.041,"Rua Antônio Machado, 828","9137461332","","","gabrielatoliveira12@gmail.com","1531614270492602",74,"2026-12"],
+["c5893491b148","MERCADINHO Natal",11,-1.51715,-48.0466,"Travessa Nairo Barata","9137442236","","","","",77,"2026-07"],
+["a67b7471c4b7","Academia Magalhães",6,-1.51422,-48.0429,"R. Princesa Isabel","91984977878","http://www.academiamagalhaes.com.br/","","amaurymagalhaes92@hotmail.com","1658974894375666",91,"2026-12"],
+["6fb16aa66ef7","Magazine B & B",11,-1.51739,-48.0471,"Av. Beira Mar, 135","9137461589","https://www.magazinebargains.com/register.jsp","","magazinebeb@hotmail.com","1128985510447295",90,"2026-12"]
+]);

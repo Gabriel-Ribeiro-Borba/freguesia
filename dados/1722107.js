@@ -1,0 +1,21 @@
+F.receber(1722107,[
+["a317ab6a0ca0","Clínica Odontológica Sorridentes",4,-6.41053,-48.53748,"Av. Pres. Vargas, 259","63991181165","http://linktr.ee/sejasorridentes","","odontosorridentes@gmail.com","1048660145216610",99,"2026-12"],
+["2ea4761a58bc","Hotel Rio Araguaia",8,-6.40948,-48.53939,"R. Rui Barbosa, 42","63993129470","","","hotelrioaraguaia@gmail.com","256401144473588",99,"2026-12"],
+["ff3e2edffe61","Auto Escola Marques",15,-6.41026,-48.53804,"Rua Benjamim de Azevedo, 1119 St. Padre Josimo","63992703343","https://wa.me/5563992703343","","autoescolamarques1@gmail.com","106840931080294",99,"2026-12"],
+["373dcd4c3ed6","Peixaria Edmundo",0,-6.40718,-48.53524,"Av. Araguaia, 600","63992276425","","","","139432222834823",96,"2026-12"],
+["d2173b67bfce","Porto Da Balsa",13,-6.41078,-48.54339,"AV: Araguaia Borto da Balsa","63999858564","","","","344691869039618",92,"2026-12"],
+["ae40c7d6f45f","Ótica Max",12,-6.40856,-48.53762,"Rua Presidente Juscelino Kubitschek, 450","63992035352","","","","100159008192440",91,"2026-12"],
+["bb2f2f03dee8","Hotel LS",8,-6.41468,-48.5379,"BR-153, 825","63981100556","","","","1712798659015643",89,"2026-12"],
+["b97caa20baa3","Pit Dog do DiDi",0,-6.40868,-48.53882,"Av. Araguaia","63992239025","","","","586456191721321",85,"2026-12"],
+["c766c946a3c3","Pit Dog da Lucinha",0,-6.40554,-48.5314,"Av. Araguaia, s/n","63992498955","","","","",77,"2025-10"],
+["1ada8c8d6d69","Stop Espetu’s",0,-6.40835,-48.53773,"Av. Araguaia","63991018759","","","","116301319780080",73,"2026-10"],
+["9326d7212b79","Karla Lanches",0,-6.40996,-48.53779,"Av. Araguaia, 286","63992824065","","","","1523457514579012",72,"2026-12"],
+["f371915776e5","Artes Móveis Planejados",18,-6.40998,-48.53479,"R. José Bonifácio, 405","63992739069","","","","1896676650596098",70,"2026-12"],
+["ce55ed818fcd","Quitandela Café",2,-6.40684,-48.53162,"Rua bejamim de Azevedo","63992957911","","","","290926164624770",68,"2026-12"],
+["2cbdff2d2117","Muvuca Lanches",2,-6.40864,-48.53864,"Av. Araguaia, 783-887","63999239105","","","","276157712571293",61,"2026-12"],
+["33a3a90646de","Sport Burguer",0,-6.40994,-48.54168,"Avenida Araguaia Quiosque Número 3 Quiosque Amarelo","63992194491","https://sportburguer.grandchef.com.br/","","contato@sportburguer.com","100314828119061",96,"2026-12"],
+["7627a751c3e0","Hotel Andorinhas",8,-6.40562,-48.53173,"Av. Araguaia, 1000","63992721169","http://hotelandorinhas.blogspot.com/","","","473886149300394",98,"2026-12"],
+["52406609c094","Hotel Tomazini",8,-6.41476,-48.54096,"R. Nossa Sra. Aparecida, 1412","63992926581","http://hotmail.com/","","","177116229144024",97,"2026-11"],
+["601fe30c5092","LS Informática",16,-6.40974,-48.53376,"R. José Bonifácio, 531","63992067073","http://google.com/","","contatolsinformatica.to@gmail.com","603752396162732",82,"2026-12"],
+["f73022d2d9e0","M.charme",9,-6.41218,-48.53865,"Rua Sete de Setembro, 309","6334731472","http://www.m.charme.com.br/","","","163359340474379",62,"2026-12"]
+]);

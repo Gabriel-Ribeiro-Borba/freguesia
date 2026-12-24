@@ -1,0 +1,23 @@
+F.receber(3533700,[
+["c8e7a62742e8","Lk Móveis Ocauçu",10,-22.4396,-49.91851,"Rua Horácio de Maio, 155","14996266263","","","marcosantoniojanuario79@gmail.com","103302735469936",83,"2026-12"],
+["5d1356895493","Ótica Ocauçu",12,-22.43996,-49.92347,"R. Horácio de Maio, 94-168","14998061800","","","oticaocaucu1@gmail.com","363436656852029",81,"2026-12"],
+["a85cf9eadf3f","Higye Workout",6,-22.43917,-49.91342,"Av. Colombo","14997957786","https://www.instagram.com/higye_workout/","higye_workout","","104733785620374",89,"2026-12"],
+["4b76cf76f6e3","Bobjhoy rações e variedades",5,-22.43899,-49.92455,"R. José Casagrande","14996234411","","","","115779124818097",88,"2026-12"],
+["d0bfd56ee75a","Casa de Carnes Nadai",11,-22.30238,-49.98402,"Rua: Valquirio Ferreira Do Nascimento nº 13","14996463588","","","","108663548549600",86,"2026-12"],
+["6dcc182d6158","Studio Hailla Nascimento",3,-22.43978,-49.91802,"R. Pedro Colombo, 84","14996040344","","","haillacristina@hotmail.com","107448770747351",76,"2026-12"],
+["eefdec2d0c3a","Espaço Maldonado",3,-22.44096,-49.91614,"R. João Meneguco","14998853691","","","","109870537581002",80,"2026-12"],
+["1e89a0460081","Wm comércio de tintas",10,-22.44294,-49.91349,"Av. Monsenhor Manoel Perez Deschamps, N° 174","14991999837","","","etamot392@gmail.com","103171902642375",68,"2026-12"],
+["5fc2156767fe","Modas Teixeira",9,-22.43988,-49.92398,"Avenida Celeste Casagrande, 397","11994018384","","","gilsolenedossantos@gmail.com","104892415155340",67,"2026-12"],
+["b21c123a012f","Dr. Pedro C. Colombo Odontologia",4,-22.43989,-49.91446,"R. Francisco Gomes Arantes, 401","14997829171","","","","2476094015736192",68,"2026-11"],
+["44043f473aa0","Restaurante e Churrascaria Amigos",0,-22.76415,-49.7715,"BR153 km 289","14998800184","","","","1665100117110867",65,"2026-12"],
+["d971024d38c4","Ecogrif Clube Bar",1,-22.43965,-49.91847,"Rua CRT, 209","14981075747","","","","106152045155222",65,"2026-12"],
+["2fe722a86c7d","Advocacia Andressa Castilho",13,-22.44147,-49.91829,"Av. Colombo, 285","14991337520","","","andressacastilho@adv.oabsp.org.br","114863590064178",81,"2026-12"],
+["5646f80dfd38","O Barracão - Ocauçu- SP",1,-22.43062,-49.85982,"Rod vicinal BR153 OCAUÇU","1434751422","","","","1259362817469690",97,"2026-12"],
+["87d94d8149ab","Panificadora Lanchonete e Pizzaria Santa Ediviges",2,-22.44008,-49.92297,"Rua José Abdo","1434751325","","","","1702468369830958",90,"2026-12"],
+["5db7d6e6edcb","Estylo Country - Moda Country",9,-22.4394,-49.9242,"Av. Celeste Casagrande, 338","14998708706","https://www.estylocountry.com.br/","","estylocountry@gmail.com","432180667307155",100,"2026-12"],
+["970315b80762","Panificadora Padaria Pao de Mel",2,-22.44171,-49.91521,"Av. Colombo, 610","14996139866","https://sites.google.com/view/padariapaodemelocaucusp/home/","","","110624855389131",98,"2026-12"],
+["7921234f0612","JP Arquitetura e Interiores",13,-22.44085,-49.91613,"Rua João, R. André Menegucci, 140","14996199940","https://jotapearquitetura.wixsite.com/arquitetura","","jotapearquitetura@gmail.com","958742444316920",61,"2026-12"],
+["1c0cd4a5817e","DiGrif modas",9,-22.43927,-49.92206,"Av. Celeste Casagrande, 337","14997674650","https://bit.ly/2phqeat","","","1830543117018691",68,"2026-12"],
+["634253da7c18","Bossoni Auto Parts",7,-22.43916,-49.92265,"Av. Celeste Casagrande, 176","1434751218","https://www.bossoniautoparts.com.br/","","contato@bossoniautoparts.com.br","447863695356661",99,"2026-12"],
+["b7d54ac2123c","Salão Beleza Cleide Sandra",3,-22.43857,-49.92173,"Rua Jacy Tavares Boechat, 233","1434751568","http://salaodasandraocaucu.blogspot.com.br/","","","163156427209107",93,"2026-12"]
+]);

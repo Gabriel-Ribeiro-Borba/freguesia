@@ -1,0 +1,23 @@
+F.receber(5006358,[
+["94b25570306e","Styllu's Confecções",9,-23.89528,-55.43264,"Av. Alberto Ratier, 2056","67999829161","","","styllusconfeccoes2015@gmail.com","2329333584055572",97,"2026-12"],
+["abf7411353aa","Ponto da Carne Corujao e Minimercado",11,-23.88771,-55.42936,"Av. Mal. Dutra, 1158","67996235843","","","pontodacarnecorujao@outlook.com","101198482041518",94,"2026-12"],
+["12e6354d14c8","Hotel Hebrom",8,-23.89486,-55.43114,"Av. Mal. Dutra","67991779566","","","hotelhebrom030@gmail.com","249902384874674",92,"2026-12"],
+["5a2dd0e90b7c","Comercial 2 Nações",11,-23.89226,-55.43068,"Av. Mal. Dutra, 1681","67996281500","","","comercialduasnacoes@hotmail.com","499841766785127",90,"2026-12"],
+["1e42e0858c87","Farmacias Associadas do Alexandre",12,-23.88901,-55.42959,"Av. Mal. Dutra, 1299","67999174499","","","","724778731065551",100,"2026-12"],
+["5c6f66695147","Sorvetes Kisabor",2,-23.88256,-55.42662,"R. João Ponce de Arruda, 534","67999744468","","","","1903734463182822",97,"2026-12"],
+["9b65bd319106","Stylus Moveis E Decorações",10,-23.89356,-55.43118,"Av. Mal. Dutra, 1830","67998000876","","","","1878622145525609",95,"2026-12"],
+["eb3ff303eb8c","Sorvetes Thomé",2,-23.89129,-55.42846,"R. Josevaldo Cordeiro Manso, 1019","67999855475","","","","100825951407710",94,"2026-12"],
+["68f6566ef696","Despachante Peter",18,-23.89227,-55.43081,"Av. Mal. Dutra, 1680","67999796196","","","peterdesp@hotmail.com","909529105797232",79,"2026-12"],
+["a3aec82de051","Actitud Modas",9,-23.88023,-55.42529,"R. Manoel Carpes, 1035","67991311373","","","elissandracardoso16@gmail.com","178424642018683",76,"2026-12"],
+["6ddf72a48cc9","Adriana Cosméticos",9,-23.8839,-55.42971,"Avenida Alberto Ratier, 744","67996181750","","","amoreldesouza@gmail.com","148540782276192",73,"2026-12"],
+["94c89b66fe94","América Hotel",8,-23.88931,-55.42954,"Avenida Marechal Dutra, 1621","67996545693","","","","185210142005517",61,"2026-11"],
+["3f3d7b1d3feb","Novo Rumo - Materiais de Construção",10,-23.89188,-55.43072,"Av. Mal. Dutra, 1646","6734801212","","","novorumomats@hotmail.com","552486884819611",99,"2026-12"],
+["12f8f1bef18d","Maquisserras Peças E Serviços Ltda.",10,-23.89841,-55.43062,"Rua Doutor Ponce de Arruda, 1495","6734801238","","","maquisserras_phs@hotmail.com","400559316657688",77,"2026-11"],
+["9b6819b7285d","Polo Indígena",4,-23.88808,-55.42934,"Avenida Marechal Dutra, 1187","6734801121","","","","1721747461398555",82,"2026-12"],
+["edc096322a02","Livraria e Papelaria Ebenezer",17,-23.88922,-55.42982,"Avenida Marechal Dutra, 1620","6734801315","","","","1416983548441975",79,"2026-12"],
+["1c120cbc956f","Centro de Educacao Infantil Monteiro Lobato",15,-23.8811,-55.42505,"Washington Luiz, 368 Vila Nova","6734801851","","","","",77,"2026-03"],
+["e58c916f92b9","Centro de Educacao Infantil Mamae Antonia",15,-23.89479,-55.42769,"Rua P. Manoel Ramos, 1159","6734801311","","","","",77,"2026-03"],
+["8445c3a66ee2","Caee - Somos Todos Iguais Na Diferenca",15,-23.89384,-55.42785,"Rua Washington Luiz, 1801","6734801220","","","","",77,"2026-03"],
+["d245dc783124","Acessorios e Chapeacao Vanderlei",7,-23.89201,-55.43183,"Av. Alberto Ratier, 1680","6734801158","","","","1661771883886723",71,"2026-12"],
+["2e036bd45dec","Pró Corpus Academia",6,-23.89501,-55.43116,"Avenida Marechal Dutra, 2087","67999826562","http://hospital-santa-branca.placestars.com/","","","296352940797220",84,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(1716703,[
+["dd64710e2785","Sorveteria lanchonete Colméia",2,-8.73053,-48.76193,"Av. Longuinho Viêira Júnior, 589","63999918555","","","sorveteriacolmeia@hotmail.com","124960644363577",100,"2026-12"],
+["13185ecc6bb3","Soares Eletrônica",16,-8.73063,-48.7618,"Av. Longuinho Viêira Júnior","63984982610","http://instagram.com/soareseletronica","soareseletronica","jjezielsoares@gmail.com","584983161593737",98,"2026-12"],
+["4aa2b6b33080","Universo Lavajato",18,-8.73493,-48.75672,"Avenida Brasil Esq.Rua 4 s/n","63992656379","","","erivelltonpires21@gmail.com","1428341030825426",95,"2026-12"],
+["c264e472c68c","Barbearia Gomes inovando seu visual",3,-8.73175,-48.75473,"Avenida Costa e Silva, 677","63991166905","","","kenedgomessantos@gmail.com","102251817855818",91,"2026-10"],
+["4a10f1a18547","Studio Jake Sobrancelhas",3,-8.73589,-48.75288,"R. Sete","63984201417","","","drajakebarbosa@gmail.com","174778862719448",90,"2026-12"],
+["5a686b12fdf0","Drogaria Amanda",12,-8.73401,-48.75302,"Av. Longuinho Viêira Júnior, 1486","63985160203","","","","1763449993694532",99,"2026-11"],
+["4023a57ac4b6","Jardim Pet Shop",5,-8.73386,-48.75362,"AV: LONGUINHO VIEIRA JUNIOR - R.06 1422, sala 02","63984285126","","","jardimpetshopbc@gmail.com","619178341870023",85,"2026-12"],
+["b6015fb78899","Hotel e Churrascaria Aragão",8,-8.73222,-48.75731,"Av. Longuinho Viêira Júnior, 2074-2234","63992158246","","","","274744079368709",86,"2026-12"],
+["dfd81442514c","Bar do Roxão",1,-8.73007,-48.75694,"Av. Castelo Branco, 915","63984184330","","","","1746194812314670",86,"2026-12"],
+["5975b6e9c4c2","Centro Educacional Arte do Saber - Ceas",15,-8.72926,-48.76466,"Rua Couto Magalhaes, 352","63992583878","","","","",77,"2026-03"],
+["2a83068035f6","Dieice Makeup",3,-8.73101,-48.75681,"Av. Costa e Silva","63984619628","https://www.instagram.com/invites/contact/","invites","","1591186817836058",62,"2026-12"],
+["b7d4b1c9f382","AUTO CENTEr LIMA",7,-8.73216,-48.75519,"Supermercado Dimas, Avenida Longuinho Vieira Junior, 1119","63984778911","","","","1622260371433265",61,"2026-12"],
+["76405ed2cc66","Pneus Suzana",7,-8.73321,-48.75539,"Av. Longuinho Viêira Júnior","63991206857","","","","154949841608177",61,"2026-12"],
+["ea211bc2db46","Cartec Contabilidade",18,-8.73,-48.76231,"R. Maranhão","6334571388","","","ctlcontabilidade@outlook.com","1854375438179756",96,"2026-12"],
+["0df9b156d3f0","KM Contabilidade",13,-8.73174,-48.75472,"Avenida Costa e Silva, 677","6334571996","","","","1190623294399203",87,"2026-12"],
+["ca8434cdbc5e","Alfa Supermercado",11,-8.73251,-48.75656,"","6334571585","","","","145107162512947",76,"2026-12"],
+["e764f8eaeb17","Mais - Centro de Treinamento Corporal",6,-8.73326,-48.75422,"Av: Longuinho Vieira Júnior Centro","63984377985","https://bit.ly/ctcMAIS","","ctc.mais@gmail.com","108402971612049",98,"2026-12"],
+["ea50d2c559ef","CPSI - Centro de Psicologia e Saúde Integral",4,-8.73009,-48.76224,"R. Maranhão","63992033804","https://site.psicomarketing.com.br/jordanafidelespsico","","","231817594235368",83,"2026-12"],
+["1a397caaf107","Cartório Colméia",14,-8.7324,-48.75198,"Avenida Costa e Silva, 1030","6334571281","https://cartoriodecolmeia.com.br/","","contato@cartoriodecolmeia.com.br","105120255631804",92,"2026-12"]
+]);

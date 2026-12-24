@@ -1,0 +1,22 @@
+F.receber(2310407,[
+["b98debaa102c","Pandinha Moda Kids",9,-4.09649,-39.23975,"Rua: José Firmo de Aguiar, 187","85991061798","https://instagram.com/pandinhamodakids","pandinhamodakids","dianameganet2012@gmail.com","117398999670999",94,"2026-12"],
+["93e5cf0b5396","Império Masculino Barber Shop",3,-4.09855,-39.24036,"Av Elisa Sampaio, CE-253, 523","85991776712","","","","382719912368406",99,"2026-12"],
+["d066693b043a","MG Smart",16,-4.09654,-39.23914,"R. Gonçalo Soares","85992600004","https://instagram.com/mgsmart_","mgsmart_","","113577691780679",94,"2026-12"],
+["88d4034fba26","P Auto Brilho",7,-4.09663,-39.24036,"Av. Elisa Sampaio, 121","85991926859","","","polycarpiolima@gmail.com","103000981887437",84,"2026-12"],
+["6243e0a99209","Power Fitness Academia 2017",6,-4.09994,-39.23985,"Avenida Joaquim Farias, 627","85991979437","","","valdinei.gl@hotmail.com","1594258080588611",83,"2026-12"],
+["9c0f40435e50","Skina ViP",0,-4.09742,-39.23913,"R. Gonçalo Soares, 1827-1969","85992808188","","","","1472524522990481",91,"2026-12"],
+["ccdd42da2a25","Benezinha Queiróz Beauty Salon",3,-4.0989,-39.23887,"Travessa Pedro Camelo, 346","85992498017","","","","117712835388599",86,"2026-12"],
+["b1cc8d4a8a17","Espettos Gaúcho",1,-4.0989,-39.23887,"Rua Matilde Rocha, 130","85992254547","","","brunnasinesio@gmail.com","267045243808832",76,"2026-12"],
+["a5fb58dc43f7","Boteco Drinks",1,-4.09658,-39.24192,"R. Mariano Alves","85992255207","","","magnata123jr@gmail.com","1522961904228781",70,"2026-12"],
+["75cb0ad227bd","Churrascaria e Pizzaria Império",0,-4.09975,-39.24002,"Av. Elisa Sampaio","85992903261","","","","343877879317530",79,"2026-12"],
+["94bf6ed2963b","Churrascaria Nossa Senhora Aparecida",0,-4.09969,-39.23971,"Avenida Tome Gomes 582 Vicente Farias","85991919908","","","","238773032985022",79,"2026-12"],
+["f8654e92f2f1","Cecilia Cei Santa",15,-4.10098,-39.23942,"Travessa Benedito Gama, S/N Santa Cecilia","85992949583","","","","",77,"2026-03"],
+["28f56f0ac0c1","Rita de Cassia Cei Mae",15,-4.09544,-39.24251,"Rua Euclides Rocha, Sn Bela Vista","85994047584","","","","",77,"2026-03"],
+["88cc18913ec2","Arco Iris Cei",15,-4.12795,-39.27583,"Cacimba Nova, Zona Rural","85992088304","","","","",77,"2026-03"],
+["f02b63172c3a","Lanchonete Aloha",0,-4.09665,-39.23882,"Rua Vinte Cinco de Janeiro, 268","85992339235","","","","138143380098226",75,"2026-12"],
+["ea9c6a10dc7c","HB Cell - Paramoti/CE",16,-4.09936,-39.23921,"Rua Gonçalo Soares","85991497002","","","","126238507729107",73,"2026-12"],
+["857b52eb6756","Mercadinho A e V Variedades",11,-4.09981,-39.23763,"Tv. Pedro Camelo, 370","8533201188","","","merc.aevvariedades@gmail.com","100703761618221",99,"2026-12"],
+["ae2de41c82c2","Bar Beira D'Agua",1,-4.09724,-39.24154,"Av. Joaquim Farias","7132673027","","","","482514108503435",65,"2026-12"],
+["9a3040b7e95a","Cartório Samuel Boyadjian",14,-4.10453,-39.24432,"Avenida Joaquim Farias, 269","85992824430","https://cartoriosb.com/","","cartoriosb@gmail.com","212544955283491",65,"2026-12"],
+["b4e9e90bb329","Locktec paramoti.",7,-4.09988,-39.24016,"Avenida Tomé Gomes dos Santos, 592","85992001390","http://www.locktec.com.br/","","","1633600570225274",62,"2026-12"]
+]);

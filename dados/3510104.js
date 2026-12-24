@@ -1,0 +1,22 @@
+F.receber(3510104,[
+["c92c3f50d083","Lanches Bertino",0,-21.31972,-48.63344,"Rua Atílio Curti, 1292","16996036079","https://wa.me/c/5516996036079","","lanchesbertine@gmail.com","102461296767852",97,"2026-12"],
+["1f6ed9459e27","Bruno Lava Jato",18,-21.32364,-48.63176,"1109, Av. Saule Borghi","16997243780","","","brunoandredeoliveira@gmail.com","121821021772837",91,"2026-12"],
+["948dcab4f894","Leonardo Ribeiro Domingos Advocacia",13,-21.32873,-48.6336,"R. Pernambuco, 503","16997713771","","","leonardordomingos@hotmail.com","514054055464872",91,"2026-12"],
+["619ad371484c","Restaurante Portal da Massa",0,-21.32457,-48.63031,"Av. Saule Borghi, 265","16997106771","","","","260271047500827",99,"2026-12"],
+["3f94d8401698","James gastrobar",1,-21.32613,-48.62974,"R. São Paulo, 337","16996033902","","","","741908339292096",99,"2026-12"],
+["c91b6408cb7f","Farmácia MultiDrogas Cândido Rodrigues",12,-21.32551,-48.6308,"Rua São Paulo 337","16997036200","","","multidrogascandidorodrigues@gmail.com","1136263596433787",89,"2026-11"],
+["3505122effa4","Emporium of the Loaves",2,-21.32013,-48.63342,"R. Atílio Curti, 1250","16996246210","","","","1770190369909750",99,"2026-12"],
+["b08fdb5ca877","Lanchonete Dogão da Simone",0,-21.32456,-48.63397,"Rua: São Paulo","16997348121","","","joaoluisbovo@gmail.com","103286728037715",81,"2026-12"],
+["58d820156360","Academia Rezende",6,-21.32321,-48.6296,"R. Alagoas, NUMERO 300","16997789388","","","","1171162449624201",87,"2026-12"],
+["f3091789e2b1","Daniel motos e bicicletaria",7,-21.32644,-48.63097,"Rua Piauí, 317","16996388944","","","tamires.fernanda903@gmail.com","321743362000149",67,"2026-12"],
+["eecd66dc384f","Armazém JS",2,-21.31868,-48.63332,"Av: Geraldo frare","16996168802","","","","109016318442871",70,"2026-12"],
+["f85d49d591a1","PeusKeiro",0,-21.33765,-48.60661,"Estrada Vicinal Vicente Gambeiro - localizado entre Jurupema e Ecoaran","16997929178","","","","112117744659850",66,"2026-12"],
+["147405f1ecfe","Perfect CAR LAVA JATO",7,-21.3223,-48.63261,"AV. SAULLE BORGHI, 1109","16997189611","","","","1694669864093096",63,"2026-12"],
+["c50a293652e0","Área de lazer Marangon",6,-21.32327,-48.63042,"R. Santo Antônio, 107","16997664075","","","","130833363445227",60,"2026-12"],
+["2d91b105d5fd","Academia Saúde e Fitness",6,-21.32501,-48.63267,"Via de Acesso 340/310","16997123314","","","","386368148117066",60,"2026-12"],
+["8a339ea69761","Vidracaria Miranda",10,-21.32485,-48.63276,"","16997344913","","","","124250598203651",70,"2026-12"],
+["9d6552ad330b","San Diego Supermercado",11,-21.32651,-48.63134,"R. Piauí","1632571335","","","supsandiego1@gmail.com","103895205273097",98,"2026-12"],
+["1d6fabc5c01e","Lia Cabelereira",3,-21.31988,-48.63322,"Rua atilio curti","1632571459","","","","219593035310098",89,"2026-12"],
+["1e037fb6bc06","Unidade Básica Dica de Saúde Paulina Ferretti",4,-21.32338,-48.63359,"R. Brasília","1632571181","","","","243556639318091",84,"2026-12"],
+["0726a4badc40","Sandepar Alimentos",11,-21.32803,-48.63351,"Av. Geraldo Frare, nº 1889","1632571333","","","","2034658120161333",73,"2026-12"]
+]);

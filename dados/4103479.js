@@ -1,0 +1,20 @@
+F.receber(4103479,[
+["aa25ede175b0","Adriana HAIR",3,-23.90422,-53.51515,"Rua Manoel Vicente do Carmo, 820","44984394568","","","","836762376704321",97,"2026-12"],
+["3ceec7228053","S.O.S Beer e Conveniência",1,-23.90526,-53.5187,"Avenida Italo Orcelli, 568","44998350491","","","","315718002144243",97,"2026-12"],
+["1e5648da1882","Cleber Motos",7,-23.8995,-53.51389,"R. Manoel Vicente do Carmo","44984258753","","","","1457177077916325",95,"2026-12"],
+["b0470b552076","Auto som cafezal",7,-23.90335,-53.51492,"Rua Manoel Vicente do Carmo, 730","44984527630","","","zoio-cafezal87@hotmail.com","417783912278873",81,"2026-12"],
+["ec74bfce44de","Kauan Auto Elétrica",7,-23.89966,-53.51389,"R. Manoel Vicente do Carmo, 620","44984310046","","","","1549768918434417",82,"2026-12"],
+["134a4069a16e","Frutaria e Conveniência Nossa Senhora de Fátima",11,-23.90053,-53.50875,"PR 486 Km 120 Estrada Divisora","44984549907","","","","101500988028486",82,"2026-12"],
+["408c6323bbd2","Armazémbeer Lanches",0,-23.90299,-53.51186,"RUA EMANUEL RIBEIRO COUTINHO","44997108751","","","","276912173015520",76,"2026-12"],
+["2b8e50b89c05","Agropecuária Agro Amigos",5,-23.90253,-53.51443,"Av. Manuel Vicente do Carmo","44984079386","","","","1989109471336549",74,"2026-12"],
+["95be237e33a2","Restaurante Rancho Grande",0,-23.90055,-53.51659,"Rod. João Jorge Saad","44999782372","","","","919919828128837",67,"2026-12"],
+["d2f8be5e6e31","Casa de Carnes Mazzi",11,-23.90546,-53.51514,"R. Manoel Vicente do Carmo","44984018445","","","","1523745647670921",66,"2026-12"],
+["6c6987c266d6","Garapeira do Kexada",0,-23.9012,-53.51924,"","44991395315","","","","215969208998824",74,"2026-12"],
+["7d7cae343578","Dan car veiculos",7,-23.90108,-53.51476,"Av. Canadá","44984325995","","","","104972259027726",63,"2026-12"],
+["5385db8e6c33","TAL imports",0,-23.905,-53.5152,"Avenida Santa Catarina, 892","44984226207","","","minuty@minuty.com.br","900826163337299",64,"2026-11"],
+["86b9365b3844","Drogamais Cafezal Do Sul",12,-23.90596,-53.51562,"Av. Ítalo Orceli, 716","4436551024","https://www.instagram.com/drogamais_cafezal","drogamais_cafezal","","121166485410154",98,"2026-12"],
+["995f07fd484e","Nene Presentes",17,-23.90528,-53.51545,"Av. Manuel Vicente do Carmo","4436551531","","","","511586888884860",93,"2026-12"],
+["1aca8f6b4686","Ignes Mendes Sanches CME I",15,-23.90167,-53.51091,"Rua Para","4436551021","","","","",77,"2026-03"],
+["d418404c6583","Wilson Mota Diniz Creche Mun de Educacao Infantil",15,-23.94226,-53.58511,"Rua Guaira, Sn Centro","4435821125","","","","",77,"2026-03"],
+["e1591ce6d65e","Imponência Joias",9,-23.90542,-53.51303,"Rua Suíça, 514","44984394960","https://imponenciajoias.lojavirtualnuvem.com.br/","","imponenciajoias@gmail.com","108244897732076",60,"2026-10"]
+]);

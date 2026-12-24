@@ -1,0 +1,23 @@
+F.receber(4307864,[
+["3acd16c6e7b6","Lojas Galante",9,-28.88082,-51.69673,"R. Visc. de Pelotas, 115","54997107911","https://api.whatsapp.com/send","","loja.galante@gmail.com","106974648274671",99,"2026-12"],
+["99a8a57b10f4","Centro de Beleza Nitche",3,-28.88021,-51.69821,"R. Aquiles de Resende, 66","54996861691","","","dalvanice.testa@yahoo.com.br","652964391439444",96,"2026-12"],
+["fad8b49265b4","Pousada Bella Varela",8,-28.88346,-51.70464,"R. Alfredo Reali, 97","54991588218","","","jo.pasqualon@gmail.com","111224328751342",94,"2026-12"],
+["a8b68a77b594","Mavê Store",9,-28.88226,-51.70279,"R. Sul Brasil, 491","54999090435","","","mavestorefv@gmail.com","107505628049521",94,"2026-12"],
+["f44279b792bc","K Studio's",3,-28.88406,-51.70705,"Av. Antônio Ferronato","54997072569","","","","108536667297190",98,"2026-12"],
+["9077462f9387","Academia Bella Vita",6,-28.87916,-51.69853,"","54999388733","","","leandrotonial@yahoo.com.br","1529407634024276",95,"2026-12"],
+["d3e566fc44d5","Fagubeer",1,-28.88099,-51.70379,"R. Luís Antônio Faccenda","54999357714","","","be.copini@hotmail.com","106239832349945",85,"2026-12"],
+["120148b8ab3d","L'essenza Corpo + Vida",4,-28.88235,-51.70387,"Rua Sul Brasil, 519, Fagundes Varela - RS, 95333-000, Brasil","54999178843","","","","1808492802734369",92,"2026-12"],
+["ae30e60b970b","Amiga.Com",16,-28.88155,-51.69886,"R. Padre Antonio Serraglia","54996711032","","","vanor_salvetti@yahoo.com.br","547040672005629",80,"2026-12"],
+["6a416db4d960","Julia Ruggini Beauty",3,-28.88204,-51.70306,"Rua Domingos Lunardi, n 13. Sala 201","54996041602","","","","276611769515277",87,"2026-12"],
+["66321ce3fd9e","Lavagem e borracharia Lazarri",7,-28.88011,-51.69826,"Rua Aquiles De Resende, 321","54999235582","","","","962972257195127",84,"2026-12"],
+["078bae590902","Bella Fiori - Lembranças, aromas e sabores.",17,-28.88097,-51.69852,"Praça Bella Vista","54999001901","https://www.instagram.com/bellafiori.fagundes/","bellafiori.fagundes","claudiamtome@hotmail.com","103402998692816",69,"2026-12"],
+["43e70162b381","Psicologa Dalvanice Antoniolli Testa",4,-28.88021,-51.6982,"R. Aquiles de Resende, 66","54996861691","http://www.instagram.com.br/psicodalvanice","","dalvanice.testa@yahoo.com.br","445136039567827",65,"2026-12"],
+["25ba16f8f194","Lalieh Moda Fashion",9,-28.8813,-51.70115,"Rua Padre Ângelo Monaco, 45","54996162607","","","laura-decarli@hotmail.com","432616947494442",60,"2026-12"],
+["c41a15c9e20e","Supermercado De Carli",11,-28.88301,-51.7048,"Real, 65 - R. Alfredo Reali","54981227880","","","","209527769407384",69,"2026-12"],
+["261d1ba91728","Mecânica DS",7,-28.88398,-51.70918,"R. Cotipora","54996462963","","","","120924990936870",62,"2026-12"],
+["4b0313d75f8e","Construtec Materiais de Construção",10,-28.88118,-51.70113,"Rua Angelo Monaco, 216","5434451146","","","construtecfagundes@gmail.com","1015967891831487",96,"2026-12"],
+["dcab82c632e4","Borracharia Giotto",7,-28.88167,-51.70064,"R. Aleixo Sfredo, 65","5434451212","","","","1782481958705505",97,"2026-12"],
+["2e0969861cf9","Salão de Beleza Dete",3,-28.88206,-51.70308,"Rua Sul Brasil","5434451012","","","","1593057320958527",95,"2026-12"],
+["f38276774283","Farmacia Vital Farma",12,-28.88209,-51.70428,"","5434451405","","","","107997631445368",96,"2026-12"],
+["6efaa5c1db9f","Foco Racing",7,-28.88469,-51.70505,"Rua Itália, 978 - Centro","5434451163","http://www.focoracing.com.br/","","comercial@focoracing.com.br","397277923775848",80,"2026-12"]
+]);

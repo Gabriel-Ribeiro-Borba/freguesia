@@ -1,0 +1,22 @@
+F.receber(1507409,[
+["3c41edf6a382","Balneario igarapé Grande",0,-1.23482,-47.73428,"travessa 94 km 10 Sul são francisco do para","91985302372","","","helderlh82@gmail.com","107479331647778",96,"2026-12"],
+["89127c0df3dc","Erika Bronze e Estética",3,-1.16691,-47.79823,"Alameda São Francisco, 173-91","91985536543","","","1217ericalobato@gmail.com","100700685719005",94,"2026-12"],
+["084e5cf5294b","Pizzaria Franciscana",0,-1.16312,-47.79113,"Av. Barão do Rio Branco","91985526989","https://www.instagram.com/franciscanapizzaria","franciscanapizzaria","","1448986785426568",97,"2026-12"],
+["3627ce192359","Sítio Floriano",6,-1.16875,-47.79684,"Rd. Castanhal - São Francisco do Pará - km13","91996291598","https://www.instagram.com/invites/contact/","invites","","1686256518354210",96,"2026-12"],
+["b338aa965697","Buffet Divino",0,-1.17509,-47.79579,"Rua Itamaraty, Bairro Cristo Redentor, São Francisco do Pará","91988538116","","","d-paivassp2012@hotmail.com","378618249201453",85,"2026-12"],
+["e670010013c3","Espaço Bronze Feliciana Araújo",3,-1.17674,-47.79656,"Ethelbergue Ribeiro","91999972764","https://instagram.com/espacobronze_feh","espacobronze_feh","","100292312375527",88,"2026-12"],
+["8fb724e222f1","Mercadinho Boa Praça",9,-1.16914,-47.79719,"Av. Barão do Rio Branco, 1193","91984906387","","","","105900001494321",87,"2026-12"],
+["abf0220153ad","Lulu Lanches",0,-1.16309,-47.79121,"Avenida Barão do Rio Branco, próximo ao Banco do Brasil","91984561522","","","","104095138064659",86,"2026-12"],
+["ca60f2eb4a5a","Borges Confeccols",11,-1.16886,-47.79651,"","91984292488","","","","649279272220148",95,"2026-12"],
+["3bdc93e72719","Hotel Iraci",8,-1.17251,-47.79519,"","91984398164","","","felipe_09martins@hotmail.com","106679024005706",80,"2026-12"],
+["75dd538dcbb0","Espaço Top Fit",6,-1.16824,-47.7977,"R. José Coutinho, 105","91999934404","https://instagram.com/espaco_top_fit","espaco_top_fit","","577063739334144",80,"2026-12"],
+["4872cca92ae9","Boteco do D' aço.",0,-1.16805,-47.79569,"PA-320, 656","91999695576","","","","680071718824630",79,"2026-12"],
+["2e8ae48fa204","EME I Centro Com Sao Marcos",15,-1.1744,-47.79419,"Rua Padre Inacio Magalhaes, Cristo Redentor","91988872182","","","","",77,"2026-03"],
+["a3cd5364cc76","Centro Educacional Apostolo do Brasil",15,-1.16867,-47.79431,"Tra. Lauro Sodre, 126 B Centro","91999255976","","","","",77,"2026-03"],
+["71a2f7350bd9","Studio Maria Clara",3,-1.16286,-47.79174,"Avenida Elias Leitão, Alameda Vila Nova, 578","91987512123","https://instagram.com/studiomariaclara","studiomariaclara","fcostore01@gmail.com","854210651600809",66,"2026-12"],
+["f9bc91fb0b04","Loja Rafa Películas Automotivas",7,-1.17316,-47.79353,"Avenida Celso Machado, S/n proximo ao forum","91999164898","","","","241057813072430",71,"2026-12"],
+["430714d7f787","Sítio do Eurico",14,-1.12305,-47.74879,"PA-320","91992412298","","","","109300414778256",67,"2026-12"],
+["00c828faa68b","Montenegro",6,-1.16869,-47.79653,"","91999053543","","","","374187396777908",74,"2026-12"],
+["1597ab1c8faa","Flora Pará",17,-1.1709,-47.79391,"BR-316-kM43-AREIA BRANCA-SANTA ISABEL DO PARA","91989071375","","","","284997491639585",61,"2026-12"],
+["b74ac1760e34","Wood garden",10,-1.32667,-47.65065,"BR 316 km 87","91981736381","http://www.tecagarden.com.br/","","","123310061798010",83,"2026-11"]
+]);

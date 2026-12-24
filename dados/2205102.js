@@ -1,0 +1,20 @@
+F.receber(2205102,[
+["770853f69ca2","Leal Construções e Ferragens",10,-7.6,-43.02733,"Av. Alberto Silva, 218","89999119274","https://api.whatsapp.com/send","","ivanlealsantos@gmail.com","112058473776037",98,"2026-12"],
+["e2d169f71a19","Lojas Andrade",16,-7.59782,-43.03016,"Av. Eloi Ferreira, 1024","89981396265","","","lojasandradeoficial@gmail.com","111240367362703",97,"2026-12"],
+["dfd2ac4e5a8c","Val Cakes",2,-7.60279,-43.0256,"Av. Getulio Vargas, 263","89999098029","http://instagram.com/valcakes1","valcakes1","valdilenerleitao@gmail.com","316866818325888",96,"2026-12"],
+["574cfa7e3d44","Pousada e Restaurante Cheiro e Sabor",8,-7.60043,-43.02789,"Av. Alberto Silva, 278","87981072263","","","","333180523489109",97,"2026-11"],
+["d323914d4c01","Churrascaria Recanto",0,-7.60691,-43.02714,"Av. Ne Bezerra, 476","89999030807","","","","406757699869954",94,"2026-12"],
+["67f00215e1b7","Stilos Cabelos / Narayane Miranda",3,-7.59981,-43.02927,"Rua João Felipe","89999757422","","","miranda_rodrigues12@hotmail.com","1643956625848182",79,"2026-12"],
+["b05ec405a6ff","Galega' S Bar",1,-7.60126,-43.02786,"Av. Ne Bezerra","61999463636","","","","102316559476100",88,"2026-12"],
+["cec4490384e6","Dominitech Informática",16,-7.59896,-43.02939,"Rua Vereador José Meleiro, 66","89999412825","http://www.instagram.com/dominitech","dominitech","dominitechinfo@gmail.com","1135701679777042",75,"2026-11"],
+["bcf9de57df0a","Refrirápida",18,-7.60151,-43.02785,"R. Adao Leitao, 689","89999879910","","","","383959558700932",84,"2026-12"],
+["dc96138fc109","DL Lingerie",9,-7.60391,-43.02554,"Av. Getulio Vargas, 397","89981103571","","","","433879276471218",81,"2026-12"],
+["c24b38cc7ffa","Drogaria Piauí",12,-7.60409,-43.02583,"Av. Getulio Vargas, 320","89999453825","","","","689117071446263",75,"2026-12"],
+["fc067f29a4bb","Espetinho EPLE",1,-7.59699,-43.02795,"R Av. Governador Alberto Silva, S/N, Casa Do Nonatao, CENTRO","89981380227","","","","105578041934743",68,"2026-12"],
+["5101ce2123a5","Bar do vandim",1,-7.6008,-43.02777,"R ADAO LEITAO, S N, S/N, CENTRO","89999466472","","","","102413955734047",67,"2026-12"],
+["10032a3c69d0","Esc Esp Maria Emilia de Moraes",15,-7.60326,-43.02539,"Rua Miguel Rego, 00","8935591199","","","","",77,"2026-03"],
+["9b5e63c60a7c","Creche Izabel Leitao",15,-7.60325,-43.02541,"Rua Adao Leitao, 00 Unidade de Ensino. Centro","8935591618","","","","",77,"2026-03"],
+["a9cf2ea899ef","Educandario Dom Edilberto",15,-7.60412,-43.02259,"Rua Antônio José Saraiva, 625 Proximo A Ultragaz. Centro","8935591160","","","","",77,"2026-10"],
+["f9760bb31106","Churrascarias Recanto",0,-7.60309,-43.02766,"","8935591404","","","","361550294207829",74,"2026-12"],
+["f86ee6887dbd","Hotel Luz",8,-7.59756,-43.03173,"","4632253377","http://www.luzhotelpatobranco.com.br","","","275674406129840",73,"2026-12"]
+]);

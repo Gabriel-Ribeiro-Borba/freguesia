@@ -1,0 +1,20 @@
+F.receber(4213153,[
+["af34e24fe8a8","Farmácia Desconto Fácil Planalto Alegre",12,-27.07026,-52.86451,"Av. Júlio Chiarelo, 233","49998138813","https://www.instagram.com/explore/locations/809248266127322/farmacia-desconto-facil-planal","explore","farmaciaalafarma@gmail.com","809248266127322",100,"2026-12"],
+["d1ed5983e4e8","Dallacorte Advocacia",13,-27.06932,-52.86391,"Av. Júlio Chiarelo","49999356392","","","eduardo.dallacorte@outlook.com","1293820553962129",97,"2026-12"],
+["79e94940ec12","Espaço AB Beleza e Moda e Festa",3,-27.06901,-52.86479,"R. Sete de Setembro, 417","49984262572","https://www.facebook.com/espacoABmodaefesta","","","406962392844177",93,"2026-12"],
+["dd90f3cb37d0","Studio Vanessa Maria",3,-27.07323,-52.85924,"R. Comércio","49985020716","","","","100280958205587",91,"2026-12"],
+["8b9ce2d2b60b","FitCorpus Fisioterapia e Pilates",4,-27.06919,-52.86392,"Av. Júlio Chiarelo","49984310309","","","","172415393144251",81,"2026-12"],
+["f8df2d3351f4","Munhão motos",7,-27.07121,-52.86632,"Av. Brasil, 201","49984035043","","","","427647844689287",81,"2026-12"],
+["c5300f1162f9","Lavação Garcia",18,-27.07279,-52.86014,"","49984283035","","","robigarcia2000@gmail.com","1532123813469659",73,"2026-12"],
+["8f1a52bc9258","Supermercado Bidu",11,-27.06834,-52.86436,"Av Júlio, R. Laurindo Chiarello","4933350075","","","bidusupermercado@gmail.com","106395712206042",89,"2026-12"],
+["2c79afca0213","Fermotos",7,-27.06661,-52.8648,"R. Nove de Julho","4933350123","","","","552420515176345",99,"2026-12"],
+["540091f50c95","Supermercado Laudipar",11,-27.07317,-52.86758,"Av. Brasil, 1","4933350152","https://www.instagram.com/supermercadolaudipar/","supermercadolaudipar","","121419078485991",97,"2026-12"],
+["669be7ec3869","Quiosque Santinon",0,-27.07567,-52.87389,"Linha Bonita","4933199453","","","","673188426045780",84,"2026-12"],
+["9e8be499a5df","Pe Alegria de Viver",15,-27.06975,-52.86659,"Rua Primavera","4933350132","","","","",77,"2026-03"],
+["b4cafaa3f26a","Cei Mun Cantinho do Saber",15,-27.07107,-52.86782,"Avenida Santa Catarina","4933350142","","","","",77,"2026-03"],
+["17282d0b0d63","Comercial Vivian",11,-27.07269,-52.86724,"Avenida Brasil, S/N","4933350059","","","","1458491324367739",74,"2026-12"],
+["88e35ea14952","Giordana Odontologia",4,-27.06805,-52.86436,"Av. Júlio Chiarello, 275","4933350239","","","","136830709789307",71,"2026-12"],
+["849e88415bb0","Oender Pagliari Corretor de Imoveis",14,-27.07215,-52.86648,"Em frente ao Posto Petrobras - SC-283","49984030615","http://www.imoveisoender.com.br/","","oenderpagliari@gmail.com","1040842839272453",89,"2026-12"],
+["e2a683a0ce0f","NF Auto Elétrica e Mecânica",7,-27.07337,-52.85556,"Rua do Comércio, 500","49999034342","https://nfautoeletrica.wixsite.com/nf-auto-autoeletrica","","nfautoeletrica@gmail.com","109354797428856",81,"2026-12"],
+["2e1a7becc879","DS Arquitetura & Engenharia",13,-27.073,-52.85975,"R. Comércio, 902","4933350037","https://www.dsarquiteturaengenharia.com.br/","","ds.arquiteturaengenharia@gmail.com","507400942762042",85,"2026-12"]
+]);

@@ -1,0 +1,21 @@
+F.receber(4212270,[
+["4c835f86ba08","Pisa Leve",9,-26.77922,-52.05896,"Av. Padre João Botero, 666","49984243161","https://linktr.ee/pisaleveconfeccoes","","pisa_calcados@hotmail.com","547109742074760",98,"2026-12"],
+["626b083f589f","Janaina Alves Odontologia",4,-26.78104,-52.06264,"R. Valéria Romanini","49985053693","","","odontojanaina@gmail.com","100812231408986",97,"2026-12"],
+["e78b27ffe29e","Exclusiva Confecções e Calçados",9,-26.77898,-52.05938,"Av. Padre João Botero, 712","49988186644","","","exclusivaconfeccoesecalcados@hotmail.com","112564850328965",96,"2026-12"],
+["dac6844dfb99","Pisaleve Calçados",9,-26.77983,-52.05838,"Avenida Padre João Botero, 657","49999238419","","","","122357506690384",97,"2026-12"],
+["4fa84bcbc7ba","Elio & Joce Cabelereiros e Barbearia",3,-26.77939,-52.05854,"Avenida Padre João Botero, 702","49984179378","","","","222036865292633",88,"2026-12"],
+["9d06e6de08f6","Gi mello centro de Beleza e estética",3,-26.77975,-52.06183,"Avenida Padre João Botero","49999906518","","","giselimelo330@gmail.com","109588051196984",75,"2026-12"],
+["2a2cd1c894ee","Manas variedades",9,-26.77934,-52.05901,"Av. Padre João Botero, 667","49984229732","","","","225416978240778",84,"2026-12"],
+["fdaa30dc2597","Velho Oeste Pizzaria",0,-26.78001,-52.05807,"Avenida Padre João Botero, 615","49998372747","","","velhooestepizzaria@gmail.com","197689860092157",67,"2026-12"],
+["51e26a4aee79","Jéssi'Ca Studio Hair",3,-26.77921,-52.06104,"Avenida Padre Joao Botero","49984192646","","","","241085579689055",70,"2026-12"],
+["5bacbd210d05","Padaria da Vó",2,-26.78148,-52.05593,"","49984384566","","","","160461101308647",72,"2026-12"],
+["2981aec529dc","Kraft Papelaria",17,-26.77921,-52.05906,"Av. Padre João Botero, 666 - Sala 02","4934370202","","","kraft.pm@hotmail.com","1935260943456226",100,"2026-12"],
+["29ec52e506aa","Mercado Marini",11,-26.77906,-52.06022,"Av. Padre João Botero, 880","4934370104","https://www.instagram.com/","","nfemarini@gmail.com","1547844178847739",99,"2026-12"],
+["1025b5a0fa53","Farmácia Vitta & Salutte",12,-26.77975,-52.06183,"Avenida Padre João Botero, 641","4934370333","","","vspassosmaia@gmail.com","430623017391774",90,"2026-12"],
+["b16004cb6c87","Pizzaria J&J",0,-26.77876,-52.06144,"R. Colombo Anselmi, 130","4934370380","","","","1453785478185350",98,"2026-12"],
+["d08d5edd192b","Ana Bakana",9,-26.77952,-52.06132,"Av. Padre João Botero","4934370011","","","","274725593017414",93,"2026-12"],
+["18d1830d911e","Farmácia e Drogaria Passos Maia",12,-26.77945,-52.06115,"Rua Pe João Botero, 859","4934370069","","","","1532912557004804",92,"2026-12"],
+["451078e72a1d","Pati Lanches",0,-26.77948,-52.06148,"Av. Padre João Botero, 888","4934370051","","","","1105201949576130",89,"2026-12"],
+["adeec8980d93","Margê Móveis",10,-26.78074,-52.05665,"Av. Padre João Botero, 384","4934370044","","","","188905611480609",75,"2026-12"],
+["832abf31c95b","Consultório Odontológico Dr.Wagner Antonio Tozzo.",4,-26.78261,-52.05544,"Avenida Padre João Bottero","4934370113","","","wagnertozzo@hotmail.com","166419880225656",65,"2026-12"]
+]);

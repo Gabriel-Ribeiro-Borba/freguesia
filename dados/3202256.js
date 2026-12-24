@@ -1,0 +1,22 @@
+F.receber(3202256,[
+["d1399d2247d7","Big Distribuidora",11,-19.25154,-40.46049,"R. Florêncio Júlio, 140","27999005151","https://www.instagram.com/big.distribuidora51/","big.distribuidora51","big.distribuidora51@gmail.com","100935571860444",99,"2026-12"],
+["2a0c970dc8f3","Farmácia Tadeu Farma",12,-19.25106,-40.4632,"Rua São José, 458","27995175108","http://linktr.ee/contatostadeufarma","","tadeusaudefarma@gmail.com","1715742778725574",95,"2026-12"],
+["7a6692c248b6","Moderna Serviços Contábeis",13,-19.25096,-40.46368,"R. São José, 408","27995229124","","","modernaservicoscontabeis@hotmail.com","115972257785422",92,"2026-12"],
+["bc5e86695bea","Movelinder Móveis e Eletros",10,-19.25168,-40.46258,"R. florencio julio silva, 20","27999714953","","","","187467194744801",97,"2026-12"],
+["68c9ab8233e6","Nabrasa Casa De Carnes",11,-19.25107,-40.45926,"R. Detroit, 24","27999421558","","","","1461603120573242",94,"2026-12"],
+["6cdc4a5273b5","Point 51",0,-19.25386,-40.46195,"Rua João Dalfior","27998364574","","","","150515851970407",92,"2026-12"],
+["c83134037b87","Aline Viçosa Dalfior - Biomedicina Estética Avançada",3,-19.25081,-40.46332,"Rua São José, 590","27998634710","","","alinebiomedicaes@gmail.com","1717487251815539",71,"2026-12"],
+["b8e5a9fe47a4","Studio Danieli Fadini",3,-19.15221,-40.41037,"rua bortolo marim","27996261743","","","dani-fadini93@hotmail.com","1080963335270105",71,"2026-12"],
+["004f00533eaf","Tamires Cosméticos",9,-19.25234,-40.46239,"R. João Dalfior, 199a","27996993945","https://www.instagram.com/tamirescosmeticosloja/","tamirescosmeticosloja","","101671148928855",73,"2026-12"],
+["3df3f74980a5","Farmácia Nova Brasília",12,-19.25548,-40.45646,"R. Augusta Campos","2737445346","","","farmacianovabrasilia@hotmail.com","116666126413674",100,"2026-12"],
+["8c6f6d877d2f","Hotel Fiorot",8,-19.25076,-40.46264,"R. São José, 277","2737445147","","","","413163538818760",99,"2026-12"],
+["11191c2f49e1","Farmácia Marim",12,-19.2513,-40.46306,"R. João Dalfior, 48 - Sl 101","2737445130","","","","765375276896752",95,"2026-12"],
+["73820b1f53df","Agricol Materiais de Construção Ltda",10,-19.25182,-40.46062,"Rua Florêncio Júlio, 33","2737445158","","","","104294301325182",78,"2026-12"],
+["c512d436b4ec","Vilela Pharma",12,-19.14095,-40.46619,"Andre Morelo, S/N","2737442152","","","","",77,"2026-03"],
+["32100bc602e6","Tadeufarma",12,-19.23587,-40.5106,"Rodovia Dario Salvador, 1393","2737441221","","","","",77,"2026-03"],
+["197536d2418a","Confianca Comércio de Medicamentos Ltda",12,-19.25084,-40.46317,"Sao José, 458","2737224600","","","","",77,"2026-03"],
+["8e6a9a5e9f45","Biovena Farma",12,-19.25097,-40.46359,"Andar 01 - R. São José, 447 - Sala 02","27999695316","https://www.youtube.com/@BiovenaFarma","","biovenafarma@gmail.com","463636570497105",78,"2026-12"],
+["694bb548e792","Brunoro Variedades",10,-19.25201,-40.46246,"","27999768589","http://brunorovariedades1.placeweb.site","","","1887099048224666",93,"2026-12"],
+["f55968587cfd","MultiShow Conillon Lindenberg",11,-19.25088,-40.46188,"Rua São José","27997330521","http://RADIOFMDIGITAL.COM/","","","330047640973648",79,"2026-12"],
+["b16027005d47","NT Calçados",9,-19.2511,-40.46285,"R. João Dalfior, 35","27997229220","http://nt-modas.webnode.com/","","ntmodas2011@hotmail.com","1480942942124622",60,"2026-12"]
+]);

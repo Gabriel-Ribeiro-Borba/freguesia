@@ -1,0 +1,22 @@
+F.receber(4109658,[
+["bed454c2498d","EngFlora Floricultura Jardinagem",17,-26.14335,-52.3896,"Av XVI de Novembro n 788","46999207474","","","floriculturaengflora@gmail.com","322986617857072",95,"2026-12"],
+["c7cbdc5ae32c","Jotalar Móveis",10,-26.14262,-52.3854,"Av. XVI de Novembro, 668","46984121147","","","jotalar_moveis@hotmail.com","309005605866103",93,"2026-12"],
+["cd6194ed86bb","Móveis e Refrigeração Lassig",10,-26.14192,-52.38607,"Av, Julio Scheib, 638","46999253559","","","moveislassig@hotmail.com","111077401166540",92,"2026-12"],
+["f5cd84397be1","Estética Ana Kelly Kunert Beleza e Bem Estar.",3,-26.14365,-52.38805,"Av.XVI de Novembro, Centro","46999002327","","","anak.kunert@gmail.com","2222270898019456",91,"2026-12"],
+["8f2e27cad187","Odontologia Dra. Bruna Hennerich",4,-26.14263,-52.38554,"Av. XVI de Novembro, 634","46999104929","","","","826840874103393",95,"2026-12"],
+["d6eef7cc9cfd","FS Beauty Studio",3,-26.14245,-52.38528,"Ao lado da oficina do dunga - Av. XVI de Novembro","46999229018","","","fabiana201196@gmail.com","853588717831351",82,"2026-12"],
+["198313c86dc8","J.A Lavação e Borracharia",18,-26.14514,-52.38666,"Av. das Flores, 605","46999106314","https://www.instagram.com/j.a.lavacaoeborracharia","j.a.lavacaoeborracharia","marciojunior.cap@gmail.com","735117216354293",81,"2026-12"],
+["3b8ac1f15dc8","Sorveteria Q Doce",2,-26.14299,-52.38663,"","46999184139","","","","485638371951514",95,"2026-12"],
+["a49cf922d6f2","Studio Joice Ribeiro Beleza e Estética",3,-26.14276,-52.38501,"R. Sebastião Eleutério","46999369577","","","joice.ribeiro2013@hotmail.com","109926395442286",75,"2026-12"],
+["ecc92c4bee27","Barbearia BEHM",3,-26.14603,-52.381,"Avenida Paraná, 876","46999256128","https://linktr.ee/soulsupremo","","sac@soulsupremo.com","107038211007913",67,"2026-12"],
+["1bd72d1a51a2","Panificadorabonappetit",1,-26.14286,-52.38351,"","46999019558","","","","100692998759261",84,"2026-12"],
+["35af47127145","Vikings Pizzaria Artesanal",0,-26.14262,-52.38557,"Av. XVI de Novembro, 634","46999424873","","","","105036192084364",73,"2026-12"],
+["ca2a080a0930","Cometa Café",2,-26.14365,-52.38805,"avenida 16 de novembro","46999302218","","","","112758943445156",70,"2026-12"],
+["a98917a42ad5","Bar da salete",1,-26.14377,-52.38557,"0\\n Rua São Sebastião\\n","46999174047","","","","116464263489862",68,"2026-12"],
+["363215569b03","Loja Nilu",9,-26.14551,-52.38388,"Av: XVI de novembro","46999002208","","","","1439180919631856",62,"2026-12"],
+["4e42a7c676d6","ROFAM",0,-26.1441,-52.37355,"","46999893875","https://linktr.ee/rofam_hs","","rofam_lanches@hotmail.com","1700013353585719",61,"2026-12"],
+["6378a2f03e7d","Anjo Gabriel CME I",15,-26.14291,-52.3894,"Rua Sao Sebastiao Sn","4632451254","","","","",77,"2026-03"],
+["656115779f4a","Raio de Luz CME I",15,-26.14262,-52.38807,"Avenida Sao Franciscosn","4632451493","","","","",77,"2026-03"],
+["78f15d562b2e","Maria H Rohm e Ir Ei Ef Mod Ed Esp",15,-26.14293,-52.37955,"Avenida Julio Henrique Scheib Sn","4632451559","","","","",77,"2026-03"],
+["9c85abf72088","LPD Advogados - Especialista em Leilão de Imóveis",13,-26.14352,-52.38079,"Av. XVI de Novembro, 881","46991201238","http://www.lpdadvogados.com.br/","","contato@lpdadvogados.com.br","100473448611263",87,"2026-12"]
+]);

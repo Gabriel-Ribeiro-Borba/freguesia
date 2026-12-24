@@ -1,0 +1,23 @@
+F.receber(4315404,[
+["3e680fe7e0d0","Supermercado Hermes",11,-27.53369,-53.66809,"1378 Avenida Ijui","55996468526","","","supermercadohermes@gmail.com","711979422156272",94,"2026-10"],
+["7824245cd441","JP Celulares",16,-27.66185,-53.63785,"Av. João Pedro de Moura, 624","55999262995","","","juliano.rmourapedro@gmail.com","1067456766976655",91,"2026-12"],
+["a19f039654cb","Safira Relojoaria e Óptica",12,-27.66179,-53.6391,"Av. Constante Luiz Gemelli, 112","55996976089","","","","103257668585931",100,"2026-12"],
+["a4ba3b2037f8","Borracharia Do Fernando",7,-27.6623,-53.63675,"Av. Cotricampo","55999269750","","","","348361852646359",99,"2026-12"],
+["8d64a73dd0c9","Dayse Wagner Odontologia",4,-27.66417,-53.63793,"Av. João Pedro de Moura, 371","55999520506","","","","1612476895676020",98,"2026-12"],
+["1692ae2567ff","Physical Life Redentora",6,-27.66042,-53.64123,"Rua Pedro cordenonsi","55996001621","","","alisson25.muller@gmail.com","1029270033611723",87,"2026-12"],
+["92a161476a57","Bar e Restaurante da Nega",1,-27.66082,-53.63649,"Avenida Felipe Souza da Silva, 731","55996037324","","","","103884708141551",96,"2026-12"],
+["6177f45c0c42","Barbearia Stein",3,-27.6617,-53.64114,"Av. Constante Luiz Gemelli, 324","48988219327","","","","101859261340798",94,"2026-12"],
+["4db63f6a6d7d","Divino Cabide Roupas e Acessórios",9,-27.66139,-53.64109,"Av. Constante Luiz Gemelli","55996796625","","","","109067697298627",94,"2026-12"],
+["cd3606d9ee1f","Studio Mayara Froner",3,-27.6617,-53.64077,"Av. Constante Luiz Gemelli","55999329529","","","mayararibeirofroner@gmail.com","108134285581141",82,"2026-12"],
+["1839e2b16c27","Divino Cabide - Redentora RS",9,-27.662,-53.63949,"","55999625240","","","","109067697298627",94,"2026-11"],
+["40c8a4e3d252","Consultório Odontológico da Mônica",4,-27.53371,-53.66605,"Rua Pedro Luiz Costa","55996399560","","","","158097741449512",82,"2026-12"],
+["d161158b9d1d","Mecânica e Auto Elétrica Pampa",7,-27.66853,-53.63953,"Rua Costa e Silva, 130","55999810600","","","","148257722315484",79,"2026-12"],
+["e8b7db9c1c5c","Scopel Advocacia",13,-27.66068,-53.64251,"Rua Erwin Mathaus Braun, 472","55999138898","","","rafaelantonioscopel@hotmail.com","106069284320407",60,"2026-12"],
+["94bb02439db1","Espaço De Beleza Luciana",3,-27.66001,-53.63674,"Avenida João Pedro de Moura, 860","55999599903","","","","2062516123964384",69,"2026-12"],
+["f1037de0169c","Estúdio Equilíbrio - Fisioterapia Pilates e Estética",6,-27.66057,-53.64275,"Rua Ervin Mathaus Braun","55999352826","","","","1800800286848320",63,"2026-12"],
+["8ee0daba2dd1","Lojas Wagner",10,-27.66375,-53.63762,"Rua Sinfrônio Julio Ribeiro, 51","5535561230","","","lojaswagner@yahoo.com.br","320840714747443",100,"2026-12"],
+["5bde0b602ce0","FARMACIAS Vida e Saúde",12,-27.66165,-53.63972,"Av. Constante Luiz Gemelli","5535561066","","","","1830109623918099",93,"2026-12"],
+["ef533f6b8582","Lara Da Rosa Mânica - Escritório Contábil",13,-27.66276,-53.64092,"Rua Sinfronio Julio Ribeiro","5535561068","","","manica_contabilidade@yahoo.com.br","624973774342776",71,"2026-10"],
+["377d0d244997","Cooperativa Triticola Mista Campo Novo",11,-27.6651,-53.63687,"Av Felipe Souza da Silva, 385","5535561125","","","","951136248288965",66,"2026-12"],
+["f8b0d8bf070f","C-Tec",16,-27.66214,-53.63857,"Av. Constante Luiz Gemelli, 60","5535561029","http://www.cteconline.com.br/","","vendasctec@gmail.com","286677724692365",98,"2026-12"]
+]);

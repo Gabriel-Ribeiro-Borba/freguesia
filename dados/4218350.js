@@ -1,0 +1,22 @@
+F.receber(4218350,[
+["2c8550e4976d","Espaço Estético Sorelle",3,-28.51488,-49.45801,"Praça Cavaleiro Benjamin Scussel, 90","48998068412","","","elizcanapini@gmail.com","531929696918560",91,"2026-12"],
+["0216541a57aa","Barbearia Nelinho",3,-28.51364,-49.45746,"Praça cavaleiro Benjamin scussel","48999725512","","","","1908041332787638",98,"2026-12"],
+["db7fb351e37c","Instituto do Sorriso Treviso",4,-28.51809,-49.45599,"R. Vitale Carminati, 261","48999459181","","","","1993566820730576",97,"2026-12"],
+["cd333fac6a52","Ponto 37",0,-28.51097,-49.45744,"Rodovia SC 446, 300 mts da entrada de Treviso","48999884559","","","","576956582471854",97,"2026-12"],
+["d36fc41b5c7c","Studio de Pilates Patrícia Mendes",6,-28.51211,-49.45757,"Avenida Professor José Forest","48996436342","","","preta_mendes@hotmail.com","108970750904202",83,"2026-12"],
+["65317e6b3a0e","StudioL&E",3,-28.51447,-49.45613,"Porfírio Feltrin","48996514173","","","","110858420737575",92,"2026-12"],
+["2ff8a1e4160d","Gislayne Nails Esmalteria",3,-28.51273,-49.45988,"R. Joaquim Losso, 230-246","48998505254","https://www.instagram.com/p/B1OVP-Qn_0e/","","","348996679318275",91,"2026-12"],
+["3323e3b6c783","Trevicell",16,-28.51308,-49.45744,"Rua Professor José F. Abati, 615","48999328265","","","mauro_lucian_@hotmail.com","158287281561383",80,"2026-12"],
+["15a175a9d2c1","Cei Prof Angelina Remor de Luca",15,-28.50342,-49.45696,"Avenida Professor José Abatti","48996554242","","","","",77,"2026-03"],
+["2297fe1ec28e","Restaurante Vó Diná",0,-28.50506,-49.46144,"Estrada geral Rio Morosini \\n","48996560282","","","gastronomiadointeriorvodina@gmail.com","143822535479699",62,"2026-12"],
+["a2ed110f9389","Paulinho Chapeação E Pintura",7,-28.51135,-49.4584,"","48996519644","","","paulinhochapeacaoepintura@outlook.com","270528926629136",66,"2026-12"],
+["8c0946d48fbf","Coisas da Lena Floricultura",17,-28.51108,-49.45458,"Rua Professor José F. Abati, 615","48996778705","","","","586865584670444",65,"2026-12"],
+["3540c1118ec1","Barbearia Canegoski",3,-28.50081,-49.45824,"Rua Bergamo, 89","48999292659","","","zecanegoski@htmail.com","197370270940121",69,"2026-12"],
+["b261290c78f7","Suzana Tasca Contabilidade e Despachante",13,-28.51319,-49.45744,"Rua Professor José F. Abati, 601","4834690279","","","cd.tasca@hotmail.com","330754818232210",95,"2026-12"],
+["75e59d2b9980","Casa Trevisani",0,-28.51371,-49.45903,"R. Joaquim Losso, 194","4834690287","","","","604597233042360",90,"2026-12"],
+["6e6a1f43fb13","Centro de Educacao Infantil Professor Noe Abati",15,-28.50328,-49.45792,"Angelo Buogo, S/N Centro","4834690607","","","","",77,"2026-03"],
+["935a942e4072","Pizzaria Vegas",0,-28.51357,-49.45735,"Av. Prof. José Abatti, 601","4834690008","","","","1595883834022628",61,"2026-12"],
+["51be51403c9e","Borracharia Treviso",7,-28.51634,-49.4591,"R. Paulo de Lorenzi, 288","4834690311","","","","1651883821792115",61,"2026-12"],
+["979c8b797a84","Loja Trevo",10,-28.5148,-49.45719,"Avenida Prof José Foresti Abatti 408, Av. Prof. José Abatti, 408","4834690031","http://lojatrevo2.placeweb.site/","","atendimentotrevo@yahoo.com.br","137215740289423",71,"2026-12"],
+["9da814f7fb66","Farmácia Global Popular",12,-28.51143,-49.45741,"Avenida Prof. José F. Abatti - Centro","4834690608","http://www.farmagnus.com.br/","","","926084397452440",63,"2026-12"]
+]);

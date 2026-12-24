@@ -1,0 +1,21 @@
+F.receber(3121803,[
+["58cce5b526fb","Espaço Vip Hair and Aesthetics",3,-19.83707,-42.77088,"R. Jaci García, 312-430","31985553430","","","espvip.gandra1@hotmail.com","402971306388050",97,"2026-12"],
+["ea6e26094c95","Di Laudinna",9,-19.84096,-42.77611,"R. Sen. Milton Campos","31999663557","","","dilaudinna@outlook.com","440933709356310",97,"2026-12"],
+["b6aa538a9002","Bolinha Eletro",16,-19.84089,-42.77608,"R. Sen. Milton Campos","31998429636","","","joseustaquio@ymail.com","1673600929550183",90,"2026-12"],
+["b2a1a3c6a0b3","Tô na Praça",1,-19.83925,-42.77354,"Praça São Sebastião, 81","31997755151","","","","1787820461464063",92,"2026-12"],
+["e1c6fd61dabf","Oficina mecânica do repolho",7,-19.8365,-42.77103,"R. José Cerqueira Araújo, 7","31998665129","","","","610204995843700",92,"2026-12"],
+["85f0c8f2aa16","Felipe Materiais de construção",10,-19.8406,-42.77048,"BAIXA VERDE","31999236806","","","f-calazans@hotmail.com","274919282945093",80,"2026-12"],
+["439efde1f05a","Flor de Santo",17,-19.83813,-42.77311,"R. Jaci García, 249","31997463474","","","freitas0001@yahoo.com.br","503365686541414",68,"2026-12"],
+["65aa135c9703","Mercearia do Gleison",11,-19.83891,-42.77336,"R. Sen. Milton Campos, 378","31999519115","","","","834570080059232",76,"2026-12"],
+["75b6e83da097","Motonem Diow",7,-19.84813,-42.78442,"Rua Matheus de Vasconcelos","31998110071","","","","1688113098077141",65,"2026-12"],
+["3a98700f4eea","Mobiliadora Novo Lar Dionísio",10,-19.83923,-42.77359,"R. Sen. Milton Campos, 365","31998906605","","","","272628133326166",62,"2026-12"],
+["300af3dca967","Mc Dima's",1,-19.83994,-42.77461,"Rua Sen. Milton Campos 188","3138581393","","","","",85,"2017-09"],
+["5ee45fe5c57a","Ailton Antenas Parabólicas",16,-19.84102,-42.77626,"R. Sen. Milton Campos, 20-30","3138581643","","","","623626467701490",84,"2026-12"],
+["41845fc94b0a","Salão Edilene",3,-19.83833,-42.7733,"Rua José Isidoro Garcia, 209","3138581255","","","","1014253661944411",75,"2026-12"],
+["2c41d9aa267b","Mercearia do Dalton",11,-19.82845,-42.63356,"","3139060350","","","merceariadodalton@gmail.com","519559508060445",71,"2026-12"],
+["3730f098e48c","Loja do Dino",9,-19.84035,-42.77568,"R. Sen. Milton Campos, 107","31992992719","http://www.apontador.com.br/local/mg/dionisio/confeccoes_e_vestuario/C402248656090D090A/lo","","secundino66@gmail.com","661590450534170",99,"2026-12"],
+["95b8f2c2af07","Hotel Carmem Vieira",8,-19.83834,-42.77378,"R. Jaci García, 357","31972331673","http://www.hotelcarmemvieira.com.br/","","","667846150077502",99,"2026-12"],
+["94b872d9ad52","Sítio Boaventura",8,-19.82732,-42.73964,"Brejauba de Baixo","31991495800","http://www.pousadasitioboaventura.com/","","sitioboaventura98@yahoo.com.br","632603096877431",83,"2026-12"],
+["c33f5c5b8fe3","Deposito Gonzaga",10,-19.83854,-42.77319,"R. Sen. Milton Campos, 423","3138581238","http://www.depositogonzaga.com.br/","","","566486213558243",97,"2026-12"],
+["bca9823add6e","Hotel Drumond",8,-19.83996,-42.77517,"R. Sen. Milton Campos, 181","3138581177","http://hoteldrumond.placeweb.site/","","","1114487241929930",85,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(4311254,[
+["c5374a2643e9","Lojas Torrel",10,-29.22239,-52.7737,"Av. Manoel de Oliveira Brito, 721","51997619978","","","ss.torrel@bol.com.br","159141790946923",97,"2026-12"],
+["6a71d1c73355","Loja Sana Fashion",9,-29.22405,-52.77286,"Avenida Tomas Costa","51998899137","","","jussana.nepo@hotmail.com","1593304364290679",97,"2026-12"],
+["c6e9d919709e","Rancho da Construção",10,-29.22404,-52.77407,"Av. Manoel de Oliveira Brito, 895","51998734455","","","ranchodaconstrucaors@hotmail.com","302596830572955",93,"2026-12"],
+["dc1aa5098601","Barbearia Júnior Barber",3,-29.22149,-52.77222,"Av. Thomas Costa","51998643118","https://www.instagram.com/barbearia_junior_barber","barbearia_junior_barber","","421232258665982",99,"2026-12"],
+["b4b0c543e9d3","MR barbearia",3,-29.22041,-52.77168,"Avenida Thomas Costa, 378","51998680718","https://www.instagram.com/marlon_barber__","marlon_barber__","","265309364106084",97,"2026-12"],
+["38e3619f211b","Consultório Odontológico - Samara Bisognin",4,-29.22279,-52.77555,"Rua Rodolfo Techer, 69","51999654217","","","","946073668841114",96,"2026-12"],
+["593f0466ac73","Hotel e Restaurante JT",8,-29.22213,-52.77266,"AVENIDA TOMA´S COSTA","51996314647","","","","408608632913534",90,"2026-12"],
+["650da9b272a9","Ki-Barato Autocenter",7,-29.22467,-52.77275,"533, R. Jacinto Nunes, 355","51997569073","","","regisnepom@outlook.com","568058246580757",77,"2026-12"],
+["aac630c3709b","Modernithá Decorações e Eventos/Lagoão -RS",18,-29.22216,-52.77224,"AVENIDA TOMÁS COSTA /LAGOÃO","51996819531","","","dianepuntel@gmail.com","154167685293269",74,"2026-12"],
+["db20a833ecee","Advogada Ana Laura Corrêa de Moraes",13,-29.2297,-52.78031,"Rua Gabriel Militão Nunes, 325, centro","51995548752","","","analauramoraes.adv@hotmail.com","110009358445930",69,"2026-12"],
+["a0c7925b399f","Food Trailer Grenal Lanches",0,-29.22405,-52.77148,"Rua Daniel Nunes, 64","54996347309","","","","330784237618760",75,"2026-12"],
+["ed8f8e6aa57b","Salão De Beleza Da Preta",3,-29.22134,-52.77229,"Avenida Thomas Costa","51995177159","","","","1955532368102803",74,"2026-12"],
+["76594b030fc7","Estylo Noivas",9,-29.2221,-52.77266,"Av. Thomas Costa","51999269303","","","","1009780128892335",72,"2026-12"],
+["78d830ef14ee","Viveiricultura Quintal das Mudas",10,-29.22279,-52.7766,"Rua Elpidio de Silveira Nunes, 99","51997667787","","","","101727482551834",64,"2026-12"],
+["9a1a2ff5a205","Loja Ki-Barato",9,-29.22398,-52.77285,"R. Jacinto Nunes","5137651037","","","kibaratofashion@gmail.com","129927903870642",95,"2026-12"],
+["72a27b3e2de4","Auto Peças Nepomoceno",7,-29.22395,-52.77525,"Rua Jacinto Lucas Nunes, 740","5137651037","","","","217875551914548",97,"2026-12"],
+["a5cc9c96015a","Lojas Fornari",9,-29.22971,-52.77962,"Avenida Thomas Costa, 636","5137651077","","","","607609982726583",94,"2026-12"],
+["7dae16aa4275","LagoMóveis",10,-29.22267,-52.77234,"R. Brasília Antunes, 07","5137651071","","","geeletromoveis@hotmail.com","429289790435117",81,"2026-12"],
+["ac5b14c4aae8","Lojas Fornari",10,-29.22275,-52.77303,"Av. Thomas Costa, 636","5137651077","","","","871927633164647",88,"2026-12"],
+["9733f4197fbe","Drogaria Lagoense",12,-29.2221,-52.77264,"Avenida Thomas Costa, 580","5137651127","","","","603445943155720",71,"2026-12"]
+]);

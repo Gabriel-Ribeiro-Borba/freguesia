@@ -1,0 +1,20 @@
+F.receber(1505700,[
+["f644f95b3b84","Bar e Restaurante Lucirakson",0,-1.36378,-48.80185,"Orla De Mangabeira","91985662792","","","barlucirakson@gmail.com","102284248264844",99,"2026-12"],
+["da6b3f8cc2da","Drogaria D'Castro",12,-1.39595,-48.87042,"Rodovia Mangabeira, SN Em frente ao Campo de Futebol Industrial, Ponta","91985340750","","","drogariadecastro@gmail.com","1938901486435018",96,"2026-12"],
+["0aa27543dfdd","SoulFit Academia",6,-1.39166,-48.87044,"Tv. Cap. João Tavares","91984655182","","","","648850895531241",99,"2026-12"],
+["c03d8a738f7d","Grupo A&T",11,-1.39786,-48.85835,"Conjunto Habitacional Bertino Boulhosa, R. Mutirão","91985301049","","","comercialaetvariedade@gmail.com","1924145314464910",84,"2026-12"],
+["4590d640ad2e","Lojão Pontapedrense",9,-1.38941,-48.87042,"R. Siqueira Mendes","91993297972","","","","103971644801532",93,"2026-12"],
+["f01795fa93dd","Salão de beleza Primo",3,-1.39956,-48.87009,"siqueira mendes","91984621938","","","","246032509166603",89,"2026-12"],
+["f728b2e6a3a8","Espaco Cultural PW Bar Restaurante e Pizzaria",0,-1.40127,-48.86325,"Rua Jerônimo Mendes Estrada","91985810555","","","","114710943262861",88,"2026-12"],
+["66bc263f27ee","Magazine Damasceno",7,-1.39185,-48.87213,"Travessa João Tavares, altos Centro","91985180879","","","","2007735735965549",87,"2026-12"],
+["d47178770932","Boteco bistrô",0,-1.39663,-48.86922,"Rua Martinho Pinto, 250","91984330512","https://instagram.com/boteco_bistro_oficial","boteco_bistro_oficial","","113237635165842",86,"2026-12"],
+["467f3158ce9f","Barbearia Lekinho do Corte",3,-1.39651,-48.86939,"Rua Martinho Pinto - Atrás do cemitério N•250, Estrada, 2-458","91984020712","","","","104634675715436",80,"2026-11"],
+["bc7213643871","Barbearia Iran Mago Da Tesoura",3,-1.38992,-48.87144,"R. Antero Lobato","91984766291","","","","105572914321177",77,"2026-12"],
+["6c6d4eb0fccf","Ótica Ribeiro",12,-1.39042,-48.87062,"","91985031096","","","oticaribeiroregiane@gmail.com","100646298142546",71,"2026-12"],
+["452ea0a9a4fb","Espaço Pub",1,-1.39251,-48.87295,"","91984964885","","","","102684251876244",75,"2026-12"],
+["e02367e679bc","Estúdio VF2",18,-1.38941,-48.86775,"Rua Belém","91984322617","","","","668410006593509",62,"2026-12"],
+["3d70c810b27a","Restaurante Por do Sol Tropical",1,-1.39383,-48.86986,"Travessa Joaquim Boulhosa, 20","91985810911","","","","117609614621797",61,"2026-12"],
+["692df654cf34","Centro Comercial Alencar",12,-1.39432,-48.86982,"Praça D Pedro II, 485","9137771113","","","","139043440207075",61,"2026-12"],
+["44afedfe4e4b","Hotel Reponta",8,-1.39348,-48.87307,"Travessa Joaquim Boulhosa, 20","91984197464","http://www.hotelreponta.com/","","elireponta@hotmail.com","334146717026047",98,"2026-12"],
+["dcb6bc856c7c","Boteco marajoara",2,-1.39056,-48.8571,"Rua Belém, 483","91985209248","https://diggy.menu/6323f2252b91131092cf6096","","marcola.tavares@outlook.com","104091052208292",96,"2026-12"]
+]);

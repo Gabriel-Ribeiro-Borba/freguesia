@@ -1,0 +1,20 @@
+F.receber(3170529,[
+["d4c739208067","Churrascaria Lopo",0,-16.12635,-45.73845,"Av.GuimarãesRosa, n° 74","38999242727","","","churrascarialopo@hotmail.com","343310769135039",99,"2026-12"],
+["ad132b62fef1","Carlinhos Barber Shop",3,-16.12889,-45.74215,"R. Leov. Oliveira, 208-324","38998017951","","","carlinhosap07@gmail.com","104287324342070",93,"2026-12"],
+["888151f17c65","Supermercado Tucano",11,-16.11882,-45.74208,"Rua V. Vieira, 23","38999382491","","","heliotucano@hotmail.com","103298195812845",92,"2026-12"],
+["88a1c3f00515","Drogavida Urucuia",12,-16.1268,-45.74104,"Avenida Guimarães Rosa, 34C, Avenida Guimarães Rosa, 34 C","38998248804","","","","102868884405949",92,"2026-12"],
+["fe4382adbc1f","Leia Supermercado",11,-16.12519,-45.7404,"Av. Américo Martins, 52","38999822828","https://www.instagram.com/supermercado_leia","supermercado_leia","","103063882538599",89,"2026-12"],
+["9f986179fb66","Construmac Urucuia",10,-16.12707,-45.74142,"Av. Brasíliano Brás, SN","38998831555","","","","108668470811962",88,"2026-12"],
+["ca9ba57ab240","Construjúnior",10,-16.12581,-45.73759,"Av. Guimarães Rosa, 157","38999128799","","","carlos_construjunior@hotmail.com","112341843852580",77,"2026-12"],
+["73fe89709323","Pizzaria Magalhães",0,-16.12273,-45.74146,"R. Vicente Viêira, 56","38999632570","","","","594204834315759",86,"2026-12"],
+["dbf0a0e2997a","Sorveteria Açaí Gellak",2,-16.1265,-45.73926,"Av. Brasíliano Brás","38997221371","","","","333304283752975",84,"2026-12"],
+["0faccf3ff4cc","Rancho Zé Omar",8,-16.12706,-45.74516,"Fazenda Mutuca","61996840947","","","isamar_souza@yahoo.com","589968820871746",72,"2026-12"],
+["7e9c8263865c","Bar da Balsa",1,-16.12964,-45.74182,"Rua Padre Francisco","38998112397","","","","1129141793830653",68,"2026-12"],
+["9321f057d824","Auto Giro Center Urucuia",7,-16.12642,-45.73863,"Av. Brasíliano Brás","38998137927","","","","103372602243723",67,"2026-12"],
+["f3110c16b0a2","Hotel e Restaurante dos Viajantes",8,-16.12692,-45.7382,"Avenida Antônio Esteves dos Anjos, 104","3836349241","","","","1729822023932662",85,"2026-12"],
+["1a8dcdc512ae","Centro Educacional Debora Lemes Cavalcanti",15,-16.12205,-45.74372,"Rua Joana Goncalves Liboa, Sn Terrio. Rutilante","3836349043","","","","",77,"2026-03"],
+["ace2b4dc22d3","Apae - Escola Especial Antônio Benedito Rosario Costa",15,-16.12958,-45.74195,"Avenida Vicente Lima, 24 Casa. Porto de Manga","3836349027","","","","",77,"2026-03"],
+["585c8a96868d","Drogaria Urucuia",12,-16.12678,-45.741,"","3836349193","","","","1176791685666967",82,"2026-12"],
+["38ac0a1c087b","Urucaia",8,-16.12611,-45.73919,"MG-402","3836349136","","","","185023005482090",65,"2026-12"],
+["96ee23e86b84","A Casa do Pescador",8,-16.12706,-45.74516,"16.2922157,-45.3294036","38998361719","http://www.acasadopescador.com/","","","2022589574668207",93,"2026-12"]
+]);

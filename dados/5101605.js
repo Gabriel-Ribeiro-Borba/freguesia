@@ -1,0 +1,20 @@
+F.receber(5101605,[
+["43d8227f3b2d","Deposito Barão Materiais para Construção",10,-16.19679,-55.96617,"Travessa Fernando Corre a, 44","65996500605","","","baraomateriais01@gmail.com","1419447841658197",96,"2026-12"],
+["d338ba42a545","Pesqueiro e Pousada Vó Helena",8,-16.57267,-56.20138,"São Pedro de Joselandia","65999194614","","","pesqueirovohelena@gmail.com","104613454609613",84,"2026-12"],
+["afdcce9e1cbe","Eraldo Cell",16,-16.19573,-55.96683,"R. Estevão de Mendonça, 567","65996789179","","","","110241038192142",88,"2026-12"],
+["124de90d975e","Pousada Maju Fish - Pantanal",8,-16.19676,-55.96637,"Margem Direita ao Rio Cuiabá","66999865561","","","pousadamaju@outlook.com","109778541770933",72,"2026-12"],
+["cc74d9327d6b","Villa Mutum",8,-16.34425,-55.849,"MT-040 - Joselândia","65999511692","","","","105395702273779",75,"2026-12"],
+["b4ae6dde9741","Os Distraídos Pesqueiro",8,-16.19731,-55.96577,"Boca do Arrombado, s/n","65996763304","","","jefferson.batista@gmail.com","102828865288497",64,"2026-12"],
+["3ae9e51a9eaa","Pousada Aconchego dos Amigos",8,-16.19492,-55.96728,"Av totó Paes","65999840462","","","","434812760660848",63,"2026-12"],
+["d417c6b115c8","Sorveteria Reataurante e Pousada Barão",1,-16.19583,-55.96704,"","65996981279","","","","114443090275501",71,"2026-12"],
+["f1bb7a2cf9b5","Barao Sorvetes e Lanches",2,-16.19533,-55.96803,"Rua Francisco de Assis, 395","6533311116","","","","1323947060953702",90,"2026-12"],
+["4efd3779cc26","Marques Materiais para Construção",10,-16.19748,-55.96559,"Rua Fernando Corrêa, s/n","6533311443","","","","2515797991763536",82,"2026-12"],
+["52ee19081ad1","Pousada do Rio Mutum",8,-16.19677,-55.96626,"Rodovia Mimoso Capoeirinha, S/N","6536237022","","","","244298875920824",70,"2026-12"],
+["cd07a4f23561","Reserva do Pantanal Pousada",8,-16.40447,-55.99352,"Rio Cuiabá, margem esquerda , comunidade das Conhas","16997420137","http://www.reservadopantanal.com.br/","","reservas@reservadopantanal.com.br","567451306781271",100,"2026-12"],
+["81718415153e","Pizzaria Baronni",0,-16.19571,-55.96783,"Rua Totó Paes, 343 -16.195694537495783, -55.967877085327245","65998025332","https://app.menudino.com/pizzabaronni","","midiaideal@gmail.com","100450985005171",99,"2026-12"],
+["c8e7d17e9395","Pousada Pantanal Norte",8,-16.39245,-55.95259,"Rua Augusto Leverger, 1107","65999076579","http://www.pousadapantanalnorte.com.br/","","ppantanalnorte@gmail.com","206502912831372",93,"2026-12"],
+["0458e0bd89ee","Pousada Barão Melgaço",8,-15.86514,-56.07562,"Rio novo estrada chocoroé","65999966030","http://www.booking.com/","","marlenerodrigues45@hotmail.com","1497246870559228",91,"2026-12"],
+["db472790c4da","Barão do Peixe",1,-16.2895,-55.97144,"Estrada Rural, Número 0","45991343533","http://www.baraodopeixe.com.br/","","","179237359167020",93,"2026-12"],
+["02214d329515","Pousada Pantanero",8,-16.19731,-55.96577,"6 Kms de Mimoso","65999987599","http://pantanero.com.br/","","","953111224737110",89,"2026-12"],
+["fb4aa12a4a53","Hotel Fazenda Arara Azul",8,-16.19663,-55.96603,"Sn","65999736671","http://www.hotelfazendaararaazul.com.br","","","259817554357407",70,"2026-11"]
+]);

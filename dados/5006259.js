@@ -1,0 +1,21 @@
+F.receber(5006259,[
+["f0525b2e5920","Kiguri Petiscaria",1,-22.65642,-53.86036,"R. João Camargo Sobrinho","67984826596","https://instagram.com/kiguri_petiscaria","kiguri_petiscaria","veram51@hotmail.com","111106674485547",92,"2026-12"],
+["ae1b54855aed","Sorannos Pizzas and Lanches",0,-22.65272,-53.86189,"Av. Marcos Freire, 996","67984454056","","","","1694475347541322",98,"2026-12"],
+["f151a220e85a","Kehl Conveniência",11,-22.65316,-53.86163,"Av. Marcos Freire, N 1147","67984550265","","","","113225690395883",98,"2026-12"],
+["1104221433ad","Mercado Novo Max",11,-22.65658,-53.8528,"Rua Miguel Vieira, 448","67992053072","","","","1849142808654328",96,"2026-12"],
+["ae7d42066ed4","KAFY",7,-22.65516,-53.85719,"Av Marcos Freire","67984819280","","","kafyefilhos@outlook.com","834698380224597",81,"2026-12"],
+["2db35026fbd8","Magnífica roupas e acessórios",9,-22.65616,-53.85883,"Rua José Yamashita, 152","67992884585","","","","847900111976701",89,"2026-12"],
+["1bbcd81c99d1","Sorveteria Itálian mix",2,-22.65646,-53.85649,"Avenida Marcos Freire, 481","67984395778","","","alessandra-nhs@hotmail.com","1052650254762875",74,"2026-12"],
+["68c700ce87ac","Consultório Odontológico Dr. João Pedro Marques",4,-22.65291,-53.86156,"Avenida Marcos Freire, 984","67984217200","","","","1480473878707049",78,"2026-12"],
+["91f1839894d4","Studio Beauty Company",3,-22.6539,-53.86248,"Rua Ayrton Senna da Silva, 152","67984096682","","","","100176358349251",77,"2026-12"],
+["52651457887a","Espaço Amanda Sordi",9,-22.65261,-53.86235,"Espaço Amanda Sordi","67984117943","http://api.whatsapp.com/send","","amanda_sordi@outlook.com","111705955125518",65,"2026-12"],
+["1119cdfb4fa3","Conveniencia Boa Hora",11,-22.61405,-53.80621,"Rua Eduardo Raduan 604","67984052151","","","","177937149559669",71,"2026-12"],
+["72c6fb391919","Arara Som e Acessórios",1,-22.65546,-53.86356,"Av. Marginal Projetada Vila Nova Centro","67981015634","","","","113600237067120",62,"2026-12"],
+["42aacfad727d","Hotel e Restaurante Flórida",0,-22.65863,-53.85691,"R. João Camargo Sobrinho, 315","6734471129","","","hotelerestauranteflorida@hotmail.com","1482946058648441",99,"2026-11"],
+["23d1ac4c43d5","Supermercado Cristo Rei - Novo Horizonte do Sul MS",11,-22.65709,-53.85556,"Avenida Marcos Freire, 361","6734471168","","","cristoreialimentos@hotmail.com","1620274511538197",98,"2026-12"],
+["e950b1b62897","Auto Escola Novo Horizonte",15,-22.65493,-53.85916,"Avenida Marcos Freire, 745","6734471330","","","cfcnovaalianca@hotmail.com","839707132906910",93,"2026-10"],
+["6f1871e74bb6","Fazenda Nossa Senhora das Grac as",5,-22.65599,-53.85733,"Avenida Marcos Freire, 457","6734471250","","","","1941546479405115",82,"2026-12"],
+["160a8355970a","Cei - Luan Kaiber Miranda",15,-22.65444,-53.86265,"Rua Airton Senna da Silva, 1153A Centro","6734471153","","","","",77,"2026-03"],
+["2e3d9c4fc821","Caee - Novo Horizonte do Sul",15,-22.65189,-53.86145,"Rua Alcides Melquiades, 422","6734471350","","","","",77,"2026-03"],
+["e9c5d83cfb70","Livraria e Papelaria Ks",17,-22.65512,-53.85851,"Av. Marcos Freire, 745","6734471465","http://livrariaepapelariakf.placeweb.site","","","1330237900324438",83,"2026-11"]
+]);

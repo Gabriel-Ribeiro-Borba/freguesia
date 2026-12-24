@@ -1,0 +1,23 @@
+F.receber(4117214,[
+["e9ba7ba83dd6","Robinho Lanches",0,-23.59083,-50.76192,"Av. Walter Guimarães da Costa, 447","43991821001","","","robinholanches@hotmail.com","404347502991531",96,"2026-12"],
+["543cd1d83706","Loja bel",16,-23.58874,-50.76244,"Av. Interventor Manoel Ribas, 504","79999438361","","","divasbijouxeeletronicos@hotmail.com","383936951707808",96,"2026-12"],
+["cc27b453c62c","Casa da Ração J&A",5,-23.58759,-50.76258,"R. Antônio Ferreira","43991621519","","","josirodrigues3210@gmail.com","1633159716721737",96,"2026-12"],
+["f279f207bd22","Auto Center do Juninho",7,-23.59317,-50.75818,"R. Um","43996632321","","","luizautobarbara@gmail.com","109599731238827",89,"2026-12"],
+["8df0d6569f0b","Bar Da Lê",1,-23.59077,-50.76194,"Av. Cicero Bittencourt Rodrigues","43991800983","","","","108402551772734",93,"2026-11"],
+["9443ec87b415","Carneiro's Burger",0,-23.59099,-50.76194,"Av. Cicero Bittencourt Rodrigues, 250","43991383409","","","","193980661330230",90,"2026-12"],
+["30392ef9bad2","Zezinha Pizza",0,-23.58974,-50.76006,"Rua Zacarias Lemes Goncalves, 240","43991781993","","","","245419265817979",90,"2026-12"],
+["dcf9b2a501d2","Atelie Casa e Cortina",10,-23.58974,-50.76261,"Av. Interventor Manoel Ribas, 397","43991767140","","","","225436478063312",87,"2026-12"],
+["e943afdb48cc","Casa Forte Materiais para Construção",10,-23.58861,-50.76274,"Av. Walter Guimarães da Costa, 276","43991062850","","","","423835160821694",86,"2026-12"],
+["327656aad613","La Casa Da Esfiha",0,-23.58826,-50.76252,"Avenida - Av. Interventor Manoel Ribas, 559","43991256207","","","tratznathalie@gmail.com","1367082990098415",64,"2026-12"],
+["ce3049effe44","Casa Munhoz",11,-23.58844,-50.76306,"Av. Walter Guimarães da Costa, 249","43991938566","","","","1055793867811858",65,"2026-11"],
+["004d1d3266bc","Agro konrad",5,-23.59012,-50.76197,"Av. Cicero Bittencourt Rodrigues, 354","43991753088","","","","101287428594363",63,"2026-12"],
+["66c61d376ece","Supermercado Do Tunico",11,-23.59064,-50.76107,"R. João Jurandir Morães, 322","4332661150","","","supermercadotunico@hotmail.com","427701447265262",99,"2026-12"],
+["2ea21e458f95","Supermercados Mendonça",11,-23.58803,-50.76223,"Avenida Interventor Manoel Ribas, 335","4332661538","","","","1085606201529051",99,"2026-12"],
+["e7f57ee44a8a","La Confeitaria e Doces",2,-23.58962,-50.7625,"Avenida Interventor Manoel Ribas, 175","4332661303","","","laconfeitariaedoces@gmail.com","346503579514381",74,"2026-12"],
+["d0558b98f55b","Farmácia Ueno",12,-23.58901,-50.76248,"Av. Interventor Manoel Ribas, 473","4332661894","","","","268169193320726",82,"2026-12"],
+["80a12062a222","Vera Lucia F Martins e Ei Ef Mod Ed Esp",15,-23.59636,-50.7618,"Rua Walfredo Bittencourt de Moraes, 925","4332661025","","","","",77,"2026-03"],
+["901e569347c8","Móveis Carneiro",10,-23.59082,-50.76189,"Av. Cicero Bittencourt Rodrigues, 268","4332661135","","","","1963732780391182",67,"2026-12"],
+["573199dc2f14","CW Distribuidora de Bebidas",1,-23.58846,-50.76159,"Av. Walter Guimarães da Costa, 403","43991473294","https://meuappdelivery.netlify.app/tabs/cardapio","","womiranda1@gmail.com","776843205677196",93,"2026-12"],
+["5713f4d5cc3f","Lucas Rodrigo - Advogado",13,-23.59077,-50.76246,"Av. Interventor Manoel Ribas, 283","43996130847","https://whats.link/advlucasrodrigo","","atendimentolradvocacia@gmail.com","108339531787767",92,"2026-12"],
+["0c1e6710ef86","SD CELL - Conserto de Celulares e Tablets",16,-23.5905,-50.76255,"Avenida Interventor Manoel Ribas, 299","43998601577","http://www.sdcell.com.br/","","sdcell@outlook.com.br","412957365744299",88,"2026-12"]
+]);

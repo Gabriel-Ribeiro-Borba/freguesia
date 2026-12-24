@@ -1,0 +1,22 @@
+F.receber(4304713,[
+["8948df131d2b","Farmácia Saltiél",12,-29.79217,-50.43471,"R. Lourenço Corrêa Gomes, 151","51999604500","","","fciasaltielcaraa@gmail.com","157135284709913",99,"2026-12"],
+["c1d653482ca2","Estúdio Linck Barber",3,-29.76357,-50.32277,"ARROIO GUIMARÃES ( VILINHA)","51995149136","","","briansktlinck@gmail.com","1674132325947768",93,"2026-12"],
+["248e13e98123","Loja Riviere",9,-29.79212,-50.43534,"R. Lourenço Corrêa Gomes","51996079161","","","riviere.loja@gmail.com","1156460877718030",93,"2026-12"],
+["aba6f4ce00df","Bosque das Águas",8,-29.75611,-50.29458,"Estrada Alto Caraá, 1","51984224804","","","portalbosque.dasaguas@gmail.com","105099751899323",92,"2026-12"],
+["f81ffdac0f27","Barbearia Lennon",3,-29.79633,-50.4125,"Barbearia Lennon","51997507128","","","lennonferreira.10@gmail.com","524719544389856",91,"2026-12"],
+["fefa4cd04d9d","Ferreira's Lancheria",0,-29.79074,-50.43297,"R. Inácio Rabelo dos Santos, 8034","51996964843","","","","109330117964486",98,"2026-12"],
+["a2c6d4d6d0ea","Mercado Telmo",11,-29.79194,-50.43438,"estr 95515 000, Estr. Cará, 280","51999935507","","","","658003347597058",97,"2026-12"],
+["f2eca665289d","F Moro Assessoria Contábil",13,-29.79186,-50.43649,"R. Lourenço Corrêa Gomes","51996868643","","","fmorocontabilidade@gmail.com","732309866623931",86,"2026-12"],
+["642b34fa26e7","Xis da Daia",0,-29.7914,-50.44523,"José Gomes da Silva","51996988562","","","","1945500499004199",96,"2026-12"],
+["b0515e4b1084","Lancheria Estrela da Serra",0,-29.78986,-50.42449,"R. Inácio Rabelo dos Santos, 8843","51996322502","","","","1220159791384096",91,"2026-12"],
+["a764372217eb","Café e Padaria Doce Sabor",2,-29.79061,-50.43054,"R. Inácio Rabelo dos Santos","51996163919","","","","101083565402070",87,"2026-12"],
+["c5cebcc7a40a","HR Informática e Recargas",16,-29.79302,-50.44239,"lourenço correia gomes","51995678697","","","hrcaraa@gmail.com","307622323039874",74,"2026-12"],
+["8348377427b6","Pousada Alto Da Colina - Caraá/RS",8,-29.73085,-50.32501,"Linha 29 - Interior de Caraá - RS","53981220918","","altodacolina.caraa","","105225655649395",77,"2025-08"],
+["9d4290fa9126","Emei Mundo Encantado II",15,-29.78855,-50.42816,"Rua Arno Von Saltiel, 160 Escola. Centro","51999453877","","","","",77,"2026-03"],
+["280b11601412","Casa do Caraá",8,-29.79755,-50.41822,"Estrada Alto Caraá","51995469609","","","casa.caraa@gmail.com","106909934216061",61,"2026-12"],
+["ad121b8be9fc","Chaves Oliveira",18,-29.79237,-50.43593,"Rua Lourenço Correa Gomes, 253","51995501881","","","","490468241134703",69,"2026-12"],
+["531a267e5b64","Vidal Imóveis Caraá",14,-29.79171,-50.43421,"R. Lourenço Corrêa Gomes, 97","51995332076","","","","102543239012875",66,"2026-12"],
+["ad663f343077","Íconte Assessoria Contábil e Empresarial",13,-29.7903,-50.43399,"R. Jorge Von Saltiel, N°54 - Sl 01","51997663912","http://www.iconteassessoria.com.br/","","gerencia@iconteassessoria.com.br","137945996989715",94,"2026-12"],
+["bad9e80a4d45","Caraá Imóveis",14,-29.79222,-50.43593,"R. Lourenço Corrêa Gomes, 280","5136151081","http://www.caraaimoveis.com.br/","","juarez@caraaimoveis.com.br","102018668163082",64,"2026-12"],
+["b254877e765f","Fraga",13,-29.76808,-50.2834,"","1932437420","http://www.fraga.com.br","","","387646841359369",65,"2026-12"]
+]);

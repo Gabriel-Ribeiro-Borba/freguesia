@@ -1,0 +1,21 @@
+F.receber(3541802,[
+["9840a86ae881","San Petiscos",2,-21.79935,-50.241,"R. Gov. Garcês","14997612204","","","lucianolopes04@hotmail.com","1721012394618922",93,"2026-12"],
+["22f3cd84a7e3","Papelaria Madupel",18,-21.79661,-50.23799,"Avenida Joaquim Ferreira Gandra, 4","14997156102","","","madupel@hotmail.com","791106967701978",91,"2026-12"],
+["b1a72440fbc7","WS Conveniência",11,-21.79841,-50.24085,"Av. Joaquim Ferreira Gandra, 49","14998104260","https://www.instagram.com/wsconveniencia23/","wsconveniencia23","","146952851836347",99,"2026-12"],
+["459209caa674","Zeca Lanches",0,-21.79333,-50.23595,"R. Ver. Azarias Batista Bonfim","14996043148","","","","1943233932672308",98,"2026-12"],
+["e9f1fe15904b","RR MÓVEIS",10,-21.79844,-50.24076,"R. Eduardo Gomes, 51","14997010493","","","rrmoveis-qs@hotmail.com","2213724602212225",88,"2026-12"],
+["e285127f015d","Darcy's Fashion",9,-21.79825,-50.23875,"Avenida Rangel Pestana, 67","14996865066","","","hps.matheus@hotmail.com","646565938696462",86,"2026-12"],
+["f67a9b2e89e8","Restaurante e Padaria Chocolate com Pimenta",2,-21.79911,-50.24122,"Avenida Joaquim Ferreira Gandra, 45","14996519395","","","","521162604736624",94,"2026-12"],
+["373e58dc8bca","Ki Bella Calçados e Acessórios",9,-21.80179,-50.24123,"R. Rui Barbosa, 37","14996014081","","","","356187901532464",93,"2026-12"],
+["c33d8555bf56","Aquarela Moda Feminina",9,-21.79785,-50.24027,"Rua Governador Garcez, 27","14996597398","","","","1437639419641985",84,"2026-12"],
+["737d4100494e","Sertanejeira Western",9,-21.79367,-50.23398,"Rua Jaime Rito Fogeiro, 105","14998513006","","","sertanejeirawestern@gmail.com","497188980152694",74,"2026-12"],
+["f271c7ec3ffc","Loja Márcia Sousa",9,-21.79869,-50.24119,"Av. Joaquim Ferreira Gandra, 45 A","14997238178","https://www.instagram.com/lojamsousaqueiroz/","lojamsousaqueiroz","","572274256192515",84,"2026-12"],
+["c6a2d324e130","Padaria e Mercearia Nosso Lar",2,-21.79926,-50.24372,"Rua Rui Barbosa, 59","14998807701","https://www.instagram.com/reel/DWuP22WERCG/","reel","","1061180960411483",81,"2026-12"],
+["16dab8690b19","Loja Mirian Modas",9,-21.80159,-50.24102,"Avenida Barão do Rio Branco, 57","14996947502","","","","1325065797642856",77,"2026-12"],
+["abea92eec6e8","Barbearia Maicon Domingos",3,-21.79976,-50.23909,"Rua monte castelo","14998881639","","","","2267178503525770",73,"2026-12"],
+["8e86ba5178a5","Donna Nanda",9,-21.80333,-50.24272,"Rua José Rodrigues da Silva, 165","14998712544","","","donnanandastore@gmail.com","671016769735179",62,"2026-12"],
+["f962bf37fda2","Supermercado Peres",11,-21.79922,-50.24166,"Av. Joaquim Ferreira Gandra, 27","1434581104","","","mercadoperes.queiros@hotmail.com","109993168686042",96,"2026-12"],
+["ddfa7b1ee8c9","Supermercado Cury",11,-21.79786,-50.24032,"Avenida Joaquim Ferreira Gandra, 47","1434581176","","","","1601000373474295",91,"2026-12"],
+["c20b541fe3a6","José Vitalino Filho Zezito Escola Mun de Ed Infantil",15,-21.8026,-50.2426,"Rua Joaquim Macedo dos Santos, 11 Rua Vila Nova","1434581134","","","","",77,"2026-03"],
+["fe2563628afd","Benjamin de Carvalho Hotel",8,-21.79927,-50.24366,"Rua Rui Barbosa, 1","1434581136","","","","231834074249398",70,"2026-12"]
+]);

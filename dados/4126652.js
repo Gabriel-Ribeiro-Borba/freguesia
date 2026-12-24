@@ -1,0 +1,22 @@
+F.receber(4126652,[
+["d00a8447e3ac","Mercado e Açougue Cara",11,-25.69686,-52.72122,"R. Santos Dumont, 2-166","46984127077","","","mercadocara@hotmail.com","1153544841338446",99,"2026-12"],
+["3aa3e2d5cb1b","Lanchonete e Restaurante Machado",0,-25.69855,-52.72021,"Av. Iguaçu, 1037","46984147119","","","everton26machado@hotmail.com.com","231491414096334",99,"2026-12"],
+["c015fd2de7cb","Estética Susana Froes",3,-25.69827,-52.72094,"Avenida Iguaçu, 1097","46999405559","https://www.facebook.com/froessu","","susanafroesouza@hotmail.com","140315943314652",96,"2026-12"],
+["ba084f413e21","Estância Velho Casarão",8,-25.70666,-52.72859,"Estrada para o Velho Casarão","46984066308","","","tialaine@hotmail.com","116476788520875",93,"2026-11"],
+["67c274e8fabd","Kremer’s Barber Shop",3,-25.69872,-52.71947,"Avenida Iguaçu","46999183488","","","kremernatanael@gmail.com","113569983709463",88,"2026-12"],
+["3df5540fa9c4","Studio Saúde e Movimento",6,-25.69811,-52.72061,"Av. Iguaçu, 1082","46984066088","","","clairfroes@gmail.com","439527446565689",87,"2026-12"],
+["d6db22b0a39b","Academia Athlétic Gym",6,-25.70031,-52.71757,"Av. Iguaçu, 664","46999122267","","","jeangois@hotmail.com","407458496328863",86,"2026-12"],
+["e7fb341cf3b0","Bella Pizza Sulina",0,-25.70129,-52.72213,"Av. Tapajós, 833","46999850750","https://linktr.ee/bellapizzasulina","","bpizzasulina@gmail.com","105899548822317",83,"2026-12"],
+["63ff6dcc45ab","Farmácia SulFarma Sulina",12,-25.70114,-52.71748,"Avenida Iguaçu, 1101","46999796455","","","","103679459046716",93,"2026-12"],
+["51e0871aad31","Sulina Móveis",10,-25.69857,-52.72137,"Av. Tapajós, 1208","46984089871","https://wa.me/554684089871","","willenborg_seibel@hotmail.com","825679144121815",78,"2026-12"],
+["a9bbcfa2c363","Constrular Building Materials",10,-25.7,-52.72265,"Antonio Dionísio Reichert, 331","46984005340","","","","219001542155965",88,"2026-12"],
+["29adae34cc42","Essencial Fisio",4,-25.70001,-52.72247,"Antonio Dionísio Reichert, 331","46984053124","","","shaylasabrina@hotmail.com","1404317579708251",71,"2026-12"],
+["a7804fe5f5fe","Tech Cell Martins",16,-25.69674,-52.72362,"Avenida Iguaçu, 237","46984110247","","","","638314519848436",79,"2026-10"],
+["bbd6ec376c38","Panificadora Sonhos",2,-25.70063,-52.72163,"","41996782738","","","","2331403397134803",84,"2026-12"],
+["83105978c6d9","Restaurante do Bahia-Sulina",0,-25.69883,-52.7192,"Avenida Iguaçu","46984127588","","","restaurantebahiasulina@gmail.com","106258261445545",62,"2026-12"],
+["451ad05394df","Supermercado Dimanar",11,-25.69894,-52.71931,"Av. Iguaçu","4632441191","","","","1469059979999589",99,"2026-12"],
+["c87d3444059a","Loja allesgut",9,-25.69877,-52.71933,"Av. Iguaçu, 960","4632441288","","","","730167890422022",92,"2026-12"],
+["1ac44cf92d9f","Grazi Jóias",9,-25.69927,-52.71803,"Avenida Iguaçu, 903","4632441537","","","","1764536913622044",82,"2026-12"],
+["1b96d9053e08","Negao Materiais De Construção",10,-25.69878,-52.71941,"Av. Iguaçu, 982","4632441203","","","","833797836782089",76,"2026-12"],
+["c5f755188ad0","Hotel e Restaurante Schneider",8,-25.70029,-52.7255,"Avenida 15 Novembro, S/N","4632441123","https://www.schneiderhotel.com.br","","","1538604953101350",93,"2026-12"]
+]);

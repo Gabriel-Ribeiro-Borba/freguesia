@@ -1,0 +1,21 @@
+F.receber(1300409,[
+["46b6cadb08a7","Hostel Barcelos",8,-0.97934,-62.92328,"Rua Anauali, No, 46","97991797657","","","hostelbarcelos@gmail.com","179909102118458",94,"2026-12"],
+["92635606330a","Loja Andréia Confecção",9,-0.97129,-62.92752,"Av. Efigênio Sáles, 254","97991984931","","","elcindreia.lima@gmail.com","436208076412290",92,"2026-12"],
+["c309d3b5dd60","Select Ajuricaba",0,-0.97217,-62.92455,"Estr. do Pensador, 216","92985869464","https://www.instagram.com/select.ajuricaba","select.ajuricaba","vlmoreiira@outlook.com","108221868026358",87,"2026-12"],
+["7a4d4effd4ef","Hortifruti Soares",11,-0.97053,-62.92375,"Av. Mariuá","97984135412","","","","100770758915382",96,"2026-12"],
+["f13886f5ecb3","Hotel de Trânsito Misto",8,-0.9657,-62.93631,"R. São Francisco de Assis, 5","77999943026","","","","1667357990255184",95,"2026-12"],
+["7b6a2e3247ab","Hotel Ornamental",8,-0.96953,-62.92647,"Avenida Ajuricaba, 25","97991523450","","","","251262528340135",94,"2026-12"],
+["fc131a7266a4","Açougue Vitória",11,-0.97074,-62.92619,"Av. Mariuá","97991516810","","","","2275048819443830",91,"2026-12"],
+["bfa7f98217de","Moto Show LTDA",7,-0.97139,-62.92381,"Estr. do Pensador, n° 101","97991559233","","","","101750768348675",88,"2026-12"],
+["4a77307a0746","Bar e Balneário J. Enecy",1,-0.99841,-62.92755,"Estrada da Produção","92991000057","https://instagram.com/balnearioj.enecy","balnearioj.enecy","","113197878433292",85,"2026-12"],
+["c5b915698836","Amazonita pizzaria",0,-0.97125,-62.92208,"Hotel Amazonita, Rua Mariuá, 130","97984237052","https://wa.me/message/LI7PZHBNPRJOA1","","amazonitapizza@gmail.com","242981898907519",74,"2026-12"],
+["c1f2d62e5b46","Maykon barbershop",3,-0.96791,-62.92895,"Avenida mariua","97984188088","","","maykonbarbershop@gmail.com","137667709423444",73,"2026-12"],
+["ae0ae8186703","JulyanaTur",18,-0.96961,-62.92608,"R. Dorval Porto, 580","92991935135","","","julinhopesca@hotmail.com","249164098580972",66,"2026-12"],
+["39ee8dbee07a","Loja Eletrocenter",10,-0.97031,-62.92713,"","97991558085","","","","214338578967193",64,"2026-12"],
+["ef1fe8759aac","Eldorado Pousada",8,-0.96971,-62.92462,"R. Tenreiro Aranha, 225","97984088870","http://eldoradopousada.com.br/","","fssantos2014@gmail.com","116123731386322",97,"2026-12"],
+["bc418c7bbe72","Kalua Barco Hotel",8,-0.97616,-62.91437,"Av. Mariuá, 2095","92981990641","https://www.kaluabarcohotel.com.br/","","contato@kaluabarcohotel.com.br","274807296029668",97,"2026-12"],
+["42d938b9cf56","Barcelos - Amazônia",13,-0.97111,-62.9335,"Rua Clóvis Rodrigues Cadelha, 230","97991446114","http://www.barcelosamazonia.blogspot.com/","","kapoetisa28@gmail.com","207644746037259",84,"2026-12"],
+["f1eaeae01bdd","Barco Hotel Perversa",8,-0.96792,-62.92895,"AV.MARIUA, 1775","97991511629","https://barcoperversa.wixsite.com/barcohotelperversa","","barcohotelperversa@gmail.com","342202573025196",74,"2026-12"],
+["2f1b10b6f7cf","Amazon Xplor",8,-0.97727,-62.92987,"","92985304867","http://www.amazonxplor.com/","","amazonxplor@gmail.com","283940838330214",73,"2026-12"],
+["c5388e984f86","Hotel Amazonita",8,-0.97126,-62.92206,"Avenida Mariua, 130","9733211648","http://hotelamazonita.com.br/","","clebert@hotelamazonita.com.br","173403900020339",100,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(4106100,[
+["9dd6a32f14d6","Armazém do Vinícius Barateiro",10,-23.62371,-50.16916,"R. Dr. Marins de Camargo","43996356955","","","","102030306303847",96,"2026-12"],
+["9bb43bf28709","Academia Fisio Fitness",6,-23.62206,-50.169,"R. Sete de Setembro","43988291453","","","","982919385191542",94,"2026-12"],
+["756b7ecfcd37","Luiz lanche",0,-23.62189,-50.17071,"R. Doná Celina","43988164599","","","","175681409590065",93,"2026-12"],
+["a853a16ed154","Luana Concessa Espaço de Beleza",3,-23.62103,-50.1666,"R. Dep. José Afonso","43988357396","https://instagram.com/luanaconcessa","luanaconcessa","luana-cmk@hotmail.com","146477258539568",82,"2026-12"],
+["302e8a79a105","EstétiCar Eduardo Silva",7,-23.62811,-50.16887,"R. Bela Vista","43999122590","https://www.instagram.com/esteticar_eduardosilva/profilecard/","esteticar_eduardosilva","eduardocmk77@hotmail.com","513341535195233",80,"2026-12"],
+["b57bdffea106","Pimenta de Cheiro Marmitaria",0,-23.62248,-50.1698,"Rua Maria Souza, em frente a praça","43988423291","","","","198779627137022",90,"2026-10"],
+["9d41f8b38322","Salão da Flavia",3,-23.6236,-50.16902,"Av. Francisco Alves de Almeida","43988055186","","","","207387043319779",88,"2026-12"],
+["81cf41350d1f","Tozo Burger",0,-23.62335,-50.1687,"R. Doná Celina, 178","43988104278","","","","1400672043378278",82,"2026-12"],
+["0db1f144a242","Pimenta de Cheiro Restaurante",11,-23.62251,-50.16982,"Rua Doná Celina, 258","43984421346","","","","",77,"2026-07"],
+["8676aa47e223","Pipoca Alek Lek",11,-23.62424,-50.17334,"R. Acácio de Oliveira, 31","43988059208","","","pipocaalelek@gmail.com","130909610998821",64,"2026-12"],
+["096c57af63d3","J.R Celulares",16,-23.6238,-50.16607,"Rua.Doutor marins de Camargo","43996645126","","","juniorvale2610@gmail.com","401416806594480",62,"2026-12"],
+["289b367d92af","Casacenter",17,-23.62051,-50.16603,"Rua Dr. Marins de Camargo, 278","43988699682","","","casacenter.mkt@gmail.com","208767285654938",62,"2026-12"],
+["25f39eabaca2","Panicadora Sabores Do Trigo",2,-23.62361,-50.17012,"R. Maria de Souza, 282","43996150965","","","","327944247395938",72,"2026-12"],
+["2bdf318bf060","Ed Materiais de Construção",10,-23.62254,-50.17116,"R. Quinze de Novembro, 442","43988142939","","","","104615585026278",64,"2026-12"],
+["294e3c316691","Olifarma",12,-23.62379,-50.16957,"R. Quinze de Novembro, 230","4335611315","","","eduardo.cmk@hotmail.com","654639888012498",93,"2026-12"],
+["16512d52aa5d","Pousada do Chicão",8,-23.62258,-50.16971,"Casa, Centro, R. Doná Celina, 244","4335611245","","","","2067699633468711",87,"2026-12"],
+["4a0c0847001e","Dona Zeze CME I",15,-23.6262,-50.17096,"Rua Dr Marins de Camargo, 595","4335611106","","","","",77,"2026-07"],
+["748242d76fbf","Supermercado Mairinck Ltda",11,-23.6243,-50.16977,"Rua Dr Marins Camargo, 303","4335611241","","","","193982700985663",65,"2026-12"]
+]);

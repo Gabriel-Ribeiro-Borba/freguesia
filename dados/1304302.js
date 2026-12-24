@@ -1,0 +1,20 @@
+F.receber(1304302,[
+["fb78877d39f1","GMarqs Peças e Pneus",7,-2.53378,-57.75461,"ao lado do CREAS - Av. Pedro Falabella","92995328441","","","gmarqspecasepneus@gmail.com","103834551407189",100,"2026-12"],
+["f5c7b65bf396","Rota 88 Choperia",1,-2.53613,-57.7562,"Rua Deusdedith Libório Ramos","92991666022","","","heider88pontes@gmail.com","100223056013395",97,"2026-12"],
+["ef084c1f663a","Drogaria Pimentel Farma",12,-2.53586,-57.75626,"Rua Coronel Pinto, 824","92992903282","","","cleriston37maestro@gmail.com","1008070049366046",95,"2026-12"],
+["ecec3bd0ee98","Café e Restaurante Tucumã",2,-2.53538,-57.75311,"R. Tiago de Melo","92995040990","https://instagram.com/cafetucuma_urucara","cafetucuma_urucara","","108426147656166",99,"2026-12"],
+["51e34b7bab4e","Wg distribuidora",11,-2.53654,-57.75799,"R. Cel. Pinto, n 84","92993296526","","","","1214223175278037",99,"2026-12"],
+["5f34b634ec84","Dr. Alexandre Lima Odontologia e Saude",4,-2.5355,-57.75364,"Rua Antenor Thiago de Melo","92991957135","","","","2111567402402245",98,"2026-12"],
+["9ff73567095b","Restaurante Panorama Liba",0,-2.53742,-57.75842,"R. Crispim Lôbo, 256","92991319909","","","","154591358579690",97,"2026-12"],
+["d302cfb666d7","Hotel havai",8,-2.53918,-57.75287,"R. Cel. Pedro Cunha","92995337305","","","","111239853625559",93,"2026-12"],
+["5cbdf6fd1329","Centro Informática",16,-2.53563,-57.76133,"Cel. 975-1123, R. Coronel, R. Deusdet Libório, 208","92991611291","","","","722881687844648",91,"2026-12"],
+["7517c20c0dee","Sorveteria e Pizzaria Mana",2,-2.53644,-57.75278,"R. Cel. Pinto, 1274","92992830685","","","","216646721751409",87,"2026-12"],
+["631d7cd7d0ca","Consultório Odontológico Dra. Daluna Abadder",4,-2.53808,-57.75286,"R. Francisco Guimarães","92994709925","","","","107757178932767",84,"2026-12"],
+["b42cea2c4e63","Hotel Japa",8,-2.5375,-57.76117,"R. Crispim Lôbo, 210","92991716182","","","lilirk.ramos@gmail.com","792039707587993",74,"2026-12"],
+["1009b7ca9e60","Exuberante Modas",9,-2.53766,-57.75872,"Rua Crispim Lobo, 488","92991337000","","","","1375071162786544",81,"2026-12"],
+["e2ad9bcfbeab","Studio Life Fitness",6,-2.53431,-57.75449,"Rua Lazaro Mendes","92993598284","","","quel.lopes.rl@gmail.com","113498293523077",67,"2026-12"],
+["c418db75dcfa","Café da Jane",2,-2.53218,-57.75856,"rua crispim lobo","92991020952","","","","104207651034490",76,"2026-12"],
+["1a6137bd3d71","Torres Express Urucará",11,-2.5324,-57.75346,"Rua Rosa Falabella","92992574115","","","","107588687832061",67,"2026-12"],
+["c0398ac61442","Drogaria Coelhinho",12,-2.53612,-57.7563,"Rua Deusdeth Liborio, 864","9235711213","","","","576044562602711",78,"2026-12"],
+["ee99eb85163a","Lanche Favorito",0,-2.53218,-57.75856,"Rua Major Lobato Mendes, 300","92994581942","http://meulanchefavorito.com/","","","112647271508749",63,"2026-12"]
+]);

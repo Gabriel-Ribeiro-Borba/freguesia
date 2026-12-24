@@ -1,0 +1,20 @@
+F.receber(4321329,[
+["9052b2bc547d","Kika Rosa boutique",9,-27.39977,-53.46859,"R. do Comércio, 1331 - Sl 03","55999951319","","","kika.m.rosa@hotmail.com","101474878740127",95,"2026-12"],
+["b784d3a1cba3","Salão de Beleza Brilho e Cor",3,-27.39439,-53.46795,"Rua Padre Anchieta","55997045466","","","casarilangelita@gmail.com","535230616637284",92,"2026-12"],
+["3c13db448e56","Sonia Maria Menegaz Odontologia Estetica",4,-27.40019,-53.46602,"Em frente aos correios - R. do Comércio, 1070","55996972253","","","soniamenegaz@terra.com.br","101226717895519",89,"2026-12"],
+["edb087b93ddc","Flávia de Bona Odontologia",4,-27.40009,-53.46788,"Rua do Comércio, 1303","55984439763","","","flavia_debona@hotmail.com","274833516274223",88,"2026-12"],
+["18ea5f610140","Lazaroto Advocacia",13,-27.39979,-53.46832,"R. Duque de Caxias, 265","55999536529","","","lazarotoadvocacia@gmail.com","931716046907893",72,"2026-12"],
+["5e84863317fe","Scheila Ficagna Hair Concept",3,-27.3988,-53.46482,"Rua Pedro Álvares Cabral","55999987188","","","scheilaflormorena@hotmail.com","105548840864350",69,"2026-12"],
+["d7e54c88de2c","Veterinária Nossa Senhora de Fátima",5,-27.40011,-53.46346,"","55996527545","","","augustocassiano2015@gmail.com","105445614463322",78,"2026-12"],
+["bced2b38195a","Studio 96",6,-27.40005,-53.46478,"R. Barril, no 20 - sala 1","55999444058","","","studio_96@outlook.com.br","108926797362840",68,"2026-12"],
+["f0ec23008ca5","Supermercado Blanco",11,-27.39989,-53.46653,"R. do Comércio, 1171","55997009678","","","","109599147254186",65,"2026-12"],
+["3d05a546ca4f","Zanatta Comercial Agrícola",11,-27.39911,-53.46919,"R. Catarina Zanchet, 1004","55999235045","","","","111518620353118",62,"2026-12"],
+["a076d1ced3c7","Domus Acabamentos e Iluminação",10,-27.39724,-53.4682,"Rua Catarina Zanchete 324","5537391062","","","","",98,"2025-08"],
+["c7dd5f91b1bc","ML Auto Center",7,-27.39935,-53.46943,"R. Catarina Zanchet, 1026","5537391032","","","","1679299775670317",97,"2026-12"],
+["746e68ca7c5d","Supermercado Zanchet Ltda",11,-27.39974,-53.46815,"Rua Dq de Caxias, 241","5537391069","https://www.instagram.com/lojaodofreo","lojaodofreo","","111328040653672",91,"2026-12"],
+["e3e5b30ff792","Drogaria Turquetto",12,-27.39998,-53.46916,"R. do Comércio","5537391073","","","","256356538582724",88,"2026-12"],
+["cb45709b7221","Restaurante Blanco",0,-27.39552,-53.46823,"","5537391083","","","","287796505053508",90,"2026-12"],
+["af82663bb5b7","Emei Pedacinho do Ceu",15,-27.40031,-53.47166,"Rua Ceara, 75 Predio. Centro","5537391079","","","","",77,"2026-03"],
+["a9132d0eefec","Saj Cristais",11,-27.40314,-53.46939,"Rua Mato Grosso, 70, Centro","55999019377","http://www.sajcristais.com/","","contato@sajcristais.com","105359618275568",80,"2026-11"],
+["d0f61c8d03ca","Sponchiado Corretora de Seguros",13,-27.40078,-53.46907,"Rua Alberto Pasqualini, 253 - Sala 01","55999793152","http://www.sponchiadoseguros.com.br/","","","187183914478721",67,"2026-12"]
+]);

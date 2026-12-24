@@ -1,0 +1,22 @@
+F.receber(2300507,[
+["f703703a0cd5","Chamego da Serra",0,-3.58257,-40.54371,"Rua Virgílio Fernandes, 1","88988840612","","","franciscolima72@yahoo.com","931171150276155",89,"2026-12"],
+["5cbc76a3bc75","Óptica Nordeste Alcântaras",12,-3.58722,-40.54625,"R. Antônio Guilherme, S/N","88994134998","","","","170013106774686",98,"2026-12"],
+["493d5f5a9056","Black iPhone",16,-3.58634,-40.54271,"R. Pedro Carmo","88992869049","https://instagram.com/_black.iphone","_black.iphone","herculessouza03@gmail.com","156675147528600",86,"2026-12"],
+["2a816935ed19","Oficina O Cocão",7,-3.58848,-40.54688,"R. Joaquim Caetano, 13","88992834480","","","","103862206665536",89,"2026-12"],
+["73d600e2521b","Petisco Grill",1,-3.58335,-40.54322,"Rua: Pedro Caetano, Bela Vista","88994332429","","","","1776750629267405",86,"2026-10"],
+["93141c221559","Espaço grill restaurante",1,-3.58737,-40.54327,"sitio caldeirão","88992804226","","","","301029973942906",84,"2026-12"],
+["acfe3d2ea42b","Consultório Dra.Marcela Moraes",4,-3.58653,-40.54536,"Av. Sen. Virgílio Távora","88993508410","","","marcelanutri17@gmail.com","107840608948479",74,"2026-12"],
+["52b09de8056c","Recanto do lampião Acantaras",0,-3.5826,-40.54744,"Rua Monsenhor José Furtado","88994626124","","","","104807771964139",78,"2026-12"],
+["c55457c3bdc0","Calangos Burguer",11,-3.58446,-40.54567,"Rua Guilherme dos Reis Alcantara, 37","88981054246","","","","",77,"2026-07"],
+["38378323dff3","Center Grill",1,-3.5865,-40.54446,"Rua José martins","88994006660","","","eliaslimalopes837@gmail.com","1093165460885892",67,"2026-12"],
+["1552bed7b955","Salão RosiBella",3,-3.58754,-40.54342,"Próximo aos Correios, R. Pedro Carmo, 133","88992441794","","","","1758192057812548",76,"2026-12"],
+["408b9aac0297","Bambu’s Gastrobar",1,-3.58469,-40.54516,"R. Lourenço Lopes","88994819118","","","bambusgastrobar@gmail.com","1041195365750555",65,"2026-12"],
+["1fe5d54ecb30","Empório E & F Presentes",17,-3.58313,-40.54237,"Rua Joaquim Carvalho","88993547754","","","","112917212746333",75,"2026-12"],
+["44be16886b7d","Doce Sabor Sorveteria e Hamburgueria",0,-3.58254,-40.54362,"R. Virgílio Fernandes","88988124187","","","","664575510645600",67,"2026-12"],
+["0b078d019662","Mercantil Família",11,-3.58365,-40.54141,"R. Joaquim Carvalho","88992931767","","","blackhole-100041867430894-1569248118@devnull.facebook.com","109490927118603",93,"2026-12"],
+["aa3c5e47799b","Samantha Modas E Variedades",9,-3.58637,-40.54436,"R. Pedro Caetano, 490-526","8836401098","","","samanthamodas@gmail.com","367301166687566",90,"2026-12"],
+["470f13f621e5","J Arruda Móveis",10,-3.58685,-40.54542,"R. Antunino Cunha","8836401032","","","","1558499571138476",69,"2026-12"],
+["5805cd644e1c","Pizzaria Rota do Sabor",0,-3.58403,-40.54476,"Próximo a Alcamed, R. Lourenço Lopes, 469","88992602243","http://rotadosabor.placeweb.site/","","","1618969925005324",99,"2026-11"],
+["14c9050dd404","Donny's Pizzaria",0,-3.58682,-40.54581,"Câmara Municipal de Alcântaras, Rua Antonino Cunha","88992568320","http://pizzariadonisdelivery.placeweb.site","","","656463127699112",84,"2026-12"],
+["15b7a9a9bd2d","GLÔ JOIAS",9,-3.58426,-40.54165,"R. Francisco Frota","88992811645","http://www.glojoias.com.br/","","","100363329221898",66,"2026-12"]
+]);

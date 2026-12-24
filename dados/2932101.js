@@ -1,0 +1,20 @@
+F.receber(2932101,[
+["156f89fd8628","Espaço Thays Ribeiro",3,-13.26103,-39.66105,"Estr. O. Alto das Pombas, 317","75988898338","","","75988898338amor@gmail.com","101133788276457",89,"2026-12"],
+["4c07869e7abf","Bliss & Bloom",17,-13.26647,-39.66199,"Rua Duarte Guimarães, 128","75983652073","","","sublimarts1@gmail.com","958382387592250",80,"2026-11"],
+["12c2a21548eb","Margaret Ellis",9,-13.26647,-39.66199,"rua emidio ramos","75988186970","","","kellymillena@hotmail.com","958382387592250",79,"2026-12"],
+["c3dcadd0717f","Pizza do Judson",0,-13.27089,-39.66294,"Rua da CEPLAC, 132, Ao lado do Campo Sintético","75982845196","","","","104414459753177",89,"2026-12"],
+["9ffc5702c76b","Bar Big Brother",0,-13.27118,-39.66115,"63 Rua Quinze de Novembro, 45.310-000","75983568421","","","","1415236882050713",80,"2026-12"],
+["9dc1ea073fae","Rei Dos Achadinhos",16,-13.26924,-39.6618,"Rua Fernandes Barreto, 148","75988259703","https://chat.whatsapp.com/K15956p926gCq15xxCL8wJ","","diego_chocolate10@hotmail.com","108572624812312",66,"2026-11"],
+["786f13436674","P.R. Motos",7,-13.2667,-39.65,"Rua da rodoviária nº 10","75988113661","","","","352453994896445",73,"2026-12"],
+["1c79571fa8b2","Clínica odontológica Vivale - Dr. Vander Brito",4,-13.26935,-39.66142,"R. Getúlio Vargas","75991629324","","","","1925016101106745",69,"2026-12"],
+["19f73e0da42c","Ramindo Bar",1,-13.26,-39.66164,"Três Braços","12988286873","http://www.instagram.com/ramindo_bar/","ramindo_bar","","1068121603225424",63,"2026-12"],
+["26c02d9325fd","Carambolas",9,-13.26919,-39.66168,"","75988696706","","","daniella_camara@hotmail.com","895003854022466",61,"2026-12"],
+["e572886e8c50","Escola Monsenhor Eliseu Dias Mota",15,-13.25772,-39.66323,"Rua Dr Jose Goncalves S/N Terreo","7535440000","","","","201802173725669",94,"2026-12"],
+["a1584af66bce","Sandes Supermercados",11,-13.26918,-39.6618,"Rua Duarte Guimarães","7535442073","","","","",77,"2025-08"],
+["4db762b11c2f","Restaurante Albatroz",0,-13.26955,-39.65884,"BR-420","7535442414","","","","843338909088262",74,"2026-12"],
+["e0357fabc115","Rede Quero Bahia Ubaíra",10,-13.26949,-39.66111,"R. Duarte Guimarães, 135","7535442232","","","","102618211313659",73,"2026-12"],
+["09ac31c01824","Salão de Beleza Tok Mágico",3,-13.2678,-39.66042,"R. Joaquim Távora","7535443041","","","","139904246711928",65,"2026-12"],
+["ed5ed5af8067","Hotel Henrique",8,-13.26471,-39.66108,"Hospital Street, # 208 A","7535442849","http://hotelhenrique.blogspot.com.br/","","hotel.henrique@hotmail.com","185037541691677",96,"2026-12"],
+["fe19ca5bb6a7","Ecap Contabilidade",13,-13.26963,-39.66121,"R. Fernandes Barreto, 104","7535443041","https://www.ecapcontabilidade.com.br/","","ecap@ecapcontabilidade.com.br","645304565605297",93,"2026-12"],
+["7794ca7fe6a2","Netcell Magazine",16,-13.26936,-39.66108,"Praça dos 3 poderes , N°15,centro","7535442628","http://www.netcellmagazine.com.br/","","netcell@hotmail.com","1414234095462737",77,"2026-12"]
+]);

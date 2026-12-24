@@ -1,0 +1,20 @@
+F.receber(2801702,[
+["ff99028178a7","Auto Escola Cristinápolis",15,-11.47908,-37.75351,"PRÓXIMO AO CLUBE MUNICIPAL - Praça Pref. José Amâncio, 118","79998250188","https://www.instagram.com/autoescola_cristinapolis/","autoescola_cristinapolis","autoescolacristinapolis@hotmail.com","177962907038529",97,"2026-12"],
+["a74d1dc5db1e","Café Nordestino e Tapiocaria",0,-11.47657,-37.75637,"Av. Dr. Otávio de Souza Leite, 768","79998156935","","","neiaabrasill@gmail.com","741547819287816",96,"2026-12"],
+["398c7a9bd8aa","Império dos Pescados",0,-11.47667,-37.75708,"Av. Dr. Otávio de Souza Leite","79999989596","https://www.instagram.com/imperiodos_pescados","imperiodos_pescados","juniormauricio448@gmail.com","783928838148100",86,"2026-12"],
+["1e64e53b174c","Casa das Baterias Arnaldo e Antônia",7,-11.47822,-37.75928,"272, Rod. Gov. Mário Covas, 182","79999578708","","","","282288808511460",90,"2026-12"],
+["c8261233e87d","Nova Vida",12,-11.47633,-37.75512,"Praca Leonardo Leite, 12","79999558123","https://wa.me/5579999558123","","","238366922683761",90,"2026-12"],
+["3393e42bc6c0","Pousada Evellyn",8,-11.47997,-37.76147,"\"de souza maciel, Tv. George Carlos da Silva\"","79981344444","","","","1554773688099941",83,"2026-11"],
+["1d439859ff5c","Risque e Rabisque",17,-11.47666,-37.75496,"Pç - Praca Leonardo Leite, 52","79998920152","","","","109761397149066",72,"2026-10"],
+["426de807812e","Jéssica Correia Advocacia & Consultoria Jurídica",13,-11.47993,-37.76268,"Travessa George Carlos da Silva, 15","79999886701","","","","1414438832191473",67,"2026-12"],
+["b31c7abe4e90","Bar Sulgipe",1,-11.47836,-37.7566,"Praca Leonardo Leite, 120-292","79996892783","","","","109542844715711",64,"2026-12"],
+["e6c84852ec38","Churrascaria e Pizzaria Tempero Nordestino",0,-11.47647,-37.75475,"R. Francisco Benício dos Santos, 512","79998038363","","","","180376348753842",63,"2026-12"],
+["8e6b4f877ef3","Churrascaria Sta Bárbara",1,-11.47941,-37.75742,"Travessa A. F. de Souza","79996522910","","","","955983407807729",62,"2026-12"],
+["b77d810c79a2","Restaurante & Pizzaria Gourmet prime",0,-11.48236,-37.7613,"Rua Francisco A. de Carvalho, 319","79996432953","","","","1811934715741930",61,"2026-12"],
+["b9cd4cb1fef6","Dra. Karina Menezes",4,-11.47499,-37.75357,"Avenida Dr Benjamin de Carvalho, 232 BR, em frente ao Parque Municipal","79998504528","","","contato@karinamenezes.com.br","110832640785536",98,"2026-12"],
+["fe7e14ea2759","Drogaria Cristinápolis",12,-11.47659,-37.75637,"Av. Dr. Otávio de Souza Leite, 568","7935421511","","","drogariacristinapolis@hotmail.com","149149209073244",97,"2026-12"],
+["518344c4c5aa","Posto Fiscal Cristinapolis",13,-11.50668,-37.78735,"Rodovia BR-101 km 210","7935421317","","","","337376213031473",89,"2026-12"],
+["60170a05eaf1","Colegio Trindade e Silva Ltda",15,-11.47608,-37.75498,"Praça Dr Leonardo Leite, 413 Predio. Centro","7935422157","","","","",77,"2026-03"],
+["05ebd6e87e73","São Francisco Supermercado",11,-11.47633,-37.75549,"Av. Dr. Otávio de Souza Leite, 253-699","7935421209","","","","641172672662591",71,"2026-12"],
+["abf6e1cc3c34","SS Santa Sophia",11,-11.47753,-37.75747,"101, 721","7935421630","","","","215070192184268",65,"2026-12"]
+]);

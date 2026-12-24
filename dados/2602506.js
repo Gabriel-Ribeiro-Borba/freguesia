@@ -1,0 +1,20 @@
+F.receber(2602506,[
+["86231a8b2a17","Papelaria Arcanjos",17,-7.3497,-37.28523,"R. João Nunes","87991087731","","","erinaldo_272@gmail.com","898791800137640",99,"2026-12"],
+["eb77fea82581","Mercadinho Vida Nova",11,-7.34978,-37.28563,"R. João Nunes","87991089287","","","jonielson.menezes123@gmail.com","1789277321327174",99,"2026-12"],
+["8fe47539234f","JP Gráfica",18,-7.3493,-37.28432,"R. José Gomes, 55","87991571751","","","jpgrafica.cliente@hotmail.com","406478726109854",98,"2026-12"],
+["fba991dff891","Mix Acaiteria Brejinho",2,-7.34998,-37.28471,"R. João Nunes, 24","87991805808","","","mixacaiteriabrejinho@gmail.com","2025622867734205",98,"2026-12"],
+["9d8a64e1c366","Komasi Incorporações",14,-7.34992,-37.28635,"R. João Nunes, 199","85981512829","","","komasiengenharia@gmail.com","1457194107696045",90,"2026-12"],
+["b44d383bac68","Multi Eletrônica",16,-7.34967,-37.28615,"R. João Nunes, n 55","87991939611","","","chaossoldier2013@gmail.com","258203107872274",82,"2026-12"],
+["c54b0e9e07f8","Loja Mania de Presentes",17,-7.34914,-37.28609,"R. Severino da Costa Nogueira, 2-122","87991125728","","","maniadepresentes133@gmail.com","756759551087876",69,"2026-12"],
+["6d738f54053c","WN Lanches Delivery",1,-7.34986,-37.28769,"Rua Major Cláudio Leite, 128","87991471357","","","","712303968971193",73,"2026-12"],
+["d4592ff45270","AJ Contabilidade e Consultoria Economica",13,-7.34994,-37.286,"R. João Nunes, 140 - 1º andar","87991095102","","","","1506628216310644",72,"2026-12"],
+["c31d3d0fbb81","RN adega e perfumaria",9,-7.34696,-37.28582,"R. Primeiro de Julho","87996545551","","","","1928473960723893",66,"2026-11"],
+["082be7d5d8a4","Villa Miffe",1,-7.34876,-37.2867,"Rua São Sebastião, 102","87992077900","","","","491432574526688",64,"2026-12"],
+["81f6d43053bf","Bar do Val Brejinho-PE",1,-7.37185,-37.28188,"Rua João Nunes","87991169604","","","","306876829988728",62,"2026-12"],
+["9a6100989aac","Boate Embalos da Noite",1,-7.34972,-37.28542,"R. João Nunes","87991009764","","","","333048233479944",61,"2026-12"],
+["e05684d1b4f2","Mercadinho Dom Bosco",11,-7.34829,-37.28368,"R. João Venâncio De Souza","8738501161","","","","439490956134393",100,"2026-12"],
+["4e8b5716c65a","Mercadinho São Severino",11,-7.34968,-37.28423,"","8738501129","","","mercadinhosaoseverino2012@gmail.com","714371041960751",90,"2026-12"],
+["148a3a17080c","Bora Conveniência",11,-7.34876,-37.28386,"R. José Gomes de Lira, 54","87991643272","https://umzap.com/BORA_CONVENIENCIA","","boraconvenienciabrejinho@gmail.com","101424398515076",94,"2026-12"],
+["e8a6f43c1fcd","Pizzaria Brejinhense",0,-7.34971,-37.28646,"R. João Nunes","87991135502","http://pizzariabrejinhense.menudino.com/","","","248116242008669",99,"2026-12"],
+["92c1a04b56be","Brinquedos e variedades NOVA Conquista",17,-7.34961,-37.2857,"Travessa Artur Rocha, 36","87991750873","http://www.bevnovaconquista.com/","","","1566834113530064",60,"2026-12"]
+]);

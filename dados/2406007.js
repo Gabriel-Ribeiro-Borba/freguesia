@@ -1,0 +1,22 @@
+F.receber(2406007,[
+["0b9f60d2b9c0","Araújo Eletromóveis",16,-6.32029,-38.28608,"R. Pedro Simplino, 117","84998322861","","","araujoeletromoveisjp@outlook.com","1378717852445476",99,"2026-12"],
+["baeeaa5d3bd8","Mazinha Confecções",9,-6.32241,-38.28605,"R. Fernando Ferreira Fontes","84999584938","https://linktr.ee/mazinha_confeccoes/","","mazinhaconfeccoesjp@gmail.com","1249265778530298",95,"2026-12"],
+["2f15bd1c78fd","Ateliê Viviane kiteria",17,-6.32098,-38.28531,"R. Gil Barbosa Maia, 42","84996268224","","","vivianeaquarela@live.com","850627465053806",92,"2026-12"],
+["656819dba243","Mercadinho BomPreço",11,-6.32153,-38.28644,"R. Pedro Simplino","84996269689","","","mbomprecojp@gmail.com","725097434014026",89,"2026-12"],
+["e1d459b55ca4","Lanchonete Encontro Do Sabor",0,-6.3232,-38.28775,"R. Pref. Francisco Fontes","84996637376","","","","606364069391808",98,"2026-12"],
+["277ae7d455f6","Restaurante do Teté",0,-6.28401,-38.26442,"SITIO CATOLEZINHO, BR 405 KM 172","84999679723","","","","1517785271770364",98,"2026-12"],
+["7c841fe6016b","DNZ Motors",7,-6.31802,-38.28531,"R. Evaristo de Fontes Queiroz, 02","84999207958","https://wa.me/c/558499207958","","","110148444599290",97,"2026-12"],
+["7dc76d7e7792","Maycom Barbershop",3,-6.32142,-38.28571,"R. Fernando Ferreira Fontes","84999161874","","","","697007837418281",97,"2026-12"],
+["58ea9f8f24fd","Moda Capricho",9,-6.31843,-38.28387,"rua Francisco Fernandes","84998094402","","","","1479642228916420",96,"2026-12"],
+["c347e34e2112","Restaurante do Guiné",0,-6.28824,-38.26755,"Sítio catolezinho","84999788230","","","","582337821906726",91,"2026-12"],
+["e766d6af82e2","Loja - A Borboleta",9,-6.31795,-38.28363,"Rua Raimundo Nonato Fontes","84996971357","","","","306926266161246",85,"2026-12"],
+["10b1e15e7af5","Oficina Morais",10,-6.3208,-38.28501,"Rua 13 de Maio","84996233363","","","","435288087017730",84,"2026-12"],
+["c9a3e1f2adab","Calciferro",10,-6.32122,-38.28658,"Rua Pedro Simplício, 244","84996465958","","","","383805405399342",84,"2026-12"],
+["e4fdbf5c5418","Lero Lero Bar",1,-6.31983,-38.28463,"Francisco Fernandes Bessa","81985639809","","","eniomarcilio@hotmail.com","414601962003610",70,"2026-11"],
+["487b77469620","Padaria Quero Pao",2,-6.32028,-38.28625,"R. Pref. Francisco Fontes, 84","84999245042","","","","153919401915878",79,"2026-12"],
+["16943e804310","Creche Mul Maria Dalia da Silveira",15,-6.3759,-38.29893,"Major Felipe","84999694899","","","","",77,"2026-03"],
+["9213b819f439","Loja 4ever",9,-6.31974,-38.28502,"Rua Manoel Ferreira Fontes-39","84998381218","","","","883268901772180",62,"2026-12"],
+["2eae0b9f8635","Loja João Bosco Variedades",17,-6.32183,-38.28598,"","84999059280","","","","648363481879187",72,"2026-12"],
+["49457ecf9550","GKF Stilus",3,-6.32143,-38.28601,"","84998307536","","","","629639810547692",66,"2026-12"],
+["3fd9d20751b0","Drogavida Unifarma",12,-6.31862,-38.28408,"Travessa Francisco Pedro, 57","8433832262","","","jerryjacome@gmail.com","526906497360225",98,"2026-12"]
+]);

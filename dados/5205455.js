@@ -1,0 +1,20 @@
+F.receber(5205455,[
+["6e7396cac163","Camarim Ana Morena",9,-16.96595,-49.76877,"Rua 8 Quadra 92 Lote 1 A Número 28","64981402845","https://www.instagram.com/camarimanamorena/","camarimanamorena","annagomesfernandes@gmail.com","116955209709295",96,"2026-12"],
+["0b0374dbb4af","Toopp Lanches",0,-16.97469,-49.77371,"Rua Rui Barbosa Qd.9-A LT.3","64993446465","","","lanchestoopp@gmail.com","102499022251592",92,"2026-12"],
+["752eb44c308f","Hotel e Restaurante Guilarducci",8,-16.97264,-49.77468,"Av. Palmeiras","62981539022","","","hotelducci01@gmail.com","407763806081321",88,"2026-12"],
+["5fbbdeb17c01","New Solar",18,-16.97356,-49.77599,"Rua 09, Qd 16, Lt 32","64981017694","","","danyllo_sm@hotmail.com","103023531381235",83,"2026-12"],
+["a1ffc35a5ce4","Studio Ka'lita Cristina",3,-16.9719,-49.77654,"Rua 09 quadra 16 lote 04 Calândia","64981365172","","","","242974546367581",90,"2026-12"],
+["ae1bea0684a1","Hangar LongHorn",9,-16.97341,-49.77489,"Rua Abdon afonso ferragista, Q 21 - L 3-4","64981052015","","","hangarlonghorn@gmail.com","1119448927926373",76,"2026-12"],
+["45b6f10e4d42","Preto e Idelvan Materiais para Construção",10,-16.9746,-49.77359,"av Luiz Candido de Almeida, s/n - Qd 09 Lt 3","64981425555","","","idelvan.construcao@gmail.com","341630465957333",76,"2026-12"],
+["d82efa572858","Esquina Bar Restaurante e Pizzaria",0,-16.97309,-49.77378,"Av. Luis Cândido de Almeida, Centro","64981191348","","","bommilhoverde@hotmail.com","102162393551888",76,"2026-11"],
+["e3db514a3a63","Influence Store",9,-16.97306,-49.77293,"Rua Rui Barbosa, 9","64981375705","","","influence.store@outlook.com","497183967321611",74,"2026-12"],
+["5400bbc53551","Manancial Hamburgueria",0,-16.97543,-49.77274,"Esquina com - Avenida Luiz Cândido de Almeida, R. Castro Alves","62998497712","","","","107897710755587",81,"2026-12"],
+["041855d457a8","Casa de Carnes WK",11,-16.97081,-49.76344,"Ires Rezende machado - Rua 2 Quadra 23 Lote 28 Sala 2 Bairro","64981506005","","","","446234519195108",79,"2026-12"],
+["c2ae467caa7e","Oliveira's Odontologia",4,-16.97586,-49.77311,"Av. do Comércio","64981351400","","","","331104994186318",64,"2026-12"],
+["5e0f21757aea","Alpha Boss Barbearia",3,-16.97148,-49.7744,"Av. do Comércio","62991537202","","","","1842341159379909",62,"2026-12"],
+["031664e00654","Funeraria e Memorial Pax Santa Clara",18,-16.97328,-49.77474,"esquina com a - Av. Palmeiras, rua Abdon Afonso Correia, Qd.18 - Lt.31","6435431246","","","fpaxsantaclara@gmail.com","1979111592202253",99,"2026-12"],
+["dc764110f161","Supermercado Madureira",11,-16.97551,-49.77481,"R. Sete, 140","6435431136","","","","106255564435352",99,"2026-12"],
+["4cc565154417","Colegio Destaque O Pequeno Polegar",15,-16.97419,-49.77578,"Rua 09 qd 19 lt 03 E 05, 333 sl ETOR CALANDIA","6435431240","","","","",77,"2026-03"],
+["5abdbc10b690","Supermac Supermercado",11,-16.96868,-49.7669,"Rua W Seis, 64","6435431527","","","","101228798292186",74,"2026-12"],
+["0bff883eec68","Posto Décio Cezarina",0,-17.0747,-49.82001,"BR060","64992464636","http://grupodecio.com.br","","","",77,"2026-10"]
+]);

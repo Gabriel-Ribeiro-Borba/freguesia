@@ -1,0 +1,20 @@
+F.receber(2507804,[
+["dadb3b7c3fc5","Casa Seridó",10,-6.99703,-36.71208,"Zap ( 93 - 93300.4805","83996375208","https://www.instagram.com/casaserido","casaserido","casaserido@gmail.com","2135741183371964",97,"2026-12"],
+["ee9c2e15e31f","Douglas Barbearia",3,-6.99426,-36.71507,"R. José C de Araújo, 138","83998039704","","","","597918020267575",98,"2026-12"],
+["d99f20b44a5e","Restaurante Rekantu's",0,-6.99265,-36.71105,"R. Otília Balduíno de Azevedo","83999082141","","","","329548307238661",97,"2026-12"],
+["80954f0751fb","Machadão",0,-6.98985,-36.71685,"R. Dailson Silva de Andrade, 8","83999102385","","","","375440646586362",94,"2026-12"],
+["13607e548c5f","Vip.Com - Para usar e presentear",17,-6.99746,-36.7119,"Praça Coronel José Ferreira, 27","83996373522","","","","1576705652618668",91,"2026-10"],
+["2d94655cc5b9","Pizzaria Real Sabor",0,-6.99406,-36.71537,"R. Ver. Elías Coelho, 212-278","83998238172","","","","571132162947799",90,"2026-12"],
+["6b714ac5e91f","Lava-Jato Alto Brilho",7,-6.99474,-36.71205,"R. Dailson Silva de Andrade, 726","83996124759","","","diegobaracuhy11@gmail.com","111262317880578",78,"2026-12"],
+["731cf0e13a2c","Lz Tecidos",9,-6.99461,-36.71346,"R. Lourival A de Medeiros Dantas, 214","83996369676","","","","694615943899254",87,"2026-12"],
+["4dd6454b4619","Fazenda Jandaira",18,-6.99418,-36.71537,"zona rural","83988710909","","","","1085325894881811",80,"2026-12"],
+["c079e55409c8","Jcell",16,-6.99527,-36.71437,"Av. Balduíno Guedes, 778","83996803452","","","j.celljunco@gmail.com","686195658136339",69,"2026-12"],
+["73b11d783273","Escola Estrela da Manha",15,-6.99401,-36.71414,"Lourival de Medeiros Dantas, 135","83996488477","","","","",77,"2026-03"],
+["06cb5565cc01","Os senhores dos pastéis",0,-6.99618,-36.71325,"Rua Bauduino Guedes","83993907501","","","ossenhoresdospasteis@gmail.com","439864012541358",66,"2026-12"],
+["54c0d8b03ebb","WF Tattoo",3,-6.99543,-36.713,"R. Antônio Coelho de Souza, 34","83998034358","","","","231245167462607",75,"2026-12"],
+["e74f4267e564","Armarinho Sto Antonio",17,-6.992,-36.71312,"Rua Manoel Ezequiel de Oliveira","83996373561","","","","238977163143735",70,"2026-12"],
+["0edc725712c3","Nova Vida Supermercado Junco",11,-6.99223,-36.71111,"Rua Otília Bauduino De Azevedo","83996888954","","","","114491411534779",66,"2026-12"],
+["e4283ee11a92","Churrascaria Espeto E Brasan",0,-6.99452,-36.71212,"","8334641175","","","","491402934262513",68,"2026-12"],
+["eb6fd820162a","Incríveis Sabores",0,-6.99471,-36.71177,"Rua Maria Lígia dos Santos","83999464798","http://www.incrivelpizza.com.br/","","ordanini@gmail.com","102057282296417",99,"2026-12"],
+["d4d6d164e2ac","Loja Bom Jesus",10,-6.99478,-36.7127,"R. Dailson Silva de Andrade","8334641062","http://lojasbomjesus.com/","","lojabomjesusjunco@hotmail.com","520724284670844",90,"2026-12"]
+]);

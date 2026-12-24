@@ -1,0 +1,21 @@
+F.receber(2407807,[
+["2f1283ec3f09","Paraiso Moda",9,-6.0673,-35.33391,"Av. Juvenal Lamartine, 07","84992002997","","","paraisodamoda.ma@hotmail.com","718324914937669",98,"2026-12"],
+["dc9521130d33","Top Motos - Atacarejo",7,-6.06856,-35.32993,"Av. Juvenal Lamartine, 70","84986653273","","","jairsilvamt03@gmail.com","165535623314731",96,"2026-12"],
+["6703a7d4a043","Padaria Ki Pão Monte Alegre",2,-6.06898,-35.33238,"R. Monsenhor de Paiva, 18","84991250606","","","pontepretapadaria@gmail.com","308037215720978",89,"2026-12"],
+["ea70739a12f2","CopiArte Gráfica Rápida - Monte Alegre/RN",18,-6.06749,-35.33216,"Av. Juvenal Lamartine, 39","84999284705","","","copiartegerencia@gmail.com","378794012325983",87,"2026-12"],
+["63d561603b93","BR AUTOS RN Multimarcas",7,-6.06534,-35.33619,"Rua das Açucenas, 290, Jardins","84998427563","","","brautosrn.adm@gmail.com","963607853512208",83,"2026-12"],
+["3f3ce1a5df58","Adrianocell Assistencia Tecnica em Smartphones",16,-6.06768,-35.33456,"R. Alfredo Xavier, 27","84991435568","","","zailton.neo@gmail.com","1296769310372012",81,"2026-12"],
+["29186d188615","Animalzão RN",5,-6.06795,-35.33003,"R. Prof. Gáspar, 15A","84994838355","","","","431116650748477",87,"2026-12"],
+["7d02c0f7026f","Pousada e Restaurante Monte Alegre",8,-6.06928,-35.34137,"Praça Mns. Paiva","84999076130","","","","633301957063396",86,"2026-12"],
+["8400a31b4b20","Phoenix BarberHouse",3,-6.06898,-35.33041,"R. Prof. Gáspar, 41","84994795565","","","","1172564366234419",85,"2026-12"],
+["346baf8da717","Creche José Matias Xavier",15,-6.14285,-35.3659,"Rua Tereza Nunes, 150 Lagoa do Mato","84986290130","","","","",77,"2026-03"],
+["ff5e04f93b07","Creche Eugenia Rocha Alves",15,-6.06924,-35.32927,"Rua Joaquim Gonzaga, S/N Centro","84996061815","","","","",77,"2026-03"],
+["2c774589bc43","Agreste camarões",0,-6.07701,-35.33835,"Rua vereadora Dalvanira maria da silva, 41, Novo Monte, RN-316, 14","84994812611","","","","346767809166623",76,"2026-12"],
+["d00c42c31ddb","Valent Fitness",6,-6.06944,-35.33536,"Av. João de Paiva, n° 44","84998372303","https://instagram.com/valentfitnessacademia","valentfitnessacademia","","144937275693559",74,"2026-12"],
+["c655f547b43f","Rosalba Cabelu's",3,-6.06919,-35.33439,"R. Projetada Quinze, 15","84991771830","","","","515444538584954",62,"2026-12"],
+["49f95533cc0d","Villa Vital",14,-6.07037,-35.33455,"Rua São José, 1030","81988410651","","","plantaoonline@rionorteimobiliaria.com.br","552514151828255",72,"2026-12"],
+["53515b1dda53","Agromonte Rações",5,-6.07663,-35.33959,"Av. João de Paiva","8432762810","","","","1769050086740601",96,"2026-12"],
+["7bd2f734b2cc","ECP - Escritório de Contabilidade Pública",13,-6.06774,-35.33006,"R. Prof. Gaspar","8432762224","","","","184264288415707",88,"2026-12"],
+["858e609ca7b2","Sennafarma Drogaria",12,-6.06712,-35.33394,"Av. Juvenal Lamartine, 1","8432762020","","","","1065060850203040",69,"2026-12"],
+["53b5405214ec","Makemania Store",9,-6.06826,-35.33406,"R. Projetada, 13","84999036402","https://meucomercio.com.br/makemaniastore","","","1982460825414444",89,"2026-12"]
+]);

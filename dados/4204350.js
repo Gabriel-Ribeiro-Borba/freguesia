@@ -1,0 +1,23 @@
+F.receber(4204350,[
+["b88ef887c19f","Interlink Centro de Ensino",15,-26.98425,-52.60133,"R. Célso Tozzo, 209","49999988155","","","schoolenglishforyou@gmail.com","260900548178047",99,"2026-12"],
+["fdc5910c87d3","Restaurante e Pizzaria Sachet",0,-26.98664,-52.60411,"R. Silvia Tozo, 36","49989011122","","","sachetrestaurante@gmail.com","102027252671486",91,"2026-12"],
+["c1170824b191","Restaurante Brasil Sul",0,-26.99465,-52.61115,"R. Alberto Maggioni, 1399","49998352504","","","","129573974157097",97,"2026-12"],
+["f6853080527a","Berte Hotel E Lanch",1,-26.98422,-52.60254,"Avenida Fermino Tozzo, 593","49984245210","","","","106164331941277",83,"2026-12"],
+["4d64607e489c","funerária Cordilheira alta",18,-26.98578,-52.60345,"linha Bento Gonçalves","49998302982","","","jcservicosfunerarios19@gmail.com","113740075136599",66,"2026-12"],
+["bdf7fa281516","MD Metal",18,-26.98578,-52.60345,"Linha Dianista","49991550965","","","andersonmdmetal@gmail.com","106356275821847",65,"2026-12"],
+["2a81c7da1bc4","Madeireira Cordilheira",10,-26.96293,-52.66061,"Rod SC 157, km 01.","49988081903","","","marciodmatte@gmail.com","139494256426939",63,"2026-12"],
+["058ea2e8c97d","Comercial Fut. Clube",1,-26.94743,-52.67202,"R LINHA FERNANDO MACHADO, S N, JARDIM DAS ROSEIRAS","49998272984","","","","107520828731714",70,"2026-12"],
+["6d202d7fc998","Auto Escola Cordilheira",15,-26.98825,-52.60092,"R. Giusepe Gabriel, 92","4933580377","","","autoescolacordilheira@gmail.com","340014486799071",99,"2026-12"],
+["12cb21aa8c11","Supermercado Sachet",11,-26.98542,-52.60369,"Av. Fermino Tozzo, 564","4933580139","","","supmattana@hotmail.com","1298287986851982",95,"2026-12"],
+["98ff2abd4f76","Supermercado COSER",11,-26.98656,-52.6035,"Av. Fermino Tozzo, 682","4933580321","","","","303564436500984",100,"2026-12"],
+["afeacf0ad88e","Mecânica Força Oeste",7,-26.99631,-52.61242,"R. Alberto Maggioni, 1521","4933535769","","","","435697820320276",99,"2026-12"],
+["c87610692e7f","BR Auto Peças e Serviços Mecânicos",7,-26.99529,-52.61132,"R. Alberto Maggioni, 1175 - ROSA LINDA","4933580402","","","","1544068109188071",95,"2026-12"],
+["f07879a53e8f","Restaurante Antônio",0,-26.99709,-52.64223,"BR 282","4933315618","","","restauranteantoniocco@gmail.com","109326387554235",85,"2026-12"],
+["e9d501d125ef","Restaurante Cordilheira",0,-26.98657,-52.60411,"Rua Sílvia Tozzo, 73","4933297347","","","","1508221379489051",95,"2026-12"],
+["a0a979ea5d11","Manolo Pneus",7,-26.98652,-52.60473,"R. Silvia Tozo, 36","4933580407","","","jociel_eberle@yahoo.com.br","201659464077813",81,"2026-12"],
+["90b1c21f182a","Salão de Beleza Irma",3,-26.94205,-52.67752,"Rodovia SC-157","4933470057","","","","243798662979044",87,"2026-12"],
+["1d2879356935","Farmácia Cordilheira",12,-26.98684,-52.6022,"Avenida Fermino Tozzo, 482","4933580312","","","","1782518418695755",84,"2026-12"],
+["b96fc3cf3daf","NT Utilitários",7,-26.99029,-52.59518,"Rua João Martini, 235","49999760785","https://ntutilitarios.com.br/","","ntutilitarios@gmail.com","101350341799219",65,"2026-12"],
+["a27c18efd225","BR Eletro Diesel Mecânica",7,-26.99574,-52.61097,"Rod BR-282 Km 528- Linha Limeira","4933580488","http://www.breletrodieselmecanica.com.br/","","comercial@breletrodiesel.com.br","409812345755916",98,"2026-12"],
+["436a3b8100d4","Oeste Turbo - REDE TURBONE",7,-26.99097,-52.60913,"Rua Alberto Maggioni, R. Rosalinda, 1049","4933401211","http://www.oesteturbodiesel.com.br/","","sac@oesteturbodiesel.com.br","108145592035904",85,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2208205,[
+["d22d643bbf1f","Armazem Fit Academia",6,-6.83435,-40.61144,"Rua Joaquim Antão de Carvalho Filho","89999732298","","","armazemfitacademia@gmail.com","119914694540212",97,"2026-12"],
+["f0f7964fcf9b","Clínica Dr. Fábio Sá",4,-6.83447,-40.61371,"Avenida José Antão sobrinho","89999025363","","","clinicadrfabiosa@gmail.com","103700678748596",96,"2026-12"],
+["47f4a5a79adf","MsCell Store",16,-6.83448,-40.61475,"R. Francisco das Chagas Fortaleza, N° 657","89981508153","https://www.instagram.com/mscell_store","mscell_store","cellmscell9@gmail.com","980838938455959",85,"2026-12"],
+["f046e395f7a1","Eraldo Móveis",10,-6.83679,-40.61393,"R. Francisco das Chagas Fortaleza, 384","89999731613","","","eraldomoveis@hotmail.com","769935203052984",85,"2026-12"],
+["c04324150b0f","Izânio Calçados",9,-6.8363,-40.61409,"R. Francisco das Chagas Fortaleza, 48","89999395752","","","","1088964934504043",91,"2026-12"],
+["874aadd97445","Instituto Educacional Madre Paula",15,-6.83632,-40.61552,"","89999295000","","","","2266090286763317",97,"2026-12"],
+["71c5ceac167d","L'Amour Modas",9,-6.83507,-40.61598,"R. Antonio Alencar, 679","89981132041","","","","380330092170072",83,"2026-11"],
+["9f8a777831b9","Mercadinho Bom Vizinho",11,-6.83456,-40.61086,"R. Maj. Vitalino Bezerra, 885","89999725525","","","","1522506394496126",78,"2026-12"],
+["b8f662d7afea","Mercantil Santo Antonio",11,-6.83694,-40.61521,"","89999067229","","","","753573514777287",88,"2026-12"],
+["ee6d2e8ddb2f","Território Infantil",9,-6.83221,-40.61537,"Rua Francisco das Chagas Fortaleza, 419","89999737130","","","","274536139412884",78,"2026-12"],
+["309268f625ee","Creche Tia Ana Matutina de Alencar",15,-6.83655,-40.617,"Rua Major Vitalino Bezerra, 03 Barragem","89999847240","","","","",77,"2026-03"],
+["422e7ab4e672","Dodinha Automecanica",7,-6.83332,-40.61325,"Travessa Miguel Arrais, 170","89981098351","","","mecanicaoficina499@gmail.com","101720672707924",66,"2026-12"],
+["e779f71255f1","Panificadora Vieira",2,-6.83433,-40.61469,"","89999400999","","","","473851246414921",86,"2026-12"],
+["8ab92261179f","clínica lopes",4,-6.83362,-40.614,"rua coronel Joaquim Simões N° 579 centro","89981039255","","","drantoniodentista7@gmail.com","104297839393005",64,"2026-12"],
+["ca885dd78fa7","Boutique Baby",9,-6.83282,-40.61408,"Av. Jose Antao Sobrinho, 1082","86999219951","","","","114116520409719",74,"2026-12"],
+["a050eae9e145","Lidiana Variedades",9,-6.83095,-40.61459,"Avenida José Antão Sobrinho","89999441390","","","","648245255341373",62,"2026-12"],
+["a084153f2eac","Depósito Altas Horas",1,-6.83616,-40.6148,"R. Sebastiao Arrais","8632157829","","","","613602445342830",85,"2026-12"],
+["c0ee5e802220","Angatu Pizzaria",0,-6.83831,-40.61398,"06, Centro., R. Sebastiao Arrais","89999084919","http://pizzariaangatu.placeweb.site","","","1395474810517433",96,"2026-12"],
+["fa85022ed3c4","Qnedi Studio",9,-6.82978,-40.61678,"Rua Antônio Alencar, 45","89999223184","https://www.qnedi.com","","","1007560769377591",85,"2026-12"],
+["6c0e30be9bd9","Mármore Hotel",8,-6.83551,-40.6139,"R. Maj. Vitalino Bezerra, 593","8934531247","http://marmorehotel1.placeweb.site/","","","201787846545939",93,"2026-12"]
+]);

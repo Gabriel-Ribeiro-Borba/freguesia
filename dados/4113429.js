@@ -1,0 +1,21 @@
+F.receber(4113429,[
+["49d4fad738f5","Drogamais Santa Rita de Cassia",12,-24.10687,-51.65462,"R. Santa Catarina, 410","43998424570","https://www.instagram.com/drogamaislidianopolis/","drogamaislidianopolis","drogamaislidianopolis@gmail.com","1552107155032721",96,"2026-12"],
+["d09ec9b92958","Staszak Modas",9,-24.10642,-51.65557,"Rua: Paraná","43996338871","","","staszakmodas@hotmail.com","1834622743417938",91,"2026-12"],
+["dcb4767f8db0","Lages Bar",1,-24.10731,-51.6549,"R. Santa Catarina, 450","43996804640","https://www.instagram.com/lagesbar/","lagesbar","","1197114607030246",99,"2026-12"],
+["da95a3e09cc9","Mercearia Do Silvinho",11,-24.10723,-51.65224,"R. Paraná","43996644004","","","","852288145152265",97,"2026-12"],
+["d2ebf60b2845","Parada do Peixe Porto Ubá",0,-24.09143,-51.65414,"BR-466, KM 85 - Porto Ubá","43998358377","","","","181226948413056",97,"2026-11"],
+["a75eddd2f85c","Pacifit Academia",6,-24.10753,-51.65288,"R. Mato Grosso","43999371958","","","","109180764266977",94,"2026-12"],
+["ece8e7debb12","Restaurante Porto Uba",0,-24.0424,-51.6255,"Rodovia BR 466, Km 85, S/n","43998661552","","","","368919680236399",90,"2026-12"],
+["cbdac4f66ede","Consultório Odontológico Dr. Weslen Nespolo",4,-24.10952,-51.65588,"R. Santa Catarina","43996009322","","","weslennespolo@outlook.com","100368732758625",78,"2026-12"],
+["946c3c69b25c","Ortiz Barbearia",3,-24.1041,-51.65387,"R. Nossa Sra. Aparecida, 127","43996871138","","","ortizbarbeariia@gmail.com","403476129512297",67,"2026-12"],
+["e707a202bc45","Du'Goiaba restaurante",0,-24.10639,-51.65562,"Rodovia Prt 466","43996011292","","","mdmrestaurante@gmail.com","2213126462348441",60,"2026-12"],
+["2cdd10c985aa","Mecânica Lidiacar",7,-24.10533,-51.65185,"R. Pres. Vargas, 543","43998206780","","","","246585108833944",67,"2026-12"],
+["b321dd3f3bb1","Allan Dias Hair Concept",3,-24.10525,-51.65484,"Rua Nossa Senhora Aparecida","43996843002","","","","125682411403370",64,"2026-12"],
+["b8abf17cfc34","Layne Bovo beauty",3,-24.10398,-51.65376,"R. Nossa Sra. Aparecida, 127 - sala 2","43996493136","","","","1136032752924565",62,"2026-12"],
+["4c28de36815a","Ded's Chopperia",0,-24.04527,-51.62757,"Rua Santa Catarina","43996367387","","","","103038987952711",61,"2026-12"],
+["4d8e9151d0c1","Pavan Supermercado",11,-24.10614,-51.65417,"R. Santa Catarina, 220","4334731139","","","","667212513391520",98,"2026-12"],
+["b700ee9b6f95","Sementinhas do Ivai CME I",15,-24.0437,-51.62716,"Rua Bahia, 360 Dist Porto Uba","4334311035","","","","",77,"2026-03"],
+["9e4f58bc327a","Rosa Alves e Ei Ef Mod Ed Esp",15,-24.10247,-51.65141,"Rua Tiradentes, 346","4334731120","","","","",77,"2026-03"],
+["0b0637ba8f27","Pavan & Martins",11,-24.10291,-51.65348,"Rua Santa Catarina, 220","4334731786","","","","379840799131229",73,"2026-12"],
+["cb676db1a84c","Du Mauro Móveis",10,-24.10616,-51.65445,"R. Santa Catarina, 344","4334731213","","","","219647751732125",61,"2026-12"]
+]);

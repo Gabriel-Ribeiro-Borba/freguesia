@@ -1,0 +1,22 @@
+F.receber(3120409,[
+["29eab0314e53","Vera Burger & Açaí",0,-20.83041,-43.80627,"R. Conselheiro Lafaiete, 151 B","31996784225","","","veraburguereacai@gmail.com","1843787229027946",99,"2026-12"],
+["c70d2e876663","Supermercado Economia Certa",11,-20.83134,-43.80587,"Rua Conselheiro Lafaiete, 71","31985770979","","","supermercadoeconomiacerta@hotmail.com","1392288584348114",95,"2026-11"],
+["9c608e56fd99","Crazy for Brigadeiro Gourmet",2,-20.82397,-43.81243,"R. Vicente de Paula Vieira, 167","31996102429","https://www.instagram.com/crazy_brigadeiro/","crazy_brigadeiro","lohluiza15@gmail.com","103695054719544",89,"2026-12"],
+["b5bb98f6332c","Loja Casa Comigo",10,-20.82817,-43.80738,"R. Conselheiro Lafaiete, 329","31972007509","","","","948114301892126",96,"2026-12"],
+["79704afbe166","No Lies",3,-20.83184,-43.80544,"Rua Conselheiro Lafaiete, 25","31987140024","","","andrevitortatto@gmail.com","1725334734145850",79,"2026-12"],
+["54baf1188473","Barbearia Nakata",3,-20.82638,-43.80606,"R. Asdrúbal Baeta, n° 147","31971212425","","","","101801831699765",88,"2026-12"],
+["eb7151732137","Lan Gás",8,-20.84782,-43.80018,"Rua Bebiano Vieira, 685","31997101730","","","","506351182889638",85,"2026-12"],
+["f5398b78e0ee","Barbados Barber Shop",3,-20.82577,-43.8077,"Travessa Nossa Senhora da Guia, 23","31971469264","","","barbeariabarbados031@yahoo.com","324369981760397",72,"2026-12"],
+["019b9fe0cf82","Espaço Comercial Rosane Santos",18,-20.8275,-43.80751,"RUA: NOSSA SENHORA DA GUIA, 29","31998673890","","","","102749924905058",75,"2026-12"],
+["e30dfb51c173","Didi Bike",7,-20.83001,-43.80639,"R. Conselheiro Lafaiete, 188","31997845035","","","","865595506809360",73,"2026-12"],
+["2f400ce17315","Jd Móveis",10,-20.82386,-43.8117,"R. Vicente de Paula Vieira, 128","3137241380","","","j.dmoveis@hotmail.com","1444289855806325",99,"2026-12"],
+["b8ab1812258a","Comercial Tio Patinhas",11,-20.83196,-43.80479,"R. Antônio J Costa, 135","3137241407","","","brunacarolina-bcofs@hotmail.com","369041823135051",98,"2026-12"],
+["b9fab5c8b31e","Vera's Burguer Carandaí",2,-20.94579,-43.81282,"Rua Conselheiro Lafaiete, 192","3137241274","","","","1734427253451484",94,"2026-12"],
+["f6cb03093688","Academia império gym.",6,-20.82787,-43.80622,"Rua L. A. Oliveira, 48","3137241625","","","","1408358589383593",86,"2026-12"],
+["8700372c7b7a","Restaurante Cupim",0,-20.81406,-43.80936,"Rodovia BR-040 Km 647","3137241200","","","","",77,"2026-10"],
+["cb34e3865fdc","Pem Gotinha de Luz",15,-20.82613,-43.81092,"Rua Geraldo Magella, S/N Vista Alegre","3137241382","","","","",77,"2026-03"],
+["d42fc7557d76","Bar e Restaurante do Maurinho",0,-20.83252,-43.8049,"R. Dr. Mário Rodrigues Pereira, 311","3137241700","https://www.instagram.com/invites/contact/","invites","","274617402733977",73,"2026-12"],
+["eb648cb91808","Furniture FranZende - Demolition and Rustic",10,-20.82545,-43.80907,"Móveisfranzende - R. Nossa Sra. da Guia, 168","31985092380","www.moveisfranzende.com.br","","","1547961088785325",93,"2026-10"],
+["d1d66356a35d","Brenda Camilly Makeup",3,-20.82607,-43.81654,"R. Fernando Pereira filho, 40","31986515743","https://bit.ly/MaquiadoraBrenda","","contatobrendacamilly@gmail.com","105656938617584",63,"2026-12"],
+["40d1a4c7556a","Fazenda Santa Marina",8,-20.82776,-43.81008,"Km 09 da Estrada de Cristiano Otoni a Santana dos Montes","31999744203","http://www.fazendasantamarina.com.br/","","falecom@fazendasantamarina.com.br","216023441832678",62,"2026-12"]
+]);

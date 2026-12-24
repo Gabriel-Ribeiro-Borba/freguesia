@@ -1,0 +1,21 @@
+F.receber(4116406,[
+["3d4fd45c4a74","Bond Pizzaria",0,-22.91208,-51.79876,"Av. Curitiba, 279","44999997669","","","","101700478743186",96,"2026-12"],
+["736adad70dc7","Farmacia Grasfarma",12,-22.91432,-51.79643,"179, Rod. Eng. Agrônomo Oscar Figueiredo Filho, 11","44997614560","","","","183390868974336",96,"2026-12"],
+["8fdc490f4d72","Sempre Bellas Fashion Hair",3,-22.91445,-51.79657,"Av. Pref. Rutílio Antonio Ribas Ferreira, 09","44988107924","","","","653757184827086",94,"2026-12"],
+["feaeea8e8a79","Nei Art moveis de Ferro",10,-22.91256,-51.7981,"Av Curitiba nº428","44988563737","","","nei.art@hotmail.com.br","114585846585758",82,"2026-12"],
+["40cb93986bf9","Adecar Auto Serviço",7,-22.91204,-51.79791,"Esquina com - Avenida Curitiba, R. João Pessoa, 218","44997090599","","","","2322351441381059",92,"2026-12"],
+["ba68b6d93a6f","Espaço da Beleza S&L",3,-22.91618,-51.79503,"Rua Castro Alves","44988294940","","","silvianeoliver94@hotmail.com","492629541104012",81,"2026-11"],
+["ab611c1bc0a8","Lanchonete e Pizzaria 3 Tempo",0,-22.91311,-51.80273,"R. Santos","44988191499","","","","278706795669226",83,"2026-12"],
+["748c2a9267d5","Stilos Motos E Sons",7,-22.91455,-51.79501,"Av. Paraná, 95","44997282337","https://www.instagram.com/stilosmotos1/","stilosmotos1","paulostilosmotos@outlook.com","106874401912852",70,"2026-12"],
+["a7feb30fbd62","Japa Lava Car",7,-22.91745,-51.79938,"avenida prefeito Antônio rutiulio ribas ferreira","44999840831","","","","288620668274820",80,"2026-12"],
+["ba0336fbbfb1","Dra. Caroline Lopes",4,-22.916,-51.79787,"Praça Deputado Nilson Ribas","44999422442","https://instagram.com/dra_carolinelopes","dra_carolinelopes","carolinevaloes@hotmail.com","102111028730408",62,"2026-12"],
+["1cade91dc0cf","Casa de carnes São Paulo",11,-22.91423,-51.79606,"Unnamed Road","44988338996","","","","477706029704480",67,"2026-12"],
+["22ca70379bc6","Panificadora Ruffato",2,-22.91382,-51.79436,"Praça Deputado Nilson Batista Ribas, 132","4433121428","","","panificadora_rufato@hotmail.com","479461125487828",96,"2026-12"],
+["618a9b445ec9","Pura Sedução Modas",9,-22.91297,-51.79742,"Av. Curitiba, 107","4433121600","","","","1443722169262537",96,"2026-12"],
+["7259eace1407","Eldiria F de Albuquerque e Ei Ef Mod Ee",15,-22.91476,-51.79872,"Rua 7 de Setembro, 71","4433121664","","","","",77,"2026-03"],
+["99229a13a7cc","Luiza Cuba de Oliveira CME I Profa",15,-22.91658,-51.79561,"Rua Castro Alves, 280","4433121359","","","","",77,"2026-03"],
+["9503f1359103","Cristiane C Benassi CME I",15,-22.9165,-51.79615,"Rua Londres, 22","4433121458","","","","",77,"2026-03"],
+["6ee54a456373","Supermarcado Gracense",11,-22.91305,-51.79727,"Av. Curitiba","4433121021","","","","103268652006693",73,"2026-12"],
+["3e9b80e1e11e","Carlos Cabeleireiros Salao Estilo Center",3,-22.91337,-51.79824,"Avenida Pref Rutilio A R Ferreira 25","4433121011","","","","212188602491669",69,"2026-12"],
+["40a618f0fdf9","Nova Plus Ideal Supermercado",11,-22.91303,-51.79687,"Av. Curitiba, 60","4433121161","http://www.idealredeplus.com.br/","","adm@idealredeplus.com.br","599431190390055",99,"2026-12"]
+]);

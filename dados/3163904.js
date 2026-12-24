@@ -1,0 +1,22 @@
+F.receber(3163904,[
+["649308868c84","Barbearia Figueiredo",3,-21.12902,-46.61692,"R. 7 Se Setembro","35998385586","","","","1918387568425701",99,"2026-12"],
+["ecab6370f809","W. R. Oficina de Motos",7,-21.13095,-46.61704,"R. Pref. Trajano Marques, 614","35999853240","","","","707998739355040",99,"2026-12"],
+["f4dc6be7610d","Liserie Lingerie",9,-21.12834,-46.61984,"Vereador - R. Francisco Sáles de Oliveira","35999247853","https://linktr.ee/uselisirie","","useliserie@gmail.com","108315598557142",88,"2026-12"],
+["658e2c29337e","Mercado do Gato",11,-21.13103,-46.61786,"Rua: Vereador João Cândido Rodrigues, 377","35991195787","https://instagram.com/minimercadodogato","minimercadodogato","minimercadodogato@hotmail.com","1673080772903865",85,"2026-12"],
+["bd1570253fba","Sorveteria soft mel",2,-21.31721,-46.76845,"Rua Joaquim Marques Padilha, 184","35997653626","","","edsonempresario2000@hotmail.com","1843259172641072",84,"2026-12"],
+["602d24cabb5d","Tauil & Fagundes",13,-21.127,-46.61734,"Rua José Jorge, 100-B Praça dos Expedicionários. 65, Centro, Guaxupé","35998873215","","","","1973230836295825",93,"2026-12"],
+["08c6975f48e7","Casa de Carnes Fagundes",11,-21.13154,-46.61723,"R. Ver. João Cândido Rodrigues, 463","35998997752","","","","204794416797981",85,"2026-12"],
+["dbee135e6338","Salão de Beleza Aline Adriana",3,-21.12701,-46.61544,"Rua Sete de Setembro, 47","35998601012","","","aline.85.lima@hotmail.com","411454692322341",66,"2026-12"],
+["f3796763acdc","Estacao Adega e Tabacaria",11,-21.13379,-46.61955,"R. Orestes Alves de Oliveira, 373A","35997634702","https://www.instagram.com/estacao_at/","estacao_at","","107166465143076",74,"2026-12"],
+["b8fd8ded1fa6","Duda Moda e Utilidades",9,-21.13099,-46.61819,"R. Ver. João Cândido Rodrigues, 362","35999560598","https://www.instagram.com/dudalojaoficial","dudalojaoficial","ivaniaeduarda7@gmail.com","389365771633360",63,"2026-12"],
+["7864c24e959a","Toca Do Açaí SPU",2,-21.12805,-46.6164,"R. 7 Se Setembro, 263-339","35997458573","","","","171427886756265",69,"2026-12"],
+["68e468c27368","Lava Jato Do Panda",18,-21.12805,-46.61408,"R. Ver. Antônio Padilha","35998352446","","","","366061754114628",64,"2026-12"],
+["89f12192696e","Uniagro Pet",5,-21.13536,-46.62223,"Rua Dona Basilia, 230","3535541061","","","","541637556026106",95,"2026-12"],
+["f6a3bf98757e","Kallana",9,-21.12875,-46.61588,"R. Primeiro de Janeiro, 124","3535541369","","","","726149870756816",87,"2026-12"],
+["a8f88718ad8e","Centro de Educacao Infantil Cajuzinho",15,-21.13237,-46.62059,"Rua João Jacob Miqueiri, 358","3535541590","","","","",77,"2026-03"],
+["d9d637260615","Apae Esc de Educ Esp Maria Julia da Conceicao",15,-21.12821,-46.61526,"Rua Cel Joaquim Silverio, 88 -. Centro","3535541031","","","","",77,"2026-03"],
+["ad9cd7198c9c","Estância Country",9,-21.12884,-46.61364,"Rua Gedeão Alves Pereira, 172","3535541061","","","","1479845382232749",77,"2026-12"],
+["b12fb4b40b40","Consultório Odontológico Dra Isadora Paiva",4,-21.12796,-46.61373,"Rua Gedeão Alves Pereira, 45","35991864508","https://beacons.ai/dra.isadora","","isa.azevedo.df@hotmail.com","622929394548978",79,"2026-12"],
+["c86f3c435f3e","Helio Rodrigues Assados Bafo",0,-21.13168,-46.61993,"R. Cornélio Francisco Sáles, 264","35997266152","https://www.rafaelsaturno.com/2021/09/helio-rodrigues-assados-bafo-sao-pedro.html","","","195996806932906",72,"2026-12"],
+["6c63936fd67c","Tassuel Lingerie",9,-21.12839,-46.6176,"R. Joaquim Marquês Padilha, 162","3535541117","https://tassuell.irroba.com.br/","","tassuelmodaintima@hotmail.com","277932272371362",78,"2026-12"]
+]);

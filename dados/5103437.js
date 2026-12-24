@@ -1,0 +1,21 @@
+F.receber(5103437,[
+["8a239711d7af","Óticas Bamboo Brasil Curvelândia",12,-15.61168,-57.91599,"Avenida Rio Branco","65996925307","https://www.instagram.com/oticasbamboobrasilcurva/","oticasbamboobrasilcurva","oticasbamboobrasil@gmail.com.br","102264912644876",97,"2026-12"],
+["6024bbd107e5","Academia Physical Form",6,-15.61285,-57.91921,"R. Paraíba","65999649015","","","diegocsdi@hotmail.com","727602383932809",95,"2026-12"],
+["508024358f4d","Advocacia Dra. Kélvia Rocha",13,-15.60701,-57.92199,"AVENIDA RIO BRANCO, Centro,2859\\n","65999483401","","","dra.kelvia@gmail.com","111689607261268",95,"2026-12"],
+["728e247226a5","Studio Moriá",3,-15.61208,-57.92092,"R. Cuiaba","65999435033","https://www.instagram.com/sm_moria/","sm_moria","leandra-sm@hotmail.com","112901203588992",89,"2026-12"],
+["5d6dde8d7719","AM agropet Pet e Consultório",5,-15.60701,-57.92199,"Av Rio Branco","65999119046","","","amagropet_vet@hotmail.com","102218145080030",89,"2026-12"],
+["de8765416b44","Barbearia 10 de Julho",3,-15.60899,-57.92056,"R. Santa Catarina","65999937082","","","","106271018106986",92,"2026-12"],
+["e3ad70305819","Deck Pub",1,-15.60994,-57.91907,"comunidade- plaquelandia Estrada Rural, Curvelândia - MT, 78237-000","65996772890","http://instagram.com/","","williamleal02@gmail.com","2075117116087947",80,"2026-11"],
+["bfd6cd6b810b","Compensa Motos",7,-15.60696,-57.92192,"Av. Rio Branco, Curvelândia - MT, 78237-000","65996238606","https://www.instagram.com/atacadocompensamoto/","atacadocompensamoto","","245085712030788",88,"2026-12"],
+["e57b92ea13f9","Lanchonete Espeto Saboroso",0,-15.60831,-57.92044,"Av. Brasil, 1134-1190","65999996404","","","","517703301923722",88,"2026-12"],
+["c0c7db43215c","Paraibas Points",0,-15.61014,-57.92057,"Av. Mariana","65998095218","","","vivianetga120@gmail.com","101399015793906",77,"2026-12"],
+["d82465b6b98a","Gilcar Mecanica",7,-15.60692,-57.92127,"R. Jericoacoara","65999151637","","","gilcarsf@gmail.com","224828984055228",73,"2026-12"],
+["99e6c980fa40","Salto Dozze",0,-15.60701,-57.92199,"Avenida Rio Branco - Centro","65984076413","","","lusvany@hotmail.com","216602149263172",62,"2026-12"],
+["d893746bfc02","Caverna do Jabuti - Curvelândia - MT - Brasil",13,-15.60896,-57.91859,"Curvelândia-MT","65984677686","","","","360489537320740",72,"2026-12"],
+["e4f4c204cd05","Curvelanches Original",0,-15.60958,-57.91955,"Avenida Mariana, 2","65984561472","","","","2122462031411704",65,"2026-12"],
+["9d7ef980b215","Curvelandia-MT",8,-15.57451,-57.90805,"","65996149926","","","","264299716995784",73,"2026-12"],
+["7f7e6c34014f","Restaurante e Pizzaria do Melão",0,-15.61023,-57.92021,"Rua Primavera","65984456961","","","","611872465633491",61,"2026-12"],
+["ff269f3db4a3","Atual Center Modas",9,-15.60761,-57.92224,"Av. Rio Branco n° 2907","6532731401","","","","137037909792671",82,"2026-12"],
+["481f09664c3a","Em Tia Iracema",15,-15.61142,-57.91384,"Rua Sao Paulo, 2411 Jardim Paulista","6532731292","","","","",77,"2026-03"],
+["34a2bee91389","Restaurante Moura",0,-15.61129,-57.91827,"Av. Brasil, 2645","65999766774","https://www.dguests.com.br/cardapio/restaurantemoura","","mkt.restaurantemoura@gmail.com","570087459529570",79,"2026-12"]
+]);

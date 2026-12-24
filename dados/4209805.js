@@ -1,0 +1,20 @@
+F.receber(4209805,[
+["551d77fbaf9a","Liza Modas",9,-27.51031,-49.28612,"R. Jorge Lacerda, 329","48988460700","","","schmidt_lu@hotmail.com","113594977051453",99,"2026-12"],
+["1c96fb1d3d7f","Dom Voltolini - Barbearia & Cabeleleiro em Leoberto Leal",3,-27.5036,-49.28871,"R. Mainolvo Lehmkuhl","47997699995","","","paulo_negocios@outlook.com","164093994322367",95,"2026-12"],
+["4c0528c0401e","Consultório Odontológico Dra Carla Simone",4,-27.5054,-49.28757,"R. Leonardo Franzen, 103","48988188697","","","","1216513715058904",96,"2026-12"],
+["127240639b8c","Studio de Pilates Cláudia Becker",6,-27.5055,-49.28956,"Rua Ângelo Silva","48988593448","","","claudiabeckerdacunha@gmail.com","101226154927914",79,"2026-12"],
+["c28d4c80193a","Talía Vermöhlen Estética Avançada",3,-27.50565,-49.2874,"Rua Vergílio Patrício da Cunha","48988035826","","","","322916564773639",79,"2026-12"],
+["647120a02281","Lanchonete e Petiscaria Altas horas",0,-27.50418,-49.28871,"LEOBERTO LEAL","48988275475","","","","2523029331255978",78,"2026-12"],
+["c83340a694d8","Joviano Supermercado",11,-27.5075,-49.28654,"","48999627637","","","","111918124828524",86,"2026-12"],
+["165e560ea43d","Eletrônica Arni",16,-27.50213,-49.28878,"","48998504562","","","","172382990227715",75,"2026-12"],
+["7a5b216760b6","Liza Móveis",10,-27.51041,-49.28607,"","48988429232","","","lizandra@lizil.com.br","916293688548278",97,"2026-12"],
+["d6dc98d9bc89","Padaria Vó Ruth",2,-27.50764,-49.28812,"Av. Adolfo Scheidt, 217","4832681286","","","padariavoruth@hotmail.com","671092069576292",100,"2026-12"],
+["9e0e0081c057","Supermercado Vai e Vem Ltda",11,-27.50413,-49.28848,"R. Mainolvo Lehmkuhl, 54","4832681134","","","vaivemll@gmail.com","123712378252589",99,"2026-12"],
+["66fc9edd82ff","Alto Astral Modas",9,-27.5067,-49.28925,"Av. Adolfo Scheidt, 375","4832681372","","","altoastral_modas@yahoo.com.br","1427842434181930",99,"2026-12"],
+["fb56e3397b7a","Oficina Mecânica Becker",7,-27.50098,-49.28843,"Mainolvo Lehmkuhl","4832681136","","","autosocorro24@gmail.com","349926782073666",99,"2026-12"],
+["f356dab23b90","Advocacia Franzen",13,-27.50537,-49.28771,"R. Leonardo Franzen, 87","4832681365","","","advocacia_franzen@hotmail.com","109830333940092",94,"2026-12"],
+["0d15f74dfc93","Rosa dos Ventos Ltda",17,-27.50463,-49.28849,"R. Mainolvo Lehmkuhl, 13","4832681300","","","rosadosventos13ll@gmail.com","1686026931410393",94,"2026-12"],
+["c758463c0ee7","Cei Sossego da Mamae",15,-27.5065,-49.28456,"Rua Paulo Guckert, 138 Predio. Centro","4832681185","","","","",77,"2026-03"],
+["addee52475cd","Ne Alto Vargedo",15,-27.56426,-49.2761,"Estrada Geral Alto Vargedo, Sn Predio. Alto Vargedo","4832681212","","","","",77,"2026-03"],
+["4d74ce18f0cd","Hotel e Churrascaria JK",0,-27.50768,-49.28676,"Rua Padre José Eli, 39","48999717396","http://www.jkchurrascaria.com.br/","","silvio2803@yahoo.com.br","386036061780972",98,"2026-12"]
+]);

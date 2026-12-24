@@ -1,0 +1,22 @@
+F.receber(4313003,[
+["1d664d65727c","Loja AmoraMel",9,-29.21452,-52.02848,"R. Tiradentes, 27","51982634608","","","lojaamoramel@hotmail.com","104050811211726",100,"2026-12"],
+["ddbcd22668ef","Oficina Mecânica MRD",7,-29.21625,-52.01274,"Parque São Cristóvão - RS-425","51997319932","","","moisesrheinheimer@hotmail.com","237741450183379",99,"2026-12"],
+["cbd4da93d373","Paraíso das Pedras",18,-29.23903,-52.00993,"Unnamed Road","51981900403","","","paraisodaspedras_nb@yahoo.com.br","566449513460489",96,"2026-12"],
+["9e6b277ec843","Farmácia Mais Amiga Farma",12,-29.21408,-52.02811,"Em frente ao correio, R. Osório, 216","51985424026","","","maisamigafarma@gmail.com","233863348601686",96,"2026-12"],
+["019d722ada72","Ragazzo - lancheria e petiscaria",0,-29.21384,-52.02778,"Rua Osório, 405","51982828312","","","ragazzolancheriaepetiscaria@gmail.com","1829970813702498",96,"2026-12"],
+["0bac57a01309","Cris Centro de Beleza",3,-29.21463,-52.02085,"Av.Bento Gonçalves 1118 Centro","51982680407","","","cristianefachini9@gmail.com","395892333867329",95,"2026-12"],
+["7bdc1f1398b6","MENA Confecções Nova Bréscia",9,-29.21463,-52.02085,"Rua Bento Gonçalves Nº 1178 - Centro","51981943324","","","","1779938182127833",99,"2026-12"],
+["6acb33f1f583","DaTerra Gastronomia",0,-29.21469,-52.02145,"Av. Bento Gonçalves, 1374 - Centro","51981735534","https://www.instagram.com/daterra_gastronomia","daterra_gastronomia","","137738659431532",95,"2026-12"],
+["3e9594fe2e2e","Brunita Salão de Beleza",3,-29.21497,-52.02825,"Av. Bento Gonçalves, 1469","51983405568","","","","1545572195664846",89,"2026-12"],
+["c5bc3b245d2d","Fidelium Pet Shop",5,-29.21535,-52.02492,"Rua Angelo Agostini, 90","51981886478","","","fideliumpet@gmail.com","100279631725424",79,"2026-12"],
+["293d05bd7cfb","Espaço Pet +",5,-29.21469,-52.02145,"Rua Bento Gonçalves, 1515 Centro","51982972299","","","","635372820442587",69,"2026-12"],
+["f868b2b8b59b","MB Fight",6,-29.21755,-52.02663,"Avenida Bento Gonçalves\\n","51981596728","","","","1468298630137514",69,"2026-12"],
+["a599047de9cc","Casa Madre - Casa com você",9,-29.21463,-52.02085,"Av. Bento Golçalves 1565","51982529755","","","","1905170916459937",63,"2026-12"],
+["72a27d75d16d","Supermercado Talini",11,-29.21392,-52.02818,"Rua João Macagnan, 185","5137571288","","","supermercadotalini@terra.com.br","417053239114534",99,"2026-12"],
+["6981dea8a6a0","Mercado Vian",11,-29.21472,-52.02188,"Av. Bento Gonçalves","5137571305","","","mercado.vian@hotmail.com","245578439533460",96,"2026-11"],
+["620b1a17540b","Farmácia & Cia",12,-29.21463,-52.02085,"Av. Bento Gonçalves, 1226, Centro","5137571075","","","farmaciaecia2011@hotmail.com","106143081238609",96,"2026-12"],
+["17e16b4f17a5","Sekinha Motos",7,-29.21304,-52.02915,"R. Tiradentes, 155","5137571253","","","","1693714087517557",93,"2026-12"],
+["c61f14642cb5","Supermercado Scartezini REDEFORT",11,-29.21477,-52.02771,"Av. Bento Gonçalves, 1414","5137571244","","","","1552488535044380",91,"2026-12"],
+["ff4fd1b3b1da","Padaria Paludo",2,-29.21472,-52.02495,"","5137571093","","","","100525178441224",80,"2026-12"],
+["266a4bdbadad","Clínica Fisiovida - Clínica de Fisioterapia",4,-29.21577,-52.02565,"Rua Sete de Setembro","5137571485","","","","1414239075460229",61,"2026-12"]
+]);

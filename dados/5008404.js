@@ -1,0 +1,23 @@
+F.receber(5008404,[
+["9051c3b1d63f","Disk pizza Rozeno",0,-22.40784,-54.43815,"R. Raínha dos Apóstolos, 859","67996016493","","","luizrono420@gmail.com","528139683870652",98,"2026-12"],
+["9f615dc5abe3","CFC NOTA 10 Vicentina",15,-22.40547,-54.43693,"Rua Rainha dos Apostolos, 1286","67998832853","","","cfc_nota10@hotmail.com","209267709674818",93,"2026-12"],
+["d3afd209fc8e","Espaço Ingrid Bueno",3,-22.41128,-54.43969,"Rua Rainha dos Apostolos, Vicentina - MS, 79710-000, Brasil","67999748355","","","ingrid.bueno2014@hotmail.com","109303248396104",89,"2026-12"],
+["b80ccc08501f","Drogaria São Caetano",12,-22.40908,-54.43859,"R. Raínha dos Apóstolos, 1145","67999201142","","","","1039292302810434",90,"2026-12"],
+["8b592e26e4b8","Sonho Meu Modas",9,-22.40829,-54.43802,"Av. Padre José Daniel","67996602472","","","","221432454868104",89,"2026-12"],
+["0c16cc93a010","Sorveteria Top Mix",2,-22.40817,-54.43787,"Av. Padre José Daniel","67998870015","","","","105311794292420",87,"2026-12"],
+["6c0456d81ea6","Conveniência Campo Grande",1,-22.40783,-54.43872,"Avenida Padre José Daniel","67998789753","","","","112662193751146",87,"2026-12"],
+["c3ce633597dd","Fallon Carrington Store",9,-22.40817,-54.43784,"10 A, Av. Padre José Daniel","67984492340","","","fallonstore01@outlook.com","100629622788162",72,"2026-12"],
+["8db92136ccfc","Apaioça Churrascaria",0,-22.40998,-54.43668,"R. Vicente Pallotti","67996248571","https://www.instagram.com/apaiocachurrascaria","apaiocachurrascaria","","2934798533202959",75,"2026-12"],
+["a45e50a52a8a","Chupin ConveniÊNcia",1,-22.41369,-54.4409,"","67999949611","","","","101839254708661",83,"2026-12"],
+["b22339f99770","NatyFarma",12,-22.40928,-54.43891,"R. Raínha dos Apóstolos","67996373218","","","","1833606116717470",72,"2026-12"],
+["b9b2addcba11","A.P Barbearia",3,-22.40534,-54.43719,"Rua Rainha dos Apostolos, 1331","67996064014","","","alissonnetto337@gmail.com","116197466429437",62,"2026-12"],
+["e411de92d5d4","Trailer da top",0,-22.40821,-54.43772,"Jovino Leme Bueno 1964","67998239916","","","","1626404120977736",69,"2026-11"],
+["aa4df4be513c","Rodrigues Barbearia Premium",3,-22.40758,-54.44015,"Av. Padre José Daniel, 1082","67996385617","","","","103805658589229",65,"2026-12"],
+["73edca9954d2","Castro Materiais para Construcao",10,-22.40721,-54.44085,"Av. Padre José Daniel, 678","6734681563","https://instagram.com/castro_construcao_","castro_construcao_","castroconstrucao@hotmail.com","1159961330722807",99,"2026-12"],
+["aca17e70348b","Panificadora Layla Doces",2,-22.40808,-54.43816,"Av. Padre José Daniel, 1245","6734682451","","","","385882784934570",98,"2026-12"],
+["9fedd6d66777","Fortaleza Materiais para Construção",10,-22.4093,-54.43536,"Av. Padre José Daniel, 1506","6734682345","","","","330848637672844",96,"2026-12"],
+["6df207d3a1d4","FarmaDestro",12,-22.40964,-54.43893,"R. Raínha dos Apóstolos, 1014","6734682264","","","","2054694454742102",78,"2026-10"],
+["5e70c5dff9e9","Centro de Educacao Infantil Antônio Roberto Dias",15,-22.41643,-54.4415,"Rua Antônio Roberto Dias, 350 Jardim Vista Alegre","6734682230","","","","",77,"2026-03"],
+["5eb24db3a2fa","Mercado e Casa de Carne Santo Expedito",11,-22.40795,-54.43911,"Avenida Pe José Daniel, 822","6734681026","","","","574057102753193",74,"2026-12"],
+["e2b3cd08906b","Studio Sonia Lima",3,-22.40967,-54.43801,"R. Carlos Farinha, 1198","67996239265","http://bit.ly/SoniaLima","","","148768192490866",99,"2026-12"]
+]);

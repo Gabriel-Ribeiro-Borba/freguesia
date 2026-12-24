@@ -1,0 +1,21 @@
+F.receber(2903276,[
+["979650d02e1c","DI MARIA",9,-11.52964,-39.07747,"Pça. São João","75992338341","","","","100153261953134",93,"2026-12"],
+["7664571e3eed","Tiziu Moto Peças",7,-11.5316,-39.08022,"R. Monsenhor Carlos Olímpio","75991381954","","","","772497712922444",89,"2026-12"],
+["c48607bd9b3f","Hielle Oliveira Beauty",9,-11.52905,-39.07675,"Rua José Maximiniano, Pça. São João, 12","75992309506","https://www.instagram.com/beauty.hielleoliveira_","beauty.hielleoliveira_","hiellequeiroz@gmail.com","122097916940003749",78,"2026-12"],
+["513d250b809d","Ótica Lopes",12,-11.529,-39.07687,"Pça da Matriz","75992917833","","","","377217612146756",83,"2026-12"],
+["c381c69978b7","Bar Do Dilson",1,-11.96695,-38.83628,"Estrada Alto Alegre, 22","75981468768","","","","102642462489787",82,"2026-12"],
+["c2612971f59e","TR Design Artes Gráficas",18,-11.53198,-39.07716,"R. Raimundo Téles, 294","75991484554","https://linktr.ee/tr_design.artesgraficas","","design.artesgraficas@hotmail.com","358766707555250",71,"2026-12"],
+["4a7afe6ddfcd","Irmãos Ferreira LTDA",7,-11.52859,-39.0773,"R. Profa. Ana Gonçalves","75991113177","","","","172606543298293",79,"2026-12"],
+["b0d461e52274","Doce Morena Sorveteria e Snack Lounge",2,-11.52909,-39.07779,"","75991781015","","","","487216575050338",88,"2026-12"],
+["9e36006b5221","BAR DE CECiLIA",1,-11.52878,-39.07673,"Rua da Estação, 26","75992836667","","","","101723725908813",78,"2026-12"],
+["af3d95088a6f","Farmácia Vita",12,-11.52839,-39.07759,"Rua Professora Ana Goncalves, 47","75991948768","","","","",77,"2026-03"],
+["fa7d19a35ee1","AGROpet Barrocas",10,-11.52814,-39.07997,"Av Acm","75992922410","","","","388621431255281",76,"2026-12"],
+["4654a4591bb1","Pizzaria Paulista Barrocas",0,-11.52904,-39.07762,"R. Dep. Mancio Cabral, 127-53","75991702602","https://instagram.com/pizzariapaulista.oficial","pizzariapaulista.oficial","","317345578823750",75,"2026-12"],
+["ce0dceaf2124","Estrela Mercadinho",11,-11.52949,-39.07915,"R. Ziza Queiroz, 271 - Andar 1","75991565034","https://www.instagram.com/estrelamercadinho_/","estrelamercadinho_","","1605430129728982",75,"2026-11"],
+["3a31e934996f","Mercadinho Brito",1,-11.53025,-39.07891,"Rua Deputado Mancio Cabral, 81","75991988994","","","","104844302261019",67,"2026-12"],
+["e312b82c3dab","DanyCross Equipamentos e Acessórios Off Road",7,-11.53126,-39.0752,"Avenida Antonio Pinheiro da Mota, Rua Antonio Pinheiro da Mota","75992318297","","","","508672442825860",63,"2026-12"],
+["f844257d5a01","Escola Pinte o Sete",15,-11.53101,-39.07685,"R. Torquato Gomes da Silva","7536082217","","","adeneidefernandes@hotmail.com","545695805448996",100,"2026-12"],
+["3eda19511290","Cidade nova mat.p/ construção.",10,-11.52903,-39.07815,"rua biritinga 222 cidade nova","7532612300","","","","422665894568874",90,"2026-12"],
+["f2dc19809339","Capricho Boutique",9,-11.53036,-39.0767,"Rua Sinfrônio Queiróz, 115","7536082230","","","caprichoboutique@outlook.com.br","1404212916509735",61,"2026-12"],
+["e5eb0ef12414","Meire Móveis e Eletros",10,-11.52926,-39.07674,"Rua Antonio Pinheiro da Mota","7536082052","","","","234425356907048",69,"2026-12"]
+]);

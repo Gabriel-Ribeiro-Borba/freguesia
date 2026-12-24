@@ -1,0 +1,22 @@
+F.receber(4312385,[
+["af8cbf1fcf04","Diteh Beleza e Cuidado",3,-29.15739,-51.63264,"R. Artur Beltrame, 657","54996946664","","","falecomditeh@gmail.com","1842782946030991",92,"2026-12"],
+["6c15d1cd00f8","Francesco Trattoria",0,-29.16289,-51.63217,"R. Antônio Manzoni, 478","54994114653","http://www.instagram.com/Francesco.Trattoria","Francesco.Trattoria","","107475717853295",100,"2026-12"],
+["99d0f92fe216","Detalhes Espaço da Beleza",3,-29.15732,-51.63263,"R. Artur Beltrame, 671 - fundos","54991349560","","","","1906293566288230",97,"2026-12"],
+["796502e83b66","Rota 444 Petiscaria",1,-29.16291,-51.6327,"Rua Artur Beltrame, 125","54991004385","","","","334042307301940",95,"2026-12"],
+["eb4ab3e30bd6","Ética Consultoria Empresarial",13,-29.15976,-51.63204,"Rua Artur Beltrame, 147","54999028908","","","","",77,"2026-10"],
+["9c93e1271b9b","Cave Brandalise",0,-29.16108,-51.62989,"Estrada da Vindima RS-444 Km 01","54999626203","","","","",77,"2026-10"],
+["c605f8c747c9","Villa Montebello",8,-29.16216,-51.63443,"Linha Armênio","54999393064","","","","",77,"2026-10"],
+["95f197560d5f","Ernesto Restobar",0,-29.16148,-51.63252,"R. Artur Beltrame, 210","54991931373","","","","106919061710106",61,"2026-12"],
+["171ab8f746a0","Casa Biasotto",13,-29.16299,-51.64602,"R. Sagrada Família","5434571514","","","casabiasotto@gmail.com","263963694123785",96,"2026-12"],
+["fd3e99fc13e2","Loja Papion",17,-29.16312,-51.63507,"R. Sagrada Família, 488","5434571590","","","papion.loja@gmail.com","639631212750207",93,"2026-12"],
+["d8d1250b9dac","Hotel Bruschi",8,-29.16255,-51.63242,"Rua Artur Beltrame, 170","5434571048","","","","480271595399282",88,"2026-12"],
+["bb14f643cfb6","Bello Sapore Armazém e Café Colonial",0,-29.16316,-51.6328,"Linha 80 da Leopoldina","5434500030","","","","",77,"2026-10"],
+["bcf9d2b70c74","Viveiro Flora da Serra e Decorações",17,-29.16426,-51.63546,"Rua 24 de maio","5434571578","","","","1837632249808809",65,"2026-12"],
+["5dd958144bd5","Ditália Móveis",10,-29.16825,-51.61962,"Estrada RS 444 - km 26 - s/n°","5421025000","","","faleconosco@ditalia.com.br","118819078204863",96,"2026-12"],
+["0fdf89ff604f","Senzafine Lavandas",17,-29.16331,-51.6349,"R. Sagrada Família, 457","51985011614","http://www.senzafine.com.br/","","amandasenzafine@gmail.com","107160668367771",91,"2026-12"],
+["5528e9a4478e","Imobiliária Cia da Terra",14,-29.16439,-51.63414,"R. Daniel Simoneto, 211","54999089679","http://www.soniabrizolaimoveis.com.br/","","soniabrizola@gmail.com","1891385464438412",85,"2026-12"],
+["b35f17a37616","Cave Brandalise",18,-29.15123,-51.73887,"RS444 Km 1","54999626203","https://castelocavebrandalise.com.br/","","","2425842884093644",80,"2026-12"],
+["089661e49cf3","Ristorante Nonna Metilde",0,-29.16311,-51.63583,"R. Sagrada Família, 580","5434571567","http://www.nonnametilde.blogspot.com.br","","rnonnametilde@gmail.com","1618040468423517",99,"2026-12"],
+["750a46484bf5","Agriperin Pulverizadores",18,-29.1591,-51.63246,"R. Artur Beltrame, 482","5434571040","http://www.agriperin.com.br/","","agriperin@agriperin.com.br","356130844781518",95,"2026-12"],
+["873d41f0471d","Vinhos Salton S A Ind e com",11,-29.16296,-51.63272,"R. João Salvador","5434571008","http://vinhossaltonsaindustriaecomercio.placeweb.site","","","529146863931895",67,"2026-12"]
+]);

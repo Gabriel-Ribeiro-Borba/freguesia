@@ -1,0 +1,20 @@
+F.receber(3111408,[
+["756f7bf73653","O Magazine Popular",10,-19.76791,-48.57236,"Av. Adib J. Miziara, 108","34999537605","http://instagram.com/omagazinepopular/","omagazinepopular","","781536378595006",98,"2026-12"],
+["3cd6dcfb2e59","Raiz Materiais Eletricos",10,-19.77113,-48.57182,"R. Dr. Ricardo Gomes Nogueira Ramos, 845","34988650126","","","","111445931332206",98,"2026-12"],
+["098e61e4b37c","UE Relojoalheria e Acessórios",9,-19.7612,-48.57126,"Rua Padre Júlio de Rass, 15","34998068581","","","","100551428119319",97,"2026-12"],
+["671bdd2e72bd","Samira Presentes",9,-19.76257,-48.57158,"Rua Padre Júlio de Rass","34998287604","","","","470761479976416",97,"2026-12"],
+["17f55ec2fd34","Atitude Beer",1,-19.77021,-48.57429,"","34988238431","","","denivaldoskinao@outlook.com","1740573605988219",96,"2026-12"],
+["70d2c8d3d8d5","Espaço Fisio E Saúde",4,-19.77025,-48.57139,"R. Antônio Policarpo de Campos, 14","34984084994","","","","459911560746263",95,"2026-12"],
+["5980761c4a07","Delci Bar e Espetaria",1,-19.76863,-48.57837,"R. Itamarati, 30","34999636834","","","","1088626327942542",85,"2026-12"],
+["fb2a96c53c80","Mega Mania Lanches",0,-19.76665,-48.57275,"R. Alfredo de Paula, 144","34999989372","","","","138192746982018",84,"2026-12"],
+["6cf13f3c7a36","Funilaria & Pintura Nossa Senhora Aparecida",7,-19.76222,-48.57405,"Rua B, 91","34999702103","","","","282312292244282",68,"2026-12"],
+["4a769e649853","Loja MadameRay",9,-19.76088,-48.57111,"R. Pres. Vargas, N° 3","34996642544","","","","101466982780677",62,"2026-12"],
+["180cf603db99","Xavier Materiais para Construção e Madeireira",10,-19.76914,-48.57653,"BR-262, 38","3433221493","https://www.instagram.com/xaviermateriais_","xaviermateriais_","xaviermateriais@gmail.com","426063934153252",98,"2026-12"],
+["f10fbca2e35c","Almeida Materiais para Construção",10,-19.76103,-48.568,"Rua Joaquim Antônio da Silva, 23","3433221029","","","kileralmeida@hotmail.com","148154082490374",95,"2026-12"],
+["1efe918e06c2","Supermercado do Hildo",11,-19.77001,-48.57478,"BR-262, 26","3433220921","","","","531163066947195",98,"2026-12"],
+["fbfca713a8eb","Restaurante e Pastelaria Moreta",11,-19.77024,-48.57418,"Rodovia BR-262, 18","3433221617","","","","",77,"2026-10"],
+["9255e90605f6","Auto Eletrica Santo Expedito",7,-19.76944,-48.5798,"Rua Inconfidentes, 177","3433221650","","","alzairfs@hotmail.com","750029091757661",65,"2026-12"],
+["7ea299cc88cf","Mercadão do Campo",11,-19.7833,-48.5833,"BR 262, 23","3433220855","","","","496460663774467",62,"2026-12"],
+["1106f1e0f4b9","Chácara Buriti",0,-19.7666,-48.57201,"MGC - 455 Zona Rural","34991772288","https://maps.app.goo.gl/ZKDwm7JrGqbMZM6G6","","vzagomelo@gmail.com","208984955635548",76,"2026-12"],
+["f96e788a5c4a","Supermercado União - Campo Florido - MG",11,-19.72799,-48.23047,"","3433221010","http://supermercadouniao.online/","","","109017607942210",73,"2026-12"]
+]);

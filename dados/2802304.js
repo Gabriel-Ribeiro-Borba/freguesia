@@ -1,0 +1,21 @@
+F.receber(2802304,[
+["cb16e7046d8c","A3 Academia Sport Center",6,-10.55058,-37.53487,"R. Itabaiana, 65","79999228287","","","atresacademia@hotmail.com","346007222398876",98,"2026-12"],
+["0ff7a53d90c7","Restaurante do Dada",0,-10.55116,-37.52936,"Av. Eng. Carlos Réis, 1-37","79998587573","","","","186177728173092",98,"2026-12"],
+["8d0d77070373","Bar e Churrascaria do Rubinho",0,-10.48095,-37.56577,"Av. Simpatia, 184","79981722114","","","","683310638446244",92,"2026-12"],
+["c42ebf586e30","Churrascaria Nossa Senhora da Conceicao",0,-10.4797,-37.56673,"R. da Delegacia","79981140700","","","","450320681794536",91,"2026-12"],
+["997a6c31c5a8","Bacos beer",1,-10.55319,-37.53154,"R. do Campo, 2-92","79998806079","","","","106908056690967",89,"2026-12"],
+["9d308880abfa","Madeireira São Jorge",10,-10.54697,-37.53651,"Praça da Bandeira, 72","79981253857","","","","163703730449770",89,"2026-12"],
+["1966c88d28c7","Kings Pizzaria",0,-10.55136,-37.53167,"R. Itabaiana, 415","79998156296","","","","2451032028324555",88,"2026-12"],
+["5cacfceed4ba","Mônaco Center",9,-10.54961,-37.53388,"R. Barão do Rio Branco, 38","79999628957","","","","1055442104518778",88,"2026-12"],
+["f8fb47a40a7d","Pet Mundo Frei Paulo",5,-10.55145,-37.53579,"R. Getúlio Vargas, 83","79998207057","https://api.whatsapp.com/send","","petmundoanimalfp@gmail.com","106182601684637",75,"2026-12"],
+["da4e6d6ee7ff","Mercearia Ruan Frei Paulo",11,-10.54669,-37.53532,"Tv. Cap. José Nunes, 89","79981739761","","","","109103827483745",82,"2026-12"],
+["2c02aff9cc4b","vidraçaria nova esperança",10,-10.55011,-37.5337,"R. Gracho Cardoso","79999494946","","","avidracariasaojose@gmail.com","131081713704194",71,"2026-12"],
+["d6407e1a96eb","Rafael Valadares",13,-10.54866,-37.53437,"R. José Onófre Barbosa dos Santos, 116","79999973677","","","rafaelvaladares.adv@gmail.com","106663644820730",68,"2026-12"],
+["7080f5df28f9","Dantt as e Roscelli Advogados",13,-10.55075,-37.53479,"Galeria Anne Marie - R. Itabaiana, n° 86 - Sl 04","79999637294","","","","225659194596037",77,"2026-12"],
+["a6b38aad47a3","Drogaria Center",12,-10.55072,-37.53483,"R. Itabaiana, 75","7934471675","","","","2069629319985459",98,"2026-12"],
+["4528559d94ec","Drogaria Nordeste",12,-10.54996,-37.53542,"R. Mal. Deodoro, 191","7934471767","","","","478812175852891",96,"2026-12"],
+["41fe097c68ba","Supermercado O Lacerdao",11,-10.5505,-37.5322,"Praca Jackson Figueiredo, 418","7934471165","","","","698015163638069",90,"2026-12"],
+["9dda5d7a9fc5","Dok Calçados SE",9,-10.54642,-37.52785,"Rua Andre Avelino Nascimento, 114","1836416898","","","","104003061619543",88,"2026-11"],
+["265112609441","Hj Centro Educacional Ltda",15,-10.55041,-37.53719,"Praça Sao Paulo, 314","7934471396","","","","",77,"2026-03"],
+["e9630e74dfe3","Barreto Móveis",10,-10.55081,-37.53407,"Rua Itabaiana, 155","7934471142","","","","571930206313660",69,"2026-12"]
+]);

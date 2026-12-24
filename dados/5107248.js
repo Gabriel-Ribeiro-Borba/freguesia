@@ -1,0 +1,22 @@
+F.receber(5107248,[
+["6a3b793aade5","Carmem Materiais P/ Construção",10,-11.97262,-55.2793,"Av. Duque de Caxias, 733","66996675395","","","carmemmateriais@hotmail.com","1568326010129852",100,"2026-12"],
+["997b5ed59fb8","Marcos celulares e acessórios",16,-11.97851,-55.27872,"Av. do Comércio, 893","66999798679","https://www.instagram.com/accounts/how_others_can_interact_with_you/","accounts","marcosrealcreditpe@gmail.com","862248777290259",99,"2026-12"],
+["811dc7aab73c","Santa Carmem Palace Hotel",8,-11.97469,-55.27641,"Av. Santos Dumont, 399","66999365582","","","santacarmempalacehotel@hotmail.com","106487818445525",99,"2026-12"],
+["a72012f06ed7","Ct Iron Fitness",6,-11.96401,-55.27901,"Av. do Comércio, 155","66992508460","","","ct_ironfitness@hotmail.com","461081907087826",96,"2026-12"],
+["dfb395a40590","Avanty Soluções Contábeis",13,-11.9693,-55.27782,"Rua Tuiuti, 635","66999295225","","","avantysolucoescontabeis@gmail.com","111125063571845",93,"2026-12"],
+["fa6ba619447d","Gringo's Pizza e Grill",0,-11.97584,-55.27888,"Av. do Comércio, 1179","66974007708","","","","421556937976952",100,"2026-12"],
+["422e7d9acb1e","M. A. Modas",9,-11.97053,-55.27776,"Rua Tuiuti, 722","66996030041","","","","104785677616819",98,"2026-12"],
+["018db57fdd8b","Consultório Odontológico Dr. Edinei Manerich",4,-11.9777,-55.27877,"Av. do Comércio, 967 - Sala B","66999347788","","","","131606767020740",94,"2026-12"],
+["ffac619bf676","Lô ótica",12,-11.97775,-55.27882,"Av. do Comércio, 967 - Sl A","66992502727","","","","108897964896694",94,"2026-12"],
+["95b920ba15f7","Supermercado do Chó",11,-11.97504,-55.27937,"Av. Santos Dumont, 733","66996791903","","","","101547715378905",90,"2026-12"],
+["a622405c23f0","D'Alice Hotel",8,-11.97602,-55.27811,"R. Tiradentes, 614","66992558974","","","","161874828941021",87,"2026-12"],
+["6be11558e27f","Espaço Estética Saúde e Beleza",9,-11.97579,-55.27615,"Rua tira dentes n° 969","66999675668","","","","682812511857029",74,"2026-12"],
+["942c91104085","Jacatu deisel",7,-11.98205,-55.27605,"Av. Riachuelo, 270","66996759851","","","","1664322560283444",62,"2026-12"],
+["aff67ea86b5d","Caf Central de Abastecimento Farmaceutica",12,-11.98081,-55.27909,"Rua Raposo Tavares, 664","6635621259","","","","",77,"2026-03"],
+["8a7b4ef4c46f","Supermercado Carajás",11,-11.98112,-55.27842,"Av. do Comércio, 590","6635621222","","","","233599866989703",62,"2026-12"],
+["4e126da5275d","Auto Elétrica Yamak",7,-11.97967,-55.27871,"Av. do Comércio, 755","6635621232","","","","197861330358318",62,"2026-12"],
+["9c654e712164","Santa Carmem Conveniencia",11,-11.97239,-55.2791,"Avenida do Comércio","6635621123","","","","119818571930870",61,"2026-12"],
+["a0046376cba4","Padaria Imperial / Santa Carmem",2,-11.97969,-55.27872,"Av. do Comércio, 741","66996415622","https://business.google.com/dashboard/l/00471856573123341499","","padariasantoexpeditostc@gmail.com","517246675127919",100,"2026-12"],
+["e9f49e4974ce","MARIA Viagens",13,-11.97846,-55.28224,"Rua Padre Anchieta, 288","66999764985","http://mariaviagens.com.br/","","","949583585088838",90,"2026-10"],
+["17f1e932e088","Studio Alexia Ribeiro",3,-11.97287,-55.27439,"R. Humaitá, 1058","66996009817","https://bit.ly/37gnXe8","","","1814193908669731",65,"2026-12"]
+]);

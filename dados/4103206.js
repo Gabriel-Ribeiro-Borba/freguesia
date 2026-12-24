@@ -1,0 +1,23 @@
+F.receber(4103206,[
+["ed85bd0b3eab","Pesqueiro do Diogenes",0,-23.711,-51.77501,"R. Ver. Mário F de Carvalho","43988207294","","","","159502857948378",99,"2026-12"],
+["fa34a4be03a5","Willian Howadick Hair Concept",3,-23.7109,-51.76685,"Rua José Pereira, 187","43988133449","","","willianhowadick@hotmail.com","107148102411053",89,"2026-12"],
+["31f5223c68a6","Restaurante e Lanchonete Skinão",0,-23.70717,-51.76536,"R. Ver. Emílio Domingues de Almeida, 500","43998612630","","","","917629271654667",96,"2026-12"],
+["3f65937b8219","CT Liliane Lima",6,-23.70656,-51.76798,"","43988073904","","","academia_oficina_docorpo@outlook.com","100236354848444",90,"2026-12"],
+["4808d7a63fea","Lanche dos Deuses",0,-23.71253,-51.7651,"Av. Julio Alves Machado, 558","43988004718","","","","1605423533025614",90,"2026-12"],
+["5d7bda87dc83","TVS Pinturas Especiais",7,-23.70116,-51.76306,"Rua Belizario G Mendonça 145","43988323901","https://www.instagram.com/tvs.pinturas","tvs.pinturas","tomas_bom_sucesso@msn.com","114881794805069",77,"2026-12"],
+["dcf692117893","Jennifer de Mattos",4,-23.70798,-51.76476,"Rua josé pereira 565","43988079591","","","maurijenni@hotmail.com","980064372076417",71,"2026-12"],
+["52cb7a894e77","AgroRural",5,-23.7095,-51.76523,"R. Delegado Pedro Silveira, 405","43988329606","https://instagram.com/agroruralbsu","agroruralbsu","","101334645225669",79,"2026-12"],
+["f85fc9855a81","TM Salão",3,-23.70824,-51.76349,"rua nahur vanzela","43988242795","","","","1830896953898612",76,"2026-12"],
+["80eb4fb3480d","R. Barber - Barbearia do Rodrigo",3,-23.70191,-51.76544,"","43998042260","","","","105298307830045",79,"2026-12"],
+["b4c7f1c9ae5c","Suco Bom",2,-23.70972,-51.76559,"Av. Julio Alves Machado, 228","43996387077","","","","105424941384893",63,"2026-11"],
+["ab0e759f0b58","Farmácia Avenida Bom Sucesso",12,-23.70777,-51.76551,"Avenida Júlio Alves Machado, 249","4334421352","","","farmaciaavenidabsu@hotmail.com","1366726583348170",99,"2026-12"],
+["333838db83f8","Daniela Confeccoes",9,-23.70935,-51.76473,"R. Delegado Pedro Silveira","4334421547","","","lojadanielaconfeccoes@gmail.com","617598898325881",97,"2026-12"],
+["ea0dc760f508","Supermercado Santa Paula",11,-23.70848,-51.76579,"Av. Julio Alves Machado, 76","4334422301","","","","262139518014063",94,"2026-12"],
+["9ef22d2a1d72","SNS Advocacia",13,-23.71093,-51.76638,"R. José Pereira, 95","4334422192","","","","1068073376618727",81,"2026-12"],
+["4c17c32bd4e1","Farmacia Bom Sucesso",12,-23.70916,-51.76625,"Calçadão Av. Julio Alves Machado","4334421640","","","","",77,"2025-02"],
+["2278915ef145","Aprender e Saber e Ei Ef Mod Ed Esp",15,-23.70223,-51.76307,"Rua Belizario Goncalves Mendonca, 79","4334421311","","","","",77,"2026-03"],
+["a86c07574a01","Treviso Bom Sucesso",2,-23.71085,-51.76575,"Rua José Pereira, 43","4334421144","","","","611779408999915",74,"2026-12"],
+["66fd84a89369","Bar e Mercearia Nascimento",11,-23.70687,-51.76281,"R. Ver. Emílio Domingues de Almeida, 507","4334421446","","","","1108754002479272",67,"2026-12"],
+["a29f365cdfc5","Clínica Integrada Dra. Eloísa Contieri Menegassi",4,-23.70773,-51.76693,"Rua Hiromassa Yokoyama, 196","43996016003","https://drangelomenegassi.wixsite.com/clinicaintegrada","","clinicaintegradabsu@outlook.com.br","415634975294551",84,"2026-12"],
+["5bccae71673e","Super Mercado e Casa de Carnes Soaigher",11,-23.71029,-51.7656,"Avenida Julio Alves Machado","4334421370","http://supermecadoecasadecarnessoaigher.placeweb.site","","","832763646827771",88,"2026-11"]
+]);

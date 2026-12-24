@@ -1,0 +1,20 @@
+F.receber(2921807,[
+["ac9b99ea038c","Cardio vida",4,-15.02126,-42.36904,"R. José Silva, 08","77991538665","","","labvida.mortugaba@yahoo.com.br","387178301480911",99,"2026-12"],
+["ce9aadc6d604","Desing instituto de beleza",3,-15.02507,-42.36828,"R. Castro Alves","77991310727","","","","185651471534812",97,"2026-12"],
+["8a408746ecc8","Lojas Family",10,-15.02138,-42.37048,"R. João Nogueira, 145","77991147870","","","","2176402585718056",95,"2026-12"],
+["9aa33e02279b","Camarote Bar",1,-15.02377,-42.37079,"R. Deraldino Alves Pereira, 176","77991781146","","","","607145212957573",90,"2026-12"],
+["d8441b5b22f5","Meota Cortes",3,-15.02853,-42.36894,"R. Abílio de Carvalho, 112-144","77991624515","","","","2195021107484684",86,"2026-12"],
+["e9d452713f05","Donna Blogueira",9,-15.02148,-42.3703,"R. João Nogueira, 151","77991807170","","","","114729746994592",86,"2026-12"],
+["b590920e7b21","Esc Mun Infantil Edileuza Rocha Carvalho",15,-15.0174,-42.37538,"Avenida Geraldo Guerra de Brito, S/N Industrial","77991461938","","","","",77,"2026-03"],
+["8255472fe0a3","Marcenaria Amigo",10,-14.99667,-42.30332,"Rua José Coelho","77991283155","","","marcenariaamigo@yahoo.com.br","459170940844132",63,"2026-12"],
+["d227c6f9cfd4","Nelma Bolos",2,-15.02651,-42.37016,"R. Nossa Sra. das Graças, 62","77992133844","","","nelma.750@hotmail.com","254061878462314",62,"2026-12"],
+["b306dcd72b9e","Minas Bahia",0,-15.0245,-42.36837,"Rua São José, 108","7734642322","","","suporteminasbahia@yahoo.com.br","348997885233254",83,"2026-11"],
+["56c2e391e1ff","Consultório Odontológico Dr. Danilo Alves",4,-15.021,-42.37018,"Rua Otavinho David Miranda s/n","7734642158","","","","506074246160876",87,"2026-12"],
+["4c615b3b91a1","Drogaria Karina",12,-15.02208,-42.37021,"R. José Silva, 170","7734642098","","","","201522140222372",87,"2026-12"],
+["dead3fe9fe56","Padaria Castro",2,-15.02213,-42.37025,"R. José Silva, 169","7734642011","","","","1603272813331153",83,"2026-12"],
+["ec7ea14b7c7b","Quintal Center - Mortugaba/Bahia",0,-15.02233,-42.36991,"Rua João Nogueira, 41","7734642268","","","","305836569496183",82,"2026-12"],
+["1c31d47d2d53","AutoEscola Mortugaba",15,-15.02616,-42.37069,"Praça Odilon Rocha, 161","7734642668","","","","218175908598548",78,"2026-12"],
+["2d8a67c81a7f","Núcleo Odontológico Tia Leninha",4,-15.02233,-42.36781,"R. Tiradentes, 64","77991361387","http://is.gd/WhatsappTiaLeninha","","","106586571533592",99,"2026-12"],
+["603c091baad4","Bar Pantanal E Restaurante",0,-15.03224,-42.3733,"","77991310463","http://barpantanalerestaurante1.placeweb.site/","","","1001518453198371",99,"2026-12"],
+["ded71125bfe8","Salão D'Kátia",3,-15.02262,-42.36953,"Praça Padre Durval Soares, 72","77991259276","http://www.trinks.com/salaodkatia","","","1126161607539240",72,"2026-12"]
+]);

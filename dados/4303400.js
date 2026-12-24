@@ -1,0 +1,21 @@
+F.receber(4303400,[
+["b68c2aabfab6","Ginásio Paroquial",6,-27.27536,-53.43378,"Rua Tiradentes, 65","55999957061","","","akino-joao@hotmail.com","100489871347154",95,"2026-12"],
+["ee64da14e8b0","Fonte da Beleza",3,-27.27625,-53.43124,"Praça Bolívia","55996447573","","","","650895671622928",99,"2026-12"],
+["c1b62e47d5bc","Zando Moto PeÇAs",7,-27.27721,-53.43177,"Av. Brasil, 596","55996633765","","","elenicedacruz19@gmail.com","102255186075665",82,"2026-12"],
+["74050d56418c","Mercado Manu",11,-27.27407,-53.43801,"Rua Dom Pedro I, 1225","55996303018","","","","103625292313644",84,"2026-10"],
+["85185c70587e","Michelotti Motos",7,-27.27748,-53.43087,"Rua Colombia","55996470060","","","michelottimotos@gmail.com","1747425375519027",72,"2026-12"],
+["adf7dac8048c","Metal Max",18,-27.27367,-53.43042,"Rua Estados Unidos, 109","55996715677","","","metalmax.rs@hotmail.com","1157008614352631",71,"2026-12"],
+["9bc864efce38","Marilha de A. Michelon Advogada",13,-27.27453,-53.43229,"Av. Brasil, 987","55999023158","","","","115803526453584",61,"2026-12"],
+["64812498e31c","Loja Abilio Sponchiado - Materiais de Construção",10,-27.27541,-53.43203,"Avenida Brasil, 770, Caiçara - RS, 98440-000, Brasil","5537381265","","","abilio2304@hotmail.com","756772164520652",98,"2026-12"],
+["aef319dc08b6","Moto peças Bisognin",7,-27.27649,-53.43135,"Avenida Brasil, 622, Caiçara - RS, 98440-000, Brasil","5537381447","","","motopecasbisognin@hotmail.com","632418450233275",97,"2026-12"],
+["6e232bebd482","Rosa & Santos Advocacia e Consultoria",13,-27.27462,-53.43169,"Rua Dom Pedro I, 41","5537381105","","","adv.dievertonsantos@gmail.com","107738134223195",93,"2026-12"],
+["8340ae11d891","Farmácia Botica",12,-27.27437,-53.43235,"Av. Brasil, 983","5537381202","","","","102740753248073",98,"2026-12"],
+["546320daa5d9","Art Laje Faccin",10,-27.27956,-53.42736,"R. Costa Rica, 463-491","5537381216","","","","270281976743353",97,"2026-12"],
+["4db1b442ad77","Hotel Puhl",8,-27.27851,-53.43072,"Av. Brasil, 416","5537381247","","","","510022995725749",95,"2026-12"],
+["8c8b4fb50a65","Casa de Carnes e Mercado Bom Gosto",11,-27.27466,-53.43246,"Av. Brasil, 771-933","5537381331","","","mercadobomgostoo@gmail.com","105244784157762",79,"2026-12"],
+["c0306f86ab5b","D'Kilo Sorvetes Artesanais",2,-27.27853,-53.42815,"RS-150, 508 - sala 3","5531990037","","","sorvetesartesanaisdkilo@gmail.com","100986406050524",68,"2026-12"],
+["3eefdc91860e","Esc Mun Educ Inf Anjo da Guarda",15,-27.27579,-53.43032,"Rua Panama, 44 Casa. Centro","5537381212","","","","",77,"2026-03"],
+["017e655bb72a","Point Bar & Pizzaria",0,-27.27637,-53.43213,"Rua Uruguai, 145","5537381259","","","","187431351436129",74,"2026-12"],
+["11c4cc08bc74","Mercado Apollo",11,-27.27384,-53.44652,"Distrito do Ipuaçu","5537385009","","","nelsoevandro@gmail.com","2211379769106485",63,"2026-12"],
+["3ee606ebeec0","Dalmolin Materiais de Construção",10,-27.27431,-53.43397,"R. Dom Pedro I, 158","5537381177","https://abre.bio/https-bit.ly-3wbiyua","","dalmolinmateriaisdeconstrucao@gmail.com","1922222091325894",72,"2026-12"]
+]);

@@ -1,0 +1,20 @@
+F.receber(2104206,[
+["845488d28370","Tapeçaria Andrade",10,-5.73728,-44.16193,"R. do Sossego","99984516300","","","jucieandrade.65@gmail.com","165898747453596",99,"2026-12"],
+["ecb7f546b171","Village Food",0,-5.73412,-44.15376,"R. Gil Coelho","99988204920","","","marietajpaz@hotmail.com","2466812806974603",96,"2026-12"],
+["3759ee1ede9c","Alan Motos",7,-5.73266,-44.15277,"R. Quinze de Novembro, 601","99988150126","","","salviano.ribeiro@hotmail.com","274686846640393",94,"2026-12"],
+["e6151ecfbb20","Tardezinha Arena Beach",1,-5.73571,-44.15995,"R. Primeiro de Maio","86988201106","","","hermeson.s.cruz@hotmail.com","109511022251551",92,"2026-12"],
+["62a767ebd853","Pedrinho Variedades",16,-5.73497,-44.15731,"R. João Lisboa, Sn","99988468286","","","pedroanunesc@hotmail.com","877366689048895",92,"2026-12"],
+["b55ed74eb390","Fortuna Moveis",10,-5.73398,-44.158,"Rua Pedro II, 141","99999036932","","","fortunamoveis@hotmail.com","590751364275260",87,"2026-12"],
+["11d0e1521621","GA Store Moda Masculina",9,-5.73408,-44.15781,"RUA PEDRO II, S/N","99985271373","","","","300460813147854",87,"2026-12"],
+["ed98fd5be853","Temperinho Da Eva",1,-5.73517,-44.16087,"R. Nova","99999541922","","","","737365646605941",86,"2026-12"],
+["8e91a1c1185d","Consultorio Dra. Alinne Lira Fortuna",4,-5.7385,-44.1519,"R. Quinze de Novembro","99984446406","https://instagram.com/dra_alinne_lira","dra_alinne_lira","","130625860122630",81,"2026-12"],
+["6481359f9618","Consultório odontológico Dr. Ricardo Queiroz",4,-5.73509,-44.15921,"R. Primeiro de Maio, 01 - Bairro","99984439307","","","","468472466632456",80,"2026-10"],
+["0c69e2b7150f","Consultorio Odontologico Dental Vida",4,-5.7362,-44.15937,"R. Sete de Setembro","99988494151","","","","468472466632456",79,"2026-12"],
+["ac13088c0444","Seriart Arte e Adesivos",18,-5.73589,-44.16153,"R. Nova","99999023617","","","ivanilsonlira760@gmail.com","778622795835628",67,"2026-12"],
+["d5256664e237","Kelly Pizzaria",0,-5.73791,-44.15269,"","99999892671","","","","281728685870750",87,"2026-12"],
+["3faefe25ee4b","Ji Sete Anoes",15,-5.73612,-44.15825,"Avenida 18 de Janeiro, Sn Maranhao","99984960239","","","","",77,"2026-03"],
+["33e4511acfea","Escola Comunitaria de Fortuna",15,-5.7338,-44.15689,"Avenida Newton Bello","99988496557","","","","",77,"2026-03"],
+["7cbeb093e673","Salão Negreiros",3,-5.73512,-44.15651,"Av. Newton Bello","98987473619","","","","1793277850733714",72,"2026-12"],
+["c25733f69a77","Bio Forma Academia",6,-5.73414,-44.15324,"R. Gil Coelho","99984394017","","","","152711828211092",61,"2026-12"],
+["a84bcb70951f","Supermercado Náyrha",11,-5.73161,-44.1532,"R. Quinze de Novembro","9935741246","","","","576437455811789",87,"2026-12"]
+]);

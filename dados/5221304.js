@@ -1,0 +1,22 @@
+F.receber(5221304,[
+["2f0b6ca169fc","M&M Acai e Sorveteria",2,-18.3567,-47.78134,"Av. Cel. Levino Lopes, 1180","64984334341","","","maarialuza@hotmail.com","583050438708447",97,"2026-12"],
+["98f321a39ee3","Criart Papelaria Embalagens e Brinquedos",17,-18.35667,-47.78105,"Rua Maria José Rodrigues Peixoto, Quadra 12-A, s/n Próximo a praça do","64999831528","","","criartpapelaria3ranchos@gmail.com","281271335815139",97,"2026-12"],
+["d2b540352f3f","AE Agropecuária e Consultoria Veterinária",5,-18.35529,-47.78179,"Rua José Barbosa, 17","64981513033","","","alaneliasvet@gmail.com","987776308098947",96,"2026-12"],
+["21e29354955c","Drogaria Dantas",12,-18.35632,-47.78126,"Av. Cel. Levino Lopes, 1.131","64981376190","","","","318510088902768",96,"2026-12"],
+["39c7409b6122","JP Eletrônicos",16,-18.35301,-47.78238,"Av. Cel. Levino Lopes","64981598093","","","","534273320442101",96,"2026-12"],
+["97fd4049352c","Pastelaria e Cia Restaurante",0,-18.36676,-47.78037,"Rua Maria José Rodrigues Peixoto Q, 21 - L.27","64981236190","","","","102604288196742",86,"2026-12"],
+["7321707fb343","Tizzo Ferragens e Variedades",10,-18.35193,-47.78323,"Avenida Coronel Levino Lopes, 1386","64999640622","","","demiantizzo@yahoo.com.br","587520881425082",72,"2026-12"],
+["626d564928a6","Cmei Joseane Alves Campos Calaca Coelho",15,-18.35821,-47.7819,"Rua Cirineu Luciano qd 15, sl /N PREDIO. CENTRO","64984517263","","","","",77,"2026-03"],
+["c5493147ce78","Central Disk Bebidas",11,-18.35306,-47.78292,"Av. Cel. Levino Lopes, 1276","64999054370","","","","107443451536120",68,"2026-12"],
+["0fb20cb91f2d","Recanto Machado",18,-18.36074,-47.78115,"","64999950944","","","andre.machado8@gmail.com","541796562846849",64,"2026-12"],
+["c5d45754f6b8","Ranchos em Três Ranchos",14,-18.35746,-47.77933,"Rua José Amaro, 4","64984532500","","","contato@ranchosemtresranchos.com.br","739114929600952",67,"2026-12"],
+["ca238dd9bf91","Condomínio Costa Brava",8,-18.36065,-47.78164,"Rua Antônio M Pinheiro Q Área","6434751305","","","","140666906330025",86,"2026-12"],
+["af86f3e59105","Supermercado Cavalcante",11,-18.36395,-47.77901,"Avenida Cel Levino Lopes, 47","6434751282","","","cj2comercio@outlook.com","1682720495111854",69,"2026-12"],
+["083f52499419","Móveis Planejados-Madeireira e Marcenaria Domingos",10,-18.3665,-47.78487,"Rua Leônidas R. Pereira, 12","6434751413","","","marcenariadomingos@hotmail.com","1528678587407129",68,"2026-12"],
+["b86e7a0e12f3","Posto Tres Ranchos",13,-18.34834,-47.78564,"","6434751422","","","","200455984068842",65,"2026-12"],
+["c5849ee2b2c2","Marina Thermas Resort",8,-18.36029,-47.77976,"Rua Margem Lago, 1","61996471592","http://marinathermasresort.placeweb.site","","","1135336096538951",87,"2026-12"],
+["4ce100018a02","Condomínio Contraponto lago azul 3 ranchos",14,-18.36189,-47.78667,"rua maria marcelina","62982466564","http://Business.google.com/website/condominio-contraponto-lago-azul-tres-ranchos/","","","289057144870554",72,"2026-12"],
+["120c97460805","Mardon e Enéas Imóveis",14,-18.36074,-47.78115,"Avenida Roldão Pereira","64999223839","http://www.mardonimoveis.com.br/","","","1255999914481198",64,"2026-10"],
+["23ae22bed4d7","Empório Siqueira",11,-18.35678,-47.78406,"Avenida Joaquim Cândido","6434751269","http://www.negocioperto.com/emporiosiqueira/","","","224056871067069",99,"2026-12"],
+["1ffc903f4666","Fabrício Pereira - Contabilidade e Gestão Empresarial",13,-18.3551,-47.78177,"Av. Cel. Levino Lopes, 33","6434751498","http://www.calculocontabilidade.com.br/","","","219176838133039",98,"2026-12"]
+]);

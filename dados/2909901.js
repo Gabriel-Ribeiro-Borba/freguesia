@@ -1,0 +1,20 @@
+F.receber(2909901,[
+["3c3f1b7b427b","Barbearia Mix",3,-8.99097,-39.90361,"R. Santa Catarina, 134-202","74999956541","https://instagram.com/jelson.mix","jelson.mix","jelsonsantos25@gmail.com","102915807891353",99,"2026-12"],
+["fb10f142a80e","Ortoclinic odontologia",4,-8.99273,-39.90749,"R. Cel. Militão Gonçalves Tôrres, 78","74999520624","","","","278167482315697",96,"2026-12"],
+["5a7aac328b12","Pizzaria Donna Ana Grill",0,-8.99183,-39.90772,"Av. Pedro Santos Tôrres","74999562171","","","","219071991631940",95,"2026-12"],
+["d67afb7a6b90","Academia Atividade FÍSica",6,-8.9917,-39.90657,"R. Castro Alves","74981190451","https://www.instagram.com/academia.atividade.fisica","academia.atividade.fisica","","444230525715730",93,"2026-12"],
+["b7d9954e9102","Lis Bella",9,-8.99584,-39.90815,"R. dos Marujos, 147-247","74999498214","","","","115911772390933",91,"2026-12"],
+["a097a8900be8","Telhas Quality",10,-8.99435,-39.90725,"R. dos Marujos, 41","74988380731","https://www.instagram.com/telhasquality/","telhasquality","telhasquality@gmail.com","831011706759176",81,"2026-12"],
+["a6dd86588545","Mercadinho Diêse",11,-8.99638,-39.90592,"R. do Cobre","74999396295","","","mercadinhodiese@gmail.com","654145734603857",80,"2026-12"],
+["83a2b3dc2c74","TAG Acessórios",9,-8.99352,-39.90881,"Avenida Dr, Av. Pedro Santos Tôrres, 76","87988452409","","","gal.meioambiente@bol.com.br","448257438638090",65,"2026-12"],
+["bc11b3c36be0","Mercadinho J.D",11,-8.99799,-39.90506,"R. Manganês","74988598300","","","","112661183854117",74,"2026-12"],
+["520b09d255fb","Supermercado Verdim",11,-8.99218,-39.9035,"Travessa Pernambuco","7435311452","","","supermercado_verdim@outlook.com","296790537499135",100,"2026-12"],
+["8a0d2dac6cb0","Profertil",10,-8.99444,-39.90893,"Av. Pedro Santos Tôrres, 1062","7435311133","","","rodrigo.profertil@gmail.com","207620249103141",89,"2026-12"],
+["c6cb8424d5b9","FESN Curaçá",15,-8.98747,-39.90487,"Avenida dos vaqueiros, SN, Centro","7435311021","","","","1474821549296523",80,"2026-12"],
+["25f2eb877920","Pousada Curaçá",8,-9.00001,-39.90746,"Av. Juazeiro, 278-508","7435311404","","","","1473254672904463",70,"2026-12"],
+["e7e82ed5b2f7","Mercadinho Bom Prec o",11,-8.99259,-39.90752,"Rua Coronel Militão Gonçalves Torres, 21","7435311350","","","","1117213684989568",66,"2026-12"],
+["c67ffb94966c","Recanto Campestre",8,-8.9996,-39.91105,"Avenida José Amancio, S/N","7435311160","","","","972773109469709",61,"2026-12"],
+["5031950315e4","Pousada Sannélis do Rio",8,-8.99409,-39.91013,"Av. do Cruzeiro, 92 - 142","74999669755","http://pousadasannelisdorio.placeweb.site","","","264376063748743",97,"2026-12"],
+["0d31c8a547a3","Bode Assado E Cia.",0,-8.99415,-39.9061,"Av. Tiradentes, s/n","74999847506","http://www.bodeassadoecia.com.br","","","481070522100193",95,"2026-12"],
+["155a369ae674","Eletro Milênio",10,-8.99255,-39.90855,"R. Francisco Vargão, 16 - 72","7435311724","http://www.grupomilenio.net.br/","","","230466413632116",84,"2026-12"]
+]);

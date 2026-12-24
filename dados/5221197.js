@@ -1,0 +1,22 @@
+F.receber(5221197,[
+["ac51b43371b5","Academia Falcões",6,-16.48092,-49.09227,"R. Dona Emerenciana","62984102396","","","academiafalcoes@gmail.com","103833316452208",99,"2026-12"],
+["00a19915144a","Borracharia JD",7,-16.48704,-49.09652,"R. Umbelino Filho, quadra 27 - lote 8a","62994336035","","","jdborrachariajd@gmail.com","108290420529676",98,"2026-12"],
+["68c08fccbcf4","Sorveteria Sorve Mel",2,-16.48319,-49.09303,"Rua Professor Alarico, 451","62992138915","","","brendinhaadriana@outlook.com","1186940701420029",95,"2026-12"],
+["ddca791a3e79","PG Agro Pesca",5,-16.48319,-49.09303,"Terezópolis de Goiás, GO, Brasil","62994979893","","","pgagropescapet@gmail.com","102411614842076",93,"2026-12"],
+["96379f449bc3","Saborterê",0,-16.48129,-49.08939,"Rua Umbelino Filho, 15","62982530338","","","lindoval.vendas@hotmail.com","101892141259491",90,"2026-12"],
+["fd2c7d642ea0","Drogaria Nossa Rede Referencia",12,-16.48478,-49.09593,"RUA GETULIO VARGAS QD24 LT01","62995555951","","","","1404604936243250",96,"2026-12"],
+["7e4bf5095e51","Tabacaria Hajime",1,-16.4802,-49.09799,"Rua 1a q2 L17","62993424681","","","hajimericardo@gmail.com","116609269737302",86,"2026-12"],
+["237d3d12b822","Pousada Nelci Tagana",8,-16.48453,-49.09171,"R. Alonso Félix","62992994653","","","","1511090572479316",90,"2026-12"],
+["c744abff33ed","Espetinho Do Charlles",1,-16.48262,-49.09649,"R. Antônio Viana, 230","62992827372","","","","270992990338475",78,"2026-12"],
+["3bc193dd01a9","Bodega Empório & Restaurante",2,-16.48932,-49.09777,"Br-153","62991113759","","","","214661581738793",75,"2026-12"],
+["304ed1da2ede","Mercearia Do Josmi",11,-16.47815,-49.09573,"R. José Lôbo, 990","62991316691","","","","103332228066876",74,"2026-12"],
+["3f86e2ae0297","Pitstop Terezópolis",0,-16.48319,-49.09303,"Rua braz","62994327548","","","lanche.imperial@gmail.com","235041960403566",64,"2026-12"],
+["4388df1543b2","Espetinho & Empório Brito",1,-16.48441,-49.09663,"Rua Major Vaz","62992450004","","","","1310406029072618",74,"2026-12"],
+["90b0f7f2aa60","M1 Centro Automotivo",7,-16.48319,-49.09303,"Rua Dona Emereciana, 17","62992053342","","","","308101943099718",66,"2026-12"],
+["84846cd9bd7b","Academia Anaella",6,-16.48124,-49.09159,"Rua Ana Louza, 7","62992315550","","","","344830549669935",65,"2026-12"],
+["78d278c1d3ae","Restaurante Caminho Da Roça",0,-16.48519,-49.09354,"Rua Umbelino Filho, 640","6233481158","","","","357967734540975",85,"2026-12"],
+["bd18029de7e6","Açougue São Luiz",11,-16.48332,-49.09266,"R. Umbelino Filho","6233481107","","","","571580469687304",77,"2026-12"],
+["82ed5a028fb5","Santa Branca - Pousada",8,-16.48319,-49.09303,"Fazenda Santa Branca Ecoturismo","62982732178","http://www.pousadasantabranca.com.br/tarifario-2/","","atendimento@santabrancaecoturismo.com.br","101712148470125",96,"2026-12"],
+["c8336caafafc","Camilla Souza Showroom",9,-16.4809,-49.09812,"R. Santana, Qd.1A N.800","62993172840","https://camillasouzashowroom.lojavirtualnuvem.com.br/","","camilla_22_@hotmail.com","109467968640442",86,"2026-12"],
+["95193b260bbc","Requeijão da Vovó Onízia",2,-16.48963,-49.09866,"BR-153 Barraca 33/34 - Centro Comercial","6233481562","http://www.requeijaodavovoonizia.com.br/","","requeijaodavovonizia@gmail.com","692702340848896",96,"2026-12"]
+]);

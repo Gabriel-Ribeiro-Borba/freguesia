@@ -1,0 +1,20 @@
+F.receber(4111605,[
+["70420a5456a6","Nodari Eventos",18,-23.61642,-52.219,"R. Espírito Santo, 340","44988218705","","","nodarieventos@hotmail.com","495534910621442",98,"2026-12"],
+["e773d78ce8d1","Auto Mecânica Molina",7,-23.61797,-52.21848,"R. Pio XII, 354","44988310430","","","thaistavaresmolina@icloud.com","183769848781979",90,"2026-12"],
+["e87268e38b9f","Pet shop do Geraldo",5,-23.62106,-52.21969,"Av. João xxlll, 235","44988091225","","","","1553889608004507",98,"2026-12"],
+["fab3e28c3ff5","Celeiro Estação Gourmet",0,-23.55227,-52.10798,"Rua Professora Vanda dos Santos Cândido, 527","44999186358","","","celeiroestacaogourmet@gmail.com","588708395146049",88,"2026-12"],
+["d597c93729e6","Restaurante e Pizzaria Ruiz",0,-23.6188,-52.21557,"R. Aurélio Sempre Bom, 148","44988531100","","","","1948862815346760",98,"2026-12"],
+["617d83d28629","Borracharia Ivatuba",7,-23.6194,-52.21333,"Av. Jaime Canet Júnior, 516","44988526440","","","","1627126260646289",98,"2026-12"],
+["4838e8db747b","Refugio's Lanche",2,-23.55308,-52.10744,"Av. Gerônimo García, 930-1220","44999407307","","","","437074006412799",96,"2026-12"],
+["0128d04bb721","Beef House Ivatuba",11,-23.61922,-52.22052,"Rua Napides Antunes Guidini, 56","44997003311","","","beefhouseivatuba@gmail.com","109831658593732",79,"2026-12"],
+["34180cd55f5d","EMPORIUM - Cervejaria e Conveniência",1,-23.61905,-52.21575,"Av. Jaime Canet Jr. 702.","44988156323","","","renanmarcos17@gmail.com","204962366349052",74,"2026-12"],
+["3127d5be473b","Salao ana caroline",3,-23.62086,-52.21886,"R. Valentina, 160","44988185542","","","","417746098407429",80,"2026-12"],
+["d2767f0fcc50","Mercado Áries",11,-23.62116,-52.22015,"Av João XXIII, 266","44988417061","","","","1803331863320461",80,"2026-12"],
+["abf1ef98888d","Salão de Beleza Central Unissex",3,-23.61889,-52.21621,"PR-551, 799-721","44988231258","","","","151400552269465",78,"2026-12"],
+["5e119cc5147c","Mais Q Pé Podologia",4,-23.61895,-52.21606,"Avenida Jaime Canet Júnior,793","44988560586","","","","106237200782468",71,"2026-10"],
+["82603596c41c","Odontologia Dra. Ana Paula Mori",4,-23.61904,-52.21527,"Avenida Jaime Canet N°714","4432731600","","","","327530377659685",87,"2026-12"],
+["3228afbfad31","Ginásio de Esportes Nivaldo Trevisan",6,-23.62092,-52.21724,"R. Rui Barbosa, 551-641","4432731161","","","","1971308303140340",84,"2026-12"],
+["2fdd6ed054b5","Carolina F Dias CME I",15,-23.62079,-52.21633,"Rua Edwaldo Labatut, 862","4432731536","","","","",77,"2026-03"],
+["c446355b3aba","Supermercado Tenedini",11,-23.61903,-52.21645,"R. Mal. Floriano, 725","44988400575","http://supermercadotenedini1.placeweb.site","","","1838008823118071",90,"2026-12"],
+["276b646a265d","Team Brunão",6,-23.62115,-52.21964,"Bar João Paiva, Avenida Campo Mourão, 171","44974007855","https://www.teambrunao.com.br/","","brunonunes38@hotmail.com","114666555065850",63,"2026-11"]
+]);

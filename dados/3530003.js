@@ -1,0 +1,22 @@
+F.receber(3530003,[
+["3c4e9489d8c7","NiniKids Store",9,-19.98009,-50.13679,"R. Manoel Estrela Matiel, 565","17988269170","","","ninikids.store1@gmail.com","114080020497945",95,"2026-12"],
+["34549423d3d1","Peniza Caça e Pesca- Artigos de Pesca e Conveniência",11,-20.01324,-50.14241,"920 Rua Colbert Medina Estrela","17996763829","","","penizacpesca@gmail.com","264462593892335",93,"2026-11"],
+["4de0c2bef731","Rafaela Modas e Cosméticos",9,-19.9801,-50.13646,"R. Manoel Estrela Matiel, 603","17997353938","","","","169969593572453",97,"2026-12"],
+["e4692d936cae","Supermercado Serv Star",11,-19.9838,-50.13879,"R. Colbert Medina Estrela, 905","17997682424","","","supermercadoservstar@gmail.com","840318502981164",87,"2026-12"],
+["3729812b32cc","Estância Trevizan",18,-19.97928,-50.1393,"RODOVIA CÂNDIDO BRASIL ESTRELA, KM 30","17997277217","","","estanciatrevizan@bol.com.br","249529965670360",84,"2026-12"],
+["3b18aa034146","Mau Mau Lanches",0,-19.97928,-50.1393,"MARGINAL LUÇIO GONÇALVES","17997822358","","","","480177179001800",84,"2026-12"],
+["01fdc27e9298","Restaurante Camacho",0,-19.98115,-50.13749,"Praça Cândido Brasil Estrela, 510","17996013286","","","","1002044723142692",84,"2026-12"],
+["08352fefa388","Estética Doce Mel",3,-19.9825,-50.13405,"R. Maria Bassan","17997925390","","","","102871078216308",81,"2026-12"],
+["4007ddbfeeee","Planeta Fitness Academia",6,-19.98017,-50.13586,"Rua José Florencio Vicente, 511","17996061834","","","juninme1834@gmail.com","862479997205698",67,"2026-10"],
+["763a043f3364","Buteko Santa Rita",1,-20.01323,-50.14241,"Rua Colbert Medina Estrela, 807","17996236069","","","","1696145320689211",68,"2026-12"],
+["e5d585bc1265","Boteco Parada Obrigatória",0,-19.97928,-50.1393,"Rua Maria da Glória Medina Estrela, 505","17996473577","","","","103502155233390",67,"2026-12"],
+["f42031999ce4","Residencial Bacuri",14,-19.98021,-50.13836,"Mira Estrela","17997234004","","","","223221768177667",64,"2026-12"],
+["03812d28b9be","Rancho \"Leora\" em Mira Estrela",8,-19.97928,-50.1393,"Condomínio Praia Ilha do Sol","17997241758","","","","484292728593258",63,"2026-12"],
+["c291c60c03ad","Farmácia Mira Estrela",12,-19.98288,-50.13857,"R. Colbert Medina Estrela, 817","1738461311","","","","1170913309705845",87,"2026-12"],
+["6eeacc1f6fd3","Auto Posto Mira Estrela",11,-19.98253,-50.13663,"Rua Colbert Medina Estrela, 920","1738461261","","","","161918603861256",86,"2026-12"],
+["f1ea58f144c2","Gelateria Dio Madona - Mira Estrela",0,-19.97928,-50.1393,"Rua Maria da Glória Medina Estrela, 607","1734627643","","","","107787570722443",80,"2026-12"],
+["6e2a2f8add52","Benedito Alexandre do Prado Emei",15,-19.98308,-50.13894,"Egidio Candido Borges, 1200 Duzolina Minto Goncalves","1738461297","","","","",77,"2026-03"],
+["d8d3e30dbedd","Elias Candido da Silveira Creche",15,-19.97909,-50.13308,"Rua Ilario Francisco Inacio, 55 Praca. Eunice Estrela Matiel Minto","1738461231","","","","",77,"2026-03"],
+["e15a1696e617","Rancho do Pescador - Mira Estrela-SP",8,-19.97928,-50.1393,"Condomínio Chácara Recreio","17997249249","https://ranchosmiraestrela.blogspot.com/","","","200555567509875",66,"2026-12"],
+["73531f87de53","Artegi Furniture",10,-19.9784,-50.13369,"Rua João Castrequini, 805 Eunice Matiel Almoxarifado Municipal","1738461407","http://www.artegifurniture.com/","","comercial@artegifurniture.com","261784744160925",97,"2026-12"]
+]);

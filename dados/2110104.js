@@ -1,0 +1,23 @@
+F.receber(2110104,[
+["216e164d2a74","Drogamais 2",12,-3.50096,-42.56459,"Av. Santos Dumont, 47","98987420044","","","drogamais_@hotmail.com","108848656497373",95,"2026-12"],
+["77c85a349b47","Academia Physical Shape",6,-3.50052,-42.56325,"Av. Hermelinda Pedrosa, 589-657","98987362092","","","","1811188362440981",94,"2026-12"],
+["b714c2dbab90","Supermercado O Protetor Stq",11,-3.5028,-42.56496,"Avenida Santos Dumont, 53","98970034358","","","supermercadoprotetorsantaquite@gmail.com","101823948441902",83,"2026-12"],
+["42b21cb0cc95","Consultório Odontológico Dr. Cláudio Caldas",4,-3.50123,-42.56466,"Av. Santos Dumont, 03","98984121144","","","caldascpc@icloud.com","166493483222239",82,"2026-12"],
+["18c06a71cf4e","Instituto Luz Para Todos",18,-3.49243,-42.56171,"Av. dos Pardais","86994317757","","","institutoluzparatodos@hotmail.com","647805882095933",78,"2026-12"],
+["1eb6d774901a","Olhar colorido stq ma",3,-3.50517,-42.5617,"Avenida Doutor Nunes Freire","21989983287","","","emanuelviana307@gmail.com","103267205054118",75,"2026-12"],
+["3bb5183425af","Marcia coach",3,-3.50422,-42.56312,"Primeiro de Maio","98988136285","","","maciane.0419@gmail.com","374467155747850",74,"2026-12"],
+["c8d33256bb5d","Josemar Rocha",1,-3.49444,-42.56153,"Ma 34, Av. Santos Dumont","98988271540","","","","103490929136505",83,"2026-12"],
+["cdcfe9628046","Churrascaria espaço nobre",0,-3.50111,-42.56492,"Av. Santos Dumont, 05","98988417411","","","","912019442251159",83,"2026-12"],
+["1b2f3f7e5660","Centro Educacional Mestre do Saber Ltda-ma",15,-3.49926,-42.5643,"Rua João de Deus","98987669912","","","","",77,"2026-03"],
+["0d69fcef475a","Instituto de Ensino Tecnico José Marinho",15,-3.49535,-42.56486,"Rua da Alegria, 30","98988815467","","","","",77,"2026-03"],
+["15659e03811b","Instituto Educacional José Marinho",15,-3.49557,-42.56494,"Rua da Alegria, 32 Mutirao","98999660441","","","","",77,"2026-10"],
+["fc61267b3b41","Pizzaria São Caetano",0,-3.49723,-42.56207,"Av. Dr. Frazão, 119","98986040638","","","","1587302581507409",68,"2026-12"],
+["a4115a764022","Aquarios Grill",1,-3.49388,-42.56197,"","9834761237","","","aquariosbar@hotmail.com","261818110533203",95,"2026-12"],
+["f36db52c15f6","Lojas Sharlom",10,-3.49841,-42.56306,"Avenida Santos Dumont, S/N","9834761232","","","","187328394973209",89,"2026-12"],
+["724437f2c0a6","Farmácia do Branquinho",12,-3.50106,-42.56476,"Av. Santos Dumont, 05","9834761389","","","","285578768595149",81,"2026-12"],
+["035eb2887d2a","Centro de Ensino Santo Expedito",15,-3.50281,-42.56238,"Avenida 1º de Maio","9834761217","","","","",77,"2026-03"],
+["7c1b482fe180","Hotel Santa Quiteria",8,-3.45929,-42.54245,"MA-034","9834761787","","","","100681461474279",61,"2026-12"],
+["20c582573d91","Costa e Portela Pizzaria",0,-3.49384,-42.56219,"Ao lado do posto BR - Avenida dos Sabiás, sn","98988339116","https://costaeportelapizzaria.wabiz.delivery/","","eduardocostarodrigues@gmail.com","407489935773805",89,"2026-12"],
+["a7f0b416ba40","Montanhas Park Motel",8,-3.49901,-42.56324,"Avenida Santos Dumont","98981131551","http://www.montanhasparkmotel.com.br/","","","1037749872950404",73,"2026-12"],
+["70a63ff687c6","Salão Instituto da Beleza Lenir Cabelos",3,-3.50045,-42.56406,"Av. Santos Dumont, 45","98985230648","https://cabeloslenir00.wixsite.com/saloinstitutodabelez/blog","","","111923090187055",69,"2026-12"]
+]);

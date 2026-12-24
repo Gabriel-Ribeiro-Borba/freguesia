@@ -1,0 +1,20 @@
+F.receber(3145356,[
+["ae2b8038d4bb","Drogaria Ramalho",12,-17.41526,-41.21695,"Praça Tristão da Cunha, 51","33988709231","","","drogariaramalhono3@outlook.com","238689263470436",99,"2026-12"],
+["b2053a3e5fc4","Barbearia Esteves",3,-17.41331,-41.22007,"Av. Tancredo Neves, N•375","33988336265","","","estevesbarbearia@gmail.com","1988644714774112",98,"2026-12"],
+["de23391a903b","Mecânica Auto Center",7,-17.41359,-41.21586,"R. Frei Gonzaga","33998397857","","","mecautocenter_@outlook.com","111582763554294",96,"2026-12"],
+["2c9b7815335f","Minas Materiais de Construção",10,-17.41187,-41.22057,"Av. Tancredo Neves, 510","33988758500","","","minasmateriaisdeconstrucao@hotmail.com","474736969315336",95,"2026-12"],
+["f8b7b2b5d00d","wanderley_advogado_mg",13,-17.41605,-41.22018,"Avenida João Gomes da Fonseca, 09 - Centro","33988443857","","","wanderley-advogado@hotmail.com","107691577786708",84,"2026-12"],
+["dc66d58205f2","Salão de Cabeleireiro do Jamiro",3,-17.40926,-41.22082,"Rua Porto Alegre, 46","33988227091","","","jamirosantos35@gmail.com","1496464557280608",83,"2026-12"],
+["15fbb9185f70","Marmoraria Idumeia",10,-17.41383,-41.21318,"Av. João Gomes da Fonseca, 299","33988482810","","","","224899691315308",92,"2026-12"],
+["76d3615b5ee3","Auto escola Dominus",15,-17.41558,-41.21937,"R. Sete de Setembro, 55-11","33988033283","","","","601756343316474",91,"2026-12"],
+["f7b3153f4704","Eletromoveis RG",10,-17.41486,-41.21859,"Av. Tancredo Neves, 122-160","33988253240","","","","117351932479037",89,"2026-12"],
+["70c0e38a3f31","Espaço Mariana Madureira",3,-17.41747,-41.22002,"Praça Profa. Alexandrina, 105","33988134924","","","","105544721332959",80,"2026-12"],
+["545059c60c75","Pem Ursinho Puf",15,-17.41324,-41.22193,"Praça Antônio Rodrigues dos Santos, 228","33988038363","","","","",77,"2026-03"],
+["bf6097266e21","Loja Renata",9,-17.41619,-41.21797,"","33988329536","","","","276201776168533",81,"2026-12"],
+["4b65211e95a3","Sol do Oriente Modas",9,-17.41511,-41.21614,"Rua Israel Pinheiro, 155","33988425780","https://chat.whatsapp.com/635deo62jbs6xccdkgc97x","","","1907825022765819",65,"2026-12"],
+["f0bc064657d6","Tayron ArtTattoo",3,-17.41317,-41.22001,"Av. Tancredo Neves, 392","31988653104","http://linktr.ee/tayrontattoo","","","100338025059333",63,"2026-12"],
+["8f5321146ed9","Restaurante Sabor & Aroma",0,-17.41584,-41.21774,"","33988095109","","","","311396869242712",69,"2026-12"],
+["933a49dc2e5b","Escola Agrícola Terra Mãe",15,-17.41454,-41.21543,"R. Águas Formosas","3335328174","","","","116587376377987",97,"2026-12"],
+["79308a41c486","Vidraçaria Oriente",10,-17.41476,-41.21569,"MG-409","3335328196","","","","414667555305642",60,"2026-12"],
+["0ebe52bea436","Quinta geração lanches",0,-17.41544,-41.2174,"Praça Tristao da Cunha","33988555069","https://quinta-geracao-lanches.goomer.app/","","juvenil.sm@gmail.com","102818688711656",73,"2026-12"]
+]);

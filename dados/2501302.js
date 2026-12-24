@@ -1,0 +1,23 @@
+F.receber(2501302,[
+["cdcf23eeff25","Fisio Essencialle",4,-7.54516,-35.70465,"R. Epitácio Pessoa, 190","83994017788","","","fisioessencialle@hotmail.com","2188986104705632",99,"2026-12"],
+["5b99981b2a15","Colégio Central de Ensino",15,-7.54476,-35.7063,"R. João de Souza Barbosa, 55","83981511651","","","centraldensino@hotmail.com","183211271750995",98,"2026-12"],
+["1890f343e8e3","Deyvid Barbearia",3,-7.54605,-35.71021,"R. Zeferino de Paula, 59","83981507936","https://www.instagram.com/invites/contact/","invites","deyvidtfj@hotmail.com","218083812340941",98,"2026-12"],
+["62ba7da5d054","Academia Arofitness",6,-7.54707,-35.71419,"R. Manoel Siqueira Luna","83981628477","","","arofitness@hotmail.com","2061925120494942",94,"2026-12"],
+["c2b055ef42e9","Hotel Acauã",8,-7.54604,-35.71096,"R. Zeferino de Paula, 143","83982008336","https://wa.me/message/RDFSVJCHR7XZP1","","geraldobsilva121@gmail.com","527032737361946",93,"2026-12"],
+["3eb04ae6116d","Supermercado Souzão",11,-7.54546,-35.70769,"R. Antônio Gonçalves, 40","83981711684","https://www.instagram.com/super_souzao/","super_souzao","supermercadosouzao@hotmail.com","100761418927125",93,"2026-12"],
+["82d4b9b12fe5","JB Premoldados",10,-7.54646,-35.70654,"Rua: Pe. Leonel Franca, 15","83981971305","","","","266225669913498",96,"2026-12"],
+["bfde944c715a","Super Nandão",11,-7.56161,-35.67021,"Pedro Velho","83981797526","https://api.whatsapp.com/send","","","1883522895235305",83,"2026-12"],
+["db46e175eaa1","Loja Andrade Jogos",16,-7.54541,-35.70736,"R. Antônio Gonçalves, 30","83981019700","","","atendimentoandradejogos@gmail.com","721694074549469",67,"2026-12"],
+["4129b6185a38","Centro Educacional da Crianca",15,-7.54778,-35.70877,"Rua Coronel João Barbosa Monteiro, S/N Centro","83981235970","","","","",77,"2026-03"],
+["603df783b8c5","Centro Educacional do Saber",15,-7.54667,-35.70248,"Rua Monte Castelo, 730","83981888001","","","","",77,"2026-03"],
+["031269a00d1e","Barbearia JP do corte",3,-7.54721,-35.70961,"R. Padre Leonel França, 331","83981595786","","","","188084791776502",72,"2026-12"],
+["043e49a5cc9a","Stética Academia",6,-7.5459,-35.70782,"Rua: Cônego Ramalho, centro.","83981212461","","","","441858672683948",71,"2026-12"],
+["d07e0ebbc651","AA Esmalteria",3,-7.55517,-35.7205,"Rua Severino Felipe Barbosa, 71","83981969108","","","","1972557579452457",68,"2026-12"],
+["780ecb0f0a53","Loja Heme",10,-7.54517,-35.70672,"R. Antônio Gonçalves, 8","8333961046","","","lojasforte-moveis@hotmail.com","514701168684816",88,"2026-12"],
+["2e6b39ca36cf","Casa Nova Material de Contrucao",10,-7.54647,-35.70622,"R. do Rosário","8333961123","","","","517106321763776",97,"2026-12"],
+["3ac8aebd819b","Icasa Móveis",10,-7.54618,-35.71264,"R. Zeferino de Paula, 293","8333961097","","","","543136732709638",87,"2026-12"],
+["e838d9b628a0","Creche Elizabete Gomes da Silva",15,-7.55183,-35.71684,"Avenida José Pedro de Melo, 471","8333961029","","","","",77,"2026-03"],
+["9470ee1ecf3e","Educandario Maria de Lourdes",15,-7.54599,-35.70636,"Rua do Rosario, 56 Atras da Igreja Velh. Centro","8333961525","","","","",77,"2026-03"],
+["2790b95585bc","EME F Alexandre Barbosa Monteiro",15,-7.50951,-35.70135,"Sitio Manoelas","8333961020","","","","",77,"2026-03"],
+["fdffa169675e","StarFit",6,-7.54651,-35.70196,"R. Monte Castelo","83981865798","https://starfitacademia.blogspot.com/","","starfitacademia3135@outlook.com","361055487816117",87,"2026-12"]
+]);

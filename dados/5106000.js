@@ -1,0 +1,22 @@
+F.receber(5106000,[
+["26aff274a9f3","Mercado Damasceno",11,-14.44865,-56.80761,"Rua, Av. Manoel Ribeiro de Campos, 599","65999848997","","","anderdamasceno@hotmail.com","100798191653525",95,"2026-12"],
+["4dffa10f7308","Nortefly Lanches e Espetos",2,-14.45241,-56.80911,"Av. Getúlio Lino de Souza","65996609004","","","","127964717404869",94,"2026-12"],
+["811001fea428","Bikarão Bar",1,-14.44908,-56.81027,"R. Sete de Setembro","65996139468","","","","105094107989591",92,"2026-12"],
+["0f06cedaeb57","DUBAI BEER",1,-14.45299,-56.81127,"PRAIA ROTA DO SOL","65999189194","","","dubaibeer@hotmail.com","113203790074007",81,"2026-12"],
+["add4ccbf321f","Hotel Karysmã",8,-14.45242,-56.80994,"Av. Getúlio Lino de Souza, 78430-000","65999571169","","","","103541864932968",88,"2026-12"],
+["d2f9a8d47d2f","Danilo Lima Hair Concept",3,-14.45387,-56.8054,"Avenida Getúlio Lino de Souza, 918","61996280411","https://instagram.com/danilolimahairconcept","danilolimahairconcept","danilo.kn@hotmail.com","111805135129345",74,"2026-12"],
+["caaefc0ffef3","Mercado Bandeirantes",11,-14.45664,-56.80501,"Av. Campo Grande, 593","65996343401","","","","104915757985320",82,"2026-12"],
+["ebe0d85ef2fd","Auto Center Estetica Automotiva",7,-14.44941,-56.80091,"R. Ademar de Barros","65998093150","","","oliveira96lucas@gmail.com","103103094971577",69,"2026-12"],
+["afb37cde52f9","Delucca Store",9,-14.45328,-56.80526,"R. Ver. Tibúrcio G Portela, 4","65999131144","","","deluccastore@outlook.com","166229360191014",68,"2026-12"],
+["48327ab870be","Quiosque Novo Sabor",0,-14.45604,-56.7994,"Avenida Valentin Peron","65999784809","","","","1277772315598789",78,"2026-12"],
+["966161b5fe76","Bar do Nailton",1,-14.45306,-56.80518,"Av. Getúlio Lino de Souza, 1080-1138","65999045019","","","","128637048911121",76,"2026-12"],
+["b8f765902522","Geloni Sorvetes",2,-14.45319,-56.80462,"","65996764464","","","","1500246886920068",69,"2026-12"],
+["d689a7a2c7bd","Supermercado Venturi",11,-14.45188,-56.81317,"R. Mario A da Silva, 30-90","6533461236","","","","108480884352762",72,"2026-12"],
+["ac739b260a8c","Papelaria Pinóquio",17,-14.45367,-56.80356,"","6533461784","","","","111149893706663",75,"2026-12"],
+["bd788a0a82ac","Oliveira Supermercado - Aqui você economiza de verdade.",11,-14.45054,-56.80833,"Avenida Nicolau Gomes Souza, Centro.","6533461900","","","","1734810476536239",62,"2026-12"],
+["e72e0d404a7c","Bolos Decorados da Roseli",2,-14.4474,-56.81029,"Av. Adélio Pereira da Silva, 339","65999395308","https://pedido.anota.ai/loja/bolos-decorados-da-roseli-1","","","654193374701105",94,"2026-12"],
+["2ffd089bdeb1","Venturi Salão de Beleza",3,-14.4535,-56.79711,"Avenida Getúlio Lino de Souza, 130","65999723116","http://www.venturisalaodebeleza.com.br/","","","730743940322603",89,"2026-12"],
+["62fd9e194959","Agrocar Veículos MT",7,-14.45368,-56.79617,"Avenida Getúlio Lino de Souza, 277","65999080701","https://agrocarveiculos.com.br/estoque","","agroportela@hotmail.com","106593889124646",62,"2026-12"],
+["b0dae33bde86","Drogaria Nortelândia",12,-14.45328,-56.80535,"Praça Edgar de Araújo, s/n","6533461503","http://drogarianortelandia.placeweb.site","","","152623205594588",89,"2026-12"],
+["72e9c390b8f6","Mercado Oriente",11,-14.45153,-56.79874,"R. José Lúcio Oliveira, 996","6533461125","http://supermercadonortelandia1.placeweb.site/","","","298109054030254",77,"2026-12"]
+]);

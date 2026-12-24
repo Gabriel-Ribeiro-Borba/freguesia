@@ -1,0 +1,20 @@
+F.receber(3125200,[
+["b66c039b8e5f","Bistro di Barro",0,-21.41127,-45.82672,"R. Andreza Ferreira, 195","35984056163","","","bistrodibarro@gmail.com","331348084416908",99,"2026-12"],
+["17056855f165","A Famosa Açaí e Sorveteria",2,-21.40702,-45.82889,"Praça Sagrado Coração de Jesus, s/nr ao lado da Igreja Matriz","35997429554","","","","100175760375399",99,"2026-12"],
+["bd5b16320bb6","Armazém do Sino",0,-21.40627,-45.82986,"R. Carlos Gomes, 176","12982212365","https://www.instagram.com/armazemdosino/","armazemdosino","armazemdosino@gmail.com","480938435095943",89,"2026-12"],
+["732fdf64fe66","Uai Not?",1,-21.40556,-45.82904,"Rua Afonso Pereira, 187","35991454308","","","","972839756132705",99,"2026-12"],
+["e92968ed2d01","Panificadora cantinho da praça",2,-21.40709,-45.8313,"R. Alfenas, 185","35987127279","https://www.instagram.com/panificadora_cantinhopraca185/","panificadora_cantinhopraca185","","101656438826555",90,"2026-12"],
+["1c285d852ea0","Pousada Império do Sol",8,-21.41366,-45.8187,"Avenida dos Pescadores nº 541","35991513333","","","sgracinete3@gmail.com","656240714434405",78,"2026-12"],
+["1a61f5399780","Wr Will Wood-Moveis Rusticos e Planejados",10,-21.40707,-45.83361,"Rua José Lino M. Padilha, 12","35988044025","","","wrwillwood@gmail.com","1630287947223389",76,"2026-12"],
+["002d84de726d","Fama Minas Gerais",8,-21.407,-45.83171,"","35999828915","","","","728879737458839",96,"2026-12"],
+["0a0169dee817","Quiosque Fama",2,-21.40516,-45.82948,"R. Afonso Pereira, 202","35998935077","","","","258592105055403",85,"2026-10"],
+["065c53a1dafa","Paleteria Mineira Divisa Nova",2,-21.25093,-46.14255,"Praça Presidente Getúlio Vargas, 74","35999764495","","","","649109751934388",85,"2026-12"],
+["aafe8bbac6e5","Gelo Fama",8,-21.40612,-45.82915,"Rua Alfenas, 37","35987000005","","","gelofama@gmail.com","190651791474026",74,"2026-12"],
+["b988bccb6dcf","Pesqueiro Angola",8,-21.44188,-45.77304,"Estrada Rural","35991028578","","","","101891896090894",77,"2026-12"],
+["e78b5369b19c","Espeto Fama - Churrasquinho e Jantinhas",0,-21.41122,-45.82771,"R. Joaquiom Souza Sobrinho, R. São Pedro, 128","35997655713","https://www.instagram.com/espetofama","espetofama","","1204824479373868",76,"2026-12"],
+["92d15428981d","Castelo do Lago Hotel e Restaurante",0,-21.40635,-45.839,"","35988176121","","","","2230467747197838",72,"2026-12"],
+["7d591f657e27","Panificadora Sps",2,-21.40714,-45.83128,"Rua Alfenas, 177","3532961322","https://www.instagram.com/invites/contact/","invites","","152467082060841",67,"2026-12"],
+["79f9c523b998","Zoonóstico - Laboratório Veterinário",5,-21.54777,-45.7384,"Rua São Pedro, 343","35984321231","http://www.zoonostico.com.br/","","zoonostico@zoonostico.com.br","126584897678690",91,"2026-12"],
+["5e9bbf206f53","Restaurante PJ",0,-21.4065,-45.82886,"R. Afonso Pereira, 20","35999851118","http://restaurantepj.placeweb.site","","","170213013051988",100,"2026-12"],
+["0f2cbab7c5c4","Pousada Do Josué",8,-21.40996,-45.82194,"R. Manoel Cambraia, 388-572","35987039571","http://pousadadojosue.placeweb.site/","","","972615789454587",94,"2026-12"]
+]);

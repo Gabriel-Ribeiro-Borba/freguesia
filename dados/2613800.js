@@ -1,0 +1,23 @@
+F.receber(2613800,[
+["0bd60975582e","Studio Flor de Lis",3,-7.59243,-35.48304,"Rua José Guimarães de Sá, Lot. Padre Nazareno, 02","81973217499","https://instagram.com/studioflorlis","studioflorlis","studioflorlis00@gmail.com","1528219394135862",98,"2026-12"],
+["b2b940a740d9","Lion Cross",6,-7.5906,-35.49228,"rua joão francisco de morais","81994264276","","","crosslion25@gmail.com","244290805430236",97,"2026-12"],
+["6336d681f779","Iolanda beauty spar",3,-7.5895,-35.49094,"R. Vinte e Quatro de Outubro","81995302249","","","iolanda_pe@hotmail.com","1061242413895239",95,"2026-12"],
+["814cf20238f7","Fio e Renda",17,-7.58956,-35.49236,"R. Joao Pessoa, 17","81999047431","","","fioerenda@hotmail.com","434424370031061",90,"2026-12"],
+["3e5fdc1a6d9f","Educandário Tércio Correia",15,-7.59366,-35.48709,"Rua João Ribeiro do Egito","81999460194","","","edterciocorreia@hotmail.com","144660965661459",86,"2026-12"],
+["ec60fcc1ee62","Óticas Vital",12,-7.59049,-35.49371,"Rua Coronel Henrique de Araújo, 70","81999660362","","","oticavital@hotmail.com","1601322540196135",86,"2026-12"],
+["ddf2ee8b89cb","Churrascaria Barbarela",0,-7.58957,-35.48811,"R. Ivo Leitão, 121","81994356041","","","","1833515173349682",94,"2026-12"],
+["deb876da7657","Odontoclini",4,-7.58943,-35.49208,"R. Vinte e Quatro de Outubro, 61A","81997949407","","","","105225154878561",94,"2026-12"],
+["558a5fd4e157","Dodó moto peças",7,-7.6558,-35.47151,"Lot. Aurora","81982220297","","","","390172958068237",90,"2026-12"],
+["d7fe89b00c68","Bar Novo Lar 2",1,-7.65421,-35.4726,"R. Jose Alves","81982321922","","","","1316135351778027",87,"2026-12"],
+["189544ff3e4e","Claudete Almeida Studio",3,-7.59257,-35.48396,"Av. Sandoval do Egito, 11","81991727074","","","","2707009189524781",84,"2026-12"],
+["ec9932d74049","Loja Bella",9,-7.58946,-35.4913,"Rua Vinte e Quatro de Outubro","81989218992","","","lojabellasvf@outlook.com","473559555988919",74,"2026-12"],
+["960710830864","Bar Da Vargem",1,-7.58966,-35.4834,"R. Maria Teresa Regis, 39","81989029299","","","","1849267488664660",83,"2026-12"],
+["1fe7d8bfa202","Comedoria Matuta",0,-7.5922,-35.48684,"Pátio da Ceasa","81999882820","","","","1557570274271609",82,"2026-12"],
+["057033327035","Creche Comunitaria Haydee de Andrade",15,-7.59052,-35.49607,"Engenho Capibaribe, S/N Zona Rural","81994241835","","","","",77,"2026-03"],
+["4dfa02380cdc","Itos Sanduíches e Salgados",0,-7.59135,-35.48772,"R. Aluisio Inojosa, 117","81994584460","","","","1993941557600902",72,"2026-12"],
+["c66563315c73","Ramon Moto Peças",7,-7.58862,-35.49027,"Rodovia PE89 N16","81994739291","","","","1868913436699148",69,"2026-12"],
+["aec7a5e4cbb0","Lanchonete do Bosco",2,-7.59168,-35.48806,"R. João Ribeiro do Egito","81981744517","","","","107580974322138",67,"2026-12"],
+["7c2a03110ff1","Jambuassu Hotel",8,-7.59303,-35.48632,"Rua 7 de Setembro, 10","8136551494","","","","284717785067931",97,"2026-12"],
+["964e5b503897","Doutora Karla Andrade",4,-7.58862,-35.49027,"Rua beco mercado","8136551112","","","","247051765712793",73,"2026-12"],
+["bf197211f38d","Recanto da Mao de Vaca",0,-7.59313,-35.48742,"R. João Ribeiro do Egito, 88","81994904703","http://recantodamaodevaca1.placeweb.site/","","","183774952080016",76,"2026-12"]
+]);

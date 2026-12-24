@@ -1,0 +1,23 @@
+F.receber(1300805,[
+["9ae692726aa9","Academia Borba Fitness",6,-4.3947,-59.59541,"R. Manoel Gomes","92992826442","","","borbafitness@hotmail.com","758626787852040",99,"2026-12"],
+["a5f1e209514f","Delícias da 13",0,-4.38764,-59.59123,"Av. Treze de Maio, 360","92988069669","","","cmfm1975@gmail.com","619049481539985",96,"2026-12"],
+["87b0f54653f0","Ótica LUISA",12,-4.38751,-59.59517,"R. Floriano Peixoto, 55","92994429631","","","oticaluizazm@gmail.com","1125339060934079",96,"2026-12"],
+["93fa074e12ea","Mylena Modas",9,-4.39761,-59.59422,"MYLENA MODAS","92985910051","","","","739422392810256",97,"2026-12"],
+["ed9b5569b8f2","Fisioclin-Clinica De Fisioterapia e Odontologia Borba-Am",4,-4.3878,-59.59391,"Rua coronel Pedro de Sousa","92985858536","","","","238567796654036",95,"2026-12"],
+["d7ed7ffb2fda","Salão Shallon Visual Hair",3,-4.39561,-59.59051,"Av:Silvério Nery (Centro)","92992796672","","","","631619676978920",88,"2026-12"],
+["009473dbcb31","LP Bebidas",11,-4.39059,-59.59657,"Tv. Muniz de Castro, 168","92988021390","","","","160578911255280",84,"2026-12"],
+["f43aa8b18e13","Bigfest",17,-4.39778,-59.59643,"Estr. do Aeroporto","92984026957","https://instagram.com/bigfestborba","bigfestborba","","107582488591557",84,"2026-12"],
+["70c8eb884942","Catica Moveis Planejado",10,-4.39196,-59.59148,"Rua Cel Pedro de Souza, 1721","92984265848","http://www.facebook.co/caicamoveislaneads","","amarildocolares@gmail.com","964868163572023",68,"2026-12"],
+["9b4072cf6ac6","JC Supermercado",11,-4.39395,-59.59048,"Av. Amazonas, 510","92984998195","https://www.instagram.com/jcsupermercado_miudinho","jcsupermercado_miudinho","","108730248180213",77,"2026-12"],
+["1543a5002cc9","Restaurante cozinha dos Reis",0,-4.39811,-59.59442,"R. C","92992397689","","","antoniacozinheira3@gmail.com","101428975925463",66,"2026-12"],
+["a992b6de08bb","Drogaria Central - Borba/Am",12,-4.3903,-59.59332,"Avenida Silvério Nery, 591","92984150130","https://www.instagram.com/drogariacentral_borba","drogariacentral_borba","drogariacentraldopovo@gmail.com","440007142521434",66,"2026-11"],
+["cb30bfd9455d","Açougue e Hortifruti Pepizinho",11,-4.39439,-59.59645,"Estr. do Aeroporto, 517","92999845766","https://www.instagram.com/superpepizinho/","superpepizinho","","108303642326667",74,"2026-12"],
+["3108e4c36ee5","Espaço Dieli Evelyn",3,-4.39548,-59.59398,"","92988061052","","","dyelle_evelyn@hotmail.com","108327720661390",68,"2026-12"],
+["a8aefdd0d41f","CM Mercado",11,-4.38693,-59.5943,"Av. Constantino Neri, 60","9235121378","","","cmsupermercado@gmail.com","191553057586188",100,"2026-12"],
+["86028263c24a","Mercadinho Dona Lindauria",11,-4.38697,-59.59151,"R. Mal. Deodoro, 420-432","9235121427","","","","216845605792049",96,"2026-12"],
+["e6fbbaedbc85","San Remo Hotel Ltda",8,-4.3938,-59.59376,"Travessa José Muniz de Castro, 586","9235121129","","","","494970280695218",82,"2026-12"],
+["fed69c42585f","Bar do Vandão",1,-4.39196,-59.59148,"Avenida Silvério Nery","3138632001","","","lilliancont@yahoo.com.br","745014608927130",70,"2026-12"],
+["c0b3453ad18e","Esc Mul Sao Miguel Arcanjo",15,-4.39074,-59.58856,"Rua L O 4, S/N Ipiranga","9235121308","","","","",77,"2026-03"],
+["50e5ffa05f89","Drogaria Giovane",12,-4.39508,-59.59656,"Getúlio Vargas, Centro","9235121305","https://instagram.com/drogariagiovane","drogariagiovane","","109585931315551",69,"2026-12"],
+["c5582e5cb8c9","Bar Val Sports",1,-4.39472,-59.59301,"Tv. Muniz de Castro","92994297600","http://valsports.net/","","","110868597327954",67,"2026-12"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2112233,[
+["5a9f29a76c8a","Lariceesmalteria_makeup",3,-4.57052,-44.61058,"Rua Paulo Barros, Quadra 11, número 10, Loteamento São José II, Bairro","99984528682","","","lariceborges4@gmail.com","258732081624342",95,"2026-12"],
+["d6312f9433e4","Luna Contabilidade, Assessoria e Consultoria",13,-4.57079,-44.61284,"R. Nova, 860 A","99984228068","","","","102302245976993",93,"2026-12"],
+["e0c57f722fe2","Bena Auto Peças",7,-4.56927,-44.60815,"Rua-nova rua -Bairro: Centro","99981470893","","","benaautopecas@gmail.com","955469381141481",83,"2026-12"],
+["26a751eee09e","Metalúrgica Bom Preço",18,-4.57102,-44.61129,"R. Nova, 364","99982234803","","","edferro@bol.com.br","446473782552536",83,"2026-11"],
+["6b00239cf630","Revitalis Odontologia",4,-4.57199,-44.61521,"Rua da Salvação, 798","99984514900","","","revitalis_odontologia@hotmail.com","1927041797614259",79,"2026-12"],
+["6df460eea2b4","Bar Terraco Sombreão",1,-4.56999,-44.61702,"R. da Salvação","99981510611","","","","100125402522909",86,"2026-12"],
+["6489b38b3dcd","CONS Clínica Odontológica Novo Sorrir",4,-4.5697,-44.60788,"Rua da Floresta, 332","86995637177","","","","111033600514109",84,"2026-12"],
+["228668812621","Clínica Dra Jucyelle Moreira",4,-4.56752,-44.61683,"Avenida Principal N04 Q05, Loteamento Portal do Vale - Bairro São José","99984840545","https://www.instagram.com/clinicadrajucyelle","clinicadrajucyelle","fisiojucyellemoreirah@gmail.com","1112928985244889",73,"2026-12"],
+["71f6407900fb","Creche Joao Maia",15,-4.56892,-44.62759,"Rua Francisco Silveira","99981421566","","","","",77,"2026-03"],
+["f697eea9b26e","Centro de Educacao Infantil Menino Jesus",15,-4.5631,-44.62167,"Avenida Josemar Nogueira, Sn Santo Antônio dos Oliveiras","99981178650","","","","",77,"2026-03"],
+["4676de8de655","Movelaria Sao Francisco",18,-4.57143,-44.61203,"R. Nova, 440","99981473121","","","","1179816282114725",73,"2026-12"],
+["82303caaf964","Morro Dos Caboclos",1,-4.61963,-44.71406,"Morro Dos Caboclos","99981816750","","","","842906082395045",73,"2026-12"],
+["e7a50f9c9144","Torres Metalúrgica e Vidraçaria",10,-4.56506,-44.61687,"Rua Santo Antonio 619","99981156214","","","torresmetalurgicaevidracaria@gmail.com","853388554872008",63,"2026-12"],
+["b4b5d5143f4b","Churrasquinho Das Oliveiras",0,-4.56043,-44.6227,"R. Santo Antonio dos Oliveira","99982024320","","","","2164511263575378",72,"2026-12"],
+["f97273159072","FarmaSantos",12,-4.55715,-44.62561,"Rua da Salvação N°1044","99984780200","","","farmasantos53@gmail.com.com","100380739570389",61,"2026-12"],
+["c2e7f04dd26d","Integralis Odontologia",4,-4.5678,-44.61314,"Tv. Santo Antonio, 37","99991016752","","","","194486140423386",70,"2026-12"],
+["1096d6929fee","Espaço Nutri Saúde",4,-4.57009,-44.6114,"Rua Nova, 521","99981937159","","","","1766624233559446",67,"2026-12"],
+["6775433f1c1a","Espetinho do Bastico",1,-4.56378,-44.62493,"Av. Cel. Manuel Inacio, 16","99981238247","","","","1438800369768154",61,"2026-12"],
+["12b6f6ed92a6","Terraço Xavier",0,-4.56978,-44.60915,"Rua Nova, 98","9936423380","","","","406009249509164",62,"2026-12"],
+["c0589e0000c0","Auto Escola Mearim",15,-4.56852,-44.60859,"R. Santo Antonio dos Oliveira, 154","99981781000","http://twitter.com/CFC_MEARIM","","","1474002766149767",99,"2026-12"]
+]);

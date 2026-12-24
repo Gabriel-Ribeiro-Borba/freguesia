@@ -1,0 +1,20 @@
+F.receber(3520806,[
+["1bea39b0b22e","Hotel Cedro",8,-21.76667,-50.95841,"Rua Mário Covas 145 17760-000","18997301191","","","hotelcedro@bol.com.br","461351177254379",99,"2026-12"],
+["4197c15c5c06","Studio Lays Magalhães",3,-21.76825,-50.96424,"Rua Marechal Floriano Peixoto, 352","18998076766","","","laysdacomefd@gmail.com","412886289155468",97,"2026-12"],
+["a728f3ce9992","Drogaria FarMar",12,-21.77353,-50.96347,"Avenida Leão Miguel Bannwart, 140","18998046463","","","farmacia.farmar@gmail.com","140710869882534",96,"2026-11"],
+["5a72f42f9c4c","Empório da Carne Santa Cecília",11,-21.76586,-50.96311,"R. Mal. Floriano Peixoto, 75","18996899480","","","emporiodacarnesantacecilia@gmail.com","109637151561685",95,"2026-12"],
+["ad0eb5828887","Quitanda Caipira",11,-21.77027,-50.9618,"Avenida Campos Sales, 356","18997770734","","","franvergilio@hotmail.com","106223537653755",87,"2026-12"],
+["adb669547465","Vinny Ar Condicionado e Som Automotivo",7,-21.77286,-50.96245,"Manoel sadaiuk Sakai n°","18996944559","https://www.instagram.com/kirk_vinny/","kirk_vinny","","1372560016125634",93,"2026-12"],
+["aee344cae6b5","Home Studio Willian Watanabe",15,-21.77073,-50.96094,"Av: Kenji Muramatsu, 444","18991147770","","","","101086075108565",92,"2026-12"],
+["1030ceb3d571","Rhauan Lopes Engenharia e Consultoria LTDA",13,-21.77027,-50.95987,"Av. Campos Sáles, 317","18997250462","","","lopes.engengaria18@gmail.com","248064339234525",82,"2026-12"],
+["aacb82e41a48","Pizzaria e Choperia Barcelona",0,-21.77124,-50.96062,"Av. Kenji Muramatsu, 401","18997896198","","","","2012778832361136",89,"2026-12"],
+["be45fe8d4d7b","Pizzaria Feito em Casa",0,-21.77121,-50.9607,"Avenida Kenji Muramatsu, 407","18996911637","","","","1673906276176738",85,"2026-12"],
+["1d9ad0884883","Patrícia Martins - Advocacia e Consultoria Jurídica",13,-21.76762,-50.96001,"R. Iraldo Antônio Martins de Tolêdo, n° 126","18996529086","","","patriciamartiins.adv@gmail.com","351295474738345",71,"2026-12"],
+["50025cf66d5e","Joca's Barber",3,-21.76612,-50.96152,"R. Armando do Prado, 198","18997089970","","","","887377401418166",81,"2026-12"],
+["422bd83adc08","Vitoria Van",18,-21.77282,-50.96078,"R. João Elvino","18996206729","","","rirovan@hotmail.com","377627196293617",68,"2026-12"],
+["a07c067a370e","Cyber Net - Lan House e Loja de Informática",16,-21.76991,-50.9629,"R. Miguel Pereira da Silva, 416","1835561382","","","gabrielsonata@hotmail.com","1391114147590501",98,"2026-12"],
+["f893db291221","Drogaria Passini",12,-21.76932,-50.96,"R. Iraldo Antônio Martins de Toledo, 384","1835561279","","","","",77,"2026-06"],
+["02fcd2313117","Agropecuária Vida Animal",5,-21.77083,-50.96033,"Avenida Campos Sales, 498","1835511408","","","","656933891419425",64,"2026-12"],
+["1735d898cf83","Creche e Centro de Orientação Familiar de Inubia Paulista",15,-21.77045,-50.96187,"Avenida Leão Miguel Bannwart, 424","1835561188","","","","140037103209324",60,"2026-12"],
+["f6172fa9d292","COCIPA - Cooperativa de Consumo de Inubia Paulista",11,-21.76795,-50.96127,"Av. Leão Miguel Banwart, 200","1835569000","http://www.cocipa.com.br/","","","316123461749481",100,"2026-12"]
+]);

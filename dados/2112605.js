@@ -1,0 +1,23 @@
+F.receber(2112605,[
+["4c2afe4bc3b8","Academia Top Fitness US",6,-3.20695,-43.40163,"R. Pedro Vieira de Carvalho","98988115798","","","","119702415371812",99,"2026-12"],
+["4ae4e16a496f","Canto do chopp",1,-3.20886,-43.39964,"R. do Sol, 465","98985017171","","","","104858291266110",97,"2026-12"],
+["d79fb69115e1","K Farma",12,-3.20664,-43.40375,"R. Monsenhor Gentil, 495","98984446552","https://www.instagram.com/farmaciakfarma/","farmaciakfarma","kfarmakf@gmail.com","104316752509520",86,"2026-12"],
+["509622577264","Bar Lucia Torres",1,-3.21101,-43.40933,"R. da Fazenda","98970017633","","","","107875514357161",90,"2026-12"],
+["12233da0a7a1","Amancio Barbearia",3,-3.2093,-43.39792,"R. Duque de Caxias, 422","98991985045","https://instagram.com/amancio_barbearia","amancio_barbearia","amancioeliaquim1210@outlook.com","113852738474480",75,"2026-12"],
+["b1a13b4868a5","Chácara Mourão Urbano Santos-MA",14,-3.2118,-43.41001,"rua da fazenda","98988356917","","","","331370380547711",78,"2026-12"],
+["40d8c729f4c2","Tahanbronze US",3,-3.20402,-43.40422,"Rua da Graça, 288","98985159224","","","albatahan001@hotmail.com","102323201130151",68,"2026-12"],
+["20ba1af57f57","Ji Sao Francisco de Assis",15,-3.2098,-43.40348,"Praça Getulio Vargas, Sn Centro","98985173348","","","","",77,"2026-03"],
+["66199a0742d5","Ji Dra Dulcineia",15,-3.20445,-43.39712,"Travessa José Diniz da Costa, Sn Santo Antônio","98996096166","","","","",77,"2026-03"],
+["dd77c6b0701d","Ec Sta Maria Bertilla",15,-3.20726,-43.40306,"Avenida Nossa Senhora, 07","98985036737","","","","",77,"2026-03"],
+["6428b4b92339","Pousada e Restaurante do Tenir",11,-3.20693,-43.40037,"Estrada Barreirinhas","98999665457","","","","",77,"2026-10"],
+["7dc35011fbdc","Pousada Simões",8,-3.2102,-43.40792,"Av. Manoel Inácio, 5","98985555335","","","","317178765548057",74,"2026-12"],
+["c7b75d0f1110","Bella Cosméticos & Acessórios",9,-3.20844,-43.40544,"Av. Manoel Inácio","98999656973","","","","313608499065419",74,"2026-12"],
+["f507ee92b287","Posto Amorim",1,-3.21024,-43.40858,"Rua da Fazenda, 10","98984423329","","","","106735622140072",73,"2026-12"],
+["eefaeedb05bf","St Cell",11,-3.20608,-43.40218,"Rua Monsenhor Gentil, 126","98984751691","","","sergio.stcell@gmail.com","1529973007136295",60,"2026-10"],
+["3b6687aeafa1","PUB Casal Raiz",1,-3.20529,-43.38838,"","98987392422","","","","107413470822319",66,"2026-12"],
+["7a68d13ebeef","Casa Nova Móveis e Eletros",10,-3.20844,-43.4048,"Avenida Manoel Inácio, 381","9834691507","http://instagram.com/moveiseeletroscasanova","moveiseeletroscasanova","casanova.u.santos@hotmail.com","100216491419096",94,"2026-12"],
+["64e83a6ab942","Natal Construções_US",10,-3.20621,-43.40409,"Rua Pedro vieira de carvalho-centro","9834691888","","","natal-construcoes@hotmail.com","646034425867112",78,"2026-12"],
+["15c55687bdd9","DN Multimarcas",9,-3.20707,-43.40381,"Rua Pedro Vieira de Carvalho, S/N","98985958940","https://dnmultimarcas.vendizap.com/","","deslleyassuncaovarejo@gmail.com","102608908185994",95,"2026-12"],
+["73a4b80600f9","Pov. Estiva da Mangabeira",13,-3.20085,-42.95105,"povoado estiva da mangabeira","98988627716","http://ad-estiva.blogspot.com/","","","1613970652155260",67,"2026-12"],
+["ab4682c86b5c","Mercânica Sâo Raimundo",7,-3.2,-43.3833,"Avenida Manoel Inácio","98988108799","http://mail.google.com/mail/","","","1572156123046492",64,"2026-12"]
+]);

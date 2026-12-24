@@ -1,0 +1,22 @@
+F.receber(2606606,[
+["71edb6a94648","Shalom Eventos Ibimirim",0,-8.54035,-37.69968,"Rua José Rafael de Freitas, 123","87988419463","","","niedsonxp@hotmail.com","893840627482523",94,"2026-12"],
+["997239845b1c","Giullyano Construções",10,-8.53646,-37.69631,"Rua Santa Isabel, 50","87988424480","","","","1579584535459662",99,"2026-12"],
+["aa300a03ca5b","Pousada Vale do Moxotó",8,-8.53636,-37.6912,"R. Manoel Vicente, 1º andar, 247","87988733663","","","","260086890755319",99,"2026-12"],
+["4d532ffa3742","Marquinhos Infocell e Nary Modas",10,-8.53949,-37.6902,"R. Joaquim Deodato","87988419970","","","marquinhosinfocell@gmail.com","2261727667444685",87,"2026-12"],
+["c108d64258c4","Hotel Paulistão",8,-8.53824,-37.69053,"R. Inês Priscila","87988691128","","","","1128967853897630",96,"2026-12"],
+["7499fbe2ade5","Consultorio Odontologico Dra. Carla Viana",4,-8.53785,-37.69094,"R. Inês Priscilia, 205","87988263674","","","","2168955863142320",96,"2026-12"],
+["d71aa1ac4912","Escritório Dra. Luana Lima",13,-8.52063,-37.68451,"Tv. Alexandre Emerêncio, nº 584","87988294456","","","","172827283627677",93,"2026-12"],
+["bf6507d02a75","Nick's Lanches e Sorvetes",0,-8.53564,-37.69184,"R. Manoel Vicente, 190","87988430065","","","","821213611246534",88,"2026-12"],
+["39bb74838868","Simões Tecidos",9,-8.53864,-37.68875,"R. Castro Alves","87996573604","","","joaonetorocha770@gmail.com","108672368302073",76,"2026-12"],
+["f14c9a0a6f54","Livre Assistencial",18,-8.53541,-37.69258,"R. Manoel Vicente, 225","87991445060","","","livreassistencial@gmail.com","100474385437813",70,"2026-12"],
+["b8f156f6cae2","Sertão Rural - Regularização de Imóveis",13,-8.53453,-37.69448,"BR-110, 150","87999038930","","","sertaoruraltopografia@gmail.com","101971254735275",66,"2026-12"],
+["43764efc1b40","Deguste Alimentacao e Buffet",0,-8.53776,-37.6896,"R. Castro Alves, 357","87998094952","","","","213376438847008",69,"2026-12"],
+["602633e2964c","Clínica Fisio Sthetic",4,-8.54206,-37.68788,"R. Inês Priscilia, N° 206","87988643839","","","","2318189738202399",68,"2026-12"],
+["8ce94ecf2715","Forno D'Ouro Pizzaria e Buffet",0,-8.5418,-37.68678,"Rua Irineu Carvalho Vera, 227","87988737308","","","","1989836657954342",62,"2026-12"],
+["3ed08dbbaa36","Malharia Paraibana",9,-8.53638,-37.69101,"R. Manoel Vicente, 380","87999442900","","","","564931763949161",62,"2026-12"],
+["eabfd402c639","Academia Atlhetic Fitness",6,-8.53615,-37.69104,"","8738421131","","","","646823322045307",98,"2026-12"],
+["3f83ff7a23d9","Servico de Tecnologia Alternativa",15,-8.50883,-37.71069,"Povoado Poco da Cruz Acude Engenheiro Francisco Saboya S/N, S/N Zona R","8739325008","","","","",77,"2026-03"],
+["8ff34ef18c73","Farmacia Centrofarma",12,-8.53763,-37.69039,"Rua Santa Isabel, 450","8738421124","","","","929924820513065",67,"2026-12"],
+["60bcdb8b8d53","Agrolane Veterinaria",5,-8.53649,-37.69049,"","8738422702","","","","160296238160395",67,"2026-12"],
+["94b6d6506141","Revest Bem Capotaria & Estofados",10,-8.54574,-37.70701,"Av. Presidente Vargas S/N","87988269742","http://www.classinortepe.com.br/revestbem","","revestbem@classinortepe.com.br","304783896242997",63,"2026-12"]
+]);

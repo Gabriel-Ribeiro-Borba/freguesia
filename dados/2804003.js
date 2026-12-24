@@ -1,0 +1,20 @@
+F.receber(2804003,[
+["7325956a05a6","Supermercado Acauã",11,-10.74101,-37.08817,"avenida lourival batista, sn","79998900180","","","supermercadoacaua@gmail.com","100110629320208",96,"2026-12"],
+["79476b66d083","Mercearia Rodrigues. \"Onde Tudo é mais Barato.\"",11,-10.73363,-37.07771,"Rua N, 21","79981511260","","","joselyrodrigues73@gmail.com","1747524181944295",92,"2026-12"],
+["8e8d5d1803c8","Liga Garra de Aguia",6,-10.73944,-37.08015,"R. Santo Antônio, 77","79999278206","","","isisregina282@gmail.com","1413464505560158",91,"2026-12"],
+["a1d5f50b8663","Copiadora RIBIERO",18,-10.73829,-37.08286,"Av. Horácio Martins","79996415110","https://wa.me/557996415110","","ribieriosolucoeseservicos@gmail.com","232659627318170",88,"2026-12"],
+["8670accbe76e","Galeria Júlio Costa",13,-10.73792,-37.08298,"Rua General Siqueira, 22","79998652099","","","felipefeitosa93@gmail.com","585547741455759",86,"2026-12"],
+["d094aba6a398","Lá Casa do Açaí Gormet",2,-10.73893,-37.08204,"R. Fausto Cardoso, 42","79981743755","https://instagram.com/la_casa_do_acai_gourmet","la_casa_do_acai_gourmet","lacasadoacaigourmet@gmail.com","109227214606471",85,"2026-12"],
+["01b1ce8a751a","Academia BALU Fitness",6,-10.74223,-37.08088,"Rua Dr Alcides Pereira","79999966533","","","","1633101150053765",95,"2026-12"],
+["1df5f983fa40","Pousada Acauã",8,-10.73258,-37.08445,"Av. Lourival Batista, 15-45","79981146363","","","","309421872490026",89,"2026-12"],
+["d06a5a182f0b","Rogéria Lanches",0,-10.73814,-37.08099,"Na esquina - R. Alcídes Pereira","79991542510","","","","132718624173995",86,"2026-12"],
+["51bb2633e385","Tia Maria Lanches",2,-10.73574,-37.08361,"R. Barão do Rio Branco, 75 - 65","79996928183","","","","188376571991329",86,"2026-12"],
+["99c2f7d86a33","Rosane Variedades",10,-10.73817,-37.08214,"Praça Barão de Maruim, 11A","79996729203","","","","1054210781302419",83,"2026-12"],
+["26f15007ccf4","Academia Ingridy e Glawber",6,-10.73666,-37.08337,"R. Barão do Rio Branco, 60","79999896467","","","","194269370677788",78,"2026-12"],
+["2a6fdc3f0a10","Cema Centro Educacional Maruinense",15,-10.73587,-37.08266,"Rua Barao do Rio Branco, 66","79999702508","","","","",77,"2026-07"],
+["a78a79fbdf8a","Educandario Imaculada Conceicao",15,-10.73721,-37.08332,"Rua General Siqueira, 46","79996369870","","","","",77,"2026-10"],
+["fd9f4dd5dc25","Terapeuta capilar Patrícia Félix",3,-10.77539,-37.1264,"R. Marcelo García","79998746332","","","","2093009451019712",66,"2026-12"],
+["e96c9b64fdc7","Churrascaria e Pizzaria Kamilly",0,-10.73493,-37.08679,"Rod. Gov. Mário Covas, BR 101 - km 70. 70","79996434201","","","","106148861484016",62,"2026-12"],
+["fe7e1ebc48b8","Farmácia do Trabalhador Maruinense",12,-10.73821,-37.08294,"R. Fausto Cardoso, 55-41","7932751759","","","dtbmaruinense@gmail.com","993106500803819",89,"2026-12"],
+["531a767c698e","Bar do Nestor",1,-10.75,-37.0833,"Rua Murilo Mota , Povoado Oiteiros","7932758009","","","","1437201286594860",60,"2026-12"]
+]);

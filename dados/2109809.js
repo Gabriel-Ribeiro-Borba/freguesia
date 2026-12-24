@@ -1,0 +1,21 @@
+F.receber(2109809,[
+["0b4f1f929026","Jambeiros Restaurante",0,-2.31048,-45.27007,"Pov. Jambeiro","98999050639","","","jambeirosrestaurante@live.com","298545793585463",91,"2026-11"],
+["d9c2b9d9cda9","Auro Fit",6,-2.24259,-45.30623,"R. Dr. Pedro Lobato","98981306775","","","","497095313477151",97,"2026-12"],
+["4cd9abba6513","Ótica Santa Helena",12,-2.23573,-45.30088,"R. Tarquínio Filho, 784","98984498995","","","","1493770694180479",97,"2026-12"],
+["5b6f0e81a56a","Bar e Churrasquinho Altas Horas",1,-2.24092,-45.30843,"Av. Dep. Manoel Paiva","98982679028","","","","105056311124360",96,"2026-12"],
+["6f1e65d8b2dd","Rosa Bella",9,-2.23197,-45.30032,"R. das Flôres","98982255778","","","","100643251392090",87,"2026-12"],
+["4483736f65ac","Gerlanna Peixoto - Advocacia & Consultoria",13,-2.23522,-45.30172,"Rua Tarquínio Filho, 685","98981599071","","","gerlanna.peixoto@hotmail.com","106618081338226",71,"2026-12"],
+["989da6215d03","Creche Prof Maria Leonor Beckman Gomes",15,-2.23306,-45.29943,"Travessa João Castelo","98981251528","","","","",77,"2026-03"],
+["f2b8c7ba208d","Semente Educacional Donatello Oresta",15,-2.23027,-45.3021,"Rua Coronel Gustavo, 94 Praça José Sarney. Centro","98982931221","","","","",77,"2026-03"],
+["1a58267c21d8","Creche Mamae Lucia Schiavinato",15,-2.27104,-45.27162,"Pov.Mangabeira, Zona Rural","98981269188","","","","",77,"2026-03"],
+["3d52be236275","Creche Badica Pavao",15,-2.2405,-45.3102,"Rua Pinheiro, Ponta da Areia","98981346551","","","","",77,"2026-03"],
+["3f157f7db94e","Pizzaria do Riba",0,-2.22962,-45.30205,"R. Dr. Paulo Ramos, 99","98985304211","","","","118884134953016",77,"2026-12"],
+["a909948330e3","Casa do Chef Prime",0,-2.23988,-45.30688,"Av. Dep. Manoel Paiva","98970191128","","","","109082828568026",65,"2026-12"],
+["14fe43a42881","Pizzaria Sabor Da Terra",0,-2.23237,-45.29988,"Tv. João Rêgo","91981312490","","","","284335968863921",63,"2026-12"],
+["8cddcfac9118","Ótica Marcelle",12,-2.2363,-45.29787,"R. Dr. Paulo Ramos, 167","98985655155","","","","947067918723075",60,"2026-12"],
+["bc832e1f4140","Loja Manuelle",9,-2.23294,-45.30148,"Av. Duque de Caxias, 1933-2019","9833821151","","","manuele@bol.com.br","365740526875397",98,"2026-12"],
+["54bd861a2f1f","Ce Imaculado Coracao de Maria",15,-2.23337,-45.30042,"Travessa João Castelo, 346","9833820732","","","","",77,"2026-03"],
+["5e03e96fc9a0","Eletro Costa",16,-2.23424,-45.30071,"Av. Duque de Caxias, 600","91981312490","https://eletrocosta.my.canva.site/","","","571685822962134",87,"2026-12"],
+["cba0b7cc796f","Malu Pura Sedução",9,-2.23196,-45.30289,"Travessa Pedro, 361a","98982271828","http://www.malupuraseducao.com.br/","","","244427759037002",60,"2026-12"],
+["6da931e2e498","Pizzaria do roma",0,-2.61694,-45.46247,"Pç Bandeira 82 , Centro","9833821770","http://www.clicoupizza.com/pizzariadoromamasantahelena","","","",77,"2026-10"]
+]);

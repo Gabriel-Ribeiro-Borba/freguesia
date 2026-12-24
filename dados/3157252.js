@@ -1,0 +1,20 @@
+F.receber(3157252,[
+["616f6c944285","Mallu Papelaria e Copiadora",18,-19.97706,-42.14626,"Av. Geraldo Magela, 363","33998372429","","","mallupapelaria@gmail.com","101713001738563",99,"2026-12"],
+["4476617c42d9","Genial Estética Automotiva",7,-19.97783,-42.13919,"Rua padre João n*5, BR-116, km 552","33999636575","","","guilhermegteixeira01@gmail.com","108657637219445",90,"2026-12"],
+["ced26085ab4b","Emporium Natural",11,-19.97713,-42.14628,"Av. Geraldo Magela, 50","33998428355","https://instagram.com/emporium_natural_","emporium_natural_","andrelimapersonal@gmail.com","107885607245220",89,"2026-12"],
+["17dfd4407631","Cafezinho Nerd",17,-19.97582,-42.14677,"Avenida Geraldo Magela, 382","33991058133","","","cafezinhoneerd@gmail.com","1669633006426228",75,"2026-12"],
+["2431ddf2e26b","Bar e lanchonete Skinão",1,-19.97678,-42.15005,"Avenida Geraldo Ferreira de Andrade, 44","33988033641","","","","398722330489214",83,"2026-12"],
+["4677c8d34b55","Barbearia Pura Arte",3,-19.97772,-42.14264,"Tv. Felício Brandão, 106-110","33999845075","","","","1247795411959753",71,"2026-12"],
+["51a3310be3ce","Consultorio Odontologico Dr. Jose Domingos Jr.",4,-19.97801,-42.14053,"R. João Gabriel Ferreira, 63","33999764126","","","","102904414383705",62,"2026-12"],
+["49f54ed3f62a","Mecanicalider",7,-19.97536,-42.14242,"Rua Antonio Xavier Dias","33999713000","","","","247341942505231",62,"2026-12"],
+["c13f047acec7","Clinica Odontologica Dr. Everaldo Teixeira",4,-19.97759,-42.14418,"Avenida Geraldo Magela, 168","3333261052","","","dreveraldo33261052@gmail.com","779364639129647",93,"2026-12"],
+["d5a296cfabdd","Supermercado da Construção",10,-19.97927,-42.14198,"R. José Xavier da Silva, 130","3333261146","","","supermercadoconstrucao@outlook.com","1703961033189832",88,"2026-12"],
+["5dbbf2cf68a1","Restaurante sta barbara",0,-19.94212,-42.13169,"rodovia br 116 km 553","3333261209","","","","1631732940459676",83,"2026-12"],
+["66fad5bc5041","Sítio Luz do Sol",18,-19.95314,-42.13608,"Córrego Noite Grande","3333261197","","","","412490265571517",67,"2026-12"],
+["f2e3c7ea3bdc","Metta Contabilidade e Gestão Empresarial",13,-19.97733,-42.14591,"Av. Geraldo Magela, 96 - Sala 101","33988251022","http://www.mettavirtual.com.br/","","sac@mettavirtual.com.br","1051670601516272",97,"2026-12"],
+["423fcd2c2333","Beauty raquel alves",3,-19.98231,-42.15161,"R. Dejanira de Souza Gomes, Bairro","33999490634","https://web.suaagenda.net/c/espaco_raquel_alves_38726","","raquel.angel.piuico@gmail.com","862983377382530",94,"2026-12"],
+["2b0dafbcd090","Ronald Pires",14,-19.97806,-42.14172,"Praça Geraldo Ferreira da Silva, 96 - loja 2","33999847591","http://www.ronaldpires.com.br/","","contato@ronaldpires.com.br","141972459768695",70,"2026-12"],
+["4b29629fc439","Lanchonete Damata",0,-19.97685,-42.14734,"Recanto Damata BR 116 KM 555","33999367371","http://acaidamataoficial.wixsite.com/damata","","acaidamata@yahoo.com.br","197064571031597",63,"2026-12"],
+["78d6a6bfc97a","Restaurante À Cigana",0,-19.97726,-42.15036,"Vila Alberto Ferreira Maia, 64","33999237117","https://instadelivery.com.br/acigana","","","241083315759262",71,"2026-12"],
+["39246e8f8ccb","Boa Vista Comercial Construção",11,-19.97747,-42.14371,"Avenida Geraldo Magela, 303","3333261526","https://whats.link/comercialboavista","","sac@boavistasupermercados.com.br","1065479113512337",76,"2026-12"]
+]);

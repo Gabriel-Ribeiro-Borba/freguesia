@@ -1,0 +1,21 @@
+F.receber(2804201,[
+["66e4598de192","toto sport bike",7,-10.02846,-37.56127,"R. Antônio José de Santana, 123","79999313231","","","matheus.o.dias2012@gmail.com","125058622825800",95,"2026-12"],
+["9bcecc4cdeae","Eletro center móveis",16,-10.02668,-37.56248,"R. José Rodrigues, 149","79998904780","","","josenildo.dossantos@outlook.com","993732064037932",90,"2026-12"],
+["b6672ed2bd46","Loja Vanys",9,-10.03082,-37.55961,"Av. Nossa Sra. da Glória, 1218","79998353663","https://www.instagram.com/_vanyss_","_vanyss_","","103633937975803",95,"2026-12"],
+["1a76eea94011","Singulare Petshop",5,-10.03128,-37.55721,"R. Juvino Carlos, S/N","79998413606","","","singulare.pet@gmail.com","100772431727924",84,"2026-12"],
+["ecf59970fdb5","Churrascaria Benjamin",0,-10.0215,-37.56028,"Rua Pão de Açucar, 206","92988569635","","","","575763679108098",92,"2026-12"],
+["ba4154a92a1e","Rastinia Presentes",17,-10.02823,-37.56031,"R. Antônio José de Santana","79998599424","","","","282899112207817",92,"2026-12"],
+["be45bc6b85b3","Barbearia braz",3,-10.02736,-37.56219,"Rua Aloísio - R. Aloíso Canúto Pereira, 36","79998286822","","","","1213846755384264",91,"2026-12"],
+["72cd3dc6747e","Mstore Avenida Moda Masculina",9,-10.02756,-37.56012,"Av. Manoel Elígio da Mota","79996098148","","","","415348708837643",87,"2026-12"],
+["3ccff6dd6f22","Churrascaria e Lanchonete Vasconcelos",0,-10.02801,-37.56018,"Av. Nossa Sra. da Glória, 860","79996588436","","","","1548529188781480",85,"2026-12"],
+["633a50ea37dd","Jardim de Infancia Ivanice Pereira dos Santos",15,-10.03055,-37.56298,"Rua José Augusto da Silva, Sn Centro","79999767922","","","","",77,"2026-03"],
+["a4418f7549d9","ST Showroom Móveis e Colchões",10,-10.02928,-37.55997,"","79999162052","","","","498731690564929",82,"2026-12"],
+["e3ebb06e1843","O Salão da Galera",3,-10.02589,-37.56118,"R. José Dantas, 294","79999624286","","","","519931671353306",72,"2026-12"],
+["7c280a5dde75","Eliane Centro de Beleza\"\".",3,-10.03253,-37.55902,"Avenida Nossa Senhora da Gloria -Centro","79999224043","","","","685031954884240",72,"2026-12"],
+["fcaeb91fa77d","Lava Jato Modelo",18,-10.02528,-37.56063,"Av. Manoel Elígio da Mota, 602","79998765842","","","","192567344432266",71,"2026-12"],
+["6f4ad46c1a41","Loja Hello",9,-10.02774,-37.56265,"R. João Alves Lima, 258","79998123987","","","lojahellobybella@hotmail.com","112551547257070",61,"2026-12"],
+["da758d2e250f","Milleny Vitória",17,-10.03081,-37.55924,"Av. Nossa Sra. da Glória, 1189","79998791154","","","","2258316587716958",64,"2026-12"],
+["eb28d35dfb0d","Supermercado Victor e Millena",11,-10.02806,-37.56255,"Pc Passos Porto, 154","7933181578","","","","2083460665238216",96,"2026-12"],
+["a57e67e61f5d","Technoart Digital",18,-10.02806,-37.56414,"Praça José Inácio de Farias, Nº 88","79998682805","http://technoartdigital.com.br/","","technoartdigital@gmail.com","1371621959520160",76,"2026-12"],
+["f9deb8ded126","Ninho Xerox e Papelaria",18,-10.02957,-37.56139,"Rua José Augusto da Silva, 182","7933181028","http://nxpapelaria.bpg.com.br/","","ninhoresolve@gmail.com","360850797325901",91,"2026-12"]
+]);

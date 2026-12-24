@@ -1,0 +1,23 @@
+F.receber(3163201,[
+["f73e5a8d361e","Dom Expresso",0,-22.32866,-45.52612,"R. Crescêncio Ribeiro, 73","35984189943","","","domexpresso.mf@gmail.com","560395141123666",98,"2026-12"],
+["3fce3944bc6e","Supermercado JANIO",11,-22.32864,-45.52468,"","35984148734","","","janio_lemes@hotmail.com","281146639081949",100,"2026-12"],
+["92e57e30a505","Academia Ritmo e Forca",6,-22.32788,-45.52006,"R. Maria Tereza de Jesus, 49A","35984024761","","","","1877923955669134",99,"2026-12"],
+["c8716d0657b2","Padaria do Denis",2,-22.33072,-45.52623,"R. Daniel de Carvalho primo, 125","35984144581","http://www.instagram.com/kipaopadariamg","kipaopadariamg","","107733056490509",98,"2026-12"],
+["c3401d39f3fa","Nessa Personalizados SJA",17,-22.33024,-45.52004,"R. Castorino Rodrigues, 31","35984215489","https://wa.me/message/3OFUQJM4SXFNC1","","vanessazacarias.5@gmail.com","110242753696404",87,"2026-12"],
+["a9d98359c332","Restaurante do Aramis",0,-22.32302,-45.53015,"Av. das Palmeiras","35984410887","","","","2207240586174416",92,"2026-12"],
+["4eb7f578b057","Loteamento Aquarius",14,-22.32872,-45.52704,"Rua Crescêncio Ribeiro, 213","35984449800","","","","1171054006289217",86,"2026-12"],
+["9093b349c471","INFO SJA",16,-22.32993,-45.52638,"R. Joaquim Francisco de Almeida, 35","35984211882","","","infocomputadores2012@gmail.com","187009094772799",73,"2026-12"],
+["c21f61f2e28b","Rústico Smash Burguer",11,-22.32915,-45.52673,"Rua Thoríbio Barbosa, 191","35997738439","","","","",77,"2026-10"],
+["17b4d265a835","Fim Do Silêncio",7,-22.33344,-45.52658,"Rua Antônio Oliveira, 126","35984742767","","","","1952342628326678",75,"2026-12"],
+["9b6e75931370","Restaurante Trem Bom",0,-22.3337,-45.53536,"Rod. Venceslau Brás, km 345","35984773617","","","","101923025278522",74,"2026-10"],
+["d978d4602561","Pousada Sebastião e Maria",8,-22.32408,-45.52745,"Estrada palmeiras","35984714847","","","","334031817070204",73,"2026-12"],
+["33025b569354","On Conveniência SJA",11,-22.32972,-45.52674,"R. Caetano Píres, N° 239","35984220517","","","","103826448580988",67,"2026-12"],
+["aec4f47ee209","Edivaldo, advogado",13,-22.32957,-45.528,"Rua Joaquim Almeida, 6","35999946476","","","","2336822539883913",63,"2026-12"],
+["9578762338b7","Supermercado Da Cristina",11,-22.32964,-45.52736,"","3536451355","","","","101077528359834",99,"2026-12"],
+["5a4b489e3222","Drogaria Alegrense",12,-22.32888,-45.52702,"Rua Crescêncio Ribeiro, 182","3536451204","","","","159295688014206",87,"2026-12"],
+["cd74dce746c3","Cmei Professora Aracy Fabris de Carvalho",15,-22.329,-45.52971,"Rua Vitor Ribeiro, 10 Morada do Sol","3536451261","","","","",77,"2026-03"],
+["a1e847cf1047","Pousada E Restaurante Brasa",0,-22.33139,-45.52841,"MG-347, km 05","35984341379","https://share.google/x1FaLNnh9P9NljTi7","","pousadabrasa@gmail.com","341563619286951",98,"2026-12"],
+["27304a396116","Copaíba Residencial",14,-22.334,-45.53012,"MG-347","35984035112","http://copaiba-residencial.jimdosite.com/","","copaiba.residencial@gmail.com","462183830892851",95,"2026-12"],
+["d12b80c60374","Gmacustomgarage",7,-22.33878,-45.54621,"Rod.MG347 n30","35984793874","https://www.autoyas.com/BR/São-José-do-Alegre/148727768996433/Guruzinho%27s-Funilaria-e-Pi","","cesarandrey57@gmail.com","148727768996433",88,"2026-12"],
+["c4e93d789227","Restaurante Dito Preto",0,-22.32847,-45.52563,"R. Crescêncio Ribeiro, 181","3536451229","http://restauranteditopreto.placeweb.site/","","","711503725910977",95,"2026-12"]
+]);

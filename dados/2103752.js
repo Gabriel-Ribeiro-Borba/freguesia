@@ -1,0 +1,20 @@
+F.receber(2103752,[
+["e6739a262114","Amorella Pizzaria",0,-5.52105,-47.39457,"R. Doze De Outubro, 141","99992041482","http://wa.me/559992041482","","elshaddai.t01@gmail.com","1937980086473273",99,"2026-12"],
+["8ba0fdddd2c8","Comercial Miranda",11,-5.53032,-47.39335,"R. João Pessoa, 277","99984218226","","","comercialmiranda.33@outlook.com","106001342021225",97,"2026-12"],
+["37acbb75e054","Adriana Lima Stúdio Beauty",3,-5.52416,-47.39329,"R. Bom Jesus, 329","99991943833","","","adriana.kpda2@gmail.com","651496288389599",94,"2026-12"],
+["9d0f64488fdc","Chácara Recreativa Dois Irmãos",1,-5.53031,-47.39332,"Rua João Pessoa/Rua Guarani","99992103386","","","maxweuler@gmail.com","961667933974045",94,"2026-12"],
+["9ebe5376016e","Açai Eventos",0,-5.52698,-47.39885,"R. João Paulo II, 286","99992319025","","","","1752955641405363",99,"2026-12"],
+["cfd78c2738c1","Madson Construções",10,-5.52462,-47.39178,"Rua Mensageiro da Paz, 164","99991956192","","","","131408097342742",91,"2026-12"],
+["f5eb978d1d2b","Eletro MIX Móveis .",10,-5.5242,-47.39299,"Rua Davi Michel, 103","99985494612","https://wa.me/message/2G7LAEUL4ILJI1","","eletromixmoveiseeletro@gmail.com","105542098421092",79,"2026-12"],
+["c0fb7ba32b72","Point das Frutas",11,-5.53119,-47.40465,"R. João Macedo, 64 - QD 2 LT 11","99991088275","https://www.instagram.com/pointdasfrutasdavicity","pointdasfrutasdavicity","","925262617327484",79,"2026-12"],
+["3ac7380837c5","Escola Evangelica Joias de Cristo",15,-5.52557,-47.38885,"Rua Santo Antônio, 320","99991109634","","","","",77,"2026-07"],
+["0526b252f7c4","Creche Comecinho de Vida",15,-5.52226,-47.39716,"Rua Presidente Vargas, Uniao","99992191351","","","","",77,"2026-03"],
+["163d190107e7","Ec Santo Antônio de Padua",15,-5.52451,-47.38648,"Rua João Lisboa, 562 Santo Antônio","99991995251","","","","",77,"2026-03"],
+["811ecdcf2317","Belas Unhas E Depilações",3,-5.53396,-47.39807,"Rua Dom Pedro II, 35","99991768652","","","","614389262237317",73,"2026-12"],
+["6cd16a3b6d69","Salão Estrelas",3,-5.52633,-47.38703,"R. São Joaquim","99991113407","","","","1985142065082816",64,"2026-12"],
+["4bcba5971dd6","ÓTica GalvÃO",12,-5.52945,-47.39012,"Av Dorgival Pinheiro de Sousa","99991885812","","","","768950499807360",63,"2026-12"],
+["d39951c9d9b5","Mix Anabella",11,-5.52596,-47.39194,"R. Santo Antônio","99991101069","","","contato@mixanabella.com.br","100461002499510",75,"2026-12"],
+["441dcf9e67cf","Jotta Supermercado",11,-5.5269,-47.3862,"R. Duque de Caxias, 146","9935341489","","","jottasupermercado@hotmail.com","115183363369423",93,"2026-12"],
+["7bb19f498006","AmPm Conveniência Davinopolis-MA",11,-5.53064,-47.4033,"Av. Davi Alves Silva","99991354123","http://www.ipiranga.com.br/","","","1315846641837837",91,"2026-12"],
+["3a4eec9f3f28","Armazém Mateus Cd87",11,-5.61461,-47.41504,"Br 010, km 241","9935855238","http://www.grupomateus.com.br","","","",77,"2026-10"]
+]);

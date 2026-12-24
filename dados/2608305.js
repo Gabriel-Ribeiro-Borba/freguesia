@@ -1,0 +1,21 @@
+F.receber(2608305,[
+["fb88683df905","Dan Gym",6,-8.715,-36.41394,"Rua Tenente Pedro Lins Filho, 103","87996794220","https://www.instagram.com/dangymjupi/","dangymjupi","dangymjupi@gmail.com","1685524964887893",99,"2026-12"],
+["ad95c4fa4491","Parakletos Barbershop",3,-8.71222,-36.41558,"general Dantas Barreto","87981149634","https://instagram.com/parakletos_barbeshop","parakletos_barbeshop","parakletosbarbershop@gmail.com","101779049273679",98,"2026-12"],
+["0a8f426bf0f6","TiagoGraf",18,-8.70725,-36.4162,"R. Otilia Teixeira","87999080559","https://linktr.ee/tiagografjupi","","tiagografjupi@gmail.com","428341434650660",87,"2026-12"],
+["2226302d81dc","SR Academia",6,-8.71582,-36.41745,"Jupi - PE, 55395000 centro","87981435609","","","","629616457130737",96,"2026-12"],
+["5f8cb1b4ba3e","Home Araújo",9,-8.71257,-36.41798,"Miguel Pedro de Brito","87999600683","http://www.instagram.com.br/homearaujo","","dudixaraujocelular@gmail.com","161598404544336",85,"2026-12"],
+["a61839db2e32","Pitstop Conveniência Jupi",11,-8.71106,-36.41652,"Rua Miguel Calado Borba - Ao lado do Posto Vilela","87981349858","","","","815182555313074",89,"2026-12"],
+["bf46c0bed2b1","Dra. Kattianna Rodrigues",4,-8.71237,-36.41504,"Rua Raquel Calado Borba, 15","87998112480","https://www.instagram.com/drakattianna/","drakattianna","","262332103622777",85,"2026-12"],
+["d151492a4d41","Mellos carnes",11,-8.71182,-36.41457,"Praça Nossa Sra. do Rosário, 78","87981050525","","","melloscarnes@gmail.com","101318352358313",71,"2026-12"],
+["f7f502a2cd66","Voce Bonita Perfumaria",9,-8.71899,-36.42282,"","87981030593","http://api.whatsapp.com/send","","eliane_vieira_2013@hotmail.com","540733853126419",77,"2026-12"],
+["4c1cad8c1678","Escola Fonte do Saber Educacao Infantil e Ensino Fundamental",15,-8.7128,-36.4226,"Rua G, Sn Loteamento Silvestre","87999319123","","","","",77,"2026-03"],
+["ecb7fdad1bc1","Kabanas Bar e Petiscaria",1,-8.71284,-36.41243,"R. Antonio Vieira de Mello","87981595982","","","","172137820397697",69,"2026-12"],
+["c1d83702552a","Bar do Pinto Branco",1,-8.71275,-36.4193,"Av. Adelino Gomes Patriota, 146","87999529755","","","","485462828166757",69,"2026-12"],
+["f0b1a6411e69","Mariamaria.moda",9,-8.70988,-36.41779,"Rua Raquel Calado Borba, 107","87981301966","","","","618022238385975",66,"2026-12"],
+["8dcba6625c83","Divina Fé",17,-8.70968,-36.41752,"Av: Pedro Braga, 86","87981597515","https://instagram.com/divina.fe_","divina.fe_","","100626798931303",65,"2026-12"],
+["b54c898cbab2","Eid Ednaldo Impressão e Digitação",16,-8.71336,-36.41433,"Rua Tenente Pedro Lins Filho, 20","87981597204","","","","437730559996491",64,"2026-12"],
+["6f9d67b2343d","Casa Nova Construção",10,-8.71275,-36.41189,"Casa Nova Construção","87999553433","","","","178500299479698",64,"2026-12"],
+["2cb090dc7dd1","Restaurante Dona Mocinha",0,-8.71215,-36.41426,"Praça Nossa Sra. do Rosário, 34","8737791023","","","","255027354863464",95,"2026-12"],
+["325dd9638f4e","Casa Do Pecuarista E Madereira",10,-8.71058,-36.41738,"Av. José Correia Lima, N° 159","87981385214","http://contate.me/cpmjupi","","","110661258427653",94,"2026-12"],
+["6fb5eebef971","PS Móveis",10,-8.71122,-36.41631,"R. Miguel Calado Borba","8733001505","https://www.psmoveisnordeste.com.br/","","psmoveisjupi@gmail.com","105314707868646",72,"2026-12"]
+]);

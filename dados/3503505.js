@@ -1,0 +1,21 @@
+F.receber(3503505,[
+["f363a1aa04bb","O Barão",0,-22.58161,-44.69985,"R. Quinze de Novembro, 51","12996019193","","","obarao.areias@hotmail.com","100104758213055",100,"2026-12"],
+["650810bf3a98","Angellito Caffé",2,-22.58118,-44.69453,"Avenida Siqueira Campos, 232","12981549784","https://wa.me/message/EGMT4F4DC4I3J1","","fonsecagabri24@gmail.com","902336963155260",99,"2026-12"],
+["d933f4d0b439","Padaria Cardoso em Areias-SP",2,-22.58129,-44.69352,"Av. Siqueira Campos, 342","12991970121","","","cadusonic14@outlook.com","109524650656976",97,"2026-12"],
+["2198bdbd3613","NanaNina Multifibras",17,-22.58102,-44.6985,"R. Quinze de Novembro, 130 - Lj","12982371407","https://instagram.com/nananinamultifibras","nananinamultifibras","candirmm@gmail.com","110298234806333",97,"2026-12"],
+["6c78ca3bfbc8","Petiscaria Refresca Goela",18,-22.58081,-44.69602,"Rodovia dos Tropeiros","12997110542","","","miranda2_@hotmail.com","102579008044987",95,"2026-12"],
+["55d891d698c9","Academia Muscular Fit",6,-22.58125,-44.6958,"R. Manoel Firmino da Silva, 297","12991655423","","","","290446914767266",100,"2026-12"],
+["88d459ec63ae","Paradinhapizzaria",0,-22.58118,-44.69313,"Rua XV de Novembro , 640","12996116444","","","","109774927301511",99,"2026-12"],
+["7bfdb8be2044","Pousada Caminhos da Bocaina",8,-22.57994,-44.69645,"R. Cel. M de Marins, 81","12997339288","","","","1403765903171999",99,"2026-12"],
+["be64b725e03e","Sorveteria Sant'Ana",2,-22.58084,-44.69584,"","12997864137","","","nmarcos785@gmail.com","413369335414655",97,"2026-12"],
+["bd0bdddfd432","Pousada Dona Maria",8,-22.58059,-44.69893,"Rua Padre Antônio Ferreira de Azevedo, 106","12996494721","","","","180770276077535",96,"2026-12"],
+["61e075455a65","Toca da Cachaça",1,-22.58071,-44.69597,"Antigo Bar do Zé Pelado/ Antigo Bar do Boca\\nAreias-SP","12997588636","","","afabricaproducoesoficial@gmail.com","103431764596508",84,"2026-12"],
+["dc90887c18b3","Padaria e Mercearia Sant'Ana / Areias-sp",2,-22.57994,-44.69627,"Rua Coronel M. de Marins, 8","12997654952","","","","101081872016958",91,"2026-12"],
+["e47072b7b13f","Auto Tapeçaria Areias",7,-22.58147,-44.69717,"Rua Pedro F. Penha, 178","12996146687","","","rodrigorrrd369@gmail.com","2219306351471853",73,"2026-12"],
+["b6867cce7eb2","Consultório Dra. Adriana Ruy Coutrin Araujo",4,-22.58365,-44.69485,"Rua Manoel Firmino da Silva, 285","12996532930","","","","1783441045207400",80,"2026-12"],
+["ede60830400b","Eletrônica Rezende",16,-22.58081,-44.69599,"R. Virgílio Pereira - Centro","12997439925","https://instagram.com/eletronica_rezende","eletronica_rezende","brunobraga12sjb@gmail.com.com","102891722130239",70,"2026-12"],
+["9effc43a5e11","Estalagem Paraíso das Cachoeiras",8,-22.69892,-44.69238,"","12997336308","https://www.instagram.com/paraiso_Explorer/","paraiso_Explorer","paraisoexplorer1oficial@gmail.com","116359566946716",62,"2026-12"],
+["0326278e9dd1","Drogareias",12,-22.58101,-44.6943,"Av. Siqueira Campos, 259b","1231071286","","","carolinerivello@gmail.com","1241997345823071",95,"2026-12"],
+["73224b5d3289","Mercearia Areiense",11,-22.58131,-44.69901,"R. Quinze de Novembro, 175","12997925632","https://g.page/r/CWEtmJklqYvqEAo","","","1002606386437545",99,"2026-12"],
+["3cb5612a056b","Padaria Dona Ju",2,-22.5808,-44.69743,"R. Quinze de Novembro","12997761721","http://Instagram.com/padariadonaju","","","100233141969670",98,"2026-12"]
+]);

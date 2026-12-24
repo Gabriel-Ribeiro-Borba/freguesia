@@ -1,0 +1,23 @@
+F.receber(4319208,[
+["d20307a38eaa","Pousada dos Jesuítas",8,-28.18271,-55.26174,"R. Profa. Nilza de Moura Silva, 1046","55999581951","","","pousadadosjesuitas@gmail.com","1892451361041039",98,"2026-12"],
+["1aea596a9771","Comercial Pitrovski",10,-28.18496,-55.26362,"R. Heráclides Caldas, 1347","55997040510","","","pitrovskicomercial@gmail.com","2352963904939481",98,"2026-12"],
+["c3da76c7864d","Artefatos de Concreto e Ferragem Mundial",10,-28.18679,-55.25618,"Rua Ernesto Hoffmann, 875","55999509031","","","artefatoseferragemmundial@gmail.com","107037891905097",96,"2026-12"],
+["a439a9198354","Nosso Tempero/Restaurante &Lancheria",0,-28.18412,-55.26644,"Daniel Krieger, 1331","55999035049","","","faustodejair@gmail.com","111980077348614",92,"2026-12"],
+["a3d58c2e5ca6","Jovi Salão De Beleza",3,-28.18195,-55.26305,"Rua Julio de Castilhos","55996783255","","","jovylyane06@bol.com.br","392999094417629",90,"2026-12"],
+["efd7af5f88d0","Guria Bonita",9,-28.18475,-55.2636,"R. Heráclides Caldas, 1196-1346","55999476630","","","","1916767641683935",95,"2026-12"],
+["307d4687896d","AF Studio Fotográfico",18,-28.185,-55.26786,"Maria Seggiaro Hoffmann 838 centro","55996462646","","","","671100289941958",93,"2026-12"],
+["13587c3b4aa4","Casa Velha - Sorveteria e Pizzaria",0,-28.18571,-55.26437,"Rua Professora Maria Seggiareo Hoffmann, 1217","55996206837","","","","1186421804759910",92,"2026-10"],
+["3ba8c87c9bdf","Betiane Parchen Estetica Avancada",3,-28.18567,-55.26436,"R. Prfa. Maria Seggiaro Hoffmann, 1232 - Sl 01","55999928035","","","betiparchen@gmail.com","1394045760842501",82,"2026-12"],
+["aa64dfc7cfb6","Dionei auto center",7,-28.18445,-55.26655,"Rua Ubaldo Marques da Cunha, RS, Brasil","55999286768","","","dioneisiqueira@hotmail.com","104521524471666",79,"2026-12"],
+["b90085af577f","ArrazuS - Salão De Beleza",3,-28.18137,-55.26307,"Rua Júlio de Castilhos, 1519","55999184215","","","","738066049888026",83,"2026-12"],
+["133cd032940c","Mix Mania",17,-28.18655,-55.25922,"","55996316718","","","","366114153910342",92,"2026-12"],
+["85e534d5ea7f","marcelobraga.sn1",3,-28.18533,-55.2648,"Rua General Salvador Pinheiro Machado, 1054","55996836658","","","marcelobraga019@gmail.com","101027075074163",69,"2026-12"],
+["90963c35cf7c","Auto Elétrica Moacir",7,-28.17926,-55.25969,"R. Idelfonso Viêira de Oliveira, 1579","55996906004","","","moacirmachado10@gmail.com","972773655911901",62,"2026-12"],
+["fd797bad1477","Oficina do tonho",7,-28.18547,-55.25788,"R. Gal Salvador Pinheiro Machado, 1823","55999918408","","","","113216147804664",72,"2026-12"],
+["86005bbc5c00","Super Campeiro",11,-28.18619,-55.26145,"","55996132013","","","","101567115009335",81,"2026-12"],
+["c14d2006434e","Comércio Oliveira",11,-28.18568,-55.26401,"Rua Professora Maria Seggiareo Hoffmann, 1255","9840180784","","","comercioliveira@yahoo.com","111885833610139",94,"2026-12"],
+["a8a9ca3d55e6","Loja Bella Moda",9,-28.18583,-55.26251,"R. Prfa. Maria Seggiaro Hoffmann, 1391","5533631207","","","bellamoda@hotmail.com.br","975763175866256",91,"2026-11"],
+["f7e51c4f3f49","Ferragem Dalcin Loja São Nicolau",10,-28.41228,-54.93114,"Rua General Salvador Pinheiro Machado, 1180","5533631074","","","fdalcinsaonicolau@gmail.com","2053611684889206",78,"2026-12"],
+["d7a75c6754df","Madeireira Pitrovski",10,-28.17531,-55.26633,"Rua Ademar Silva","5533631182","","","p.andrepitrovski@bol.com.br","745328342315929",61,"2026-12"],
+["3f85961f181c","Lancheria do Ramao",2,-28.18527,-55.26516,"Rua Maria Seggiareo Hoffmann","5533631120","","","","1185624628141863",70,"2026-12"]
+]);

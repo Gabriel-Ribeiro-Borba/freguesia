@@ -1,0 +1,21 @@
+F.receber(3528908,[
+["2b2c7e600690","Biro Policar",7,-21.79854,-51.1799,"R. São Sebastião","18996130440","","","luan_castelaneli@hotmail.com","1059802647378161",99,"2026-12"],
+["c0a8070f89f2","Black House Pizzaria Delivery",0,-21.79777,-51.18148,"Av. Pref. Joaquim da Costa e Silva, 546","18997413050","http://www.instagram.com/blackhousepizzaria/","blackhousepizzaria","deliverymariapolis@hotmail.com","166144533854616",96,"2026-12"],
+["5af34dafdf99","Pesqueiro Alvorada",0,-21.79324,-51.16658,"Estrada Vicinal Mariápolis-Adamantina","18997253635","","","pesqueiro.alvorada@hotmail.com","100692448372996",92,"2026-12"],
+["01a658326f77","Bar da Amizade Mariapolis",1,-21.79924,-51.18361,"Av. Pref. Joaquim da Costa e Silva, 826","18997533046","","","","107351380737477",99,"2026-12"],
+["72b0940be2f9","Espetinho do tio",0,-21.79474,-51.17693,"Av. das Orquídeas","18997207179","","","","274052766602261",98,"2026-12"],
+["2a0e8bb2ad73","Recanto Obaoba",18,-21.80056,-51.18163,"R. Rui Barbosa, 1052","18997236363","","","","1716011895282314",98,"2026-12"],
+["f339572c322c","Portal conveniência",1,-21.79393,-51.17602,"Av. das Orquídeas","18997598346","","","","1421132951460568",94,"2026-12"],
+["42f0e376f92c","Drª. Adriana Watanabe",4,-21.79749,-51.18107,"Avenida Prefeito Joaquim da Costa e Silva, 504","18996323192","","","","102496031910944",90,"2026-12"],
+["9ade5b32292b","Fortes Store",9,-21.79725,-51.1808,"Av. Pref. Joaquim da Costa e Silva, 454","18997217422","","","","101207778674856",82,"2026-12"],
+["e68f3b6cb8ba","Lari Lanches",0,-21.79438,-51.17644,"Av. das Orquídeas","18997584165","","","","887664511373091",80,"2026-12"],
+["9e7edc7d0963","Casa de Variedades Visão de Águia",10,-21.79473,-51.18433,"Avenida Prefeito Bernardo Meneguetti","18997470093","","","","118307002905434",78,"2026-12"],
+["f4b77a5ff870","Simone Atelier Bordados",17,-21.79573,-51.18221,"Rua Roberto Melchert, 246","18997525950","","","monebarbara@hotmail.com","1522667111356094",66,"2026-12"],
+["4a19b7c0cc2d","Nardani - Restaurante & Pizzaria",0,-21.79788,-51.18122,"Avenida Prefeito Joaquim da Costa e Silva, 525","18997690509","","","","102663724840643",73,"2026-12"],
+["285264096764","Fama Cabeleireiros",3,-21.79434,-51.17757,"R. das Margaridas, 235","18996398909","","","","133094693537598",62,"2026-12"],
+["94a73b2d6d4f","Mercado e Açougue Nelore",11,-21.79645,-51.18301,"Av. Pref. Bernardo Meneghetti, 500","1835861123","","","mercadoeacougue.nelore@hotmail.com","101134651702733",97,"2026-12"],
+["663a1b196b7c","Merxado & Açougue Do Povo",11,-21.79826,-51.18217,"Av. Pref. Joaquim da Costa e Silva, 628","1835861240","","","mercadoeacouguedopovo@hotmail.com","489203551257325",90,"2026-12"],
+["eb609b393e33","Bazar Tend' Tudo",9,-21.79764,-51.18127,"Avenida Prefeito Joaquim da Costa e Silva, 516","1835861334","","","bazartendtudo@yahoo.com","389308921185252",89,"2026-12"],
+["6d92cc7e31dd","Dinho Cabeleireiro",3,-21.79719,-51.17897,"Rua Osvaldo Cruz, 855","1835861426","","","","860687100675535",87,"2026-11"],
+["e325aa4b8bb8","Rute de Oliveira Casoti Profa Emeif",15,-21.79332,-51.17552,"Avenida das Orquideas, 80 Rua Centro","1835861343","","","","",77,"2026-03"]
+]);

@@ -1,0 +1,22 @@
+F.receber(2608750,[
+["caa0c47b7dc4","Hotel Vale dos Vinhedos",8,-8.99881,-40.27298,"Rua Agamenon Magalhaes, 90","87999471660","","","hotelvaledosvinhedos@gmail.com","110017505779169",99,"2026-12"],
+["4d82a3b539e8","Óticas Atractiva",12,-8.99768,-40.26948,"R. dos Estudantes, 280A","87996362583","","","oticasatrctiva@gmail.com","105619751092148",96,"2026-12"],
+["16a785cbecaa","Simetria Corpo",6,-9.00205,-40.27518,"Rua São João, 20","87988292924","","","adeiltom.simetria@hotmail.com","574167046064520",95,"2026-11"],
+["d42c2917df1d","Di Giannis",9,-8.99688,-40.27187,"Av. Nilo Coelho - Centro","87981015798","","","dgianisgomes@gmail.com","2471303092881496",92,"2026-12"],
+["8548a737695d","panificadora hannah",2,-8.99418,-40.26896,"R. Tiradentes","87999644532","","","hannahpanificadora@gmail.com","104172228960609",90,"2026-12"],
+["d305b98ef126","Colegio Cicero Rêgo",15,-8.99631,-40.26984,"R. Mandacaru, 9","87996035873","","","","490996067972560",99,"2026-12"],
+["1d9c58f287d1","Implantar Centro Odontológico",4,-8.99628,-40.27226,"","87996751256","","","implantarlg@gmail.com","103677064564915",99,"2026-12"],
+["3a1a897a35cd","Bacana Pizzaria",0,-9.07867,-40.12359,"Av. Central, 790","87981344397","","","","1461911674047334",90,"2026-12"],
+["648e95c8994a","Motopeças Macedo",7,-8.99847,-40.27235,"Av. Nilo Coelho, 231","87999718415","","","","102404091902005",87,"2026-12"],
+["228cea3cefae","Villa Mix - Lagoa Grande",2,-8.99594,-40.27166,"Avenida Nilo Coelho, 620","87999825021","","","","879474162218401",82,"2026-12"],
+["c2b9d1e4b372","Space modas",9,-9.08721,-40.12241,"Avenida central","87981191022","","","","117919605605348",74,"2026-12"],
+["825bc7656f40","Vale Gelo",11,-8.99957,-40.27666,"Rua Tupinambás, 127a","87996376663","","","","459234727959813",70,"2026-12"],
+["3cf739907ddd","J.A Distribuidora De Bebidas",11,-9.00079,-40.27481,"rua:vasco da gama","87996530757","","","","1728495917431621",64,"2026-12"],
+["11abe52dcbf4","Pronthinhos",9,-8.99675,-40.27177,"Av. Nilo Coelho","87988210176","","","contato@pronthinhos.com.br","104487258392766",73,"2026-12"],
+["5d462eccbb63","Comercial Narcizo",11,-8.99619,-40.27226,"Av. Nilo Coelho","8738699639","","","narcizocompras@bol.com.br","354082178365046",99,"2026-12"],
+["0dc8b3744feb","G.J Pecas e Servicos",7,-8.99427,-40.27234,"Avenida Nilo Coelho, 769","8738699386","","","gjautomotivolg@hotmail.com","1047481455266567",90,"2026-12"],
+["f2139280c51a","Lagoa Grande",15,-8.98946,-40.27929,"Avenida da uva e do vinho número 1100","8738699025","","","","1336836256351420",94,"2026-12"],
+["08bbd3ef40cd","Caf Central de Abascecimento Farmaceutico",12,-8.99721,-40.2703,"Praça Hermes de Amorim, 189","8738699068","","","","",77,"2026-03"],
+["94b048f27cd9","Lagoa Center Hotel",8,-8.99713,-40.2723,"","8738699501","","","","404690499642838",75,"2026-12"],
+["6713d2a691e7","Somcar Equipadora",7,-8.99415,-40.27205,"Av. Nilo Coelho, 305","87998113243","http://Bit.ly/SomcarEquipadora","","","1519130568406856",79,"2026-12"]
+]);

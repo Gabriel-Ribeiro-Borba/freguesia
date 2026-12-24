@@ -1,0 +1,22 @@
+F.receber(2930154,[
+["fb36006eb2e1","Dra Monessa Dias Odontologia",4,-13.54394,-43.57687,"R. Pernambuco, 539","77991414659","","","dramonessadias@gmail.com","805172229604802",99,"2026-12"],
+["e776a7f67b93","Consultorio Odontologico Dr. Henrique Dourado",4,-13.27997,-43.58417,"Av. Principal Sul, n","77998751515","https://www.instagram.com/doutorhenriquedourado/","doutorhenriquedourado","henrique@henriquedourado.com.br","1533789790238324",96,"2026-12"],
+["ae854fb69523","Pousada Pai e Filhos",8,-13.54525,-43.58215,"Av. São Paulo, 571","77991993948","","","wesleyoc3@gmail.com.com","1222635924456109",93,"2026-12"],
+["b6c55d3a906e","Ótica D Luz",12,-13.54392,-43.57687,"em frente a loteria sorte real - R. Maranhão","77999462294","","","oticadluz@hotmail.com","705484783581344",92,"2026-10"],
+["8ac2f819a4d8","Perfumaria Rocha",9,-13.54389,-43.57629,"R. Acre","77991217439","https://instagram.com/perfumaria.rocha","perfumaria.rocha","luissilvarocha@bol.com.br","2151960938167413",91,"2026-12"],
+["9c98c83d7a57","Sabores & Cia",0,-13.54871,-43.58345,"Av. São Paulo, 167","77991918333","","","saboreseciasr2017@gmail.com","1711819349129267",90,"2026-12"],
+["0b0618d43c5f","Dr. Fabio Parnaiba",4,-13.54237,-43.57573,"Pr. de Eventos, 214-248","77991912118","","","odontoserra@hotmail.com","1762021184029267",90,"2026-12"],
+["9e0d0c5f86fa","Mica Motos",7,-13.54201,-43.57523,"Av norte frente aos correios","77991672956","","","","765433990159770",91,"2026-12"],
+["9cfc726347b9","Top Drinks Hamburgueres",1,-13.54121,-43.57775,"Av. Central Norte, 49","11984710444","","","","238791409978780",89,"2026-12"],
+["59a7547a5a59","Construbahia",10,-13.54261,-43.57785,"Av. Central Sul, 377","77991934483","","","","988097731243331",88,"2026-10"],
+["f8a3cd5c7271","Grife Ramalho",9,-13.54311,-43.57602,"Pr. de Eventos","77991914105","http://wa.me/77999413628","","","111643957335662",86,"2026-12"],
+["1a98f2242c52","Churrascaria e Cantina Help",0,-13.54179,-43.57569,"Pr. de Eventos, 250 - 99616.7398","77991990693","","","","455310421510309",82,"2026-12"],
+["d2db0e0eff57","Supermercado Feliz",11,-13.54462,-43.57629,"R. Acre, 52 - 787","77991922158","https://instagram.com/supermercado_feliz","supermercado_feliz","superfeliz@outlook.com.br","104414781661945",71,"2026-12"],
+["dd806842f2b3","Centro estetico Rebeca Reis",3,-13.54274,-43.5747,"Rua São Paulo","77991489586","","","qpr_quesiaiari@yahoo.com.br","1475631939398653",65,"2026-12"],
+["633f40683ddd","Pizzaria GH",0,-13.54077,-43.57946,"Av. Castro Alves, 2","77991830600","","","","1556981047850533",71,"2026-12"],
+["b66e2daa274e","Panificadora e Lanchonete Dielly",2,-13.53038,-43.64317,"","77999123285","","","diellysousa20@gmail.com","100471603056668",66,"2026-12"],
+["6712ac0334ad","Panificadora Delicías da Serra",2,-13.54219,-43.57751,"Pr. da Matriz","77999703437","","","","119971155251928",62,"2026-12"],
+["188b7c859a49","Papelaria e bazar rocha",18,-13.54029,-43.58113,"Rua Rio Grande do Norte, 05","7736201568","","","","974465242673308",89,"2026-12"],
+["3a200d44c8ea","Rede Erguer Construcosta Materiais de Construção",10,-13.54015,-43.58509,"Av. Sul 408","7736201324","https://api.whatsapp.com/send","","","",85,"2025-08"],
+["ea10340c70b8","Advocacia & Consultoria Dra. Pâmela Gondim",13,-13.54098,-43.57854,"Avenida Central Norte","77998101869","http://www.advocaciairmasgondim.adv.br/","","advocacia_irmasgondim@hotmail.com","109322014055855",72,"2026-12"]
+]);

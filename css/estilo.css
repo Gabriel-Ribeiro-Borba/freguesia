@@ -229,3 +229,10 @@ label.liga:focus-within { outline: 2px solid var(--acento); outline-offset: 3px 
   .precos { grid-template-columns: 1fr 1fr } .precos .alvo { grid-column: 1 / -1 }
   .conferir div { width: 100% } .conferir button { flex: 1 }
 }
+/* Versão online: a página não pode carregar mapa de fora */
+[data-modo=claude] .mapa, [data-modo=claude] .mini { display: none }
+[data-modo=claude] .comercio > a:has(.mini) { grid-template-columns: minmax(0, 1fr) auto }
+@media (max-width: 799px) { [data-modo=claude] .comercio > a:has(.mini) { grid-template-columns: minmax(0, 1fr) } [data-modo=claude] .comercio > a:has(.mini) .lado { grid-column: 1 } }
+:root[data-theme=light] { color-scheme: light } :root[data-theme=dark] { color-scheme: dark }
+label.liga { position: relative }
+input.so-leitor { width: 1px; height: 1px; min-height: 0; padding: 0; border: 0 }

@@ -13,13 +13,35 @@
   const filtroCasa = { regiao: '', ramo: '', zap: false, mostrar: 20 }, filtroBusca = { texto: '', contato: true, semSite: true, redes: false, mostrar: 20 };
   const ETAPAS = { achado: 'Para contatar', contatado: 'Contatado', conversa: 'Em conversa', proposta: 'Proposta enviada', fechado: 'Fechado', perdido: 'Sem interesse' };
 
+  // Na versão online, clientes e ajustes também ficam na conta da pessoa e aparecem em outros aparelhos.
+  const online = F.MODO === 'claude'; let nuvem = null, avisouNuvem = false; const filaNuvem = {};
+  const subir = (chave, valor) => {
+    if (!nuvem) return;
+    const copia = JSON.parse(JSON.stringify(valor));
+    filaNuvem[chave] = (filaNuvem[chave] || Promise.resolve()).then(() => nuvem.db.doc(`${nuvem.base}/${chave}`).set(copia))
+      .catch(() => { if (!avisouNuvem) { avisouNuvem = true; recado('Não consegui salvar na sua conta. Ficou salvo só neste aparelho.'); } });
+  };
+  const ligarNuvem = async () => {
+    try {
+      const [db, user] = await Promise.all([window.claude?.use('db'), window.claude?.use('user')]);
+      const eu = await user?.id(); if (!db || !eu) return;
+      const base = 'data/users/' + eu, snap = await db.collection(base).get(); let mudou = false;
+      for (const d of snap.docs) {
+        const v = d.data(), i = d.id;
+        if (i === 'ajustes') { if ((v.mexido || '') > (ajustes.mexido || '')) { ajustes = { ...ajustes, ...v }; mudou = true; } }
+        else if (v?.comercio?.id === i && F.RAMOS[v.comercio.ramo] && (v.mexido || '') > (fichas[i]?.mexido || '')) { fichas[i] = JSON.parse(JSON.stringify(v)); mudou = true; }
+      }
+      nuvem = { db, base };
+      if (mudou) { gravar('fichas', fichas); gravar('ajustes', ajustes); if (!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) refazer(); }
+    } catch { /* segue com o que está neste aparelho */ }
+  };
   const avulsos = [], abertas = new Set();
   const bruto = id => fichas[id]?.comercio || busca?.lista?.find(c => c.id === id) || extras.find(c => c.id === id) || avulsos.find(c => c.id === id) || F.INICIAIS.find(c => c.id === id);
   F.achar = id => { const c = bruto(id); return c && F.comAnotacoes(c, fichas[id]); };
   const ficha = (id, muda) => {
     const c = bruto(id); if (!c) return;
     fichas[id] = { etapa: '', nota: '', valor: '', retorno: '', contato: {}, ...fichas[id], comercio: c, ...muda, mexido: new Date().toISOString() };
-    gravar('fichas', fichas);
+    gravar('fichas', fichas); subir(id, fichas[id]);
   };
   let relogio; const recado = t => { const r = $('#recado'); r.textContent = t; r.hidden = false; clearTimeout(relogio); relogio = setTimeout(() => { r.hidden = true; }, 4500); };
   const lugar = c => [c.bairro, c.cidade, c.uf || c.paisNome].filter(Boolean).join(', ');
@@ -38,7 +60,7 @@
   };
   const linha = c => {
     const d = F.demandas(c)[0], p = F.preco(c, d.id, ajustes.experiencia), pr = F.prioridade(c), e = fichas[c.id]?.etapa;
-    return `<li class="comercio"><a href="#/comercio/${esc(c.id)}">${imagem(c)}
+    return `<li class="comercio"><a href="#comercio-${esc(c.id)}">${imagem(c)}
       <div class="meio"><h3>${esc(c.nome)}</h3><p class="apoio">${esc(F.RAMOS[c.ramo].nome)} · ${esc(lugar(c))}</p>
         <p class="oferta">Ofereça: <b>${esc(F.OFERTAS[d.id].nome)}</b></p>
         <p class="apoio">${esc(etiquetaContato(c))} · ${esc(etiquetaSite(c))}</p></div>
@@ -101,8 +123,8 @@
 
   /* ---------- Pesquisar ---------- */
   let controle = null, estado = { tipo: '' }, escolhas = [], selecionada = null;
-  const formBusca = v => `<form class="busca" id="busca" autocomplete="off"><div class="onde-busca"><label for="onde">Cidade, bairro ou região</label>
-      <input id="onde" type="search" value="${esc(v)}" placeholder="Ex.: Londrina ou Savassi, Belo Horizonte" role="combobox" aria-expanded="false" aria-controls="sugestoes" aria-autocomplete="list"><ul id="sugestoes" role="listbox" hidden></ul></div>
+  const formBusca = v => `<form class="busca" id="busca" autocomplete="off"><div class="onde-busca"><label for="onde">${online ? 'Cidade do Brasil' : 'Cidade, bairro ou região'}</label>
+      <input id="onde" type="search" value="${esc(v)}" placeholder="${online ? 'Ex.: Londrina' : 'Ex.: Londrina ou Savassi, Belo Horizonte'}" role="combobox" aria-expanded="false" aria-controls="sugestoes" aria-autocomplete="list"><ul id="sugestoes" role="listbox" hidden></ul></div>
       <div><label for="ramo">Ramo</label><select id="ramo">${opcoesRamo(busca?.ramo)}</select></div>
       <div><label for="raio">Alcance</label><select id="raio">${[[0, 'Só esse lugar'], [10, 'Até 10 km'], [30, 'Até 30 km'], [60, 'Até 60 km']].map(([k, t]) => `<option value="${k}"${k === (busca?.raio || 0) ? ' selected' : ''}>${t}</option>`).join('')}</select></div>
       <button class="bt cheio">Buscar comércios</button></form>`;
@@ -121,9 +143,9 @@
         <div class="filtros"><label class="so-leitor" for="filtra">Filtrar por nome</label><input id="filtra" type="search" placeholder="Filtrar por nome ou rua" value="${esc(f.texto)}">${marcar('contato', 'Com contato', f.contato)}${marcar('semSite', 'Esconder quem já tem site', f.semSite)}${marcar('redes', 'Mostrar redes e franquias', f.redes)}</div>
         ${cs.length ? '<div class="mapa" id="mapa" role="region" aria-label="Mapa dos resultados"></div>' : ''}
         ${lista(cs, f.mostrar, todos.length ? '<p>Nada com esses filtros. Desmarque "Com contato" para ver comércios em que você mesmo procura o telefone.</p>' : '<p>Não há comércios na base para esta busca. Aumente a distância ou escolha todos os ramos.</p>')}`;
-      queueMicrotask(() => { if (cs.length) F.abrirMapa($('#mapa'), cs, { aoClicar: id => { location.hash = '#/comercio/' + id; } }); });
-    } else corpo = '<div class="vazio"><p>Digite uma cidade do Brasil. Para bairros e outros países, escreva também a cidade: "Boa Viagem, Recife" ou "Porto, Portugal".</p></div>';
-    tela.innerHTML = `<h1>Pesquisar comércios</h1>${formBusca(estado.onde || l?.rotulo || '')}<p class="acoes curta"><button class="liga" data-acao="perto">Usar minha localização</button></p><section id="resultado">${corpo}</section>`;
+      queueMicrotask(() => { if (cs.length) F.abrirMapa($('#mapa'), cs, { aoClicar: id => { location.hash = '#comercio-' + id; } }); });
+    } else corpo = online ? '<div class="vazio"><p>Digite uma cidade do Brasil e escolha na lista.</p></div>' : '<div class="vazio"><p>Digite uma cidade do Brasil. Para bairros e outros países, escreva também a cidade: "Boa Viagem, Recife" ou "Porto, Portugal".</p></div>';
+    tela.innerHTML = `<h1>Pesquisar comércios</h1>${formBusca(estado.onde || l?.rotulo || '')}${online ? '' : '<p class="acoes curta"><button class="liga" data-acao="perto">Usar minha localização</button></p>'}<section id="resultado">${corpo}</section>`;
     ligarBusca(); preparar();
   };
   const ligarBusca = () => {
@@ -146,7 +168,7 @@
     ul.addEventListener('mousedown', e => { const li = e.target.closest('li'); if (li) { e.preventDefault(); pegar(achadas[li.dataset.n]); } });
     $('#busca').addEventListener('submit', e => { e.preventDefault(); enviar(i.value.trim(), $('#ramo').value, +$('#raio').value, selecionada); });
   };
-  const irPesquisar = () => { if (rota()[0] !== 'pesquisar') location.hash = '#/pesquisar'; else pesquisar(); };
+  const irPesquisar = () => { if (rota()[0] !== 'pesquisar') location.hash = '#pesquisar'; else pesquisar(); };
   let pedido = {};
   const enviar = async (texto, ramo, raio, onde) => {
     if (!texto && !onde) { $('#onde')?.focus(); return recado('Escreva uma cidade para buscar.'); }
@@ -161,6 +183,7 @@
     estado = { tipo: 'carregando', onde: onde?.rotulo || texto }; irPesquisar();
     try {
       if (!onde) {
+        if (online) { estado = { tipo: 'erro', onde: texto, texto: `Não encontrei a cidade "${texto}". Confira a grafia e escolha um nome da lista. Aqui a busca é por cidade do Brasil.` }; return irPesquisar(); }
         const ls = await F.acharLugares(texto, meu.signal);
         if (meu !== controle) return;
         if (!ls.length) { estado = { tipo: 'erro', onde: texto, texto: `Não encontrei "${texto}". Confira a grafia ou escreva também a cidade e o estado.` }; return irPesquisar(); }
@@ -198,7 +221,7 @@
       (cid ? F.carregarCidade(cid) : Promise.resolve([])).then(cs => { avulsos.push(...cs.filter(x => x.id === id)); }).catch(() => {}).finally(() => { if (rota()[1] === id) desenhar(); });
       return;
     }
-    if (!c) { tela.innerHTML = '<h1>Comércio não encontrado</h1><p class="lide">Ele veio de uma busca que não está mais guardada neste navegador. Pesquise a cidade de novo.</p><p class="acoes"><a class="bt cheio" href="#/pesquisar">Pesquisar</a></p>'; return; }
+    if (!c) { tela.innerHTML = '<h1>Comércio não encontrado</h1><p class="lide">Ele veio de uma busca que não está mais guardada neste navegador. Pesquise a cidade de novo.</p><p class="acoes"><a class="bt cheio" href="#pesquisar">Pesquisar</a></p>'; return; }
     const ds = F.demandas(c); if (!ds.some(d => d.id === ofertaAtual)) ofertaAtual = ds[0].id;
     const d = ds.find(x => x.id === ofertaAtual), o = F.OFERTAS[d.id], p = F.preco(c, d.id, ajustes.experiencia), n = F.negociacao(c, d.id, ajustes.experiencia), pr = F.prioridade(c), k = c.contato, fi = fichas[id] || {}, q = F.procurar(c);
     const msg = F.mensagem(c, d.id, ajustes.nome), w = k.fones.find(f => f.wa && f.tipo !== 'internacional') || k.fones.find(f => f.wa);
@@ -233,13 +256,21 @@
         <h3>O que se sabe</h3><ul class="sinais">${F.sinais(c).map(s => `<li><b>${s.tipo === 'fato' ? 'Fato' : 'Hipótese'}</b><span>${esc(s.texto)}</span></li>`).join('')}</ul>
         <div class="conferir"><p>Procurou no Google? Este comércio tem site próprio?</p><div>${[['nao', 'Não tem'], ['sim', 'Tem'], ['', 'Ainda não conferi']].map(([v, t]) => `<button data-confere="${v}" aria-pressed="${(fi.site || '') === v}">${t}</button>`).join('')}</div></div></section>
       <section><h2>Quanto cobrar</h2><dl class="precos"><div class="alvo"><dt>Valor sugerido</dt><dd>${F.dinheiro(p.alvo)}</dd></div><div><dt>Comece pedindo</dt><dd>${F.dinheiro(p.abrir)}</dd></div><div><dt>Não desça de</dt><dd>${F.dinheiro(p.minimo)}</dd></div><div><dt>Manutenção</dt><dd>${F.dinheiro(p.mensal)} por mês</dd></div></dl>
-        <p class="apoio">Estimativa, não tabela. ${p.base === 'pesquisa' ? 'Guias de preço de 2026 mostram' : 'Faixa calculada por horas de trabalho, sem guia de preço publicado:'} ${F.dinheiro(p.faixa[0])} a ${F.dinheiro(p.faixa[1])} para este serviço.${p.fatores.length ? ` Neste caso, ${esc(p.fatores.join('; '))}.` : ''}${p.exterior ? ' O valor usa o mercado brasileiro; pesquise o preço do país antes de propor.' : ''} <a href="#/ajustes">Mudar minha experiência</a></p></section>
+        <p class="apoio">Estimativa, não tabela. ${p.base === 'pesquisa' ? 'Guias de preço de 2026 mostram' : 'Faixa calculada por horas de trabalho, sem guia de preço publicado:'} ${F.dinheiro(p.faixa[0])} a ${F.dinheiro(p.faixa[1])} para este serviço.${p.fatores.length ? ` Neste caso, ${esc(p.fatores.join('; '))}.` : ''}${p.exterior ? ' O valor usa o mercado brasileiro; pesquise o preço do país antes de propor.' : ''} <a href="#ajustes">Mudar minha experiência</a></p></section>
       <section><h2>Como negociar</h2><p><b>Melhor horário:</b> ${esc(n.horario)}. <b>Quem decide:</b> ${esc(n.decide)}.</p><ol class="passos">${n.passos.map(([a, b]) => `<li><h3>${esc(a)}</h3><p>${esc(b)}</p></li>`).join('')}</ol></section>
       <section><h2>Mensagem pronta</h2>${c.pais !== 'BR' ? '<p class="apoio">A mensagem está em português. Traduza se o comércio não falar a língua.</p>' : ''}<label class="so-leitor" for="msg">Mensagem</label><textarea id="msg" rows="9">${esc(msg)}</textarea>
-        <p class="acoes">${w ? '<button class="bt cheio" data-acao="zap">Abrir no WhatsApp</button>' : k.email ? '<button class="bt cheio" data-acao="mail">Abrir no e-mail</button>' : ''}<button class="bt${w || k.email ? '' : ' cheio'}" data-acao="copiar">Copiar mensagem</button>${k.instagram ? fora('https://www.instagram.com/' + k.instagram + '/', 'Abrir Instagram', 'liga') : ''}</p>
-        <p class="apoio">Fale com um comércio por vez e pare se pedirem. ${ajustes.nome ? '' : '<a href="#/ajustes">Coloque seu nome</a> para ele entrar na mensagem.'}</p></section>
+        <p class="acoes">${w ? '<a class="bt cheio" id="enviar" data-canal="zap" target="_blank" rel="noopener">Abrir no WhatsApp</a>' : k.email ? '<a class="bt cheio" id="enviar" data-canal="mail">Abrir no e-mail</a>' : ''}<button class="bt${w || k.email ? '' : ' cheio'}" data-acao="copiar">Copiar mensagem</button>${k.instagram ? fora('https://www.instagram.com/' + k.instagram + '/', 'Abrir Instagram', 'liga') : ''}</p>
+        <p class="apoio">Fale com um comércio por vez e pare se pedirem. ${ajustes.nome ? '' : '<a href="#ajustes">Coloque seu nome</a> para ele entrar na mensagem.'}</p></section>
     </div></div>`;
     F.abrirMapa($('#mapa'), [c]); preparar();
+    const env = $('#enviar'), montaLink = () => { const t = encodeURIComponent($('#msg').value); env.href = env.dataset.canal === 'zap' ? `https://wa.me/${w.wa}?text=${t}` : `mailto:${k.email}?subject=${encodeURIComponent(c.nome)}&body=${t}`; };
+    if (env) {
+      montaLink(); $('#msg').addEventListener('input', montaLink);
+      env.addEventListener('click', () => {
+        if (!fichas[id]?.etapa) { ficha(id, { etapa: 'achado' }); $('#etapa').value = 'achado'; }
+        recado('Salvo em Clientes. Se você enviou a mensagem, mude a etapa para "Contatado".');
+      });
+    }
     $('#anotar').addEventListener('submit', e => {
       e.preventDefault(); const v = Object.fromEntries([...new FormData(e.target)].map(([a, b]) => [a, b.trim()]));
       if (v.fone && !F.telefones(v.fone, c.pais, F.acharCidade(c.cidade, c.uf)?.ddd).length) return recado('Este telefone parece incompleto. Confira o DDD e os números.');
@@ -255,19 +286,24 @@
     const todos = Object.keys(fichas).filter(i => fichas[i].etapa).map(i => ({ c: F.achar(i), f: fichas[i] })).filter(x => x.c);
     const conta = e => todos.filter(x => x.f.etapa === e).length, hoje = new Date().toLocaleDateString('sv');
     const vis = todos.filter(x => !etapaVista || x.f.etapa === etapaVista).sort((a, b) => (a.f.retorno || '9') < (b.f.retorno || '9') ? -1 : 1);
-    tela.innerHTML = `<h1>Seus clientes</h1><p class="lide">Os comércios que você salvou, na ordem de quem precisa de retorno. Ficam só neste navegador.</p>
+    tela.innerHTML = `<h1>Seus clientes</h1><p class="lide">Os comércios que você salvou, na ordem de quem precisa de retorno. ${online ? 'Ficam na sua conta.' : 'Ficam só neste navegador.'}</p>
       ${todos.length ? `<section><div class="filtro" role="group" aria-label="Etapa"><button data-etapa="" aria-pressed="${!etapaVista}">Todos ${todos.length}</button>${Object.entries(ETAPAS).map(([e, t]) => `<button data-etapa="${e}" aria-pressed="${etapaVista === e}">${t} ${conta(e)}</button>`).join('')}</div>
-      <div class="rola"><table><thead><tr><th>Comércio</th><th>Etapa</th><th>Voltar a falar</th><th>Contato</th></tr></thead><tbody>${vis.map(({ c, f }) => `<tr><td><a href="#/comercio/${esc(c.id)}">${esc(c.nome)}</a><br><span class="apoio">${esc(lugar(c))}</span></td><td>${ETAPAS[f.etapa]}</td><td>${f.retorno ? `${dataBr(f.retorno)}${f.retorno <= hoje && !['fechado', 'perdido'].includes(f.etapa) ? '<br><b class="agora">falar agora</b>' : ''}` : '<span class="apoio">sem data</span>'}</td><td>${esc(c.contato.fones[0]?.texto || (c.contato.instagram ? '@' + c.contato.instagram : c.contato.email) || 'não cadastrado')}</td></tr>`).join('')}</tbody></table></div>
+      <div class="rola"><table><thead><tr><th>Comércio</th><th>Etapa</th><th>Voltar a falar</th><th>Contato</th></tr></thead><tbody>${vis.map(({ c, f }) => `<tr><td><a href="#comercio-${esc(c.id)}">${esc(c.nome)}</a><br><span class="apoio">${esc(lugar(c))}</span></td><td>${ETAPAS[f.etapa]}</td><td>${f.retorno ? `${dataBr(f.retorno)}${f.retorno <= hoje && !['fechado', 'perdido'].includes(f.etapa) ? '<br><b class="agora">falar agora</b>' : ''}` : '<span class="apoio">sem data</span>'}</td><td>${esc(c.contato.fones[0]?.texto || (c.contato.instagram ? '@' + c.contato.instagram : c.contato.email) || 'não cadastrado')}</td></tr>`).join('')}</tbody></table></div>
       <p class="acoes"><button class="bt" data-acao="csv">Baixar planilha</button><button class="liga" data-acao="copia">Baixar cópia de segurança</button><label class="liga">Restaurar cópia<input type="file" id="restaurar" accept=".json" class="so-leitor"></label></p></section>`
-      : '<div class="vazio"><p>Ninguém por aqui ainda. Abra um comércio e escolha uma etapa em "Acompanhar".</p><p class="acoes"><a class="bt cheio" href="#/">Ver oportunidades</a><label class="liga">Restaurar cópia<input type="file" id="restaurar" accept=".json" class="so-leitor"></label></p></div>'}`;
+      : '<div class="vazio"><p>Ninguém por aqui ainda. Abra um comércio e escolha uma etapa em "Acompanhar".</p><p class="acoes"><a class="bt cheio" href="#inicio">Ver oportunidades</a><label class="liga">Restaurar cópia<input type="file" id="restaurar" accept=".json" class="so-leitor"></label></p></div>'}`;
     $('#restaurar').addEventListener('change', async e => {
       try {
         const j = JSON.parse(await e.target.files[0].text()), ent = Object.entries(j.fichas || {}).filter(([i, f]) => /^((node|way|relation)-\d+|b-\d{7}-[0-9a-f]{12})$/.test(i) && f?.comercio?.id === i && F.RAMOS[f.comercio.ramo] && f.comercio.contato?.fones && (!f.etapa || ETAPAS[f.etapa]));
-        if (!ent.length) throw 0; fichas = { ...fichas, ...Object.fromEntries(ent) }; gravar('fichas', fichas); clientes(); recado(`${ent.length} comércios restaurados.`);
+        if (!ent.length) throw 0; fichas = { ...fichas, ...Object.fromEntries(ent) }; gravar('fichas', fichas); ent.forEach(([i, f]) => subir(i, f)); clientes(); recado(`${ent.length} comércios restaurados.`);
       } catch { recado('Este arquivo não é uma cópia do Freguesia.'); }
     });
   };
-  const baixar = (nome, texto, tipo) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([texto], { type: tipo })); a.download = nome; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+  const baixar = async (nome, texto, tipo) => {
+    if (online) {
+      try { const d = await window.claude?.use('downloads'); if (!d) throw 0; await d.save({ filename: nome, data: new Blob([texto], { type: tipo }) }); } catch { recado('O arquivo não foi baixado. Tente de novo.'); }
+      return;
+    }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([texto], { type: tipo })); a.download = nome; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   const csv = () => {
     // Aspas simples na frente evitam que a planilha execute um texto como fórmula.
     const cel = v => { let t = String(v ?? ''); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return '"' + t.replace(/"/g, '""') + '"'; };
@@ -280,19 +316,19 @@
     tela.innerHTML = `<div class="estreita"><h1>Ajustes</h1>
     <section><form id="ajustes" class="empilha"><div class="campo"><label for="nome">Seu nome</label><input id="nome" name="nome" value="${esc(ajustes.nome)}" autocomplete="given-name"><small>Aparece na mensagem pronta.</small></div>
       <fieldset><legend>Sua experiência</legend>${Object.entries(F.EXPERIENCIA).map(([i, x]) => `<label class="marcar"><input type="radio" name="experiencia" value="${i}"${ajustes.experiencia === i ? ' checked' : ''}>${x.nome}</label>`).join('')}<small>Muda os preços sugeridos em todos os comércios.</small></fieldset></form></section>
-    <section class="texto"><h2>De onde vêm os comércios</h2><p>No Brasil, da Overture Maps, uma base aberta que reúne cadastros de empresas como Meta, Foursquare e Microsoft. Esta cópia é de ${dataBr(F.VERSAO_BASE)} e tem ${F.TOTAL_BASE.toLocaleString('pt-BR')} comércios em ${F.CIDADES_COM_BASE.toLocaleString('pt-BR')} cidades, com até 45 por ramo em cada uma, começando por quem tem celular e não tem site cadastrado. Fora do Brasil, a busca usa o OpenStreetMap na hora. O que falta aparece como não cadastrado.</p>
-      <p>A base brasileira não traz fotos. Nesse caso a lista mostra o mapa da rua, e a ficha tem botões para ver as fotos no Google Maps e no Facebook.</p>
+    <section class="texto"><h2>De onde vêm os comércios</h2><p>No Brasil, da Overture Maps, uma base aberta que reúne cadastros de empresas como Meta, Foursquare e Microsoft. Esta cópia é de ${dataBr(F.VERSAO_BASE)} e tem ${F.TOTAL_BASE.toLocaleString('pt-BR')} comércios em ${F.CIDADES_COM_BASE.toLocaleString('pt-BR')} cidades, com até 45 por ramo em cada uma, começando por quem tem celular e não tem site cadastrado. ${online ? 'Bairros, mapa e outros países funcionam só na versão do computador.' : 'Fora do Brasil, a busca usa o OpenStreetMap na hora.'} O que falta aparece como não cadastrado.</p>
+      <p>A base brasileira não traz fotos. Nesse caso ${online ? '' : 'a lista mostra o mapa da rua, e '}a ficha tem botões para ver as fotos no Google Maps e no Facebook.</p>
       <p>Não ter site no cadastro não prova que o comércio não tem site. Por isso cada ficha separa fato de hipótese e tem um botão para você registrar o que conferiu.</p>
       <h2>De onde vêm os preços</h2><p>As faixas partem destes guias de 2026 e mudam com o ramo, o tamanho e a renda da cidade e a sua experiência. Os outros serviços usam uma estimativa por horas de trabalho.</p>
       <ul class="fontes">${F.FONTES_PRECO.map(([t, u, q]) => `<li>${fora(u, esc(t))}: ${esc(q)}.</li>`).join('')}</ul>
-      <h2>Seus dados</h2><p>Clientes e anotações ficam só neste navegador. Limpar os dados do navegador apaga tudo, então baixe uma cópia de segurança em <a href="#/clientes">Clientes</a> de vez em quando.</p>
+      <h2>Seus dados</h2><p>${online ? 'Clientes e anotações ficam guardados na sua conta e aparecem em qualquer aparelho em que você abrir este endereço. Mesmo assim, baixe' : 'Clientes e anotações ficam só neste navegador. Limpar os dados do navegador apaga tudo, então baixe'} uma cópia de segurança em <a href="#clientes">Clientes</a> de vez em quando.</p>
       <h2>Ao falar com os comércios</h2><p>Use os contatos para conversar com um negócio por vez. Mensagem em massa pode bloquear seu WhatsApp, e quem pedir para não receber mais deve sair da sua lista.</p></section></div>`;
-    $('#ajustes').addEventListener('change', e => { ajustes[e.target.name] = e.target.value.trim(); if (gravar('ajustes', ajustes)) recado('Salvo.'); });
+    $('#ajustes').addEventListener('change', e => { ajustes[e.target.name] = e.target.value.trim(); ajustes.mexido = new Date().toISOString(); subir('ajustes', ajustes); if (gravar('ajustes', ajustes)) recado('Salvo.'); });
     $('#ajustes').addEventListener('submit', e => e.preventDefault());
   };
 
   /* ---------- Navegação ---------- */
-  const rota = () => location.hash.replace(/^#\/?/, '').split('/');
+  const rota = () => { const h = location.hash.replace(/^#\/?/, '').replace('/', '-'); return h.startsWith('comercio-') ? ['comercio', h.slice(9)] : [h === 'inicio' ? '' : h]; };
   const alturas = {}; let anterior = null, voltando = false;
   const desenhar = () => {
     F.fecharMapa(); const [r, id] = rota();
@@ -333,17 +369,11 @@
       case 'trazer': trazer(); break;
       case 'perto': perto(); break;
       case 'cancelar': controle?.abort(); estado = { tipo: '' }; pesquisar(); break;
-      case 'voltar': if (history.length > 1) history.back(); else location.hash = '#/'; break;
+      case 'voltar': if (history.length > 1) history.back(); else location.hash = '#inicio'; break;
       case 'csv': csv(); break;
       case 'copia': baixar('freguesia-copia.json', JSON.stringify({ fichas }, null, 1), 'application/json'); break;
       case 'copiar': try { await navigator.clipboard.writeText($('#msg').value); recado('Mensagem copiada.'); } catch { $('#msg').select(); recado('Texto selecionado. Use Ctrl+C para copiar.'); } break;
-      case 'zap': case 'mail': {
-        const c = F.achar(id), k = c.contato, t = encodeURIComponent($('#msg').value), w = k.fones.find(f => f.wa && f.tipo !== 'internacional') || k.fones.find(f => f.wa);
-        if (d.acao === 'zap') open(`https://wa.me/${w.wa}?text=${t}`, '_blank', 'noopener'); else location.href = `mailto:${k.email}?subject=${encodeURIComponent(c.nome)}&body=${t}`;
-        if (!fichas[id]?.etapa) { ficha(id, { etapa: 'achado' }); $('#etapa').value = 'achado'; }
-        recado('Salvo em Clientes. Se você enviou a mensagem, mude a etapa para "Contatado".');
-      }
     }
   });
-  desenhar(); anterior = location.hash;
+  desenhar(); anterior = location.hash; if (online) ligarNuvem();
 })();

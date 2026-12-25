@@ -11,7 +11,7 @@ No GitHub, clique em **Code** e depois em **Download ZIP**. Descompacte tudo e d
 ## O que tem
 
 - **Hoje:** 20 comércios novos para falar, com o motivo e a mensagem pronta, e os retornos que vencem no dia.
-- **Prévia:** uma página de exemplo com o nome e o contato do comércio, para mandar por link. Avisa que não é o site oficial.
+- **Prévia:** cada um dos 11 serviços tem uma demonstração que funciona, com o nome do comércio e exemplos do ramo, para mandar por link. Produtos, nomes e números são inventados, e a página avisa que é prévia e não o canal oficial.
 - **Proposta:** serviço, preço, prazo e pagamento editáveis, em PDF.
 - **Pesquisar:** sugestões de todos os estados e busca em qualquer município do Brasil, com opção de incluir até 60 km em volta. Também aceita bairros e cidades de outros países.
 - **Ficha do comércio:** contato, mapa, três ofertas possíveis, preço, passos da conversa e mensagem para o WhatsApp.
@@ -40,4 +40,5 @@ npm test
 - Comércios do Brasil (`dados/` e `js/dados-iniciais.js`): Overture Maps Foundation, [overturemaps.org](https://overturemaps.org), tema Places. Registros de Meta, Microsoft, PinMeTo, Uberall, DAC e OpenTravel sob CDLA Permissive 2.0; da Foursquare sob Apache 2.0 (Copyright 2024 Foursquare Labs, Inc.); da AllThePlaces sob CC0. Os dados foram filtrados e resumidos. Detalhes em [docs.overturemaps.org/attribution](https://docs.overturemaps.org/attribution/).
 - Comércios de outros países e mapa: © colaboradores do OpenStreetMap, ODbL. Mapa servido por OpenFreeMap. Busca de lugares por Photon.
 - Municípios: IBGE, pelo pacote `municipios-br` (MIT).
+- Ilustrações das prévias: Fluent Emoji, da Microsoft (MIT). QR Code: qrcode-generator (MIT).
 - MapLibre GL JS (BSD), jsPDF (MIT), Figtree e Bricolage Grotesque (OFL): licenças em `vendor/` e `fontes/`.

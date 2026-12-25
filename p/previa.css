@@ -1,4 +1,4 @@
-/* Prévia de site. A referência é o letreiro pintado do comércio: nome enorme sobre uma cor só. */
+/* Prévias. A referência é o letreiro pintado do comércio: nome enorme sobre uma cor só. */
 @font-face { font-family: "Figtree"; src: url(../fontes/figtree-latin-wght-normal.woff2) format("woff2"); font-weight: 300 900; font-display: swap }
 @font-face { font-family: "Bricolage"; src: url(../fontes/bricolage-grotesque-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap }
 :root { --cor: #23262d; --claro: color-mix(in srgb, var(--cor) 9%, #fff); --linha: color-mix(in srgb, var(--cor) 22%, #fff); --tinta: #1b1c1f; --apoio: #55585f; --margem: clamp(18px, 5vw, 64px); --t: "Bricolage", "Segoe UI", sans-serif }
@@ -16,6 +16,12 @@ button, input, textarea { font: inherit; color: inherit }
 .espera { padding: 18vh var(--margem); max-width: 40rem } .espera p { margin-top: 12px }
 
 .letreiro { background: var(--cor); color: #fff; padding: clamp(40px, 8vw, 104px) var(--margem) clamp(28px, 4vw, 48px) }
+.letreiro { position: relative; overflow: hidden }
+.letreiro > :not(.letreiro-d) { position: relative }
+.letreiro-d .fig { background: none; overflow: visible }
+.letreiro .letreiro-d img { position: absolute; right: max(5vw, 24px); top: clamp(40px, 6vw, 84px); width: clamp(120px, 25vw, 330px); max-width: none }
+@media (max-width: 759px) { .letreiro .letreiro-d img { position: static; width: 128px; margin: -14px 0 14px -6px } .letreiro-d .fig { place-items: start } }
+@media (min-width: 760px) { .letreiro h1, .letreiro .sub { max-width: 62% !important } }
 .letreiro h1 { font-size: clamp(2.75rem, 1.2rem + 7.4vw, 7.5rem); line-height: .96; letter-spacing: -.035em; font-weight: 780; max-width: 13ch }
 .letreiro h1.longo { font-size: clamp(2.25rem, 1.2rem + 4.8vw, 5.25rem); max-width: 18ch; line-height: 1 }
 .letreiro .sub { margin-top: 18px; font-size: clamp(1.125rem, 1rem + .6vw, 1.5rem) }
@@ -48,12 +54,107 @@ button, input, textarea { font: inherit; color: inherit }
 .fone h3 { font: 600 1rem/1.4 "Figtree", sans-serif }
 .balao { margin: 14px 0 0 auto; width: fit-content; max-width: 92%; padding: 10px 14px; background: #d9fdd3; border-radius: 10px 2px 10px 10px; white-space: pre-line; color: #14261a }
 .fone small { display: block; margin-top: 14px; color: #55503f; font-size: .9063rem }
-.fotos { display: grid; gap: 12px; margin-top: 24px; grid-template-columns: 1fr 1fr }
-.fotos li { display: flex; align-items: end; aspect-ratio: 4 / 3; padding: 14px; background: var(--claro); border: 1.5px dashed color-mix(in srgb, var(--cor) 45%, #fff); border-radius: 4px; color: var(--cor); font-weight: 600; line-height: 1.25 }
-.fotos li:first-child { grid-column: 1 / -1; aspect-ratio: 2 / 1 }
-@media (min-width: 860px) { .fotos { grid-template-columns: 2fr 1fr 1fr } .fotos li, .fotos li:first-child { grid-column: auto; aspect-ratio: auto; height: 300px } }
+.fig { display: grid; place-items: center; background: var(--claro); border-radius: 6px; overflow: hidden }
+.fig img { display: block; width: 72%; height: auto; max-width: 200px }
+.fig.p { width: 48px; height: 48px; flex: none } .fig.p img { width: 38px }
+.fotos { display: grid; gap: 28px 16px; margin-top: 24px }
+.fotos .fig { height: 230px } .fotos .fig img { width: auto; height: 76% } .fotos b { display: block; margin-top: 12px; font: 700 1.25rem/1.2 var(--t) } .fotos span:not(.fig) { color: var(--apoio) }
+@media (min-width: 760px) { .fotos { grid-template-columns: 1.6fr 1fr 1fr } .fotos .fig { height: 320px } }
 .mapa { height: clamp(260px, 38vw, 420px); margin-top: 22px; background: var(--claro); border-radius: 4px; overflow: hidden }
 .fim { margin-top: clamp(48px, 8vw, 104px); padding: clamp(36px, 6vw, 72px) var(--margem) 72px; background: var(--claro) }
 .fim ul { margin: 18px 0 0; max-width: 44rem } .fim li { padding: 10px 0; border-top: 1px solid var(--linha) }
 .fim .bt { margin-top: 26px } .fim small { display: block; margin-top: 26px; color: var(--apoio); font-size: .9063rem; max-width: 46rem }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+/* ---------- Demonstrações ---------- */
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.palco { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 clamp(32px, 6vw, 96px); background: var(--cor); color: #fff }
+.fala { padding: 30px var(--margem) 24px }
+.fala h1 { font-size: clamp(2.25rem, 1.2rem + 4.6vw, 4.75rem); line-height: 1; letter-spacing: -.032em; font-weight: 780; margin-top: 6px } .fala h1.longo { font-size: clamp(1.875rem, 1.2rem + 3vw, 3.375rem); line-height: 1.04 }
+.servico { font-weight: 600 } .fala .sub { margin-top: 14px; font-size: clamp(1.125rem, 1rem + .5vw, 1.375rem); line-height: 1.4; max-width: 34em; text-wrap: pretty }
+.dica { margin-top: 14px; padding-left: 12px; border-left: 3px solid #ffe9a8; font-weight: 600 }
+.aparelho { background: #fff; color: var(--tinta); scroll-margin-top: 48px }
+.tela { position: relative; display: flex; flex-direction: column; min-height: 560px }
+.efeito { padding: 32px var(--margem) 40px } .efeito h2 { font-size: 1.375rem; margin-bottom: 14px; line-height: 1.2 } .efeito h3 { margin: 18px 0 10px; font-size: 1.0625rem }
+@media (min-width: 960px) {
+  .palco:not(.larga) { grid-template: auto 1fr / minmax(0, 1fr) 390px; max-width: none; padding: clamp(36px, 4vw, 64px) max(var(--margem), calc((100vw - 1180px) / 2)) }
+  .palco:not(.larga) .fala { padding: 0 } .palco:not(.larga) .efeito { padding: 36px 0 0; max-width: 520px }
+  .palco:not(.larga) .aparelho { grid-column: 2; grid-row: 1 / 3; align-self: start; padding: 10px; background: #15161a; border-radius: 44px }
+  .palco:not(.larga) .tela { height: 730px; overflow: hidden auto; background: #fff; border-radius: 34px; scrollbar-width: none }
+  .larga { padding: clamp(32px, 3.4vw, 52px) max(var(--margem), calc((100vw - 1180px) / 2)) }
+  .larga .fala { padding: 0 0 28px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 0 64px; align-items: end } .larga .servico { grid-column: 1 / -1 } .larga .sub { margin: 0 } .larga .fala h1 { grid-row: 2 / 4 } .larga .dica { justify-self: start }
+  .larga .aparelho { border-radius: 10px; overflow: hidden } .larga .tela { min-height: 0 } .larga .efeito { padding: 32px 0 6px; max-width: 620px }
+}
+.tela h3 { font-size: 1.0625rem; margin: 20px 0 10px } .tela p { color: var(--apoio) }
+.cab { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; padding: 12px 18px; background: #fff; border-bottom: 1px solid var(--linha) }
+.cab b { display: block; font: 700 1.125rem/1.2 var(--t) } .cab > .chips { flex: none } .cab span { font-size: .875rem; color: var(--apoio) }
+@media (max-width: 959px) { .cab { position: static } }
+.miolo { padding: 4px 18px 24px; flex: 1 }
+.tela .bt, .efeito .bt { min-height: 46px; padding: 8px 18px; border-radius: 6px } .efeito .bt { background: #fff; border-color: #fff; color: var(--cor) }
+.bt.vazado { background: none; color: var(--cor) } .tela .bt.mini { min-height: 44px; padding: 6px 14px; font-size: .9375rem }
+.bt.larga { width: 100%; font-size: 1.0625rem; min-height: 52px !important } .bt.dois { justify-content: space-between }
+.barra { position: sticky; bottom: 0; z-index: 3; margin-top: auto; padding: 12px 18px calc(14px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--linha) }
+.volta, .liga { min-height: 44px; padding: 0; border: 0; background: none; color: var(--cor); font-weight: 600; cursor: pointer } .liga { text-decoration: underline; text-underline-offset: .2em }
+.chips { display: flex; flex-wrap: wrap; gap: 8px } .abas { padding: 12px 18px } .abas .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -18px; padding: 2px 18px }
+.chip { flex: none; min-height: 44px; padding: 6px 15px; border: 1px solid var(--linha); border-radius: 6px; background: #fff; cursor: pointer; font-size: 1rem }
+.chip[aria-pressed=true] { background: var(--cor); border-color: var(--cor); color: #fff; font-weight: 600 } .chip:disabled { color: #8a8d94; background: #f3f3f4; text-decoration: line-through; cursor: not-allowed }
+.tela .conta { background: #fff; border: 1px solid var(--linha); border-radius: 6px; gap: 0 } .tela .conta button { border: 0 } .tela .conta output { min-width: 22px }
+.cardapio { padding: 0 18px 20px } .cardapio li { display: grid; grid-template-columns: minmax(0, 1fr) 124px; gap: 14px; padding: 16px 0; border-top: 1px solid var(--linha) } .cardapio li:first-child { border: 0 }
+.cardapio b { font-size: 1.0625rem } .cardapio p { font-size: .9688rem; line-height: 1.4 } .cardapio strong { display: block; margin-top: 6px }
+.por { display: grid; justify-items: center } .por .fig { width: 124px } .por .fig img { width: 84px } .cardapio .por .fig { height: 118px; place-items: start center; padding-top: 6px } .por > .bt, .por > .conta { margin-top: -22px; position: relative } .por > .bt.mini { min-width: 84px; background: #fff; color: var(--cor); border-width: 1px }
+.linhas li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linha) } .linhas div { flex: 1 } .linhas b, .linhas div span { display: block; line-height: 1.3 } .linhas div span { color: var(--apoio) }
+.total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 22px; font-size: 1.125rem } .total b { font: 700 1.5rem/1 var(--t); color: var(--tinta) }
+.feito { display: grid; justify-items: center; align-content: center; flex: 1; gap: 10px; padding: 48px 28px; text-align: center } .feito h3 { margin: 6px 0 0; font-size: 1.625rem } .feito .bt { margin-top: 12px } .feito svg { width: 76px }
+.feito circle { fill: var(--cor) } .feito path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 34; animation: traco .45s .1s cubic-bezier(.2,.7,.2,1) backwards } @keyframes traco { from { stroke-dashoffset: 34 } }
+.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 12px; padding: 4px 18px 28px } .item { width: 100%; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; line-height: 1.3 } .item .fig { height: 150px; margin-bottom: 9px } .item .fig img { width: 108px } .item b { display: block; font-weight: 600 } .item > span:last-child { color: var(--apoio) }
+.fig.g { height: 270px; border-radius: 0; flex: none } .fig.g img { width: 196px } .nome { font-size: 1.5rem !important; margin: 4px 0 4px !important; line-height: 1.15 } .tela .preco { margin-top: 10px; font: 700 1.625rem/1.2 var(--t); color: var(--tinta) } .nota { margin-top: 6px; font-size: .9688rem }
+.sacola { min-height: 44px; padding: 6px 13px; border: 1px solid var(--linha); border-radius: 6px; background: #fff; color: var(--cor); font-weight: 600; cursor: pointer } .sacola:disabled { color: #73767d; cursor: default }
+.lado-a-lado { display: grid; grid-template-columns: 1fr 1fr; gap: 14px } .lado-a-lado .chip { padding: 6px 12px; flex: 1 } .datas { flex: none; padding-bottom: 14px; border-bottom: 1px solid var(--linha) }
+.quarto { display: grid; grid-template-columns: 118px 1fr; gap: 14px; align-items: center; width: 100%; padding: 14px 18px; border: 0; border-bottom: 1px solid var(--linha); background: none; text-align: left; cursor: pointer } .quarto .fig { height: 96px } .quarto .fig img { width: 78px } .tx > * { display: block } .tx span { color: var(--apoio) } .tx small { font-weight: 400 }
+.resumo div, .ficha div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-top: 1px solid var(--linha) } .resumo { margin-top: 18px } .resumo dt, .ficha dt { color: var(--apoio) } .resumo dd, .ficha dd { font-weight: 600; text-align: right } .ficha small { font-weight: 400 }
+.linha-bt { display: flex; justify-content: space-between; width: 100%; min-height: 50px; align-items: center; padding: 6px 14px; border: 1px solid var(--linha); border-bottom-width: 0; background: #fff; cursor: pointer } li:first-child > .linha-bt { border-radius: 6px 6px 0 0 } li:last-child > .linha-bt { border-radius: 0 0 6px 6px; border-bottom-width: 1px } .linha-bt b { font-weight: 550 } .linha-bt span { color: var(--apoio) } .linha-bt[aria-pressed=true] { background: var(--claro); box-shadow: inset 4px 0 var(--cor) } .linha-bt[aria-pressed=true] b { font-weight: 700 }
+/* O que chega para o comércio */
+.conversa { padding: 18px; background: #e9e2d8; border-radius: 10px } .conversa .balao { margin: 0; max-width: 100% }
+.cartao, .dia, .efeito .rola { background: #fff; color: var(--tinta); border-radius: 10px; padding: 16px 18px } .linha { display: flex; justify-content: space-between; align-items: center; gap: 14px } .cartao .linha { padding: 9px 0; border-top: 1px solid var(--linha) } .cartao .linha:first-child { border: 0; padding-top: 0 } .cartao .linha b:last-child { text-align: right }
+.selo { padding: 3px 10px; border-radius: 4px; background: #eceef1; color: #2c3038; font-size: .9063rem !important; font-weight: 600; white-space: nowrap } .selo.bom { background: #d8f0dd; color: #14522a } .selo.ruim { background: #fbdcd6; color: #8a2010 } .selo.alerta { background: #ffe9b3; color: #5c4300 }
+.dia { padding: 6px 18px } .dia li { display: grid; grid-template-columns: 58px 1fr; align-items: center; min-height: 46px; border-top: 1px solid var(--linha); list-style: none } .dia li:first-child { border: 0 } .dia time { color: var(--apoio); font-variant-numeric: tabular-nums } .dia span { color: #73767d } .dia .cheio span { color: var(--tinta) } .dia .novo span { padding: 6px 12px; background: var(--cor); color: #fff; border-radius: 5px; font-weight: 600 } .dia .novo b { float: right; font-weight: 500 }
+.rola { overflow-x: auto } .ocupa { border-collapse: separate; border-spacing: 2px; width: 100%; font-size: .875rem } .ocupa th { font-weight: 550; text-align: left; padding: 2px 4px } .ocupa thead th { text-align: center; color: var(--apoio) } .ocupa td { height: 36px; min-width: 30px; background: #eff0f2; border-radius: 3px } .ocupa .cheio { background: #a9adb5 } .ocupa .novo { background: var(--cor) }
+.legenda { display: flex; gap: 18px; margin-top: 12px; font-size: .9375rem } .legenda span::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 7px; border-radius: 3px; background: #eff0f2; border: 1px solid #fff; vertical-align: -2px } .legenda .cheio::before { background: #a9adb5 } .legenda .novo::before { background: var(--cor) }
+.acao-c { margin-top: 14px }
+/* Conversa */
+.zap { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: #0b5c4f; color: #fff } .zap b, .zap div span { display: block; line-height: 1.3 } .zap div span { font-size: .9063rem } .foto-zap { display: grid; place-items: center; flex: none; width: 42px; height: 42px; border-radius: 50%; background: var(--cor); border: 2px solid #fff; font-weight: 700 }
+.papo { flex: 1; min-height: 330px; max-height: 60svh; overflow-y: auto; padding: 16px 14px; background: #ece5dc; display: flex; flex-direction: column; gap: 8px } .papo p { max-width: 85%; padding: 9px 13px; border-radius: 9px; background: #fff; color: #1b1c1f; line-height: 1.4; width: fit-content } .papo .eu { align-self: flex-end; background: #d9fdd3 } .papo .hora { align-self: center; background: #fdf6e6; font-size: .875rem; padding: 4px 12px } .papo p:last-child { animation: entra .25s cubic-bezier(.2,.7,.2,1) } @keyframes entra { from { opacity: 0; transform: translateY(8px) } }
+.pontos { display: flex; gap: 5px; padding: 15px !important } .pontos i { width: 8px; height: 8px; border-radius: 50%; background: #8a8d94; animation: ponto 1s infinite } .pontos i:nth-child(2) { animation-delay: .15s } .pontos i:nth-child(3) { animation-delay: .3s } @keyframes ponto { 50% { opacity: .25 } }
+.respostas { display: grid; gap: 8px; align-content: start; min-height: 232px; padding: 12px 14px 16px; background: #ece5dc } .resposta { min-height: 46px; padding: 8px 14px; border: 1px solid #0b5c4f; border-radius: 8px; background: #fff; color: #0b5c4f; font-weight: 600; cursor: pointer }
+@media (min-width: 960px) { .papo { max-height: none; min-height: 0 } }
+/* Perfil */
+.pesquisa { display: flex; justify-content: space-between; align-items: center; margin: 16px 18px 4px; min-height: 48px; padding: 8px 18px; border: 1px solid #c9ccd2; border-radius: 24px } .pesquisa svg { width: 22px; flex: none; fill: none; stroke: var(--apoio); stroke-width: 2; stroke-linecap: round }
+.fotos-g { display: grid; grid-template: 1fr 1fr / 1.7fr 1fr; gap: 4px; height: 210px; flex: none } .fotos-g .fig { border-radius: 0 } .fotos-g .fig:first-child { grid-row: span 2 } .fotos-g .fig:first-child img { width: 150px } .fotos-g .fig img { width: 74px } .fotos-g.vazias { grid-template: 1fr / 1fr; place-items: center; background: #eceef1; color: var(--apoio); height: 120px } .fotos-g + .miolo { padding-top: 14px }
+.atalhos { display: grid; grid-template-columns: repeat(auto-fit, minmax(74px, 1fr)); gap: 8px; margin: 16px 0 } .atalhos span { padding: 10px 4px; border-radius: 6px; background: var(--claro); color: var(--cor); text-align: center; font-weight: 600; font-size: .9375rem } .falta { color: #8a2010; font-weight: 500 }
+.lista-g li { display: flex; align-items: center; gap: 12px; padding: 7px 0 } .lista-g b { font-weight: 550 }
+/* Painel */
+.painel { padding: 20px 18px 26px } .numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px } .numeros .principal { grid-column: 1 / -1 } .numeros dt { color: var(--apoio) } .numeros dd { font-weight: 650; font-size: 1.5rem; line-height: 1.25 } .numeros .principal dd:not(.cmp) { font-size: 2.875rem; letter-spacing: -.02em; line-height: 1.1 } .numeros .cmp { font-size: .9375rem !important; font-weight: 400; color: var(--apoio) } .muda { font-weight: 600; color: var(--tinta) } .sobe { color: #14632f } .cai { color: #9a2512 }
+.graf { margin-top: 24px } .graf h3 { margin: 0 } .leitura { margin-top: 4px } .leitura b { color: var(--tinta); font-size: 1.125rem }
+.plot { display: grid; grid-template: 200px auto / auto 1fr; gap: 6px 10px; margin-top: 14px } .eixo { display: flex; flex-direction: column; justify-content: space-between; text-align: right; font-size: .8125rem; color: var(--apoio); font-variant-numeric: tabular-nums; margin: -8px 0 }
+.barras { display: grid; grid-template-columns: repeat(var(--n), 1fr); background: linear-gradient(var(--linha) 1px, transparent 1px) 0 0 / 100% 50%; border-bottom: 1px solid #9a9da4 } .barras button { display: flex; align-items: end; justify-content: center; height: 100%; padding: 0 1px; border: 0; background: none; cursor: pointer } .barras i { width: 100%; max-width: 24px; border-radius: 4px 4px 0 0; background: color-mix(in srgb, var(--cor) 55%, #fff) } .barras [aria-pressed=true] i { background: var(--cor) } .barras button:hover i { background: color-mix(in srgb, var(--cor) 80%, #fff) }
+.dias { grid-column: 2; display: grid; grid-template-columns: repeat(var(--n), 1fr); font-size: .8125rem; color: var(--apoio); text-align: center } .dias span { white-space: nowrap; display: flex; justify-content: center }
+.alt { max-height: 250px; margin-top: 8px } .tela table:not(.ocupa) { width: 100%; border-collapse: collapse } .alt th, .alt td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--linha); text-align: left } .alt .n { text-align: right; font-variant-numeric: tabular-nums }
+.duplo { display: grid; gap: 4px 56px; margin-top: 10px } .ranking li, .parados li { display: flex; align-items: center; gap: 12px; padding: 7px 0 } .ranking div { flex: 1 } .ranking b { display: block; font-weight: 550; line-height: 1.3 } .ranking i { display: block; height: 10px; margin-top: 4px; border-radius: 0 4px 4px 0; background: var(--cor) } .ranking > li > span:last-child { min-width: 78px; text-align: right; font-variant-numeric: tabular-nums } .parados b { font-weight: 550 } .parados div span { display: block; color: var(--apoio) } .tela .aviso-p { margin-top: 12px; padding: 12px 14px; background: var(--claro); color: var(--tinta); border-radius: 6px }
+@media (min-width: 960px) { .painel { padding: 26px 32px 34px } .numeros { grid-template-columns: 1.8fr 1fr 1fr } .numeros .principal { grid-column: auto } .duplo { grid-template-columns: 1.3fr 1fr } .larga .cab { padding: 14px 32px } }
+/* Ordens */
+.quadro { display: grid; gap: 4px 14px; padding: 4px 18px 24px } .quadro h3 span { font-weight: 400; color: var(--apoio); margin-left: 4px } .quadro article { padding: 13px 14px; border: 1px solid var(--linha); border-radius: 6px; background: #fff } .quadro article + article { margin-top: 10px } .quadro .sel { border-color: var(--cor); box-shadow: 0 0 0 1px var(--cor) } .quadro h4 { margin: 6px 0 0; font: 650 1.0625rem/1.3 "Figtree", sans-serif } .quadro .linha { font-size: .9375rem } .quadro .bt { width: 100%; margin-top: 12px } .nada { padding: 10px 0 }
+@media (min-width: 960px) { .quadro { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 6px 32px 32px; min-height: 380px } }
+/* Mensalidades */
+.medidor { height: 10px; margin: 16px 0 20px; border-radius: 5px; background: color-mix(in srgb, var(--cor) 20%, #fff); overflow: hidden } .medidor i { display: block; height: 100%; background: var(--cor); transition: width .35s cubic-bezier(.2,.7,.2,1) }
+.pessoas { margin-top: 12px } .pessoas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--linha) } .pessoas li > :nth-child(3) { grid-column: 1 / -1; justify-self: start } .pessoas li > span:empty { display: none } .quem-bt { min-height: 48px; padding: 2px 10px; border: 0; border-left: 4px solid transparent; background: none; text-align: left; cursor: pointer; line-height: 1.35 } .quem-bt b, .quem-bt span { display: block } .quem-bt span { color: var(--apoio) } .quem-bt[aria-pressed=true] { border-color: var(--cor) } .est { display: grid; justify-items: end; gap: 3px } .est small { color: var(--apoio); font-size: .9063rem }
+@media (min-width: 760px) { .pessoas li { grid-template-columns: minmax(0, 1fr) 150px 110px } .pessoas li > :nth-child(3) { grid-column: auto; justify-self: end } }
+/* Plaquinha */
+.placa { display: grid; gap: 28px; align-items: center; padding: clamp(40px, 6vw, 80px) var(--margem) 0 } .placa p { margin-top: 10px; max-width: 34em; color: var(--apoio) } .placa-qr { display: grid; justify-items: center; gap: 6px; width: 250px; padding: 24px 22px 20px; background: #fff; border: 10px solid var(--cor); border-radius: 12px; text-align: center; line-height: 1.25 } .placa-qr svg { width: 170px; height: 170px; margin-bottom: 8px } .placa-qr b { font: 700 1.25rem/1.15 var(--t) } .placa-qr span { font-size: .9375rem }
+@media (min-width: 760px) { .placa { grid-template-columns: auto 1fr; gap: 56px } }
+.palco + .fim { margin-top: 0 }
+@media (min-width: 960px) { .placa, .palco ~ .fim { padding-left: max(var(--margem), calc((100vw - 1180px) / 2)); padding-right: max(var(--margem), calc((100vw - 1180px) / 2)) } .palco:not(.larga) .cab { padding: 22px 22px 12px } .palco:not(.larga) .zap { padding-top: 22px } .palco:not(.larga) .pesquisa { margin-top: 24px } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } }
+@media (max-width: 420px) { .datas .lado-a-lado { gap: 14px } .datas .lado-a-lado > div { min-width: 0 } .datas .lado-a-lado .chips { gap: 6px } .datas .lado-a-lado .chips > * { min-width: 44px; padding-inline: 8px; flex: 1 } }
+.rola { position: relative }
+@media (max-width: 480px) { .ocupa { table-layout: fixed } .ocupa th:first-child { width: 78px } .ocupa tr > :nth-child(n + 7) { display: none } .ocupa thead th { padding: 2px 0; font-size: .8125rem } }
+.cab > :first-child { min-width: 0; overflow-wrap: anywhere } .selo { white-space: nowrap; flex: none } h1 { overflow-wrap: anywhere }

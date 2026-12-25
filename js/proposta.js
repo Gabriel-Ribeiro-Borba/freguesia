@@ -26,6 +26,7 @@ globalThis.F = globalThis.F || {};
     escreve(`Proposta para ${c.nome}`, 23, { forte: true, alt: 1.15 }); y += 2;
     escreve([quem.nome && `De ${quem.nome}`, data(hoje)].filter(Boolean).join(', '), 11, { cor: apoio });
     bloco(p.titulo, p.entrega);
+    if (p.previa) { cabe(8); y += 1.5; d.setFont('helvetica', 'normal').setFontSize(11).setTextColor('#1d4fb8'); d.textWithLink('Abrir a prévia deste serviço', E, y, { url: p.previa }); d.setDrawColor('#1d4fb8').setLineWidth(0.2).line(E, y + 0.9, E + d.getTextWidth('Abrir a prévia deste serviço'), y + 0.9); y += 5; }
     cabe(34); y += 5; linha(); y += 8;
     const topo = y; escreve('Valor', 11, { cor: apoio }); y += 3.5; escreve(F.dinheiro(p.valor), 25, { forte: true, alt: 1.2 }); const fim = y;
     if (p.mensal) { y = topo; escreve('Manutenção', 11, { cor: apoio, x: E + 88, w: 78 }); y += 1; escreve(`${F.dinheiro(p.mensal)} por mês`, 14, { forte: true, x: E + 88, w: 78 }); }

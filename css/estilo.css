@@ -260,4 +260,5 @@ progress + .aviso { margin-top: 18px }
 .formas { margin-top: -10px }
 .folha { padding: 28px; border: 1px solid var(--borda); background: #fff; color: #161a21; color-scheme: light }
 .folha h3 { margin: 16px 0 2px; font-size: 1rem } .folha .apoio { color: #586070; margin-top: 8px } .folha p { white-space: pre-line } .folha .total { margin-top: 16px } .folha .total b { font: 650 1.75rem/1.2 var(--f-titulo) }
+.outro { max-width: 420px } .outro + .acoes { margin: 14px 0 18px }
 .acoes + .apoio { margin-top: 12px }

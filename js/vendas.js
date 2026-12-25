@@ -35,20 +35,20 @@ globalThis.F = globalThis.F || {};
     .sort((a, b) => { const o = { proposta: 0, conversa: 1, contatado: 2, achado: 3 }; return o[a.etapa] - o[b.etapa] || (a.retorno < b.retorno ? -1 : 1); });
 
   /* ---------- Mensagens depois do primeiro contato ---------- */
-  F.mensagemPrevia = (c, link) => `Montei uma prévia para vocês verem como poderia ficar o site de ${c.nome}:\n\n${link}\n\nÉ só um exemplo. As fotos, os textos e as cores a gente troca pelos de vocês. O que acharam?`;
-  F.mensagemRetorno = (c, ficha, nome, link) => {
+  F.mensagemPrevia = (c, link, oferta = 'site') => `Montei uma prévia de como ficaria ${F.OFERTAS[oferta].curto} para ${c.nome}. Dá para mexer nela pelo celular:\n\n${link}\n\nOs produtos e valores são de exemplo. No de verdade entram os de vocês. O que acharam?`;
+  F.mensagemRetorno = (c, ficha, nome, link, oferta = 'site') => {
     const oi = `Olá!${nome ? ` Aqui é ${nome}.` : ''}`;
     if (ficha.etapa === 'proposta') return `${oi} Conseguiu ver a proposta para ${c.nome}? Se quiser mudar o prazo, o pagamento ou tirar algum item, me diga e eu ajusto.`;
     if (ficha.etapa === 'conversa') return `${oi} Passando para continuar nossa conversa sobre ${c.nome}. Deixei aqui a prévia, para você ver com calma:\n\n${link}\n\nFaz sentido para vocês?`;
     if (ficha.etapa === 'contatado' && (ficha.tentativas || 1) >= 2) return `${oi} Esta é minha última mensagem, para não incomodar. A prévia que montei para ${c.nome} está aqui, se quiser ver:\n\n${link}\n\nSe fizer sentido mais para a frente, é só me chamar.`;
-    if (ficha.etapa === 'contatado') return `${oi} Mandei uma mensagem há alguns dias. Para facilitar, montei uma prévia de como poderia ficar o site de ${c.nome}:\n\n${link}\n\nQuer que eu ajuste alguma coisa?`;
+    if (ficha.etapa === 'contatado') return `${oi} Mandei uma mensagem há alguns dias. Para facilitar, montei uma prévia de como ficaria ${F.OFERTAS[oferta].curto} para ${c.nome}:\n\n${link}\n\nQuer que eu ajuste alguma coisa?`;
     return '';
   };
 
   /* ---------- Link da prévia ---------- */
   // Comércio da base brasileira vai só pelo código. O que a pessoa anotou, ou veio de outro lugar, vai junto no link.
   F.CORES = ['#8c2f1b', '#1f5a44', '#1c4687', '#6b2a5b', '#a35a00', '#23262d'];
-  F.linkPrevia = (c, { nome = '', zap = '', cor = '', original = null, base = F.SITE + 'p/' } = {}) => {
+  F.linkPrevia = (c, { oferta = 'site', nome = '', zap = '', cor = '', original = null, base = F.SITE + 'p/' } = {}) => {
     const q = new URLSearchParams(), m = /^b-(\d{7}-[0-9a-f]{12})$/.exec(c.id), k = c.contato;
     const fone = k.fones[0]?.discar || '', antes = original?.contato;
     if (!m) { q.set('d', c.nome); q.set('r', c.ramo); q.set('o', [c.bairro, c.cidade, c.uf || c.paisNome].filter(Boolean).join(', ')); q.set('p', [c.lat, c.lon].map(x => (+x).toFixed(5)).join(',')); if (c.rua) q.set('u', c.rua); if (c.pais !== 'BR') q.set('s', c.pais); }
@@ -58,7 +58,7 @@ globalThis.F = globalThis.F || {};
     if (zap) q.set('z', zap);
     if (cor !== '' && F.CORES[cor]) q.set('c', cor);
     const t = q.toString();
-    return base + '#' + (m ? m[1] : 'x') + (t ? '&' + t : '');
+    return base + oferta + '/#' + (m ? m[1] : 'x') + (t ? '&' + t : '');
   };
   F.lerPrevia = hash => {
     const [cod, ...resto] = String(hash).replace(/^#/, '').split('&'), q = new URLSearchParams(resto.join('&')), m = /^(\d{7})-([0-9a-f]{12})$/.exec(cod);

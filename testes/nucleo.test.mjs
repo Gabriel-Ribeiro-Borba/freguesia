@@ -103,7 +103,7 @@ test('retornos: só os vencidos e abertos, proposta primeiro', () => {
 });
 test('link da prévia vai e volta, com e sem cadastro na base', () => {
   const b = F.daBase(['f21418e8bd98', 'Bistrô', 0, -23.3, -51.1, 'Rua A, 1', '43991513587', '', '', '', '', 100, ''], F.acharCidade('Londrina', 'PR'));
-  assert.equal(F.linkPrevia(b, { original: b }), F.SITE + 'p/#4113700-f21418e8bd98');
+  assert.equal(F.linkPrevia(b, { original: b }), F.SITE + 'p/site/#4113700-f21418e8bd98');
   const l = F.lerPrevia(new URL(F.linkPrevia(b, { original: b, nome: 'Ana & Léo', zap: '5543999998888', cor: 2 })).hash);
   assert.deepEqual([l.ibge, l.codigo, l.vendedor, l.zap, l.cor], [4113700, 'f21418e8bd98', 'Ana & Léo', '5543999998888', 2]);
   const o = faz({ shop: 'clothes', name: 'Loja "É" <b>', phone: '41998765432' }), v = F.lerPrevia(new URL(F.linkPrevia(o)).hash);
@@ -122,4 +122,21 @@ test('cofre da equipe: abre com o mesmo código e não abre com outro', async ()
   const a = F.sortearCodigo(), c = await F.cofre(a), t = await c.fechar({ nota: 'olá' });
   assert.ok(F.codigoValido(a)); assert.doesNotMatch(t, /nota|olá/); assert.deepEqual(await (await F.cofre(a)).abrir(t), { nota: 'olá' });
   await assert.rejects((await F.cofre(F.sortearCodigo())).abrir(t)); assert.notEqual(c.acesso, a);
+});
+test('toda oferta tem página de prévia, e o link e a mensagem seguem o serviço', async () => {
+  await import('../p/exemplos.js'); F.PASTA = '../../'; await import('../p/previas.js');
+  const c = faz({ shop: 'clothes', phone: '41998765432' });
+  for (const o of Object.keys(F.OFERTAS)) {
+    const h = readFileSync(new URL(`../p/${o}/index.html`, import.meta.url), 'utf8'); assert.match(h, new RegExp(`data-servico="${o}"`));
+    readFileSync(new URL(`../p/cartoes/${o}.png`, import.meta.url));
+    assert.ok(F.linkPrevia(c, { oferta: o }).startsWith(`${F.SITE}p/${o}/#x&`)); assert.ok(F.mensagemPrevia(c, 'L', o).includes(F.OFERTAS[o].curto));
+    if (o !== 'site') assert.ok(F.PREVIAS[o], o);
+  }
+});
+test('todas as prévias montam em todos os ramos, sem texto quebrado, com imagens que existem', () => {
+  for (const [r, ramo] of Object.entries(F.RAMOS)) for (const [o, P] of Object.entries(F.PREVIAS)) {
+    const x = { nome: 'Loja <b>"X"', ramo: ramo.nome, ex: F.EXEMPLOS[r], onde: 'Curitiba, PR', rua: '', fone: '', chave: r }, s = P.inicio(x), e = P.efeito(s, x), h = P.ver(s, x) + e.t + e.h;
+    assert.doesNotMatch(h, /undefined|NaN|Infinity|\[object|<b>"X"/, `${r} ${o}`);
+    for (const m of h.matchAll(/p\/img\/([a-z]+)\.webp/g)) readFileSync(new URL(`../p/img/${m[1]}.webp`, import.meta.url));
+  }
 });

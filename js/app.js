@@ -72,7 +72,10 @@
   const zapDe = c => c.contato.fones.find(f => f.wa && f.tipo !== 'internacional') || c.contato.fones.find(f => f.wa);
   const linkZap = (c, t) => `https://wa.me/${zapDe(c).wa}?text=${encodeURIComponent(t)}`;
   const meuZap = () => F.telefones(ajustes.zap, 'BR').find(f => f.wa)?.wa || '';
-  const linkPrevia = c => F.linkPrevia(c, { nome: ajustes.nome, zap: meuZap(), cor: fichas[c.id]?.cor ?? '', original: bruto(c.id), base: online || location.protocol === 'file:' ? undefined : new URL('p/', location.href.split('#')[0]).href });
+  // O serviço escolhido na ficha ou na proposta vale para a prévia, as mensagens e o preço em todas as telas.
+  const ofertaDe = c => F.OFERTAS[fichas[c.id]?.oferta] ? fichas[c.id].oferta : F.demandas(c)[0].id;
+  const nomeOferta = o => F.OFERTAS[o].nome[0].toLowerCase() + F.OFERTAS[o].nome.slice(1);
+  const linkPrevia = (c, oferta = ofertaDe(c)) => F.linkPrevia(c, { oferta, nome: ajustes.nome, zap: meuZap(), cor: fichas[c.id]?.cor ?? '', original: bruto(c.id), base: online || location.protocol === 'file:' ? undefined : new URL('p/', location.href.split('#')[0]).href });
   let relogio; const recado = t => { const r = $('#recado'); r.textContent = t; r.hidden = false; clearTimeout(relogio); relogio = setTimeout(() => { r.hidden = true; }, 4500); };
   const lugar = c => [c.bairro, c.cidade, c.uf || c.paisNome].filter(Boolean).join(', ');
   const dataBr = d => d ? d.slice(0, 10).split('-').reverse().join('/') : '';
@@ -89,7 +92,7 @@
     return p.join(', ') || 'Contato não cadastrado';
   };
   const linha = c => {
-    const d = F.demandas(c)[0], p = F.preco(c, d.id, ajustes.experiencia), pr = F.prioridade(c), e = fichas[c.id]?.etapa;
+    const d = { id: ofertaDe(c) }, p = F.preco(c, d.id, ajustes.experiencia), pr = F.prioridade(c), e = fichas[c.id]?.etapa;
     return `<li class="comercio"><a href="#comercio-${esc(c.id)}">${imagem(c)}
       <div class="meio"><h3>${esc(c.nome)}</h3><p class="apoio">${esc(F.RAMOS[c.ramo].nome)} · ${esc(lugar(c))}</p>
         <p class="oferta">Ofereça: <b>${esc(F.OFERTAS[d.id].nome)}</b></p>
@@ -128,18 +131,18 @@
   const b = (acao, t, cl = 'bt') => `<button class="${cl}" data-tarefa="${acao}">${t}</button>`;
   const abre = (c, texto, t = 'Abrir no WhatsApp') => `<a class="bt cheio" href="${esc(linkZap(c, texto))}" target="_blank" rel="noopener" data-tarefa="abriu">${t}</a>`;
   const tarefaRetorno = f => {
-    const c = F.achar(f.comercio.id), atraso = f.retorno < F.hoje() ? `Era para ${dataBr(f.retorno)}` : 'Marcado para hoje', msg = F.mensagemRetorno(c, f, ajustes.nome, linkPrevia(c)), d = F.demandas(c)[0];
+    const c = F.achar(f.comercio.id), atraso = f.retorno < F.hoje() ? `Era para ${dataBr(f.retorno)}` : 'Marcado para hoje', d = { id: ofertaDe(c) }, msg = F.mensagemRetorno(c, f, ajustes.nome, linkPrevia(c), d.id);
     const corpo = `<p>${ETAPAS[f.etapa]}. ${atraso}${f.por && f.porAparelho !== aparelho ? `. Quem falou foi ${esc(f.por)}` : ''}.${f.etapa === 'contatado' && f.tentativas > 1 ? ` Já foram ${f.tentativas} mensagens sem resposta.` : ''}</p>${f.nota ? `<p class="apoio">${esc(f.nota.slice(0, 160))}</p>` : ''}`;
     return cartao(c, corpo, `${zapDe(c) ? abre(c, msg || F.mensagem(c, d.id, ajustes.nome)) : `<a class="bt cheio" href="#comercio-${esc(c.id)}">Abrir ficha</a>`}${b('falei', 'Mandei')}${f.etapa === 'conversa' ? `<a class="bt" href="#proposta-${esc(c.id)}">Fazer proposta</a>` : f.etapa === 'proposta' ? b('fechou', 'Fechou') : b('respondeu', 'Respondeu')}${b('perdido', 'Sem interesse', 'liga')}`);
   };
   const tarefaNova = id => {
     const c = F.achar(id); if (!c) return '';
-    const f = fichas[id] || {}, d = F.demandas(c)[0], pr = F.prioridade(c), fone = c.contato.fones[0]?.texto;
+    const f = fichas[id] || {}, d = { id: ofertaDe(c) }, pr = F.prioridade(c), fone = c.contato.fones[0]?.texto;
     if (f.pulado) return cartao(c, '<p class="apoio">Pulado. Não volta para a lista do dia.</p>', b('desfazer', 'Desfazer', 'liga'));
     if (f.semZap && !f.etapa) return cartao(c, `<p>Sem WhatsApp neste número. ${fone ? `Se quiser, ligue: <a href="tel:${esc(c.contato.fones[0].discar)}">${esc(fone)}</a>.` : ''}</p>`, b('desfazer', 'Desfazer', 'liga'));
     if (f.etapa === 'contatado') return cartao(c, `<p><b class="ok">Mensagem enviada.</b> Se não responder, volta aqui em ${dataBr(f.retorno)}.</p>`, `${b('respondeu', 'Respondeu')}${b('desfazer', 'Desfazer', 'liga')}`);
-    if (f.etapa) return cartao(c, `<p><b class="ok">${ETAPAS[f.etapa]}.</b>${f.retorno ? ` Voltar a falar em ${dataBr(f.retorno)}.` : ''}</p>`, f.etapa === 'conversa' ? `${zapDe(c) ? abre(c, F.mensagemPrevia(c, linkPrevia(c)), 'Mandar a prévia') : ''}<a class="bt" href="#proposta-${esc(id)}">Fazer proposta</a>` : '');
-    const corpo = `<p>Ofereça <b>${esc(F.OFERTAS[d.id].nome[0].toLowerCase() + F.OFERTAS[d.id].nome.slice(1))}</b>, por volta de ${F.dinheiro(F.preco(c, d.id, ajustes.experiencia).alvo)}.</p><p class="apoio">Está aqui porque ${esc(pr.motivos.join(', '))}.</p>`;
+    if (f.etapa) return cartao(c, `<p><b class="ok">${ETAPAS[f.etapa]}.</b>${f.retorno ? ` Voltar a falar em ${dataBr(f.retorno)}.` : ''}</p>`, f.etapa === 'conversa' ? `${zapDe(c) ? abre(c, F.mensagemPrevia(c, linkPrevia(c), d.id), 'Mandar a prévia') : ''}<a class="bt" href="#proposta-${esc(id)}">Fazer proposta</a>` : '');
+    const corpo = `<p>Ofereça <b>${esc(nomeOferta(d.id))}</b>, por volta de ${F.dinheiro(F.preco(c, d.id, ajustes.experiencia).alvo)}.</p><p class="apoio">Está aqui porque ${esc(pr.motivos.join(', '))}.</p>`;
     if (hoje.abertos?.includes(id)) return cartao(c, `${corpo}<p class="pergunta">Você mandou a mensagem?</p>`, `${b('mandei', 'Mandei', 'bt cheio')}${b('semzap', 'Não tem WhatsApp')}${b('naomandei', 'Ainda não', 'liga')}`);
     return cartao(c, corpo, `${abre(c, F.mensagem(c, d.id, ajustes.nome))}<a class="bt" href="${esc(linkPrevia(c))}" target="_blank" rel="noopener">Ver prévia</a>${b('pular', 'Pular', 'liga')}`);
   };
@@ -178,7 +181,7 @@
     if (acao === 'pular') ficha(id, { pulado: true });
     if (acao === 'desfazer') ficha(id, { etapa: '', pulado: false, semZap: false, contatado: '', tentativas: 0, retorno: '' });
     if (acao === 'falei') { passar(id, etapa === 'achado' ? 'contatado' : etapa); recado(`Anotado. Volta para a lista em ${dataBr(fichas[id].retorno)}.`); }
-    if (acao === 'respondeu') { passar(id, 'conversa'); recado('Agora mande a prévia para mostrar como ficaria.'); if (!hoje?.lista.some(x => x.id === id)) { location.hash = '#comercio-' + id; return; } }
+    if (acao === 'respondeu') { passar(id, 'conversa'); recado('Agora mande a prévia do serviço.'); if (!hoje?.lista.some(x => x.id === id)) { location.hash = '#comercio-' + id; return; } }
     if (acao === 'fechou') { passar(id, 'fechado'); recado('Venda fechada. Parabéns!'); }
     if (acao === 'perdido') { passar(id, 'perdido'); recado('Saiu da lista de retornos.'); }
     refazer();
@@ -326,7 +329,8 @@
       return;
     }
     if (!c) { tela.innerHTML = '<h1>Comércio não encontrado</h1><p class="lide">Ele veio de uma busca que não está mais guardada neste navegador. Pesquise a cidade de novo.</p><p class="acoes"><a class="bt cheio" href="#pesquisar">Pesquisar</a></p>'; return; }
-    const ds = F.demandas(c); if (!ds.some(d => d.id === ofertaAtual)) ofertaAtual = ds[0].id;
+    const ds = F.demandas(c); if (!F.OFERTAS[ofertaAtual]) ofertaAtual = ofertaDe(c);
+    if (!ds.some(d => d.id === ofertaAtual)) ds.push({ id: ofertaAtual, motivo: 'Você escolheu este serviço. Pergunte antes se ele resolve um problema do comércio.', sua: true });
     const d = ds.find(x => x.id === ofertaAtual), o = F.OFERTAS[d.id], p = F.preco(c, d.id, ajustes.experiencia), n = F.negociacao(c, d.id, ajustes.experiencia), pr = F.prioridade(c), k = c.contato, fi = fichas[id] || {}, q = F.procurar(c);
     const msg = F.mensagem(c, d.id, ajustes.nome), w = k.fones.find(f => f.wa && f.tipo !== 'internacional') || k.fones.find(f => f.wa);
     const quando = { celular: 'celular; pode ter WhatsApp', fixo: 'telefone fixo', central: 'central', internacional: 'telefone' };
@@ -355,7 +359,9 @@
         <div class="campo"><label for="nota">Anotações</label><textarea id="nota" name="nota" rows="3">${esc(fi.nota)}</textarea></div></form></section>
       <p class="apoio">Fonte: ${c.fonte === 'overture' ? `${fora('https://docs.overturemaps.org/attribution/', 'Overture Maps')}, versão de ${dataBr(c.data)}` : `${fora(`https://www.openstreetmap.org/${esc(c.id.replace('-', '/'))}`, 'cadastro no OpenStreetMap')}, consultado em ${dataBr(c.data)}`}.</p>
     </aside><div class="principal">
-      <section><h2>O que oferecer</h2><div class="opcoes" role="group" aria-label="Escolha a oferta">${ds.map((x, i) => `<button data-oferta="${x.id}" aria-pressed="${x.id === d.id}"><b>${esc(F.OFERTAS[x.id].nome)}</b><span>${i ? 'alternativa' : 'mais indicada'}</span></button>`).join('')}</div>
+      <section><h2>O que oferecer</h2><div class="opcoes" role="group" aria-label="Escolha a oferta">${ds.map((x, i) => `<button data-oferta="${x.id}" aria-pressed="${x.id === d.id}"><b>${esc(F.OFERTAS[x.id].nome)}</b><span>${x.sua ? 'escolha sua' : i ? 'alternativa' : 'mais indicada'}</span></button>`).join('')}</div>
+        <div class="campo outro"><label for="outro">Outro serviço</label><select id="outro"><option value="">Escolher na lista completa</option>${Object.entries(F.OFERTAS).filter(([i]) => !ds.some(x => x.id === i)).map(([i, o]) => `<option value="${i}">${esc(o.nome)}</option>`).join('')}</select></div>
+        <p class="acoes ver-previa">${fora(linkPrevia(c, d.id), 'Ver prévia deste serviço', 'bt')}</p>
         <p>${esc(o.entrega)}</p><p><b>Por quê:</b> ${esc(d.motivo)}</p>
         <h3>O que se sabe</h3><ul class="sinais">${F.sinais(c).map(s => `<li><b>${s.tipo === 'fato' ? 'Fato' : 'Hipótese'}</b><span>${esc(s.texto)}</span></li>`).join('')}</ul>
         <div class="conferir"><p>Procurou no Google? Este comércio tem site próprio?</p><div>${[['nao', 'Não tem'], ['sim', 'Tem'], ['', 'Ainda não conferi']].map(([v, t]) => `<button data-confere="${v}" aria-pressed="${(fi.site || '') === v}">${t}</button>`).join('')}</div></div></section>
@@ -365,12 +371,13 @@
       <section id="falar"><h2>Mensagem pronta</h2>${c.pais !== 'BR' ? '<p class="apoio">A mensagem está em português. Traduza se o comércio não falar a língua.</p>' : ''}<label class="so-leitor" for="msg">Mensagem</label><textarea id="msg" rows="9">${esc(msg)}</textarea>
         <p class="acoes">${w ? '<a class="bt cheio" id="enviar" data-canal="zap" target="_blank" rel="noopener">Abrir no WhatsApp</a>' : k.email ? '<a class="bt cheio" id="enviar" data-canal="mail">Abrir no e-mail</a>' : ''}<button class="bt${w || k.email ? '' : ' cheio'}" data-acao="copiar">Copiar mensagem</button>${k.instagram ? fora('https://www.instagram.com/' + k.instagram + '/', 'Abrir Instagram', 'liga') : ''}</p>
         <p class="apoio">Fale com um comércio por vez e pare se pedirem. ${ajustes.nome ? '' : '<a href="#ajustes">Coloque seu nome</a> para ele entrar na mensagem.'}</p></section>
-      <section><h2>Prévia do site</h2><p>Uma página de exemplo com o nome, o endereço e o contato de ${esc(c.nome)}. Ela avisa que é prévia, e não o site oficial. Mande depois que responderem à primeira mensagem.</p>
+      <section><h2>Prévia: ${esc(nomeOferta(d.id))}</h2><p>Uma demonstração que funciona no celular, com o nome de ${esc(c.nome)} e exemplos do ramo. Ela muda junto com o serviço escolhido e avisa que é prévia. Mande depois que responderem à primeira mensagem.</p>
         <div class="cores" role="group" aria-label="Cor da prévia">${F.CORES.map((x, i) => `<button data-cor="${i}" style="--c:${x}" aria-pressed="${(fi.cor ?? F.modeloDe(c.ramo).cor) === i}" aria-label="Cor ${i + 1}"></button>`).join('')}</div>
-        <p class="acoes">${w ? `<a class="bt cheio" href="${esc(linkZap(c, F.mensagemPrevia(c, linkPrevia(c))))}" target="_blank" rel="noopener" data-previa>Mandar no WhatsApp</a>` : ''}${fora(linkPrevia(c), 'Ver prévia', 'bt')}<button class="liga" data-acao="copiarprevia">Copiar link</button></p></section>
+        <p class="acoes">${w ? `<a class="bt cheio" href="${esc(linkZap(c, F.mensagemPrevia(c, linkPrevia(c, d.id), d.id)))}" target="_blank" rel="noopener" data-previa>Mandar no WhatsApp</a>` : ''}${fora(linkPrevia(c, d.id), 'Ver prévia', 'bt')}<button class="liga" data-acao="copiarprevia">Copiar link</button></p></section>
       <section><h2>Proposta</h2><p>${fi.proposta ? `Você preparou uma de ${F.dinheiro(fi.proposta.valor)}${fi.proposta.data ? ` em ${dataBr(fi.proposta.data)}` : ''}.` : 'Preço, prazo e pagamento já vêm preenchidos. Mude o que quiser e gere o PDF.'}</p><p class="acoes"><a class="bt" href="#proposta-${esc(id)}">${fi.proposta ? 'Abrir proposta' : 'Fazer proposta'}</a></p></section>
     </div></div>`;
     F.abrirMapa($('#mapa'), [c]); preparar();
+    $('#outro').addEventListener('change', e => { if (!e.target.value) return; ofertaAtual = e.target.value; ficha(id, { oferta: ofertaAtual }); refazer(); $(`[data-oferta="${ofertaAtual}"]`)?.focus({ preventScroll: true }); });
     const env = $('#enviar'), montaLink = () => { const t = encodeURIComponent($('#msg').value); env.href = env.dataset.canal === 'zap' ? `https://wa.me/${w.wa}?text=${t}` : `mailto:${k.email}?subject=${encodeURIComponent(c.nome)}&body=${t}`; };
     if (env) {
       montaLink(); $('#msg').addEventListener('input', montaLink);
@@ -391,13 +398,13 @@
   const telaProposta = id => {
     const c = F.achar(id);
     if (!c) return comercio(id);
-    const fi = fichas[id] || {}, ds = F.demandas(c), p = { ...F.propostaPadrao(c, fi.proposta?.oferta || ds[0].id, ajustes.experiencia, F.hoje()), ...fi.proposta };
+    const fi = fichas[id] || {}, p = { ...F.propostaPadrao(c, fi.proposta?.oferta || ofertaDe(c), ajustes.experiencia, F.hoje()), ...fi.proposta };
     const campo = (n, t, v, extra = '', ajuda = '') => `<div class="campo"><label for="p-${n}">${t}</label><input id="p-${n}" name="${n}" value="${esc(v)}" ${extra}>${ajuda ? `<small>${ajuda}</small>` : ''}</div>`;
     const area = (n, t, v, l) => `<div class="campo"><label for="p-${n}">${t}</label><textarea id="p-${n}" name="${n}" rows="${l}">${esc(v)}</textarea></div>`;
     const dica = o => { const x = F.preco(c, o, ajustes.experiencia); return `Sugestão: comece em ${F.dinheiro(x.abrir)} e não desça de ${F.dinheiro(x.minimo)}.`; };
     tela.innerHTML = `<p class="onde"><a class="liga" href="#comercio-${esc(id)}">Voltar para ${esc(c.nome)}</a></p><h1>Proposta para ${esc(c.nome)}</h1>
       <div class="proposta"><form id="proposta" class="empilha">
-        <div class="campo"><label for="p-oferta">Serviço</label><select id="p-oferta" name="oferta">${Object.entries(F.OFERTAS).map(([i, o]) => `<option value="${i}"${i === p.oferta ? ' selected' : ''}>${esc(o.nome)}</option>`).join('')}</select></div>
+        <div class="campo"><label for="p-oferta">Serviço</label><select id="p-oferta" name="oferta">${Object.entries(F.OFERTAS).map(([i, o]) => `<option value="${i}"${i === p.oferta ? ' selected' : ''}>${esc(o.nome)}</option>`).join('')}</select><a class="liga" id="ver-previa" href="${esc(linkPrevia(c, p.oferta))}" target="_blank" rel="noopener">Ver prévia deste serviço</a></div>
         ${area('entrega', 'O que está incluído', p.entrega, 3)}
         <div class="par">${campo('valor', 'Valor (R$)', Math.round(p.valor).toLocaleString('pt-BR'), 'inputmode="decimal"', `<span id="dica">${dica(p.oferta)}</span>`)}${campo('mensal', 'Manutenção por mês (R$)', p.mensal || '', 'inputmode="decimal"', 'Deixe vazio para não cobrar.')}</div>
         ${campo('pagamento', 'Pagamento', p.pagamento, 'list="formas"')}<datalist id="formas">${F.PAGAMENTOS.map(x => `<option value="${esc(x)}">`).join('')}</datalist>
@@ -414,9 +421,9 @@
     form.addEventListener('change', e => {
       if (e.target.name === 'oferta') {
         const n = F.propostaPadrao(c, e.target.value, ajustes.experiencia, F.hoje());
-        form.entrega.value = n.entrega; form.valor.value = n.valor.toLocaleString('pt-BR'); form.mensal.value = n.mensal; form.prazo.value = n.prazo; $('#dica').textContent = dica(n.oferta);
+        form.entrega.value = n.entrega; form.valor.value = n.valor.toLocaleString('pt-BR'); form.mensal.value = n.mensal; form.prazo.value = n.prazo; $('#dica').textContent = dica(n.oferta); $('#ver-previa').href = linkPrevia(c, n.oferta); ofertaAtual = '';
       }
-      ficha(id, { proposta: { ...lerProposta(), data: F.hoje() }, etapa: fichas[id]?.etapa || 'achado' }); ver();
+      ficha(id, { proposta: { ...lerProposta(), data: F.hoje() }, oferta: form.oferta.value, etapa: fichas[id]?.etapa || 'achado' }); ver();
     });
     form.addEventListener('click', e => { const x = e.target.closest('[data-forma]'); if (x) { form.pagamento.value = F.PAGAMENTOS[+x.dataset.forma]; form.pagamento.dispatchEvent(new Event('change', { bubbles: true })); } });
     ver();
@@ -427,7 +434,7 @@
     if (!v.valor) { $('#p-valor').focus(); return recado('Coloque o valor antes de gerar a proposta.'); }
     bt.disabled = true;
     try {
-      const blob = await F.pdfProposta(c, v, ajustes, F.hoje()), nome = F.arquivoProposta(c), arq = new File([blob], nome, { type: 'application/pdf' });
+      const blob = await F.pdfProposta(c, { ...v, previa: linkPrevia(c, v.oferta) }, ajustes, F.hoje()), nome = F.arquivoProposta(c), arq = new File([blob], nome, { type: 'application/pdf' });
       let foi = true;
       if (mandar && matchMedia('(pointer:coarse)').matches && navigator.canShare?.({ files: [arq] })) {
         try { await navigator.share({ files: [arq], title: `Proposta para ${c.nome}` }); } catch (e) { if (e.name === 'AbortError') foi = false; else await baixar(nome, blob, 'application/pdf'); }
@@ -471,7 +478,7 @@
   const csv = () => {
     // Aspas simples na frente evitam que a planilha execute um texto como fórmula.
     const cel = v => { let t = String(v ?? ''); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return '"' + t.replace(/"/g, '""') + '"'; };
-    const ls = Object.values(fichas).filter(f => f.etapa).map(f => { const c = F.achar(f.comercio.id), d = F.demandas(c)[0], k = c.contato; return [c.nome, F.RAMOS[c.ramo].nome, c.rua, c.cidade, c.uf, k.fones.map(x => x.texto).join(' / '), k.instagram, k.email, k.site, F.OFERTAS[d.id].nome, F.preco(c, d.id, ajustes.experiencia).alvo, ETAPAS[f.etapa], dataBr(f.retorno), f.proposta?.valor || '', f.por, f.nota]; });
+    const ls = Object.values(fichas).filter(f => f.etapa).map(f => { const c = F.achar(f.comercio.id), d = { id: ofertaDe(c) }, k = c.contato; return [c.nome, F.RAMOS[c.ramo].nome, c.rua, c.cidade, c.uf, k.fones.map(x => x.texto).join(' / '), k.instagram, k.email, k.site, F.OFERTAS[d.id].nome, F.preco(c, d.id, ajustes.experiencia).alvo, ETAPAS[f.etapa], dataBr(f.retorno), f.proposta?.valor || '', f.por, f.nota]; });
     baixar('freguesia-clientes.csv', '\ufeff' + [['Comércio', 'Ramo', 'Rua', 'Cidade', 'UF', 'Telefone', 'Instagram', 'E-mail', 'Site', 'Oferta', 'Valor sugerido', 'Etapa', 'Voltar a falar', 'Proposta', 'Quem falou', 'Anotações'], ...ls].map(l => l.map(cel).join(';')).join('\r\n'), 'text/csv');
   };
 
@@ -553,7 +560,7 @@
     const d = b.dataset, id = rota()[1];
     if ('regiao' in d) { mudaFiltro(filtroCasa, 'regiao', d.regiao); $(`[data-regiao="${d.regiao}"]`).focus({ preventScroll: true }); }
     else if ('etapa' in d) { etapaVista = d.etapa; refazer(); }
-    else if ('oferta' in d) { ofertaAtual = d.oferta; refazer(); $(`[data-oferta="${d.oferta}"]`).focus({ preventScroll: true }); }
+    else if ('oferta' in d) { ofertaAtual = d.oferta; ficha(id, { oferta: d.oferta }); refazer(); $(`[data-oferta="${d.oferta}"]`).focus({ preventScroll: true }); }
     else if ('cor' in d) { ficha(id, { cor: +d.cor }); refazer(); $(`[data-cor="${d.cor}"]`)?.focus({ preventScroll: true }); }
     else if ('confere' in d) { ficha(id, { site: d.confere }); refazer(); $(`[data-confere="${d.confere}"]`)?.focus({ preventScroll: true }); recado(d.confere ? 'Anotado. As sugestões foram refeitas.' : 'Voltou para "a conferir".'); }
     else if ('lugar' in d) { const l = escolhas[+d.lugar]; enviar(l.rotulo, pedido.ramo, pedido.raio, l); }
@@ -562,7 +569,7 @@
       case 'trazer': trazer(); break;
       case 'maisdia': hoje.falhou && !hoje.lista.length ? montarDia() : montarDia(10, true); break;
       case 'limpar': busca = null; gravar('busca', null); estado = { tipo: '' }; refazer(); $('#onde').focus(); break;
-      case 'copiarprevia': copiar(linkPrevia(F.achar(id)), 'Link da prévia copiado.'); break;
+      case 'copiarprevia': copiar(linkPrevia(F.achar(id), ofertaAtual || undefined), 'Link da prévia copiado.'); break;
       case 'pdf': gerarPdf(id, false); break;
       case 'mandarpdf': gerarPdf(id, true); break;
       case 'criarequipe':

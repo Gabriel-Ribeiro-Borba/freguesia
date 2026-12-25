@@ -4,6 +4,8 @@ Encontra comércios no Brasil inteiro e sugere o que oferecer a cada um: contato
 
 ## Como abrir
 
+No navegador: https://gabriel-ribeiro-borba.github.io/freguesia/
+
 No GitHub, clique em **Code** e depois em **Download ZIP**. Descompacte tudo e dê dois cliques em `index.html`. Não precisa instalar nada nem ter chave. A internet é usada para o mapa e para buscar bairros e outros países.
 
 ## O que tem

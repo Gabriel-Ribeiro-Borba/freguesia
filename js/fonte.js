@@ -10,7 +10,7 @@ globalThis.F = globalThis.F || {};
     if (guardadas.has(cid.ibge)) return Promise.resolve(pronta());
     if ((F.SEM_BASE || []).includes(cid.ibge)) return Promise.resolve([]);
     if (!esperando.has(cid.ibge)) esperando.set(cid.ibge, new Promise((ok, erro) => {
-      const s = document.createElement('script'); s.src = `dados/${F.arquivoDe ? F.arquivoDe(cid.ibge) : cid.ibge}.js`;
+      const s = document.createElement('script'); s.src = `${F.PASTA || ''}dados/${F.arquivoDe ? F.arquivoDe(cid.ibge) : cid.ibge}.js`;
       s.onload = () => ok(); s.onerror = () => { esperando.delete(cid.ibge); erro(new Error('arquivo')); };
       document.head.append(s);
     }));

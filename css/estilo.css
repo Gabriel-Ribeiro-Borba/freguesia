@@ -236,3 +236,28 @@ label.liga:focus-within { outline: 2px solid var(--acento); outline-offset: 3px 
 :root[data-theme=light] { color-scheme: light } :root[data-theme=dark] { color-scheme: dark }
 label.liga { position: relative }
 input.so-leitor { width: 1px; height: 1px; min-height: 0; padding: 0; border: 0 }
+
+/* ---------- 10. Hoje, prévia e proposta ---------- */
+progress { appearance: none; display: block; width: 100%; height: 8px; margin-top: 18px; border: 0; border-radius: 4px; overflow: hidden; background: var(--tom) }
+progress::-webkit-progress-bar { background: var(--tom) } progress::-webkit-progress-value { background: var(--acento) } progress::-moz-progress-bar { background: var(--acento) }
+progress + .aviso { margin-top: 18px }
+.foco { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 18px; align-items: end }
+.foco label { display: block; margin-bottom: 5px; font-weight: 550; font-size: .9375rem }
+@media (max-width: 699px) { .foco .bt { grid-column: 1 / -1 } }
+@media (min-width: 700px) { .foco { grid-template-columns: minmax(0, 320px) minmax(0, 280px) auto; justify-content: start } }
+.tarefa { display: grid; gap: 12px 32px; padding: 18px 0; border-top: 1px solid var(--linha) }
+.tarefa h3 { margin: 0; font-size: 1.25rem } .tarefa h3 a { text-decoration-color: transparent } .tarefa h3 a:hover { text-decoration-color: currentColor }
+.tarefa p + p { margin-top: 6px } .tarefa .apoio { max-width: 62ch }
+.tarefa .botoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px }
+@media (min-width: 900px) { .tarefa { grid-template-columns: minmax(0, 1fr) auto; align-items: center } .tarefa .botoes { justify-content: flex-end; max-width: 460px } }
+.ok { color: var(--acento); font-weight: 650 } .pergunta { font-weight: 650 }
+.cores { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0 }
+.cores button { width: 44px; height: 44px; border: 4px solid var(--papel); border-radius: var(--raio); background: var(--c); cursor: pointer; box-shadow: 0 0 0 1px var(--borda) }
+.cores [aria-pressed=true] { box-shadow: 0 0 0 3px var(--tinta) }
+.proposta { display: grid; gap: 36px; margin-top: 24px }
+@media (min-width: 940px) { .proposta { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 64px; align-items: start } }
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start } @media (max-width: 480px) { .par:has([inputmode]) { grid-template-columns: 1fr } }
+.formas { margin-top: -10px }
+.folha { padding: 28px; border: 1px solid var(--borda); background: #fff; color: #161a21; color-scheme: light }
+.folha h3 { margin: 16px 0 2px; font-size: 1rem } .folha .apoio { color: #586070; margin-top: 8px } .folha p { white-space: pre-line } .folha .total { margin-top: 16px } .folha .total b { font: 650 1.75rem/1.2 var(--f-titulo) }
+.acoes + .apoio { margin-top: 12px }

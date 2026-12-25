@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-for (const f of ['cidades', 'ofertas', 'categorias', 'nucleo', 'fonte', 'dados-iniciais']) await import(`../js/${f}.js`);
+for (const f of ['cidades', 'ofertas', 'categorias', 'nucleo', 'fonte', 'dados-iniciais', 'vendas', 'equipe']) await import(`../js/${f}.js`);
 const F = globalThis.F;
 const local = { cidade: 'Curitiba', uf: 'PR', pais: 'BR', data: '2026-12-24' };
 const faz = (tags, l = local) => F.montar({ type: 'node', id: 1, lat: -25.4, lon: -49.2, tags: { name: 'Teste', ...tags } }, l);
@@ -79,4 +79,47 @@ test('base: todo registro vira comércio com telefone, ramo e lugar válidos', (
 });
 test('consulta do Overpass separa o sinal de menos do nome do conjunto', () => {
   assert.match(F.consulta(1, 2, 3000, ['bar']), /\(\.t; - \.c;\)->\.r/);
+});
+
+/* ---------- Venda do dia a dia ---------- */
+const comZap = (id, extra = {}) => ({ ...faz({ shop: 'clothes', phone: '41998765432' }), id, ...extra });
+test('dias úteis pulam sábado e domingo', () => {
+  assert.equal(F.diasUteis('2026-12-25', 1), '2026-12-28'); assert.equal(F.diasUteis('2026-12-28', 3), '2026-12-31'); assert.equal(F.diasUteis('2026-12-31', 2), '2027-01-04');
+});
+test('lista do dia deixa de fora quem já foi contatado, pulado, reservado, sem WhatsApp, com site ou de rede', () => {
+  const site = { ...comZap('g'), contato: { ...comZap('g').contato, site: 'https://loja.com.br/' } }, fixo = { ...faz({ shop: 'clothes', phone: '4133221100' }), id: 'h' };
+  const cs = [...'abcdef'].map(i => comZap(i)).concat(site, fixo, comZap('i', { rede: 'Marca' }));
+  const r = F.escolherDoDia(cs, { fichas: { a: { etapa: 'contatado' }, b: { pulado: true } }, reservados: new Set(['c']), quantos: 20 }).map(c => c.id).sort();
+  assert.deepEqual(r, ['d', 'e', 'f']);
+});
+test('lista do dia respeita prioridade, repete igual e muda entre aparelhos', () => {
+  const cs = Array.from({ length: 60 }, (_, i) => comZap('n' + i, { confianca: i < 5 ? 95 : 80 })), ids = s => F.escolherDoDia(cs, { quantos: 10, semente: s }).map(c => c.id);
+  assert.deepEqual(ids('x'), ids('x')); assert.notDeepEqual(ids('x'), ids('y'));
+  assert.deepEqual(ids('x').slice(0, 5).sort(), ['n0', 'n1', 'n2', 'n3', 'n4']);
+});
+test('retornos: só os vencidos e abertos, proposta primeiro', () => {
+  const f = { 1: { etapa: 'contatado', retorno: '2026-12-20' }, 2: { etapa: 'proposta', retorno: '2026-12-25' }, 3: { etapa: 'fechado', retorno: '2026-12-01' }, 4: { etapa: 'conversa', retorno: '2026-12-26' }, 5: { etapa: 'conversa', retorno: '' } };
+  assert.deepEqual(F.retornosDoDia(f, '2026-12-25').map(x => x.etapa), ['proposta', 'contatado']);
+});
+test('link da prévia vai e volta, com e sem cadastro na base', () => {
+  const b = F.daBase(['f21418e8bd98', 'Bistrô', 0, -23.3, -51.1, 'Rua A, 1', '43991513587', '', '', '', '', 100, ''], F.acharCidade('Londrina', 'PR'));
+  assert.equal(F.linkPrevia(b, { original: b }), F.SITE + 'p/#4113700-f21418e8bd98');
+  const l = F.lerPrevia(new URL(F.linkPrevia(b, { original: b, nome: 'Ana & Léo', zap: '5543999998888', cor: 2 })).hash);
+  assert.deepEqual([l.ibge, l.codigo, l.vendedor, l.zap, l.cor], [4113700, 'f21418e8bd98', 'Ana & Léo', '5543999998888', 2]);
+  const o = faz({ shop: 'clothes', name: 'Loja "É" <b>', phone: '41998765432' }), v = F.lerPrevia(new URL(F.linkPrevia(o)).hash);
+  assert.deepEqual([v.nome, v.ramo, v.fone, v.lat], ['Loja "É" <b>', 'moda', '+5541998765432', -25.4]);
+  assert.equal(F.lerPrevia('#x&d=A&r=nada'), null); assert.equal(F.lerPrevia('#constructor'), null); assert.equal(F.lerPrevia('#x&d=A&r=constructor'), null);
+});
+test('todo ramo tem prévia, e valores digitados viram número', () => {
+  for (const r of Object.keys(F.RAMOS)) { const m = F.modeloDe(r); assert.ok(F.CORES[m.cor] && m.fotos.length === 3 && (m.itens.length || m.tipo === 'reserva'), r); }
+  assert.deepEqual(['1.900', '1900', '1.900,50', 'R$ 12.500', '1900.5', '', 'abc'].map(F.numero), [1900, 1900, 1900.5, 12500, 1900.5, 0, 0]);
+});
+test('número marcado como sem WhatsApp sai do WhatsApp, e o anotado pela pessoa fica', () => {
+  const c = comZap('a'); assert.equal(F.canal(F.comAnotacoes(c, { semZap: true })), 'telefone');
+  assert.equal(F.canal(F.comAnotacoes(c, { semZap: true, contato: { fone: '41 99999-1111' } })), 'whatsapp');
+});
+test('cofre da equipe: abre com o mesmo código e não abre com outro', async () => {
+  const a = F.sortearCodigo(), c = await F.cofre(a), t = await c.fechar({ nota: 'olá' });
+  assert.ok(F.codigoValido(a)); assert.doesNotMatch(t, /nota|olá/); assert.deepEqual(await (await F.cofre(a)).abrir(t), { nota: 'olá' });
+  await assert.rejects((await F.cofre(F.sortearCodigo())).abrir(t)); assert.notEqual(c.acesso, a);
 });

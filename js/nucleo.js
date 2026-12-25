@@ -156,6 +156,7 @@ globalThis.F = globalThis.F || {};
     if (n.instagram) k.instagram = usuario(n.instagram, 'instagram') || k.instagram;
     if (n.email) k.email = n.email;
     if (n.site) k.site = F.url(n.site) || k.site;
+    if (ficha?.semZap) k.fones = k.fones.map(f => f.seu ? f : { ...f, wa: '', confirmado: false });
     return { ...c, contato: k, conferido: ficha?.site || '' };
   };
 

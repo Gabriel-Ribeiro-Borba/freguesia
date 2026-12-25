@@ -8,6 +8,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 saida = pathlib.Path(sys.argv[1])
 shutil.copytree(RAIZ / 'css', saida / 'css'); shutil.copytree(RAIZ / 'fontes', saida / 'fontes', ignore=shutil.ignore_patterns('*.txt')); shutil.copytree(RAIZ / 'js', saida / 'js')
 shutil.copy(RAIZ / 'favicon.svg', saida)
+(saida / 'vendor').mkdir(); shutil.copy(RAIZ / 'vendor/jspdf.umd.min.js', saida / 'vendor')
 (saida / 'dados').mkdir()
 grupos, atual, tamanho = [], [], 0
 for a in sorted((RAIZ / 'dados').glob('*.js')):
